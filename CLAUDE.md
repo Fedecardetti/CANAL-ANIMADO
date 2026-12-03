@@ -34,8 +34,12 @@ Decidida el 2026-12-03 (ver `ESTADO.md`). Todo video nuevo la sigue salvo que el
 - **Estilo visual:** mezcla de tres recursos:
   - **Ilustración plana** como base: formas simples, colores planos, luces suaves
     (como la prueba `000`).
-  - **Personaje recurrente** que presenta, pregunta y reacciona; vive en `src/comun/`
-    para usarse en todos los videos.
+  - **Personaje recurrente: Ajo**, un ajolote científico con lupa que presenta, pregunta y
+    reacciona. Vive en `src/comun/ajo/` y es el mismo en todos los videos.
+  - **Paleta del canal** (aprobada 2026-12-03, en `src/comun/paleta.ts`): Noche `#0b0d17`,
+    Índigo `#2b3160`, Ámbar `#f4c430`, Turquesa `#2a9d8f`, Coral `#e63946`, Violeta
+    `#7b61ff`, Crema `#fff4d2`; Ajo: rosa `#f6a5c0`, branquias `#e05a8f`. Fondos oscuros
+    con luces cálidas, como la prueba `000`.
   - **Infografía animada** (gráficos, esquemas, íconos, texto en movimiento) para las
     partes que explican datos o procesos.
 
@@ -68,7 +72,10 @@ sintética usamos) está en `canal/voz.md`. Todo guion lo respeta.
 canal-animado/
 ├── CLAUDE.md                     instrucciones (este archivo)
 ├── ESTADO.md                     bitácora: hecho, decisiones, entregables, próximo paso
-├── canal/voz.md                  perfil de voz del narrador (lo usan los guiones y las skills yt-*)
+├── canal/                        piezas del canal (no de un episodio)
+│   ├── voz.md                    perfil de voz del narrador (lo usan los guiones y las skills yt-*)
+│   ├── pruebas-de-voz/           muestras usadas para elegir la voz
+│   └── personaje/                láminas de diseño del personaje (PNG exportados)
 ├── plantillas/guion.md           plantilla para los guiones
 ├── episodios/<NNN-slug>/         ENTREGABLES de cada video
 │   ├── guion/                    <NNN-slug>-guion-v<N>.md
@@ -78,6 +85,7 @@ canal-animado/
 ├── src/                          ANIMACIONES EDITABLES (código Remotion)
 │   ├── Root.tsx                  registro de todas las composiciones
 │   ├── comun/                    piezas reutilizables entre videos (personajes, fondos, estilos)
+│   ├── canal/                    código de las piezas del canal (propuestas y diseño del personaje)
 │   └── episodios/<NNN-slug>/v<N>/  código de cada versión de cada video
 ├── herramientas/                 programas de producción (generar voz, música y efectos con ElevenLabs);
 │                                 su .env guarda la clave y Remotion no lo lee
@@ -128,6 +136,8 @@ Todos se ejecutan en PowerShell desde la carpeta del proyecto (`C:\Users\pablo\c
 | **Exportar un video** | `npx remotion render Ep001-Video-v1 episodios/001-slug/exportado/001-slug-v1.mp4` |
 | Re-exportar un **borrador** sobre el mismo archivo | agregar `--overwrite` al comando anterior |
 | **Exportar la portada** | `npx remotion still Ep001-Portada-v1 episodios/001-slug/portada/001-slug-portada-v1.png` |
+| Exportar la lámina de propuestas del personaje | `npx remotion still Canal-Personaje-Propuestas-v1 canal/personaje/propuestas-personaje-v1.png` |
+| Exportar la hoja de personaje de Ajo | `npx remotion still Canal-Personaje-Ajo-Hoja-v1 canal/personaje/ajo-hoja-v1.png` |
 | Exportar un solo fotograma para revisar | `npx remotion still Ep001-Video-v1 revision.png --frame=120` |
 | Revisar que el código no tenga errores | `npm run lint` |
 | Buscar voces en español (gratis) | `cd herramientas; node buscar-voces.mjs --acento "latin american" --uso narrative_story` |

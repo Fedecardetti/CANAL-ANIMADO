@@ -4,14 +4,12 @@ _Última actualización: 2026-12-03_
 
 ## Próximo paso
 
-1. **Diseñar el personaje recurrente y la paleta del canal** (en curso; lo necesita la animación).
-2. Animar el 001 en `src/episodios/001-si-la-tierra-dejara-de-girar/v1/`, con la duración de
+1. **Animar el 001** en `src/episodios/001-si-la-tierra-dejara-de-girar/v1/`, con la duración de
    cada escena tomada de la narración, pausas entre escenas y pantalla final de 10–20 s
    para pasar los 8 minutos.
 
 Decisiones que siguen pendientes:
 
-- Diseño y nombre del personaje recurrente; paleta de colores del canal.
 - Nombre del canal.
 - Frecuencia de publicación.
 
@@ -22,6 +20,8 @@ Decisiones que siguen pendientes:
 | 000 · prueba | Animación | v1 | `src/episodios/000-prueba-canal/v1/` (composición `Ep000-Video-v1`) | Prueba, no se publica |
 | 000 · prueba | Video | v1 | `episodios/000-prueba-canal/exportado/000-prueba-canal-v1.mp4` | Prueba, no se publica |
 | 001 · Si la Tierra dejara de girar | Guion | v1 | `episodios/001-si-la-tierra-dejara-de-girar/guion/001-si-la-tierra-dejara-de-girar-guion-v1.md` | Aprobado (2026-12-03), solo lectura |
+| Canal | Propuestas de personaje + paleta | v1 | `canal/personaje/propuestas-personaje-v1.png` (código en `src/canal/personaje/propuestas-v1/`, composición `Canal-Personaje-Propuestas-v1`) | Elegida la B (Ajo) y aprobada la paleta (2026-12-03), solo lectura |
+| Canal | Ajo: hoja de expresiones y poses | v1 | `canal/personaje/ajo-hoja-v1.png` (personaje en `src/comun/ajo/Ajo.tsx`; hoja y demostración en `src/canal/personaje/ajo-v1/`, composiciones `Canal-Personaje-Ajo-Hoja-v1` y `Canal-Personaje-Ajo-Animacion-v1`) | Aprobado (2026-12-03), solo lectura |
 | 001 · Si la Tierra dejara de girar | Narración | v1 | `public/001-si-la-tierra-dejara-de-girar/voz-v1/` (18 escenas) · completa en `episodios/001-si-la-tierra-dejara-de-girar/narracion/001-si-la-tierra-dejara-de-girar-narracion-v1.mp3` | Aprobada (2026-12-03), solo lectura |
 
 Estados posibles: borrador · aprobado (con fecha) · publicado (con fecha y enlace).
@@ -49,6 +49,9 @@ Estados posibles: borrador · aprobado (con fecha) · publicado (con fecha y enl
 | 2026-12-03 | Voz del canal: **Santiago** (`w7IU2bIH6xHcyfkUUWi3`), `eleven_v4`, estabilidad 0.7, similitud 0.5. Ver `canal/voz.md`. |
 | 2026-12-03 | Guion v1 del 001 aprobado por el usuario. |
 | 2026-12-03 | Narración v1 del 001 aprobada por el usuario. |
+| 2026-12-03 | Personaje del canal: **Ajo**, un ajolote científico con lupa (rosa `#f6a5c0`, branquias `#e05a8f`). |
+| 2026-12-03 | Ajo v1 aprobado (6 expresiones, 6 poses, movimientos propios). Si se cambia `src/comun/ajo/`, exportar de nuevo la hoja v1 a un archivo aparte y compararla con la aprobada. |
+| 2026-12-03 | Paleta del canal aprobada: Noche `#0b0d17`, Índigo `#2b3160`, Ámbar `#f4c430`, Turquesa `#2a9d8f`, Coral `#e63946`, Violeta `#7b61ff`, Crema `#fff4d2`. |
 | 2026-12-03 | Para llegar a 8 minutos se usan pausas entre escenas y la pantalla final de YouTube, no texto de relleno. |
 | 2026-12-03 | No se usan los efectos de `remotion.media` (licencia poco clara, varios son sonidos de memes de terceros). |
 
@@ -99,3 +102,15 @@ Estados posibles: borrador · aprobado (con fecha) · publicado (con fecha y enl
   7:30. Verificado: cada escena dice exactamente el texto del guion, ritmo entre 139 y 170
   palabras por minuto, sin cortes. Créditos usados en total: 2.954 de 40.000.
 - El usuario aprobó la narración v1 (archivos marcados como solo lectura).
+- Commit `3ba0af0` en la rama nueva `produccion` ("Aprobado: 001 guion v1 y narración v1").
+  `main` quedó en el commit inicial.
+- Se dibujaron tres propuestas de personaje (Nico, Ajo, Bit) como componentes SVG editables
+  de Remotion, con la paleta del canal tomada de la prueba 000 (Noche, Índigo, Ámbar,
+  Turquesa, Coral, Violeta, Crema). Lámina exportada en `canal/personaje/`.
+- El usuario eligió a Ajo como personaje y aprobó la paleta.
+- Ajo quedó como componente compartido en `src/comun/ajo/Ajo.tsx` (paleta en `src/comun/paleta.ts`):
+  6 expresiones (feliz, sorprendido, pensativo, asustado, guiño, dudoso) y 6 poses (reposo, lupa,
+  saludo, brazos arriba, hombros, taza), combinables y editables desde Studio. Respira, parpadea y
+  mueve branquias y cola solo (se puede apagar con `animado`); `voltear` lo hace mirar al otro lado.
+  Hoja exportada en `canal/personaje/ajo-hoja-v1.png` y demostración de 10 s en la vista previa.
+- El usuario aprobó a Ajo v1 (hoja y demostración). Hojas del personaje marcadas como solo lectura.
