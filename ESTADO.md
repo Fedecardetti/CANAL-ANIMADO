@@ -66,6 +66,18 @@ lo aprobó.
 
 Los comandos exactos están en la tabla "Comandos" de `CLAUDE.md`.
 
+### Repositorio
+
+- GitHub, **privado**: https://github.com/Fedecardetti/CANAL-ANIMADO (remoto `origin`).
+- Ramas: `produccion` (todo el trabajo; se trabaja aquí) y `main` (solo el commit inicial).
+- Para trabajar en otra terminal o computadora:
+  1. `git clone -b produccion https://github.com/Fedecardetti/CANAL-ANIMADO.git canal-animado`
+  2. `npm install` en la raíz y también en `herramientas/`.
+  3. La clave de ElevenLabs no viaja con el repositorio: crear `herramientas/.env` con
+     `cd herramientas; npx -y @elevenlabs/cli@latest onboard init` (lo corre el usuario).
+  4. Leer `AGENTS.md`, `CLAUDE.md` y este archivo.
+- No van a GitHub (están en `.gitignore`): los `.env`, `node_modules` y los videos exportados.
+
 ### Créditos de ElevenLabs (plan Starter, 40.000 por mes, se renueva el 2027-01-03)
 
 Usados: **9.793**. Desglose: muestras de voz 424 · narración 001 v1 ≈ 2.530 · dos muestras de
@@ -89,9 +101,12 @@ música 750 · música completa del 001 6.089.
   música (gasta créditos) o acortar la pantalla final.
 - **Duraciones duplicadas**: la duración de cada escena está escrita en `src/Root.tsx`
   (composiciones sueltas) y en `ESCENAS_001_V1` de `v1/Video.tsx`. Si cambia una, cambiar la otra.
-- **Nada de lo hecho después de `bfa78b7` está en git** (animación del 001, piezas de `src/comun/`
-  salvo Ajo y la paleta, música, herramientas nuevas, `recursos.md`, cambios en `CLAUDE.md` y en
-  `package.json`). Se hace commit cuando el usuario apruebe o lo pida. Los MP4 nunca van a git.
+- **Los MP4 no están en git ni en GitHub** (pesan mucho). El del 001 v1 solo existe en la
+  computadora donde se exportó; en otra máquina hay que volver a exportarlo
+  (`npx remotion render Ep001-Video-v1 …`) o copiarlo aparte.
+- **En GitHub la rama por defecto es `main`, que solo tiene el commit inicial.** Todo el trabajo
+  está en `produccion`: clonar con `-b produccion` o cambiar la rama por defecto en
+  Settings → General → Default branch.
 - El ffmpeg que trae Remotion es mínimo: no tiene filtros de video `scale`, `tile` ni `xstack`, ni el
   filtro de audio `volumedetect`, ni salida `s16le`. Por eso las hojas de contacto se arman con
   PowerShell (System.Drawing) y los niveles de audio se miden pasando a WAV y leyéndolo con Node.
@@ -227,3 +242,6 @@ música 750 · música completa del 001 6.089.
 - El usuario va a seguir el proyecto con Codex: se creó `AGENTS.md`, se reescribió esta bitácora
   separando lo implementado de lo pendiente y se pasaron las herramientas de revisión de
   fotogramas y de audio a `herramientas/revision/`.
+- Commit `5c281e5` en `produccion` con todo el trabajo del 001 v1 (todavía borrador).
+- El usuario creó el repositorio privado https://github.com/Fedecardetti/CANAL-ANIMADO y se
+  subieron las ramas `produccion` y `main`.
