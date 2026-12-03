@@ -1,0 +1,75 @@
+{
+  "descripcion": "Música de fondo del 001 v1, estilo A (electrónica curiosa, elegido por el usuario el 2026-12-03). Una sección por tramo del video; los tiempos coinciden con el inicio de las escenas en Ep001-Video-v1 (30 fps). Total 487,1 s.",
+  "chunks": [
+    {
+      "text": "[Intro: 0:00 escena 1, el gancho]\nA gentle pulsing plucked synth arpeggio enters and quickly gains momentum, a feeling of the planet spinning fast.\nEnds with an abrupt full stop.",
+      "duration_ms": 9000,
+      "positive_styles": ["instrumental", "curious electronic", "pulsing plucked synth arpeggio", "warm analog pads", "soft sub bass", "light shaker and muted kick", "100 BPM"],
+      "negative_styles": ["vocals", "choir", "loud lead melody", "heavy drums", "big drop", "distorted"],
+      "context_adherence": "high"
+    },
+    {
+      "text": "[Restart: escena 2, la promesa]\nThe arpeggio restarts softly after a moment of silence, curious and inviting, light pads, sparse.",
+      "duration_ms": 19500,
+      "positive_styles": ["instrumental", "curious electronic", "soft plucked synth arpeggio", "warm pads", "sparse", "inviting"],
+      "negative_styles": ["vocals", "loud lead melody", "heavy drums", "big drop"],
+      "context_adherence": "high"
+    },
+    {
+      "text": "[Groove A: escenas 3 y 4, por qué no lo sentimos y qué tan rápido vamos]\nSteady catchy groove with a small recurring motif, light shaker and muted kick, understated so a narrator can speak over it.",
+      "duration_ms": 65200,
+      "positive_styles": ["instrumental", "curious electronic", "steady groove", "catchy little motif", "light percussion", "understated"],
+      "negative_styles": ["vocals", "loud lead melody", "heavy drums", "big drop", "dramatic build"],
+      "context_adherence": "high"
+    },
+    {
+      "text": "[Urgent: escenas 5 y 6, el frenazo]\nMore urgent and driving: faster sixteenth-note arpeggio, a low pulsing bass, a sense of danger, still kept in the background.",
+      "duration_ms": 46800,
+      "positive_styles": ["instrumental", "driving electronic", "urgent arpeggio", "pulsing low bass", "tense", "background"],
+      "negative_styles": ["vocals", "loud lead melody", "heavy metal drums", "big drop", "distorted"],
+      "context_adherence": "high"
+    },
+    {
+      "text": "[Tension: escenas 7 y 8, viento y océanos]\nDarker and tense, rumbling low synths and airy wind-like pads, restrained, no climax.",
+      "duration_ms": 50700,
+      "positive_styles": ["instrumental", "dark ambient electronic", "tense", "rumbling low synths", "airy pads", "restrained"],
+      "negative_styles": ["vocals", "loud lead melody", "heavy drums", "big drop", "horror"],
+      "context_adherence": "high"
+    },
+    {
+      "text": "[Slowing down: escena 9, ¿y si se frenara despacio?]\nThe energy slowly winds down, the arpeggio slows and thins out, calm and reflective, ends softly.",
+      "duration_ms": 39900,
+      "positive_styles": ["instrumental", "calm electronic", "slowing arpeggio", "reflective", "soft pads", "gentle"],
+      "negative_styles": ["vocals", "loud lead melody", "heavy drums", "big drop"],
+      "context_adherence": "high"
+    },
+    {
+      "text": "[Curious B: escenas 10 a 12, el día, el mar y el nuevo mapa]\nCurious and playful again, a light new motif, gentle bells over the plucked arpeggio, steady and understated.",
+      "duration_ms": 70700,
+      "positive_styles": ["instrumental", "curious electronic", "playful", "plucked synth arpeggio", "soft bells", "understated"],
+      "negative_styles": ["vocals", "loud lead melody", "heavy drums", "big drop"],
+      "context_adherence": "high"
+    },
+    {
+      "text": "[Mystery: escenas 13 y 14, el clima, el peso y el campo magnético]\nCurious with a touch of mystery, shimmering pads, a soft pulsing bass, slightly more spacious.",
+      "duration_ms": 66700,
+      "positive_styles": ["instrumental", "curious electronic", "mysterious", "shimmering pads", "soft pulsing bass", "spacious"],
+      "negative_styles": ["vocals", "loud lead melody", "heavy drums", "big drop", "horror"],
+      "context_adherence": "high"
+    },
+    {
+      "text": "[Wonder: escenas 15 a 17, la Luna, los dinosaurios y el futuro]\nWarm sense of wonder, the main arpeggio motif returns with warmer pads, a gentle build that never becomes loud.",
+      "duration_ms": 84100,
+      "positive_styles": ["instrumental", "warm electronic", "sense of wonder", "main motif returns", "warm pads", "gentle build"],
+      "negative_styles": ["vocals", "loud lead melody", "heavy drums", "big drop", "epic orchestral"],
+      "context_adherence": "high"
+    },
+    {
+      "text": "[Outro: escena 18 y pantalla final]\nBright and friendly resolution of the main motif, relaxed groove, then a clean, gentle ending.",
+      "duration_ms": 34500,
+      "positive_styles": ["instrumental", "bright electronic", "friendly", "main motif", "relaxed groove", "clean ending"],
+      "negative_styles": ["vocals", "loud lead melody", "heavy drums", "big drop", "abrupt ending"],
+      "context_adherence": "high"
+    }
+  ]
+}

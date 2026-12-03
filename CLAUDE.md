@@ -50,8 +50,8 @@ sintética usamos) está en `canal/voz.md`. Todo guion lo respeta.
 
 - Todo el contenido debe ser original o tener licencia que permita uso comercial:
   música, efectos de sonido, fuentes tipográficas, imágenes y voces. Cada recurso
-  externo se anota con su fuente y licencia en el guion del episodio. Sin licencia
-  clara, no se usa.
+  externo se anota con su fuente y licencia en el guion del episodio (si el guion ya está
+  aprobado, en `episodios/<NNN-slug>/recursos.md`). Sin licencia clara, no se usa.
 - Contenido apto para anunciantes (sin violencia gráfica, lenguaje fuerte ni temas
   sensibles que limiten los anuncios), salvo que el usuario decida otra cosa.
 - No recrear personajes, marcas ni obras de terceros.
@@ -70,17 +70,20 @@ sintética usamos) está en `canal/voz.md`. Todo guion lo respeta.
 
 ```
 canal-animado/
-├── CLAUDE.md                     instrucciones (este archivo)
+├── CLAUDE.md                     instrucciones y reglas del canal (este archivo; fuente común para todos los asistentes)
+├── AGENTS.md                     punto de entrada para Codex u otros asistentes: remite a este archivo y a ESTADO.md
 ├── ESTADO.md                     bitácora: hecho, decisiones, entregables, próximo paso
 ├── canal/                        piezas del canal (no de un episodio)
 │   ├── voz.md                    perfil de voz del narrador (lo usan los guiones y las skills yt-*)
 │   ├── pruebas-de-voz/           muestras usadas para elegir la voz
+│   ├── pruebas-de-musica/        muestras usadas para elegir el estilo de música
 │   └── personaje/                láminas de diseño del personaje (PNG exportados)
 ├── plantillas/guion.md           plantilla para los guiones
 ├── episodios/<NNN-slug>/         ENTREGABLES de cada video
 │   ├── guion/                    <NNN-slug>-guion-v<N>.md
 │   ├── narracion/                <NNN-slug>-narracion-v<N>.mp3 (todas las escenas juntas, para escuchar)
 │   ├── portada/                  <NNN-slug>-portada-v<N>.png
+│   ├── recursos.md               recursos externos y licencias que se suman después del guion
 │   └── exportado/                <NNN-slug>-v<N>.mp4
 ├── src/                          ANIMACIONES EDITABLES (código Remotion)
 │   ├── Root.tsx                  registro de todas las composiciones
@@ -88,7 +91,8 @@ canal-animado/
 │   ├── canal/                    código de las piezas del canal (propuestas y diseño del personaje)
 │   └── episodios/<NNN-slug>/v<N>/  código de cada versión de cada video
 ├── herramientas/                 programas de producción (generar voz, música y efectos con ElevenLabs);
-│                                 su .env guarda la clave y Remotion no lo lee
+│                                 su .env guarda la clave y Remotion no lo lee;
+│                                 revision/ tiene herramientas para revisar fotogramas y niveles de audio
 └── public/<NNN-slug>/            audio, imágenes y otros recursos de cada video (usar con staticFile())
     └── voz-v<N>/                 escena-NN.mp3 + escena-NN.json (tiempo de cada palabra) + narracion.json (duraciones)
 ```
@@ -139,11 +143,16 @@ Todos se ejecutan en PowerShell desde la carpeta del proyecto (`C:\Users\pablo\c
 | Exportar la lámina de propuestas del personaje | `npx remotion still Canal-Personaje-Propuestas-v1 canal/personaje/propuestas-personaje-v1.png` |
 | Exportar la hoja de personaje de Ajo | `npx remotion still Canal-Personaje-Ajo-Hoja-v1 canal/personaje/ajo-hoja-v1.png` |
 | Exportar un solo fotograma para revisar | `npx remotion still Ep001-Video-v1 revision.png --frame=120` |
+| Exportar varios fotogramas de una vez (empaqueta una sola vez) | `node herramientas/revision/fotogramas.mjs <carpeta> Ep001-v1-E07:50,260,400 Ep001-Video-v1:300` |
+| Juntar esos fotogramas en una hoja de contacto | `powershell -NoProfile -ExecutionPolicy Bypass -File herramientas/revision/hoja.ps1 <carpeta> <hoja.jpg>` |
+| Medir el nivel de audio (pasar antes a WAV mono) | `npx remotion ffmpeg -i audio.mp3 -ac 1 -c:a pcm_s16le audio.wav` y luego `node herramientas/revision/perfil.mjs audio.wav 0.5` (cada 0,5 s) o `node herramientas/revision/rms.mjs audio.wav` (total) |
 | Revisar que el código no tenga errores | `npm run lint` |
 | Buscar voces en español (gratis) | `cd herramientas; node buscar-voces.mjs --acento "latin american" --uso narrative_story` |
 | Generar muestras de voz (**gasta créditos**) | `cd herramientas; node muestras-voz.mjs` |
 | **Generar la narración** de un guion aprobado (**gasta créditos**; no repite escenas existentes) | `cd herramientas; node narrar.mjs 001-slug v1` |
 | Regenerar solo algunas escenas de un borrador | `cd herramientas; node narrar.mjs 001-slug v1 --forzar 5,7` |
+| Generar una muestra de música (**gasta créditos**, ≈ 12,5 por segundo) | `cd herramientas; node musica.mjs muestra canal/pruebas-de-musica/nombre.mp3 30 "descripción"` |
+| Generar la música completa de un episodio (**gasta créditos**) | `cd herramientas; node musica.mjs plan public/001-slug/musica/plan-v1.json public/001-slug/musica/musica-v1.mp3` |
 | Verificar la clave de ElevenLabs | `cd herramientas; npx -y @elevenlabs/cli@latest onboard check --env-path .env` |
 
 Notas:

@@ -4,7 +4,7 @@ Lo leen todas las skills `yt-*` (en lugar de `~/.claude/youtube/voice.md`) y tod
 del canal. El narrador es una **voz sintética**: este archivo define cómo habla, no
 cómo habla una persona en cámara.
 
-_Estado: borrador (2026-12-03). Completar lo marcado como PENDIENTE._
+_Estado: borrador (2026-12-03), en uso por los guiones._
 
 ## A quién le hablamos
 
@@ -50,8 +50,8 @@ le están dando una clase.
 ## Formato
 
 - Videos largos de 6 a 10 minutos (mejor 8 o más). Shorts derivados de cada uno.
-- Sin presentador en cámara: un personaje animado recurrente presenta y reacciona
-  (diseño PENDIENTE).
+- Sin presentador en cámara: un personaje animado recurrente presenta y reacciona:
+  **Ajo**, el ajolote científico (aprobado el 2026-12-03, `src/comun/ajo/Ajo.tsx`).
 - Arranque: directo al gancho, sin intro del canal. Una sola llamada a la acción al final.
 - Sin malas palabras.
 
