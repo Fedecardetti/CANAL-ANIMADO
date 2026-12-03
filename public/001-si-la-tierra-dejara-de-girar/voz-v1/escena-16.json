@@ -1,0 +1,247 @@
+{
+ "escena": 16,
+ "nombre": "Los días de los dinosaurios",
+ "texto": "Parece nada, pero se acumula. Hace setenta millones de años, cuando todavía había dinosaurios, el día duraba unas veintitrés horas y media, y el año tenía trescientos setenta y dos días. Lo sabemos porque una almeja fósil guardó en su concha una capa por cada día que vivió.",
+ "palabras": [
+  {
+   "palabra": "Parece",
+   "inicio": 0,
+   "fin": 0.4
+  },
+  {
+   "palabra": "nada,",
+   "inicio": 0.48,
+   "fin": 1.12
+  },
+  {
+   "palabra": "pero",
+   "inicio": 1.2,
+   "fin": 1.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.44,
+   "fin": 1.52
+  },
+  {
+   "palabra": "acumula.",
+   "inicio": 1.6,
+   "fin": 2.36
+  },
+  {
+   "palabra": "Hace",
+   "inicio": 2.64,
+   "fin": 2.88
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 2.96,
+   "fin": 3.44
+  },
+  {
+   "palabra": "millones",
+   "inicio": 3.52,
+   "fin": 4
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.08,
+   "fin": 4.16
+  },
+  {
+   "palabra": "años,",
+   "inicio": 4.24,
+   "fin": 4.8
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 4.84,
+   "fin": 5.04
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 5.12,
+   "fin": 5.6
+  },
+  {
+   "palabra": "había",
+   "inicio": 5.68,
+   "fin": 5.92
+  },
+  {
+   "palabra": "dinosaurios,",
+   "inicio": 5.96,
+   "fin": 6.96
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.04,
+   "fin": 7.12
+  },
+  {
+   "palabra": "día",
+   "inicio": 7.24,
+   "fin": 7.36
+  },
+  {
+   "palabra": "duraba",
+   "inicio": 7.44,
+   "fin": 7.76
+  },
+  {
+   "palabra": "unas",
+   "inicio": 7.92,
+   "fin": 8.08
+  },
+  {
+   "palabra": "veintitrés",
+   "inicio": 8.16,
+   "fin": 8.8
+  },
+  {
+   "palabra": "horas",
+   "inicio": 8.88,
+   "fin": 9.12
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.2,
+   "fin": 9.24
+  },
+  {
+   "palabra": "media,",
+   "inicio": 9.28,
+   "fin": 9.92
+  },
+  {
+   "palabra": "y",
+   "inicio": 10,
+   "fin": 10.04
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.08,
+   "fin": 10.24
+  },
+  {
+   "palabra": "año",
+   "inicio": 10.32,
+   "fin": 10.56
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 10.64,
+   "fin": 10.96
+  },
+  {
+   "palabra": "trescientos",
+   "inicio": 11.04,
+   "fin": 11.68
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 11.76,
+   "fin": 12.08
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.16,
+   "fin": 12.24
+  },
+  {
+   "palabra": "dos",
+   "inicio": 12.32,
+   "fin": 12.4
+  },
+  {
+   "palabra": "días.",
+   "inicio": 12.48,
+   "fin": 13.36
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 13.44,
+   "fin": 13.52
+  },
+  {
+   "palabra": "sabemos",
+   "inicio": 13.56,
+   "fin": 14
+  },
+  {
+   "palabra": "porque",
+   "inicio": 14.08,
+   "fin": 14.32
+  },
+  {
+   "palabra": "una",
+   "inicio": 14.4,
+   "fin": 14.56
+  },
+  {
+   "palabra": "almeja",
+   "inicio": 14.64,
+   "fin": 14.96
+  },
+  {
+   "palabra": "fósil",
+   "inicio": 15.12,
+   "fin": 15.44
+  },
+  {
+   "palabra": "guardó",
+   "inicio": 15.52,
+   "fin": 15.92
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.96,
+   "fin": 16
+  },
+  {
+   "palabra": "su",
+   "inicio": 16.08,
+   "fin": 16.16
+  },
+  {
+   "palabra": "concha",
+   "inicio": 16.24,
+   "fin": 16.64
+  },
+  {
+   "palabra": "una",
+   "inicio": 16.72,
+   "fin": 16.88
+  },
+  {
+   "palabra": "capa",
+   "inicio": 17.04,
+   "fin": 17.28
+  },
+  {
+   "palabra": "por",
+   "inicio": 17.36,
+   "fin": 17.52
+  },
+  {
+   "palabra": "cada",
+   "inicio": 17.6,
+   "fin": 17.84
+  },
+  {
+   "palabra": "día",
+   "inicio": 17.92,
+   "fin": 18.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.24,
+   "fin": 18.32
+  },
+  {
+   "palabra": "vivió.",
+   "inicio": 18.4,
+   "fin": 18.96
+  }
+ ]
+}

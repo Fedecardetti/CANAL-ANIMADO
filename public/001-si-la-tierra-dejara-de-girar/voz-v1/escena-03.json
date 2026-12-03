@@ -1,0 +1,362 @@
+{
+ "escena": 3,
+ "nombre": "¿Por qué no lo sentimos?",
+ "texto": "Empecemos por lo raro: si vamos tan rápido, ¿por qué no lo notamos? Por la misma razón que no lo notas en un avión. A novecientos kilómetros por hora, puedes servirte un vaso de agua sin derramar una gota. El cuerpo no siente la velocidad. Siente los cambios de velocidad: los arranques, las curvas, los frenazos. Y la Tierra lleva miles de millones de años girando sin dar un solo frenazo.",
+ "palabras": [
+  {
+   "palabra": "Empecemos",
+   "inicio": 0,
+   "fin": 0.64
+  },
+  {
+   "palabra": "por",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "lo",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "raro:",
+   "inicio": 1.04,
+   "fin": 1.84
+  },
+  {
+   "palabra": "si",
+   "inicio": 1.92,
+   "fin": 2
+  },
+  {
+   "palabra": "vamos",
+   "inicio": 2.04,
+   "fin": 2.4
+  },
+  {
+   "palabra": "tan",
+   "inicio": 2.52,
+   "fin": 2.64
+  },
+  {
+   "palabra": "rápido,",
+   "inicio": 2.72,
+   "fin": 3.52
+  },
+  {
+   "palabra": "¿por",
+   "inicio": 3.573,
+   "fin": 3.68
+  },
+  {
+   "palabra": "qué",
+   "inicio": 3.76,
+   "fin": 3.84
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.92,
+   "fin": 4
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.04,
+   "fin": 4.08
+  },
+  {
+   "palabra": "notamos?",
+   "inicio": 4.2,
+   "fin": 5.2
+  },
+  {
+   "palabra": "Por",
+   "inicio": 5.28,
+   "fin": 5.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.44,
+   "fin": 5.52
+  },
+  {
+   "palabra": "misma",
+   "inicio": 5.64,
+   "fin": 5.84
+  },
+  {
+   "palabra": "razón",
+   "inicio": 5.96,
+   "fin": 6.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.32,
+   "fin": 6.48
+  },
+  {
+   "palabra": "no",
+   "inicio": 6.56,
+   "fin": 6.64
+  },
+  {
+   "palabra": "lo",
+   "inicio": 6.72,
+   "fin": 6.8
+  },
+  {
+   "palabra": "notas",
+   "inicio": 6.92,
+   "fin": 7.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.28,
+   "fin": 7.36
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.4,
+   "fin": 7.44
+  },
+  {
+   "palabra": "avión.",
+   "inicio": 7.52,
+   "fin": 8.36
+  },
+  {
+   "palabra": "A",
+   "inicio": 8.4,
+   "fin": 8.44
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 8.48,
+   "fin": 9.04
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 9.12,
+   "fin": 9.68
+  },
+  {
+   "palabra": "por",
+   "inicio": 9.76,
+   "fin": 9.84
+  },
+  {
+   "palabra": "hora,",
+   "inicio": 9.92,
+   "fin": 10.36
+  },
+  {
+   "palabra": "puedes",
+   "inicio": 10.4,
+   "fin": 10.64
+  },
+  {
+   "palabra": "servirte",
+   "inicio": 10.76,
+   "fin": 11.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 11.2,
+   "fin": 11.28
+  },
+  {
+   "palabra": "vaso",
+   "inicio": 11.4,
+   "fin": 11.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.68,
+   "fin": 11.76
+  },
+  {
+   "palabra": "agua",
+   "inicio": 11.92,
+   "fin": 12.08
+  },
+  {
+   "palabra": "sin",
+   "inicio": 12.16,
+   "fin": 12.24
+  },
+  {
+   "palabra": "derramar",
+   "inicio": 12.28,
+   "fin": 12.8
+  },
+  {
+   "palabra": "una",
+   "inicio": 12.96,
+   "fin": 13.2
+  },
+  {
+   "palabra": "gota.",
+   "inicio": 13.6,
+   "fin": 14.04
+  },
+  {
+   "palabra": "El",
+   "inicio": 14.08,
+   "fin": 14.24
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 14.28,
+   "fin": 14.72
+  },
+  {
+   "palabra": "no",
+   "inicio": 14.84,
+   "fin": 14.96
+  },
+  {
+   "palabra": "siente",
+   "inicio": 15,
+   "fin": 15.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.4,
+   "fin": 15.44
+  },
+  {
+   "palabra": "velocidad.",
+   "inicio": 15.52,
+   "fin": 16.52
+  },
+  {
+   "palabra": "Siente",
+   "inicio": 16.56,
+   "fin": 16.88
+  },
+  {
+   "palabra": "los",
+   "inicio": 17,
+   "fin": 17.12
+  },
+  {
+   "palabra": "cambios",
+   "inicio": 17.2,
+   "fin": 17.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.64,
+   "fin": 17.68
+  },
+  {
+   "palabra": "velocidad:",
+   "inicio": 17.76,
+   "fin": 18.68
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.72,
+   "fin": 18.88
+  },
+  {
+   "palabra": "arranques,",
+   "inicio": 18.96,
+   "fin": 19.8
+  },
+  {
+   "palabra": "las",
+   "inicio": 19.84,
+   "fin": 20.08
+  },
+  {
+   "palabra": "curvas,",
+   "inicio": 20.2,
+   "fin": 20.84
+  },
+  {
+   "palabra": "los",
+   "inicio": 20.88,
+   "fin": 21.04
+  },
+  {
+   "palabra": "frenazos.",
+   "inicio": 21.08,
+   "fin": 22.107
+  },
+  {
+   "palabra": "Y",
+   "inicio": 22.133,
+   "fin": 22.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.24,
+   "fin": 22.32
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 22.4,
+   "fin": 22.72
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 22.76,
+   "fin": 23.12
+  },
+  {
+   "palabra": "miles",
+   "inicio": 23.2,
+   "fin": 23.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.6,
+   "fin": 23.68
+  },
+  {
+   "palabra": "millones",
+   "inicio": 23.8,
+   "fin": 24.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.2,
+   "fin": 24.24
+  },
+  {
+   "palabra": "años",
+   "inicio": 24.32,
+   "fin": 24.64
+  },
+  {
+   "palabra": "girando",
+   "inicio": 24.72,
+   "fin": 25.2
+  },
+  {
+   "palabra": "sin",
+   "inicio": 25.28,
+   "fin": 25.44
+  },
+  {
+   "palabra": "dar",
+   "inicio": 25.52,
+   "fin": 25.76
+  },
+  {
+   "palabra": "un",
+   "inicio": 25.84,
+   "fin": 26.08
+  },
+  {
+   "palabra": "solo",
+   "inicio": 26.12,
+   "fin": 26.4
+  },
+  {
+   "palabra": "frenazo.",
+   "inicio": 26.44,
+   "fin": 27.52
+  }
+ ]
+}

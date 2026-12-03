@@ -1,0 +1,234 @@
+# Canal animado — instrucciones del proyecto
+
+Este es el proyecto permanente de un canal de YouTube en español.
+Los videos son 100 % animados y el objetivo es generar ingresos por sus
+reproducciones. Toda la producción se hace desde la computadora, con
+**Remotion** (videos escritos en React/TypeScript, con vista previa en el navegador).
+
+## Reglas de trabajo
+
+1. **Al empezar una sesión, leer `ESTADO.md`** para saber dónde quedamos.
+2. **Al terminar cada tarea importante, actualizar `ESTADO.md`**: qué hicimos,
+   qué decisiones tomamos, dónde están los entregables y cuál es el próximo paso.
+3. **Todo se guarda dentro de este proyecto**: guiones, portadas, animaciones
+   editables y videos exportados (ver "Estructura").
+4. **Las versiones aprobadas no se tocan.** Una variante nueva siempre es una
+   versión nueva (`v2`, `v3`…). Ver "Versiones y aprobación".
+5. Solo el usuario aprueba una versión. Nunca marcar algo como aprobado sin que lo diga.
+6. No publicar ni subir nada a YouTube ni a otro servicio sin pedirlo antes.
+7. Escribir todo en español: textos en pantalla, guiones, títulos, descripciones y
+   este tipo de documentos.
+
+## Identidad del canal
+
+Decidida el 2026-12-03 (ver `ESTADO.md`). Todo video nuevo la sigue salvo que el usuario diga otra cosa.
+
+- **Temática:** curiosidades y ciencia explicadas ("¿por qué…?", "¿qué pasaría si…?")
+  para público general hispanohablante, no infantil.
+- **Narración:** voz sintética (ElevenLabs, plan Starter) en **español neutro
+  latinoamericano**, tuteando al espectador; nada de voseo ni modismos de un solo país.
+  El guion es la fuente del texto que se convierte en voz.
+- **Formato:** videos largos de 6 a 10 minutos (1920×1080), apuntando a 8 minutos o más
+  cuando el tema lo permite (desde 8 minutos YouTube deja poner anuncios en medio del video),
+  más Shorts (1080×1920) recortados o adaptados de cada video largo.
+- **Estilo visual:** mezcla de tres recursos:
+  - **Ilustración plana** como base: formas simples, colores planos, luces suaves
+    (como la prueba `000`).
+  - **Personaje recurrente** que presenta, pregunta y reacciona; vive en `src/comun/`
+    para usarse en todos los videos.
+  - **Infografía animada** (gráficos, esquemas, íconos, texto en movimiento) para las
+    partes que explican datos o procesos.
+
+El perfil de voz del narrador (a quién le hablamos, cómo habla, qué nunca dice, qué voz
+sintética usamos) está en `canal/voz.md`. Todo guion lo respeta.
+
+## Requisitos por ser un canal monetizado
+
+- Todo el contenido debe ser original o tener licencia que permita uso comercial:
+  música, efectos de sonido, fuentes tipográficas, imágenes y voces. Cada recurso
+  externo se anota con su fuente y licencia en el guion del episodio. Sin licencia
+  clara, no se usa.
+- Contenido apto para anunciantes (sin violencia gráfica, lenguaje fuerte ni temas
+  sensibles que limiten los anuncios), salvo que el usuario decida otra cosa.
+- No recrear personajes, marcas ni obras de terceros.
+- Cada video necesita un guion propio que aporte algo: YouTube no monetiza contenido
+  repetitivo o producido en serie con plantillas. Esto importa especialmente con voz
+  sintética. Las piezas reutilizables están bien; los videos clonados, no.
+- Los datos científicos se verifican en fuentes confiables, que se anotan en el guion.
+- Los efectos de sonido de `https://remotion.media/…` (que aparecen en la skill
+  `remotion-markup`) no se usan: su licencia no está clara y varios son sonidos de memes,
+  programas o marcas de terceros. Los efectos se generan con la skill `sound-effects`
+  o salen de una fuente con licencia comercial anotada en el guion.
+- Licencia de Remotion: gratuita para personas y empresas de hasta 3 personas.
+  Si el proyecto crece más allá de eso, revisar https://www.remotion.dev/docs/license
+
+## Estructura
+
+```
+canal-animado/
+├── CLAUDE.md                     instrucciones (este archivo)
+├── ESTADO.md                     bitácora: hecho, decisiones, entregables, próximo paso
+├── canal/voz.md                  perfil de voz del narrador (lo usan los guiones y las skills yt-*)
+├── plantillas/guion.md           plantilla para los guiones
+├── episodios/<NNN-slug>/         ENTREGABLES de cada video
+│   ├── guion/                    <NNN-slug>-guion-v<N>.md
+│   ├── narracion/                <NNN-slug>-narracion-v<N>.mp3 (todas las escenas juntas, para escuchar)
+│   ├── portada/                  <NNN-slug>-portada-v<N>.png
+│   └── exportado/                <NNN-slug>-v<N>.mp4
+├── src/                          ANIMACIONES EDITABLES (código Remotion)
+│   ├── Root.tsx                  registro de todas las composiciones
+│   ├── comun/                    piezas reutilizables entre videos (personajes, fondos, estilos)
+│   └── episodios/<NNN-slug>/v<N>/  código de cada versión de cada video
+├── herramientas/                 programas de producción (generar voz, música y efectos con ElevenLabs);
+│                                 su .env guarda la clave y Remotion no lo lee
+└── public/<NNN-slug>/            audio, imágenes y otros recursos de cada video (usar con staticFile())
+    └── voz-v<N>/                 escena-NN.mp3 + escena-NN.json (tiempo de cada palabra) + narracion.json (duraciones)
+```
+
+- `NNN` es el número de episodio con tres dígitos. `000` está reservado para pruebas;
+  los videos reales empiezan en `001`.
+- `slug` va en minúsculas, sin tildes ni espacios, con guiones: `001-por-que-el-cielo-es-azul`.
+- Los Shorts usan el mismo esquema con el sufijo `-short`: `001-por-que-el-cielo-es-azul-short-v1.mp4`.
+
+## Versiones y aprobación
+
+- Todo entregable lleva sufijo de versión: `-v1`, `-v2`…
+- El estado de cada pieza (borrador / aprobado / publicado) se lleva en la tabla
+  "Entregables" de `ESTADO.md`.
+- Mientras una versión está en borrador se edita directamente.
+- **Cuando el usuario aprueba una versión:**
+  1. Marcarla como aprobada en `ESTADO.md` (con fecha).
+  2. Proteger los archivos exportados como solo lectura:
+     `attrib +R "episodios\<NNN-slug>\exportado\<archivo>.mp4"` (igual para la portada).
+  3. Proponer un commit de git con el mensaje `Aprobado: <NNN> v<N>`.
+- **Para preparar una variante de algo aprobado:**
+  - Guion: copiar `…-guion-v1.md` a `…-guion-v2.md` y editar la copia.
+  - Animación: copiar la carpeta `src/episodios/<NNN-slug>/v1/` a `v2/`, registrar en
+    `Root.tsx` una composición nueva (`Ep<NNN>-Video-v2`) y editar solo la copia.
+    La composición `v1` sigue registrada y se puede volver a exportar igual que antes.
+  - Exportado y portada: siempre a un archivo nuevo con el número de versión nuevo.
+- Lo que se use en más de un video va a `src/comun/`. Si se cambia algo de `src/comun/`
+  que usa una versión aprobada, comprobar que esa versión se siga viendo igual
+  (exportar un fotograma y comparar) o copiar la pieza dentro del episodio antes de cambiarla.
+
+### IDs de las composiciones
+
+`Ep<NNN>-Video-v<N>`, `Ep<NNN>-Portada-v<N>` y, para Shorts, `Ep<NNN>-Short-v<N>`.
+Ejemplo: `Ep001-Video-v2`.
+
+## Comandos
+
+Todos se ejecutan en PowerShell desde la carpeta del proyecto (`C:\Users\pablo\canal-animado`).
+
+| Para… | Comando |
+|---|---|
+| Instalar dependencias (primera vez o si falta `node_modules`) | `npm install` |
+| **Abrir la vista previa** (Remotion Studio en el navegador) | `npm run dev` |
+| Ver qué composiciones hay | `npx remotion compositions` |
+| **Exportar un video** | `npx remotion render Ep001-Video-v1 episodios/001-slug/exportado/001-slug-v1.mp4` |
+| Re-exportar un **borrador** sobre el mismo archivo | agregar `--overwrite` al comando anterior |
+| **Exportar la portada** | `npx remotion still Ep001-Portada-v1 episodios/001-slug/portada/001-slug-portada-v1.png` |
+| Exportar un solo fotograma para revisar | `npx remotion still Ep001-Video-v1 revision.png --frame=120` |
+| Revisar que el código no tenga errores | `npm run lint` |
+| Buscar voces en español (gratis) | `cd herramientas; node buscar-voces.mjs --acento "latin american" --uso narrative_story` |
+| Generar muestras de voz (**gasta créditos**) | `cd herramientas; node muestras-voz.mjs` |
+| **Generar la narración** de un guion aprobado (**gasta créditos**; no repite escenas existentes) | `cd herramientas; node narrar.mjs 001-slug v1` |
+| Regenerar solo algunas escenas de un borrador | `cd herramientas; node narrar.mjs 001-slug v1 --forzar 5,7` |
+| Verificar la clave de ElevenLabs | `cd herramientas; npx -y @elevenlabs/cli@latest onboard check --env-path .env` |
+
+Notas:
+- La vista previa se recarga sola al guardar cambios en `src/`. Se cierra con `Ctrl+C`
+  en la terminal.
+- Exportar **no pisa archivos existentes** (`remotion.config.ts` lo impide). Si el
+  archivo ya existe y es un borrador, usar `--overwrite`. Nunca usar `--overwrite`
+  sobre una versión aprobada.
+- Los `.mp4` exportados quedan en `episodios/*/exportado/` pero no se suben a git
+  porque son pesados. Para tener copia de seguridad hay que copiarlos aparte
+  (disco externo o nube).
+- Antes de exportar un video, revisar unos fotogramas clave con `still` y verificar
+  la duración y la resolución de la composición.
+
+## Formatos
+
+| Pieza | Resolución | Otros |
+|---|---|---|
+| Video principal | 1920×1080, 30 fps | MP4 H.264 (lo que Remotion exporta por defecto) |
+| Short | 1080×1920, 30 fps | hasta 3 minutos |
+| Portada | 1280×720 | PNG o JPG, menos de 2 MB; legible en tamaño chico |
+
+## Flujo de producción de cada video
+
+1. **Idea** → anotarla en `ESTADO.md`.
+2. **Guion** → copiar `plantillas/guion.md` a `episodios/<NNN-slug>/guion/` → el usuario lo aprueba.
+3. **Animación** → código en `src/episodios/<NNN-slug>/v1/`, registrar la composición en
+   `Root.tsx`, abrir la vista previa y ajustar con el usuario.
+4. **Portada** → composición `Ep<NNN>-Portada-v1` → exportar con `still` → aprobación.
+5. **Exportar** el video → revisarlo → aprobación (marcar, proteger, commit).
+6. **Publicación** → la hace el usuario; anotar fecha, título final y enlace en `ESTADO.md`.
+
+## Skills instaladas y cómo usarlas en este proyecto
+
+Están en `.agents/skills/`, enlazadas desde `.claude/skills/`. Las de Remotion se
+instalaron con `npx skills` (figuran en `skills-lock.json`). Las demás se instalaron a mano
+después de revisarlas, así que `npx skills update` no las actualiza.
+
+| Paso | Skill |
+|---|---|
+| Ideas y competencia | `yt-viral`, `yt-plan` |
+| Guion y gancho | `yt-script` (+ `plantillas/guion.md`) |
+| Voz sintética | `text-to-speech` (ElevenLabs); primera configuración con `onboarding`, clave rota con `setup-api-key` |
+| Música y efectos | `music`, `sound-effects` (ElevenLabs) |
+| Animación | `remotion-best-practices`, `remotion-markup`, `remotion-interactivity`, `remotion-elements` |
+| Subtítulos | `remotion-captions` (transcribe localmente con Whisper, gratis) |
+| Vista previa y exportación | `remotion-studio`, `remotion-render` |
+| Título y portada | `yt-package` |
+| Descripción y capítulos | `yt-seo`, `yt-chapters` |
+| Shorts | `yt-shorts` |
+| Después de publicar | `yt-retention`, `yt-comment`, `yt-audit` |
+| No aplica a este canal | `video-editor` y `yt-edit` (son para editar grabaciones con cámara) |
+
+Adaptaciones obligatorias:
+
+- **Perfil de voz:** las skills `yt-*` piden `~/.claude/youtube/voice.md`. En este proyecto
+  se usa `canal/voz.md`. No crear el archivo global ni pedir "tres videos propios": el
+  canal no tiene, el perfil sale de `canal/voz.md`.
+- **Idioma:** los scripts de Python de las skills `yt-*` están hechos para inglés. Sus
+  listas de palabras no reconocen el español, así que `hookscore.py` subestima ganchos en
+  español (por ejemplo, no detecta "tú"/"vos" ni "por qué") y `chapters.py`/`deadair.py` no
+  filtran palabras vacías en español. Usar sus criterios como guía, no sus puntajes. Lo que
+  sí vale igual: largos de título (`title.py`), reglas de capítulos y lectura de retención.
+- **Dónde se guarda lo que producen:** el guion de `yt-script` va al formato de
+  `plantillas/guion.md` en `episodios/<NNN-slug>/guion/` (las marcas `[ON SCREEN: …]`
+  van a la columna "Animación"). Títulos, portada, descripción, capítulos y Shorts
+  propuestos se agregan al final de ese mismo guion.
+- **"Ship it, or change it?":** estas skills terminan preguntando si se aprueba. Eso
+  coincide con la regla de este proyecto: aprueba el usuario y nada se publica sin él.
+- **ElevenLabs:**
+  - La clave va en **`herramientas/.env`**, nunca en el `.env` ni en el `.env.local` de la
+    raíz: Remotion inyecta todas las variables de esos archivos en la página de la vista
+    previa y en el paquete que exporta. Los programas que generan audio viven en
+    `herramientas/` y leen su propio `.env`. Todos los `.env` están en `.gitignore`.
+  - Nunca pedir la clave ni aceptarla en el chat, nunca leer ni mostrar ningún `.env`,
+    nunca escribirla en el código.
+  - La cuenta tiene plan Starter (contratado el 2026-12-03), que permite uso comercial.
+  - Usar `eleven_v4`, `language_code="es"` y la voz anotada en `canal/voz.md`.
+  - La narración se genera con `herramientas/narrar.mjs` (una escena por archivo, con
+    `previous_text`/`next_text`, en `public/<NNN-slug>/voz-v<N>/`). Cada escena trae un
+    `.json` con el tiempo de cada palabra: usarlo para los subtítulos y para sincronizar
+    la animación con lo que se dice. La música va en `public/<NNN-slug>/musica/` y los
+    efectos en `public/<NNN-slug>/efectos/`.
+  - La duración de cada escena de la animación sale de `narracion.json`, más una pausa
+    entre escenas. Si la narración no llega a 8 minutos, se completa con pausas y con la
+    pantalla final de YouTube (10–20 s), nunca con texto de relleno.
+  - Cada generación consume créditos pagos: no regenerar audio sin necesidad y preguntar
+    antes de generar un video completo.
+
+## Código
+
+- Remotion 4.0.548, React 19, TypeScript. Antes de escribir animaciones, consultar las
+  skills `remotion-*` del proyecto (`.claude/skills/`), en especial `remotion-best-practices`.
+- Todo movimiento se anima a partir de `useCurrentFrame()` (con `interpolate`, `spring`,
+  `Easing`). Las transiciones y animaciones de CSS no se exportan bien: no usarlas.
+- Usar `Interactive.*` para las capas, así se pueden ajustar desde Remotion Studio.
+- Recursos en `public/<NNN-slug>/` y cargarlos con `staticFile()`.
+- Después de cambiar código, correr `npm run lint`.

@@ -9,5 +9,7 @@ import { Config } from "@remotion/cli/config";
 
 Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
-Config.setOverwriteOutput(true);
+// No pisar archivos ya exportados (protege las versiones aprobadas).
+// Para re-exportar un borrador a propósito, agregar --overwrite al comando.
+Config.setOverwriteOutput(false);
 Config.setDefaultPremountInSeconds(2);

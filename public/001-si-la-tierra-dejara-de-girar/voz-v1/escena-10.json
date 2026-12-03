@@ -1,0 +1,282 @@
+{
+ "escena": 10,
+ "nombre": "Un día que dura un año",
+ "texto": "Primer cambio: el día. Aunque la Tierra dejara de girar sobre sí misma, seguiría dando vueltas alrededor del Sol. Así que el Sol cruzaría el cielo una sola vez al año. Seis meses de día. Seis meses de noche. Un lado del planeta se calentaría durante meses, mientras el otro se congela en la oscuridad.",
+ "palabras": [
+  {
+   "palabra": "Primer",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "cambio:",
+   "inicio": 0.4,
+   "fin": 1.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "día.",
+   "inicio": 1.52,
+   "fin": 2.4
+  },
+  {
+   "palabra": "Aunque",
+   "inicio": 2.44,
+   "fin": 2.72
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.8,
+   "fin": 2.88
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 2.92,
+   "fin": 3.2
+  },
+  {
+   "palabra": "dejara",
+   "inicio": 3.28,
+   "fin": 3.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.64,
+   "fin": 3.68
+  },
+  {
+   "palabra": "girar",
+   "inicio": 3.76,
+   "fin": 4.08
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 4.12,
+   "fin": 4.4
+  },
+  {
+   "palabra": "sí",
+   "inicio": 4.44,
+   "fin": 4.56
+  },
+  {
+   "palabra": "misma,",
+   "inicio": 4.64,
+   "fin": 5.32
+  },
+  {
+   "palabra": "seguiría",
+   "inicio": 5.36,
+   "fin": 5.84
+  },
+  {
+   "palabra": "dando",
+   "inicio": 5.88,
+   "fin": 6.16
+  },
+  {
+   "palabra": "vueltas",
+   "inicio": 6.2,
+   "fin": 6.64
+  },
+  {
+   "palabra": "alrededor",
+   "inicio": 6.72,
+   "fin": 7.2
+  },
+  {
+   "palabra": "del",
+   "inicio": 7.32,
+   "fin": 7.44
+  },
+  {
+   "palabra": "Sol.",
+   "inicio": 7.8,
+   "fin": 8.2
+  },
+  {
+   "palabra": "Así",
+   "inicio": 8.24,
+   "fin": 8.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.56,
+   "fin": 8.64
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.72,
+   "fin": 8.8
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 8.88,
+   "fin": 9.12
+  },
+  {
+   "palabra": "cruzaría",
+   "inicio": 9.16,
+   "fin": 9.6
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.68,
+   "fin": 9.76
+  },
+  {
+   "palabra": "cielo",
+   "inicio": 9.84,
+   "fin": 10.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.32,
+   "fin": 10.56
+  },
+  {
+   "palabra": "sola",
+   "inicio": 10.64,
+   "fin": 10.88
+  },
+  {
+   "palabra": "vez",
+   "inicio": 10.96,
+   "fin": 11.12
+  },
+  {
+   "palabra": "al",
+   "inicio": 11.2,
+   "fin": 11.28
+  },
+  {
+   "palabra": "año.",
+   "inicio": 11.36,
+   "fin": 12.04
+  },
+  {
+   "palabra": "Seis",
+   "inicio": 12.08,
+   "fin": 12.4
+  },
+  {
+   "palabra": "meses",
+   "inicio": 12.48,
+   "fin": 12.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.88,
+   "fin": 12.96
+  },
+  {
+   "palabra": "día.",
+   "inicio": 13.04,
+   "fin": 13.76
+  },
+  {
+   "palabra": "Seis",
+   "inicio": 13.84,
+   "fin": 14.16
+  },
+  {
+   "palabra": "meses",
+   "inicio": 14.24,
+   "fin": 14.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.6,
+   "fin": 14.64
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 14.72,
+   "fin": 15.56
+  },
+  {
+   "palabra": "Un",
+   "inicio": 15.6,
+   "fin": 15.68
+  },
+  {
+   "palabra": "lado",
+   "inicio": 15.72,
+   "fin": 15.92
+  },
+  {
+   "palabra": "del",
+   "inicio": 16,
+   "fin": 16.16
+  },
+  {
+   "palabra": "planeta",
+   "inicio": 16.28,
+   "fin": 16.56
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.64,
+   "fin": 16.72
+  },
+  {
+   "palabra": "calentaría",
+   "inicio": 16.8,
+   "fin": 17.36
+  },
+  {
+   "palabra": "durante",
+   "inicio": 17.44,
+   "fin": 17.84
+  },
+  {
+   "palabra": "meses,",
+   "inicio": 18,
+   "fin": 18.6
+  },
+  {
+   "palabra": "mientras",
+   "inicio": 18.64,
+   "fin": 19.04
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.12,
+   "fin": 19.2
+  },
+  {
+   "palabra": "otro",
+   "inicio": 19.28,
+   "fin": 19.52
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.6,
+   "fin": 19.68
+  },
+  {
+   "palabra": "congela",
+   "inicio": 19.8,
+   "fin": 20.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.2,
+   "fin": 20.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.32,
+   "fin": 20.36
+  },
+  {
+   "palabra": "oscuridad.",
+   "inicio": 20.4,
+   "fin": 21.6
+  }
+ ]
+}

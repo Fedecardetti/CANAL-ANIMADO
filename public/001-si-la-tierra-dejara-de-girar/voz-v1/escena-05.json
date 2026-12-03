@@ -1,0 +1,377 @@
+{
+ "escena": 5,
+ "nombre": "Escenario 1: el frenazo",
+ "texto": "Escenario uno. Son las nueve de la mañana y, sin aviso, la Tierra se detiene. El suelo se queda quieto. Pero todo lo que no está sujeto a la roca sigue moviéndose a la misma velocidad que antes, hacia el este. Tú, tu silla, tu café, los autos, el agua del mar y el aire. Cerca del ecuador, todo eso sale disparado a casi mil setecientos kilómetros por hora. Más rápido que el sonido.",
+ "palabras": [
+  {
+   "palabra": "Escenario",
+   "inicio": 0,
+   "fin": 0.64
+  },
+  {
+   "palabra": "uno.",
+   "inicio": 0.8,
+   "fin": 1.6
+  },
+  {
+   "palabra": "Son",
+   "inicio": 1.68,
+   "fin": 1.76
+  },
+  {
+   "palabra": "las",
+   "inicio": 1.84,
+   "fin": 2
+  },
+  {
+   "palabra": "nueve",
+   "inicio": 2.08,
+   "fin": 2.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.4,
+   "fin": 2.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.52,
+   "fin": 2.56
+  },
+  {
+   "palabra": "mañana",
+   "inicio": 2.64,
+   "fin": 3.04
+  },
+  {
+   "palabra": "y,",
+   "inicio": 3.36,
+   "fin": 3.68
+  },
+  {
+   "palabra": "sin",
+   "inicio": 3.8,
+   "fin": 3.92
+  },
+  {
+   "palabra": "aviso,",
+   "inicio": 4,
+   "fin": 4.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.72,
+   "fin": 4.8
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 4.96,
+   "fin": 5.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 5.36,
+   "fin": 5.44
+  },
+  {
+   "palabra": "detiene.",
+   "inicio": 5.56,
+   "fin": 6.48
+  },
+  {
+   "palabra": "El",
+   "inicio": 6.56,
+   "fin": 6.64
+  },
+  {
+   "palabra": "suelo",
+   "inicio": 6.72,
+   "fin": 7.04
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.12,
+   "fin": 7.28
+  },
+  {
+   "palabra": "queda",
+   "inicio": 7.4,
+   "fin": 7.52
+  },
+  {
+   "palabra": "quieto.",
+   "inicio": 7.6,
+   "fin": 8.48
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 8.52,
+   "fin": 8.8
+  },
+  {
+   "palabra": "todo",
+   "inicio": 8.92,
+   "fin": 9.04
+  },
+  {
+   "palabra": "lo",
+   "inicio": 9.12,
+   "fin": 9.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.28,
+   "fin": 9.36
+  },
+  {
+   "palabra": "no",
+   "inicio": 9.44,
+   "fin": 9.52
+  },
+  {
+   "palabra": "está",
+   "inicio": 9.6,
+   "fin": 9.84
+  },
+  {
+   "palabra": "sujeto",
+   "inicio": 9.92,
+   "fin": 10.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.36,
+   "fin": 10.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.48,
+   "fin": 10.56
+  },
+  {
+   "palabra": "roca",
+   "inicio": 10.68,
+   "fin": 11.04
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 11.12,
+   "fin": 11.36
+  },
+  {
+   "palabra": "moviéndose",
+   "inicio": 11.44,
+   "fin": 12
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.04,
+   "fin": 12.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.16,
+   "fin": 12.24
+  },
+  {
+   "palabra": "misma",
+   "inicio": 12.32,
+   "fin": 12.64
+  },
+  {
+   "palabra": "velocidad",
+   "inicio": 12.72,
+   "fin": 13.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.32,
+   "fin": 13.36
+  },
+  {
+   "palabra": "antes,",
+   "inicio": 13.44,
+   "fin": 14.04
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 14.08,
+   "fin": 14.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.4,
+   "fin": 14.48
+  },
+  {
+   "palabra": "este.",
+   "inicio": 14.56,
+   "fin": 15.4
+  },
+  {
+   "palabra": "Tú,",
+   "inicio": 15.44,
+   "fin": 16.053
+  },
+  {
+   "palabra": "tu",
+   "inicio": 16.107,
+   "fin": 16.16
+  },
+  {
+   "palabra": "silla,",
+   "inicio": 16.24,
+   "fin": 16.92
+  },
+  {
+   "palabra": "tu",
+   "inicio": 16.96,
+   "fin": 17.04
+  },
+  {
+   "palabra": "café,",
+   "inicio": 17.12,
+   "fin": 17.88
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.92,
+   "fin": 18.08
+  },
+  {
+   "palabra": "autos,",
+   "inicio": 18.16,
+   "fin": 18.92
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.96,
+   "fin": 19.04
+  },
+  {
+   "palabra": "agua",
+   "inicio": 19.12,
+   "fin": 19.36
+  },
+  {
+   "palabra": "del",
+   "inicio": 19.44,
+   "fin": 19.52
+  },
+  {
+   "palabra": "mar",
+   "inicio": 19.6,
+   "fin": 20
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.08,
+   "fin": 20.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.16,
+   "fin": 20.32
+  },
+  {
+   "palabra": "aire.",
+   "inicio": 20.4,
+   "fin": 21.32
+  },
+  {
+   "palabra": "Cerca",
+   "inicio": 21.36,
+   "fin": 21.6
+  },
+  {
+   "palabra": "del",
+   "inicio": 21.68,
+   "fin": 21.76
+  },
+  {
+   "palabra": "ecuador,",
+   "inicio": 21.84,
+   "fin": 22.6
+  },
+  {
+   "palabra": "todo",
+   "inicio": 22.64,
+   "fin": 22.88
+  },
+  {
+   "palabra": "eso",
+   "inicio": 23,
+   "fin": 23.12
+  },
+  {
+   "palabra": "sale",
+   "inicio": 23.2,
+   "fin": 23.44
+  },
+  {
+   "palabra": "disparado",
+   "inicio": 23.56,
+   "fin": 24
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.08,
+   "fin": 24.16
+  },
+  {
+   "palabra": "casi",
+   "inicio": 24.2,
+   "fin": 24.56
+  },
+  {
+   "palabra": "mil",
+   "inicio": 24.64,
+   "fin": 24.8
+  },
+  {
+   "palabra": "setecientos",
+   "inicio": 24.88,
+   "fin": 25.6
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 25.72,
+   "fin": 26.24
+  },
+  {
+   "palabra": "por",
+   "inicio": 26.32,
+   "fin": 26.4
+  },
+  {
+   "palabra": "hora.",
+   "inicio": 26.72,
+   "fin": 27.12
+  },
+  {
+   "palabra": "Más",
+   "inicio": 27.16,
+   "fin": 27.44
+  },
+  {
+   "palabra": "rápido",
+   "inicio": 27.56,
+   "fin": 27.92
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.96,
+   "fin": 28
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.08,
+   "fin": 28.16
+  },
+  {
+   "palabra": "sonido.",
+   "inicio": 28.28,
+   "fin": 29.04
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "escena": 9,
+ "nombre": "Escenario 2: despacio",
+ "texto": "Por suerte, el escenario uno es imposible. La Tierra gira desde que se formó, hace unos cuatro mil quinientos millones de años, a partir de una nube de gas y polvo que ya daba vueltas. Y en el espacio no hay aire ni suelo que la frenen: sigue girando por pura inercia, como un trompo en un lugar sin roce. Nada puede detenerla de golpe. Y casi nada la frena… pero eso lo dejamos para el final. Así que probemos la versión realista: la Tierra se frena muy despacio, a lo largo de miles de años. Nadie sale volando. Pero el planeta cambia por completo.",
+ "palabras": [
+  {
+   "palabra": "Por",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "suerte,",
+   "inicio": 0.24,
+   "fin": 0.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "escenario",
+   "inicio": 1.04,
+   "fin": 1.52
+  },
+  {
+   "palabra": "uno",
+   "inicio": 1.6,
+   "fin": 1.92
+  },
+  {
+   "palabra": "es",
+   "inicio": 2,
+   "fin": 2.16
+  },
+  {
+   "palabra": "imposible.",
+   "inicio": 2.24,
+   "fin": 3.44
+  },
+  {
+   "palabra": "La",
+   "inicio": 3.52,
+   "fin": 3.6
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 3.68,
+   "fin": 4
+  },
+  {
+   "palabra": "gira",
+   "inicio": 4.08,
+   "fin": 4.32
+  },
+  {
+   "palabra": "desde",
+   "inicio": 4.4,
+   "fin": 4.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.72,
+   "fin": 4.8
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.88,
+   "fin": 4.96
+  },
+  {
+   "palabra": "formó,",
+   "inicio": 5.12,
+   "fin": 5.56
+  },
+  {
+   "palabra": "hace",
+   "inicio": 5.6,
+   "fin": 5.84
+  },
+  {
+   "palabra": "unos",
+   "inicio": 5.92,
+   "fin": 6.16
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 6.2,
+   "fin": 6.4
+  },
+  {
+   "palabra": "mil",
+   "inicio": 6.56,
+   "fin": 6.72
+  },
+  {
+   "palabra": "quinientos",
+   "inicio": 6.8,
+   "fin": 7.28
+  },
+  {
+   "palabra": "millones",
+   "inicio": 7.36,
+   "fin": 7.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.92,
+   "fin": 8
+  },
+  {
+   "palabra": "años,",
+   "inicio": 8.08,
+   "fin": 8.6
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.64,
+   "fin": 8.72
+  },
+  {
+   "palabra": "partir",
+   "inicio": 8.84,
+   "fin": 9.04
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.12,
+   "fin": 9.2
+  },
+  {
+   "palabra": "una",
+   "inicio": 9.32,
+   "fin": 9.44
+  },
+  {
+   "palabra": "nube",
+   "inicio": 9.48,
+   "fin": 9.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.76,
+   "fin": 9.84
+  },
+  {
+   "palabra": "gas",
+   "inicio": 9.92,
+   "fin": 10.16
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.24,
+   "fin": 10.32
+  },
+  {
+   "palabra": "polvo",
+   "inicio": 10.44,
+   "fin": 10.72
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.8,
+   "fin": 10.96
+  },
+  {
+   "palabra": "ya",
+   "inicio": 11.08,
+   "fin": 11.2
+  },
+  {
+   "palabra": "daba",
+   "inicio": 11.24,
+   "fin": 11.44
+  },
+  {
+   "palabra": "vueltas.",
+   "inicio": 11.52,
+   "fin": 12.52
+  },
+  {
+   "palabra": "Y",
+   "inicio": 12.56,
+   "fin": 12.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.64,
+   "fin": 12.72
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.76,
+   "fin": 12.8
+  },
+  {
+   "palabra": "espacio",
+   "inicio": 12.92,
+   "fin": 13.52
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.6,
+   "fin": 13.68
+  },
+  {
+   "palabra": "hay",
+   "inicio": 13.8,
+   "fin": 13.92
+  },
+  {
+   "palabra": "aire",
+   "inicio": 14,
+   "fin": 14.24
+  },
+  {
+   "palabra": "ni",
+   "inicio": 14.32,
+   "fin": 14.48
+  },
+  {
+   "palabra": "suelo",
+   "inicio": 14.52,
+   "fin": 14.88
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.92,
+   "fin": 14.96
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.04,
+   "fin": 15.12
+  },
+  {
+   "palabra": "frenen:",
+   "inicio": 15.16,
+   "fin": 15.96
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 16,
+   "fin": 16.24
+  },
+  {
+   "palabra": "girando",
+   "inicio": 16.32,
+   "fin": 16.8
+  },
+  {
+   "palabra": "por",
+   "inicio": 16.92,
+   "fin": 17.04
+  },
+  {
+   "palabra": "pura",
+   "inicio": 17.12,
+   "fin": 17.28
+  },
+  {
+   "palabra": "inercia,",
+   "inicio": 17.36,
+   "fin": 18.24
+  },
+  {
+   "palabra": "como",
+   "inicio": 18.32,
+   "fin": 18.4
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.48,
+   "fin": 18.56
+  },
+  {
+   "palabra": "trompo",
+   "inicio": 18.64,
+   "fin": 18.96
+  },
+  {
+   "palabra": "en",
+   "inicio": 19,
+   "fin": 19.04
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.12,
+   "fin": 19.2
+  },
+  {
+   "palabra": "lugar",
+   "inicio": 19.24,
+   "fin": 19.6
+  },
+  {
+   "palabra": "sin",
+   "inicio": 19.68,
+   "fin": 19.76
+  },
+  {
+   "palabra": "roce.",
+   "inicio": 19.84,
+   "fin": 20.64
+  },
+  {
+   "palabra": "Nada",
+   "inicio": 20.72,
+   "fin": 21.12
+  },
+  {
+   "palabra": "puede",
+   "inicio": 21.16,
+   "fin": 21.44
+  },
+  {
+   "palabra": "detenerla",
+   "inicio": 21.52,
+   "fin": 22
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.08,
+   "fin": 22.16
+  },
+  {
+   "palabra": "golpe.",
+   "inicio": 22.2,
+   "fin": 23
+  },
+  {
+   "palabra": "Y",
+   "inicio": 23.04,
+   "fin": 23.12
+  },
+  {
+   "palabra": "casi",
+   "inicio": 23.2,
+   "fin": 23.52
+  },
+  {
+   "palabra": "nada",
+   "inicio": 23.6,
+   "fin": 23.84
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.92,
+   "fin": 24
+  },
+  {
+   "palabra": "frena…",
+   "inicio": 24.04,
+   "fin": 24.88
+  },
+  {
+   "palabra": "pero",
+   "inicio": 24.96,
+   "fin": 25.2
+  },
+  {
+   "palabra": "eso",
+   "inicio": 25.28,
+   "fin": 25.44
+  },
+  {
+   "palabra": "lo",
+   "inicio": 25.52,
+   "fin": 25.6
+  },
+  {
+   "palabra": "dejamos",
+   "inicio": 25.68,
+   "fin": 26.08
+  },
+  {
+   "palabra": "para",
+   "inicio": 26.16,
+   "fin": 26.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.28,
+   "fin": 26.32
+  },
+  {
+   "palabra": "final.",
+   "inicio": 26.4,
+   "fin": 27.32
+  },
+  {
+   "palabra": "Así",
+   "inicio": 27.36,
+   "fin": 27.56
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.6,
+   "fin": 27.84
+  },
+  {
+   "palabra": "probemos",
+   "inicio": 27.96,
+   "fin": 28.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.36,
+   "fin": 28.4
+  },
+  {
+   "palabra": "versión",
+   "inicio": 28.48,
+   "fin": 28.88
+  },
+  {
+   "palabra": "realista:",
+   "inicio": 28.96,
+   "fin": 29.96
+  },
+  {
+   "palabra": "la",
+   "inicio": 30,
+   "fin": 30.16
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 30.24,
+   "fin": 30.56
+  },
+  {
+   "palabra": "se",
+   "inicio": 30.64,
+   "fin": 30.72
+  },
+  {
+   "palabra": "frena",
+   "inicio": 30.76,
+   "fin": 31.12
+  },
+  {
+   "palabra": "muy",
+   "inicio": 31.2,
+   "fin": 31.44
+  },
+  {
+   "palabra": "despacio,",
+   "inicio": 31.56,
+   "fin": 32.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 32.4,
+   "fin": 32.44
+  },
+  {
+   "palabra": "lo",
+   "inicio": 32.48,
+   "fin": 32.56
+  },
+  {
+   "palabra": "largo",
+   "inicio": 32.6,
+   "fin": 32.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 33,
+   "fin": 33.12
+  },
+  {
+   "palabra": "miles",
+   "inicio": 33.16,
+   "fin": 33.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.6,
+   "fin": 33.68
+  },
+  {
+   "palabra": "años.",
+   "inicio": 33.76,
+   "fin": 34.52
+  },
+  {
+   "palabra": "Nadie",
+   "inicio": 34.56,
+   "fin": 34.96
+  },
+  {
+   "palabra": "sale",
+   "inicio": 35.08,
+   "fin": 35.2
+  },
+  {
+   "palabra": "volando.",
+   "inicio": 35.32,
+   "fin": 36.12
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 36.16,
+   "fin": 36.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 36.4,
+   "fin": 36.48
+  },
+  {
+   "palabra": "planeta",
+   "inicio": 36.6,
+   "fin": 37.12
+  },
+  {
+   "palabra": "cambia",
+   "inicio": 37.16,
+   "fin": 37.6
+  },
+  {
+   "palabra": "por",
+   "inicio": 37.68,
+   "fin": 37.76
+  },
+  {
+   "palabra": "completo.",
+   "inicio": 37.84,
+   "fin": 39.2
+  }
+ ]
+}

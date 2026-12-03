@@ -1,0 +1,407 @@
+{
+ "escena": 13,
+ "nombre": "Clima y peso",
+ "texto": "Tercer cambio: el clima. Los huracanes giran gracias a la rotación de la Tierra. Sin ella, no podrían formarse como los conocemos. El viento se volvería mucho más simple: grandes corrientes entre las zonas calientes y las frías. Cuarto cambio, uno más simpático: pesarías un poco más. Hoy, el giro te empuja levemente hacia afuera. Sin él, en el ecuador, una persona de setenta kilos pesaría unos doscientos cuarenta gramos más. Más o menos, un celular extra en el bolsillo.",
+ "palabras": [
+  {
+   "palabra": "Tercer",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "cambio:",
+   "inicio": 0.48,
+   "fin": 1.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.28,
+   "fin": 1.36
+  },
+  {
+   "palabra": "clima.",
+   "inicio": 1.52,
+   "fin": 2.24
+  },
+  {
+   "palabra": "Los",
+   "inicio": 2.56,
+   "fin": 2.64
+  },
+  {
+   "palabra": "huracanes",
+   "inicio": 2.72,
+   "fin": 3.28
+  },
+  {
+   "palabra": "giran",
+   "inicio": 3.32,
+   "fin": 3.68
+  },
+  {
+   "palabra": "gracias",
+   "inicio": 3.76,
+   "fin": 4.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.2,
+   "fin": 4.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.28,
+   "fin": 4.32
+  },
+  {
+   "palabra": "rotación",
+   "inicio": 4.44,
+   "fin": 4.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.96,
+   "fin": 5
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.04,
+   "fin": 5.12
+  },
+  {
+   "palabra": "Tierra.",
+   "inicio": 5.2,
+   "fin": 6
+  },
+  {
+   "palabra": "Sin",
+   "inicio": 6.12,
+   "fin": 6.24
+  },
+  {
+   "palabra": "ella,",
+   "inicio": 6.36,
+   "fin": 6.72
+  },
+  {
+   "palabra": "no",
+   "inicio": 6.8,
+   "fin": 6.88
+  },
+  {
+   "palabra": "podrían",
+   "inicio": 6.96,
+   "fin": 7.44
+  },
+  {
+   "palabra": "formarse",
+   "inicio": 7.56,
+   "fin": 8
+  },
+  {
+   "palabra": "como",
+   "inicio": 8.08,
+   "fin": 8.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 8.24,
+   "fin": 8.32
+  },
+  {
+   "palabra": "conocemos.",
+   "inicio": 8.4,
+   "fin": 9.52
+  },
+  {
+   "palabra": "El",
+   "inicio": 9.6,
+   "fin": 9.68
+  },
+  {
+   "palabra": "viento",
+   "inicio": 9.72,
+   "fin": 10
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.08,
+   "fin": 10.16
+  },
+  {
+   "palabra": "volvería",
+   "inicio": 10.2,
+   "fin": 10.64
+  },
+  {
+   "palabra": "mucho",
+   "inicio": 10.8,
+   "fin": 11.12
+  },
+  {
+   "palabra": "más",
+   "inicio": 11.2,
+   "fin": 11.36
+  },
+  {
+   "palabra": "simple:",
+   "inicio": 11.44,
+   "fin": 12.24
+  },
+  {
+   "palabra": "grandes",
+   "inicio": 12.4,
+   "fin": 12.72
+  },
+  {
+   "palabra": "corrientes",
+   "inicio": 12.8,
+   "fin": 13.36
+  },
+  {
+   "palabra": "entre",
+   "inicio": 13.48,
+   "fin": 13.6
+  },
+  {
+   "palabra": "las",
+   "inicio": 13.68,
+   "fin": 13.76
+  },
+  {
+   "palabra": "zonas",
+   "inicio": 13.84,
+   "fin": 14.08
+  },
+  {
+   "palabra": "calientes",
+   "inicio": 14.16,
+   "fin": 14.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.88,
+   "fin": 14.92
+  },
+  {
+   "palabra": "las",
+   "inicio": 14.96,
+   "fin": 15.12
+  },
+  {
+   "palabra": "frías.",
+   "inicio": 15.2,
+   "fin": 16.04
+  },
+  {
+   "palabra": "Cuarto",
+   "inicio": 16.48,
+   "fin": 16.8
+  },
+  {
+   "palabra": "cambio,",
+   "inicio": 16.88,
+   "fin": 17.6
+  },
+  {
+   "palabra": "uno",
+   "inicio": 17.68,
+   "fin": 17.84
+  },
+  {
+   "palabra": "más",
+   "inicio": 18,
+   "fin": 18.16
+  },
+  {
+   "palabra": "simpático:",
+   "inicio": 18.24,
+   "fin": 19.36
+  },
+  {
+   "palabra": "pesarías",
+   "inicio": 19.44,
+   "fin": 19.92
+  },
+  {
+   "palabra": "un",
+   "inicio": 20,
+   "fin": 20.08
+  },
+  {
+   "palabra": "poco",
+   "inicio": 20.16,
+   "fin": 20.4
+  },
+  {
+   "palabra": "más.",
+   "inicio": 20.48,
+   "fin": 20.8
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 21.28,
+   "fin": 21.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.84,
+   "fin": 21.92
+  },
+  {
+   "palabra": "giro",
+   "inicio": 22,
+   "fin": 22.24
+  },
+  {
+   "palabra": "te",
+   "inicio": 22.32,
+   "fin": 22.4
+  },
+  {
+   "palabra": "empuja",
+   "inicio": 22.52,
+   "fin": 22.88
+  },
+  {
+   "palabra": "levemente",
+   "inicio": 22.96,
+   "fin": 23.68
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 23.72,
+   "fin": 23.92
+  },
+  {
+   "palabra": "afuera.",
+   "inicio": 24,
+   "fin": 24.48
+  },
+  {
+   "palabra": "Sin",
+   "inicio": 24.88,
+   "fin": 25.04
+  },
+  {
+   "palabra": "él,",
+   "inicio": 25.12,
+   "fin": 25.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.56,
+   "fin": 25.6
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.68,
+   "fin": 25.76
+  },
+  {
+   "palabra": "ecuador,",
+   "inicio": 25.84,
+   "fin": 26.48
+  },
+  {
+   "palabra": "una",
+   "inicio": 26.56,
+   "fin": 26.72
+  },
+  {
+   "palabra": "persona",
+   "inicio": 26.8,
+   "fin": 27.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.2,
+   "fin": 27.28
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 27.36,
+   "fin": 27.76
+  },
+  {
+   "palabra": "kilos",
+   "inicio": 27.92,
+   "fin": 28.24
+  },
+  {
+   "palabra": "pesaría",
+   "inicio": 28.4,
+   "fin": 28.88
+  },
+  {
+   "palabra": "unos",
+   "inicio": 29.04,
+   "fin": 29.2
+  },
+  {
+   "palabra": "doscientos",
+   "inicio": 29.32,
+   "fin": 29.76
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 29.92,
+   "fin": 30.32
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 30.4,
+   "fin": 30.72
+  },
+  {
+   "palabra": "más.",
+   "inicio": 30.8,
+   "fin": 31.52
+  },
+  {
+   "palabra": "Más",
+   "inicio": 31.6,
+   "fin": 31.76
+  },
+  {
+   "palabra": "o",
+   "inicio": 31.8,
+   "fin": 31.84
+  },
+  {
+   "palabra": "menos,",
+   "inicio": 31.92,
+   "fin": 32.48
+  },
+  {
+   "palabra": "un",
+   "inicio": 32.56,
+   "fin": 32.64
+  },
+  {
+   "palabra": "celular",
+   "inicio": 32.72,
+   "fin": 33.12
+  },
+  {
+   "palabra": "extra",
+   "inicio": 33.28,
+   "fin": 33.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.52,
+   "fin": 33.6
+  },
+  {
+   "palabra": "el",
+   "inicio": 33.64,
+   "fin": 33.68
+  },
+  {
+   "palabra": "bolsillo.",
+   "inicio": 33.76,
+   "fin": 34.4
+  }
+ ]
+}

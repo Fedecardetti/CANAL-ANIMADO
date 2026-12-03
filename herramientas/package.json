@@ -1,0 +1,9 @@
+{
+  "name": "canal-animado-herramientas",
+  "private": true,
+  "description": "Herramientas de producción: generación de voz, música y efectos con ElevenLabs. Separado de Remotion para que la clave (herramientas/.env) nunca llegue al navegador.",
+  "type": "module",
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.81.0"
+  }
+}

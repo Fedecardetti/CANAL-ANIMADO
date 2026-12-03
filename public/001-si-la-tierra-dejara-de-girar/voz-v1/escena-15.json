@@ -1,0 +1,427 @@
+{
+ "escena": 15,
+ "nombre": "Ya está pasando",
+ "texto": "Y ahora sí, la pregunta del principio: ¿puede pasar esto de verdad? De golpe, no. Pero lo curioso es que la Tierra sí se está frenando. Ahora mismo. La principal culpable es la Luna. Su gravedad levanta las mareas, y el roce de esas mareas funciona como un freno muy suave. Cada siglo, el día se alarga casi dos milésimas de segundo. Y a cambio, la Luna se aleja de nosotros casi cuatro centímetros por año. Más o menos lo que crecen tus uñas.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "ahora",
+   "inicio": 0.16,
+   "fin": 0.4
+  },
+  {
+   "palabra": "sí,",
+   "inicio": 0.48,
+   "fin": 0.96
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.04,
+   "fin": 1.12
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 1.2,
+   "fin": 1.6
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.68,
+   "fin": 1.84
+  },
+  {
+   "palabra": "principio:",
+   "inicio": 1.88,
+   "fin": 2.88
+  },
+  {
+   "palabra": "¿puede",
+   "inicio": 2.907,
+   "fin": 3.2
+  },
+  {
+   "palabra": "pasar",
+   "inicio": 3.32,
+   "fin": 3.52
+  },
+  {
+   "palabra": "esto",
+   "inicio": 3.6,
+   "fin": 3.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.92,
+   "fin": 4
+  },
+  {
+   "palabra": "verdad?",
+   "inicio": 4.12,
+   "fin": 5.04
+  },
+  {
+   "palabra": "De",
+   "inicio": 5.12,
+   "fin": 5.2
+  },
+  {
+   "palabra": "golpe,",
+   "inicio": 5.24,
+   "fin": 5.88
+  },
+  {
+   "palabra": "no.",
+   "inicio": 5.92,
+   "fin": 6.6
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 6.64,
+   "fin": 6.8
+  },
+  {
+   "palabra": "lo",
+   "inicio": 6.88,
+   "fin": 6.96
+  },
+  {
+   "palabra": "curioso",
+   "inicio": 7.08,
+   "fin": 7.6
+  },
+  {
+   "palabra": "es",
+   "inicio": 7.68,
+   "fin": 7.76
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.8,
+   "fin": 7.84
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.92,
+   "fin": 8
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 8.08,
+   "fin": 8.48
+  },
+  {
+   "palabra": "sí",
+   "inicio": 8.56,
+   "fin": 8.72
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.8,
+   "fin": 8.88
+  },
+  {
+   "palabra": "está",
+   "inicio": 9,
+   "fin": 9.2
+  },
+  {
+   "palabra": "frenando.",
+   "inicio": 9.24,
+   "fin": 10.16
+  },
+  {
+   "palabra": "Ahora",
+   "inicio": 10.24,
+   "fin": 10.64
+  },
+  {
+   "palabra": "mismo.",
+   "inicio": 10.68,
+   "fin": 11.733
+  },
+  {
+   "palabra": "La",
+   "inicio": 11.787,
+   "fin": 11.84
+  },
+  {
+   "palabra": "principal",
+   "inicio": 12.08,
+   "fin": 12.32
+  },
+  {
+   "palabra": "culpable",
+   "inicio": 12.44,
+   "fin": 12.96
+  },
+  {
+   "palabra": "es",
+   "inicio": 13.04,
+   "fin": 13.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.28,
+   "fin": 13.36
+  },
+  {
+   "palabra": "Luna.",
+   "inicio": 13.4,
+   "fin": 14.16
+  },
+  {
+   "palabra": "Su",
+   "inicio": 14.24,
+   "fin": 14.32
+  },
+  {
+   "palabra": "gravedad",
+   "inicio": 14.36,
+   "fin": 14.96
+  },
+  {
+   "palabra": "levanta",
+   "inicio": 15.08,
+   "fin": 15.44
+  },
+  {
+   "palabra": "las",
+   "inicio": 15.52,
+   "fin": 15.6
+  },
+  {
+   "palabra": "mareas,",
+   "inicio": 15.68,
+   "fin": 16.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.48,
+   "fin": 16.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.56,
+   "fin": 16.72
+  },
+  {
+   "palabra": "roce",
+   "inicio": 16.8,
+   "fin": 17.04
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.08,
+   "fin": 17.12
+  },
+  {
+   "palabra": "esas",
+   "inicio": 17.2,
+   "fin": 17.44
+  },
+  {
+   "palabra": "mareas",
+   "inicio": 17.52,
+   "fin": 18
+  },
+  {
+   "palabra": "funciona",
+   "inicio": 18.12,
+   "fin": 18.48
+  },
+  {
+   "palabra": "como",
+   "inicio": 18.6,
+   "fin": 18.72
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.8,
+   "fin": 18.88
+  },
+  {
+   "palabra": "freno",
+   "inicio": 18.96,
+   "fin": 19.36
+  },
+  {
+   "palabra": "muy",
+   "inicio": 19.44,
+   "fin": 19.68
+  },
+  {
+   "palabra": "suave.",
+   "inicio": 19.76,
+   "fin": 20.6
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 20.64,
+   "fin": 20.88
+  },
+  {
+   "palabra": "siglo,",
+   "inicio": 20.96,
+   "fin": 21.56
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.6,
+   "fin": 21.76
+  },
+  {
+   "palabra": "día",
+   "inicio": 21.88,
+   "fin": 22
+  },
+  {
+   "palabra": "se",
+   "inicio": 22.08,
+   "fin": 22.12
+  },
+  {
+   "palabra": "alarga",
+   "inicio": 22.16,
+   "fin": 22.56
+  },
+  {
+   "palabra": "casi",
+   "inicio": 22.64,
+   "fin": 22.96
+  },
+  {
+   "palabra": "dos",
+   "inicio": 23.04,
+   "fin": 23.2
+  },
+  {
+   "palabra": "milésimas",
+   "inicio": 23.28,
+   "fin": 23.92
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.96,
+   "fin": 24
+  },
+  {
+   "palabra": "segundo.",
+   "inicio": 24.08,
+   "fin": 25
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.04,
+   "fin": 25.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.12,
+   "fin": 25.2
+  },
+  {
+   "palabra": "cambio,",
+   "inicio": 25.28,
+   "fin": 25.973
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.027,
+   "fin": 26.08
+  },
+  {
+   "palabra": "Luna",
+   "inicio": 26.12,
+   "fin": 26.4
+  },
+  {
+   "palabra": "se",
+   "inicio": 26.44,
+   "fin": 26.48
+  },
+  {
+   "palabra": "aleja",
+   "inicio": 26.6,
+   "fin": 26.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.92,
+   "fin": 26.96
+  },
+  {
+   "palabra": "nosotros",
+   "inicio": 27.08,
+   "fin": 27.6
+  },
+  {
+   "palabra": "casi",
+   "inicio": 27.64,
+   "fin": 28
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 28.08,
+   "fin": 28.4
+  },
+  {
+   "palabra": "centímetros",
+   "inicio": 28.56,
+   "fin": 29.2
+  },
+  {
+   "palabra": "por",
+   "inicio": 29.28,
+   "fin": 29.36
+  },
+  {
+   "palabra": "año.",
+   "inicio": 29.44,
+   "fin": 30.12
+  },
+  {
+   "palabra": "Más",
+   "inicio": 30.16,
+   "fin": 30.32
+  },
+  {
+   "palabra": "o",
+   "inicio": 30.36,
+   "fin": 30.4
+  },
+  {
+   "palabra": "menos",
+   "inicio": 30.48,
+   "fin": 30.8
+  },
+  {
+   "palabra": "lo",
+   "inicio": 30.84,
+   "fin": 30.88
+  },
+  {
+   "palabra": "que",
+   "inicio": 30.96,
+   "fin": 31.12
+  },
+  {
+   "palabra": "crecen",
+   "inicio": 31.24,
+   "fin": 31.52
+  },
+  {
+   "palabra": "tus",
+   "inicio": 31.56,
+   "fin": 31.68
+  },
+  {
+   "palabra": "uñas.",
+   "inicio": 31.76,
+   "fin": 32.64
+  }
+ ]
+}

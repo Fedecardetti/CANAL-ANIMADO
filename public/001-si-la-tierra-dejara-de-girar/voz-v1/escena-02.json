@@ -1,0 +1,217 @@
+{
+ "escena": 2,
+ "nombre": "La promesa",
+ "texto": "Hoy vamos a detener la Tierra dos veces. Primero de golpe, como en las películas. Después muy despacio, como lo haría la naturaleza. Y al final vas a saber si esto puede pasar de verdad… porque, en cierto modo, ya está pasando.",
+ "palabras": [
+  {
+   "palabra": "Hoy",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "vamos",
+   "inicio": 0.24,
+   "fin": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.52,
+   "fin": 0.56
+  },
+  {
+   "palabra": "detener",
+   "inicio": 0.68,
+   "fin": 1.04
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.12,
+   "fin": 1.2
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 1.28,
+   "fin": 1.68
+  },
+  {
+   "palabra": "dos",
+   "inicio": 1.76,
+   "fin": 2
+  },
+  {
+   "palabra": "veces.",
+   "inicio": 2.12,
+   "fin": 2.92
+  },
+  {
+   "palabra": "Primero",
+   "inicio": 2.96,
+   "fin": 3.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.36,
+   "fin": 3.44
+  },
+  {
+   "palabra": "golpe,",
+   "inicio": 3.48,
+   "fin": 4.12
+  },
+  {
+   "palabra": "como",
+   "inicio": 4.16,
+   "fin": 4.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.36,
+   "fin": 4.4
+  },
+  {
+   "palabra": "las",
+   "inicio": 4.48,
+   "fin": 4.56
+  },
+  {
+   "palabra": "películas.",
+   "inicio": 4.64,
+   "fin": 5.6
+  },
+  {
+   "palabra": "Después",
+   "inicio": 5.68,
+   "fin": 6.32
+  },
+  {
+   "palabra": "muy",
+   "inicio": 6.4,
+   "fin": 6.64
+  },
+  {
+   "palabra": "despacio,",
+   "inicio": 6.8,
+   "fin": 7.64
+  },
+  {
+   "palabra": "como",
+   "inicio": 7.68,
+   "fin": 7.84
+  },
+  {
+   "palabra": "lo",
+   "inicio": 7.88,
+   "fin": 7.92
+  },
+  {
+   "palabra": "haría",
+   "inicio": 8,
+   "fin": 8.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.32,
+   "fin": 8.4
+  },
+  {
+   "palabra": "naturaleza.",
+   "inicio": 8.48,
+   "fin": 9.72
+  },
+  {
+   "palabra": "Y",
+   "inicio": 9.76,
+   "fin": 9.8
+  },
+  {
+   "palabra": "al",
+   "inicio": 9.84,
+   "fin": 9.92
+  },
+  {
+   "palabra": "final",
+   "inicio": 10,
+   "fin": 10.56
+  },
+  {
+   "palabra": "vas",
+   "inicio": 10.64,
+   "fin": 10.72
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.76,
+   "fin": 10.8
+  },
+  {
+   "palabra": "saber",
+   "inicio": 10.88,
+   "fin": 11.12
+  },
+  {
+   "palabra": "si",
+   "inicio": 11.2,
+   "fin": 11.28
+  },
+  {
+   "palabra": "esto",
+   "inicio": 11.36,
+   "fin": 11.68
+  },
+  {
+   "palabra": "puede",
+   "inicio": 11.72,
+   "fin": 12
+  },
+  {
+   "palabra": "pasar",
+   "inicio": 12.12,
+   "fin": 12.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.4,
+   "fin": 12.48
+  },
+  {
+   "palabra": "verdad…",
+   "inicio": 12.6,
+   "fin": 13.4
+  },
+  {
+   "palabra": "porque,",
+   "inicio": 13.44,
+   "fin": 14.12
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.16,
+   "fin": 14.32
+  },
+  {
+   "palabra": "cierto",
+   "inicio": 14.36,
+   "fin": 14.64
+  },
+  {
+   "palabra": "modo,",
+   "inicio": 14.72,
+   "fin": 15.36
+  },
+  {
+   "palabra": "ya",
+   "inicio": 15.44,
+   "fin": 15.52
+  },
+  {
+   "palabra": "está",
+   "inicio": 15.6,
+   "fin": 15.92
+  },
+  {
+   "palabra": "pasando.",
+   "inicio": 16.04,
+   "fin": 17.2
+  }
+ ]
+}

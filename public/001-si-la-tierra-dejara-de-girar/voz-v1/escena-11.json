@@ -1,0 +1,397 @@
+{
+ "escena": 11,
+ "nombre": "El mar se muda",
+ "texto": "Segundo cambio, y el más extraño: el mar se mudaría. La Tierra no es una esfera perfecta. Al girar, se ensancha en el ecuador, como una masa de pizza que haces girar en el aire. Hoy, el nivel del mar en el ecuador está unos veintiún kilómetros más lejos del centro del planeta que en los polos. Sin el giro, el agua buscaría los lugares más cercanos al centro de la Tierra. Y esos lugares son los polos.",
+ "palabras": [
+  {
+   "palabra": "Segundo",
+   "inicio": 0,
+   "fin": 0.48
+  },
+  {
+   "palabra": "cambio,",
+   "inicio": 0.56,
+   "fin": 1.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.24,
+   "fin": 1.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "más",
+   "inicio": 1.6,
+   "fin": 1.76
+  },
+  {
+   "palabra": "extraño:",
+   "inicio": 1.84,
+   "fin": 2.88
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.96,
+   "fin": 3.04
+  },
+  {
+   "palabra": "mar",
+   "inicio": 3.12,
+   "fin": 3.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 3.52,
+   "fin": 3.68
+  },
+  {
+   "palabra": "mudaría.",
+   "inicio": 3.72,
+   "fin": 4.76
+  },
+  {
+   "palabra": "La",
+   "inicio": 5.2,
+   "fin": 5.28
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 5.36,
+   "fin": 5.76
+  },
+  {
+   "palabra": "no",
+   "inicio": 5.84,
+   "fin": 5.92
+  },
+  {
+   "palabra": "es",
+   "inicio": 6,
+   "fin": 6.08
+  },
+  {
+   "palabra": "una",
+   "inicio": 6.16,
+   "fin": 6.24
+  },
+  {
+   "palabra": "esfera",
+   "inicio": 6.32,
+   "fin": 6.72
+  },
+  {
+   "palabra": "perfecta.",
+   "inicio": 6.8,
+   "fin": 7.84
+  },
+  {
+   "palabra": "Al",
+   "inicio": 7.92,
+   "fin": 8
+  },
+  {
+   "palabra": "girar,",
+   "inicio": 8.08,
+   "fin": 8.56
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.64,
+   "fin": 8.72
+  },
+  {
+   "palabra": "ensancha",
+   "inicio": 8.84,
+   "fin": 9.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.28,
+   "fin": 9.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.4,
+   "fin": 9.44
+  },
+  {
+   "palabra": "ecuador,",
+   "inicio": 9.52,
+   "fin": 10.16
+  },
+  {
+   "palabra": "como",
+   "inicio": 10.28,
+   "fin": 10.4
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.52,
+   "fin": 10.64
+  },
+  {
+   "palabra": "masa",
+   "inicio": 10.76,
+   "fin": 10.92
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.96,
+   "fin": 11.04
+  },
+  {
+   "palabra": "pizza",
+   "inicio": 11.12,
+   "fin": 11.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.52,
+   "fin": 11.6
+  },
+  {
+   "palabra": "haces",
+   "inicio": 11.64,
+   "fin": 11.92
+  },
+  {
+   "palabra": "girar",
+   "inicio": 12,
+   "fin": 12.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.32,
+   "fin": 12.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.44,
+   "fin": 12.48
+  },
+  {
+   "palabra": "aire.",
+   "inicio": 12.56,
+   "fin": 13.36
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 13.4,
+   "fin": 13.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.84,
+   "fin": 13.92
+  },
+  {
+   "palabra": "nivel",
+   "inicio": 14.08,
+   "fin": 14.24
+  },
+  {
+   "palabra": "del",
+   "inicio": 14.32,
+   "fin": 14.48
+  },
+  {
+   "palabra": "mar",
+   "inicio": 14.56,
+   "fin": 14.64
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.68,
+   "fin": 14.72
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.8,
+   "fin": 14.88
+  },
+  {
+   "palabra": "ecuador",
+   "inicio": 14.96,
+   "fin": 15.36
+  },
+  {
+   "palabra": "está",
+   "inicio": 15.44,
+   "fin": 15.72
+  },
+  {
+   "palabra": "unos",
+   "inicio": 15.76,
+   "fin": 16
+  },
+  {
+   "palabra": "veintiún",
+   "inicio": 16.04,
+   "fin": 16.48
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 16.64,
+   "fin": 17.2
+  },
+  {
+   "palabra": "más",
+   "inicio": 17.36,
+   "fin": 17.52
+  },
+  {
+   "palabra": "lejos",
+   "inicio": 17.68,
+   "fin": 18
+  },
+  {
+   "palabra": "del",
+   "inicio": 18.08,
+   "fin": 18.16
+  },
+  {
+   "palabra": "centro",
+   "inicio": 18.24,
+   "fin": 18.56
+  },
+  {
+   "palabra": "del",
+   "inicio": 18.64,
+   "fin": 18.72
+  },
+  {
+   "palabra": "planeta",
+   "inicio": 18.84,
+   "fin": 19.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.36,
+   "fin": 19.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.52,
+   "fin": 19.6
+  },
+  {
+   "palabra": "los",
+   "inicio": 19.68,
+   "fin": 19.76
+  },
+  {
+   "palabra": "polos.",
+   "inicio": 19.84,
+   "fin": 20.56
+  },
+  {
+   "palabra": "Sin",
+   "inicio": 20.88,
+   "fin": 21.04
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.08,
+   "fin": 21.12
+  },
+  {
+   "palabra": "giro,",
+   "inicio": 21.2,
+   "fin": 21.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.84,
+   "fin": 21.92
+  },
+  {
+   "palabra": "agua",
+   "inicio": 22.04,
+   "fin": 22.16
+  },
+  {
+   "palabra": "buscaría",
+   "inicio": 22.32,
+   "fin": 22.64
+  },
+  {
+   "palabra": "los",
+   "inicio": 22.72,
+   "fin": 22.8
+  },
+  {
+   "palabra": "lugares",
+   "inicio": 22.88,
+   "fin": 23.28
+  },
+  {
+   "palabra": "más",
+   "inicio": 23.44,
+   "fin": 23.52
+  },
+  {
+   "palabra": "cercanos",
+   "inicio": 23.6,
+   "fin": 24.16
+  },
+  {
+   "palabra": "al",
+   "inicio": 24.24,
+   "fin": 24.32
+  },
+  {
+   "palabra": "centro",
+   "inicio": 24.4,
+   "fin": 24.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.72,
+   "fin": 24.8
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.84,
+   "fin": 24.88
+  },
+  {
+   "palabra": "Tierra.",
+   "inicio": 24.96,
+   "fin": 25.36
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.76,
+   "fin": 25.92
+  },
+  {
+   "palabra": "esos",
+   "inicio": 26,
+   "fin": 26.16
+  },
+  {
+   "palabra": "lugares",
+   "inicio": 26.24,
+   "fin": 26.8
+  },
+  {
+   "palabra": "son",
+   "inicio": 26.92,
+   "fin": 27.04
+  },
+  {
+   "palabra": "los",
+   "inicio": 27.12,
+   "fin": 27.2
+  },
+  {
+   "palabra": "polos.",
+   "inicio": 27.36,
+   "fin": 27.92
+  }
+ ]
+}

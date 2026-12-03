@@ -1,0 +1,427 @@
+{
+ "escena": 17,
+ "nombre": "¿Se detendrá algún día?",
+ "texto": "¿Y algún día se detendrá del todo? Tampoco. Lo máximo que puede pasar es que la Tierra termine girando al mismo ritmo que la Luna da vueltas a su alrededor, con días de varias semanas. Y eso tardaría unos cincuenta mil millones de años. Mucho antes, dentro de unos cinco mil millones de años, el Sol se habrá convertido en una gigante roja. Así que puedes estar tranquilo: al Sol se le acabará el combustible mucho antes de que la Tierra deje de girar.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "algún",
+   "inicio": 0.16,
+   "fin": 0.4
+  },
+  {
+   "palabra": "día",
+   "inicio": 0.48,
+   "fin": 0.72
+  },
+  {
+   "palabra": "se",
+   "inicio": 0.8,
+   "fin": 0.88
+  },
+  {
+   "palabra": "detendrá",
+   "inicio": 0.96,
+   "fin": 1.36
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.44,
+   "fin": 1.52
+  },
+  {
+   "palabra": "todo?",
+   "inicio": 1.6,
+   "fin": 2.16
+  },
+  {
+   "palabra": "Tampoco.",
+   "inicio": 2.4,
+   "fin": 3.2
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 3.44,
+   "fin": 3.52
+  },
+  {
+   "palabra": "máximo",
+   "inicio": 3.6,
+   "fin": 3.92
+  },
+  {
+   "palabra": "que",
+   "inicio": 4,
+   "fin": 4.08
+  },
+  {
+   "palabra": "puede",
+   "inicio": 4.16,
+   "fin": 4.4
+  },
+  {
+   "palabra": "pasar",
+   "inicio": 4.52,
+   "fin": 4.88
+  },
+  {
+   "palabra": "es",
+   "inicio": 4.96,
+   "fin": 5.04
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.12,
+   "fin": 5.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.2,
+   "fin": 5.28
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 5.36,
+   "fin": 5.68
+  },
+  {
+   "palabra": "termine",
+   "inicio": 5.8,
+   "fin": 6.08
+  },
+  {
+   "palabra": "girando",
+   "inicio": 6.16,
+   "fin": 6.56
+  },
+  {
+   "palabra": "al",
+   "inicio": 6.64,
+   "fin": 6.72
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 6.8,
+   "fin": 7.12
+  },
+  {
+   "palabra": "ritmo",
+   "inicio": 7.2,
+   "fin": 7.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.56,
+   "fin": 7.6
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.68,
+   "fin": 7.76
+  },
+  {
+   "palabra": "Luna",
+   "inicio": 7.84,
+   "fin": 8.08
+  },
+  {
+   "palabra": "da",
+   "inicio": 8.16,
+   "fin": 8.24
+  },
+  {
+   "palabra": "vueltas",
+   "inicio": 8.32,
+   "fin": 8.72
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.76,
+   "fin": 8.8
+  },
+  {
+   "palabra": "su",
+   "inicio": 8.88,
+   "fin": 8.92
+  },
+  {
+   "palabra": "alrededor,",
+   "inicio": 8.96,
+   "fin": 9.76
+  },
+  {
+   "palabra": "con",
+   "inicio": 9.88,
+   "fin": 10
+  },
+  {
+   "palabra": "días",
+   "inicio": 10.04,
+   "fin": 10.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.4,
+   "fin": 10.56
+  },
+  {
+   "palabra": "varias",
+   "inicio": 10.64,
+   "fin": 10.88
+  },
+  {
+   "palabra": "semanas.",
+   "inicio": 10.96,
+   "fin": 11.84
+  },
+  {
+   "palabra": "Y",
+   "inicio": 11.88,
+   "fin": 11.92
+  },
+  {
+   "palabra": "eso",
+   "inicio": 12,
+   "fin": 12.24
+  },
+  {
+   "palabra": "tardaría",
+   "inicio": 12.28,
+   "fin": 12.72
+  },
+  {
+   "palabra": "unos",
+   "inicio": 12.88,
+   "fin": 13.04
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 13.2,
+   "fin": 13.76
+  },
+  {
+   "palabra": "mil",
+   "inicio": 13.92,
+   "fin": 14.08
+  },
+  {
+   "palabra": "millones",
+   "inicio": 14.16,
+   "fin": 14.72
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.8,
+   "fin": 14.88
+  },
+  {
+   "palabra": "años.",
+   "inicio": 14.96,
+   "fin": 15.92
+  },
+  {
+   "palabra": "Mucho",
+   "inicio": 16,
+   "fin": 16.24
+  },
+  {
+   "palabra": "antes,",
+   "inicio": 16.32,
+   "fin": 16.88
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 16.96,
+   "fin": 17.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.32,
+   "fin": 17.36
+  },
+  {
+   "palabra": "unos",
+   "inicio": 17.44,
+   "fin": 17.68
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 17.8,
+   "fin": 18
+  },
+  {
+   "palabra": "mil",
+   "inicio": 18.08,
+   "fin": 18.16
+  },
+  {
+   "palabra": "millones",
+   "inicio": 18.24,
+   "fin": 18.72
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.76,
+   "fin": 18.8
+  },
+  {
+   "palabra": "años,",
+   "inicio": 18.88,
+   "fin": 19.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.64,
+   "fin": 19.76
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 19.84,
+   "fin": 19.92
+  },
+  {
+   "palabra": "se",
+   "inicio": 20,
+   "fin": 20.08
+  },
+  {
+   "palabra": "habrá",
+   "inicio": 20.16,
+   "fin": 20.4
+  },
+  {
+   "palabra": "convertido",
+   "inicio": 20.6,
+   "fin": 20.96
+  },
+  {
+   "palabra": "en",
+   "inicio": 21,
+   "fin": 21.04
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.12,
+   "fin": 21.28
+  },
+  {
+   "palabra": "gigante",
+   "inicio": 21.36,
+   "fin": 21.92
+  },
+  {
+   "palabra": "roja.",
+   "inicio": 22,
+   "fin": 22.88
+  },
+  {
+   "palabra": "Así",
+   "inicio": 22.96,
+   "fin": 23.08
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.12,
+   "fin": 23.28
+  },
+  {
+   "palabra": "puedes",
+   "inicio": 23.32,
+   "fin": 23.6
+  },
+  {
+   "palabra": "estar",
+   "inicio": 23.68,
+   "fin": 23.92
+  },
+  {
+   "palabra": "tranquilo:",
+   "inicio": 24,
+   "fin": 24.92
+  },
+  {
+   "palabra": "al",
+   "inicio": 24.96,
+   "fin": 25.12
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 25.2,
+   "fin": 25.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 25.44,
+   "fin": 25.52
+  },
+  {
+   "palabra": "le",
+   "inicio": 25.56,
+   "fin": 25.6
+  },
+  {
+   "palabra": "acabará",
+   "inicio": 25.68,
+   "fin": 26
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.04,
+   "fin": 26.08
+  },
+  {
+   "palabra": "combustible",
+   "inicio": 26.16,
+   "fin": 26.8
+  },
+  {
+   "palabra": "mucho",
+   "inicio": 26.88,
+   "fin": 27.2
+  },
+  {
+   "palabra": "antes",
+   "inicio": 27.28,
+   "fin": 27.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.64,
+   "fin": 27.68
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.72,
+   "fin": 27.76
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.84,
+   "fin": 27.92
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 28,
+   "fin": 28.32
+  },
+  {
+   "palabra": "deje",
+   "inicio": 28.4,
+   "fin": 28.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.72,
+   "fin": 28.8
+  },
+  {
+   "palabra": "girar.",
+   "inicio": 28.84,
+   "fin": 29.6
+  }
+ ]
+}

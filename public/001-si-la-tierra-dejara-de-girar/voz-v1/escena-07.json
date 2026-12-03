@@ -1,0 +1,292 @@
+{
+ "escena": 7,
+ "nombre": "El viento",
+ "texto": "Porque el aire tampoco frena. El viento más rápido jamás medido cerca del suelo sopló dentro de un tornado en Oklahoma, en mil novecientos noventa y nueve: unos cuatrocientos ochenta kilómetros por hora. En el ecuador, este viento sería tres veces y media más rápido. Y no se quedaría en una ciudad: barrería casi todo el planeta.",
+ "palabras": [
+  {
+   "palabra": "Porque",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.4,
+   "fin": 0.48
+  },
+  {
+   "palabra": "aire",
+   "inicio": 0.56,
+   "fin": 0.88
+  },
+  {
+   "palabra": "tampoco",
+   "inicio": 0.92,
+   "fin": 1.44
+  },
+  {
+   "palabra": "frena.",
+   "inicio": 1.52,
+   "fin": 2.4
+  },
+  {
+   "palabra": "El",
+   "inicio": 2.48,
+   "fin": 2.56
+  },
+  {
+   "palabra": "viento",
+   "inicio": 2.64,
+   "fin": 3.04
+  },
+  {
+   "palabra": "más",
+   "inicio": 3.08,
+   "fin": 3.28
+  },
+  {
+   "palabra": "rápido",
+   "inicio": 3.36,
+   "fin": 3.76
+  },
+  {
+   "palabra": "jamás",
+   "inicio": 3.84,
+   "fin": 4.24
+  },
+  {
+   "palabra": "medido",
+   "inicio": 4.32,
+   "fin": 4.72
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 4.8,
+   "fin": 5.04
+  },
+  {
+   "palabra": "del",
+   "inicio": 5.16,
+   "fin": 5.28
+  },
+  {
+   "palabra": "suelo",
+   "inicio": 5.32,
+   "fin": 5.84
+  },
+  {
+   "palabra": "sopló",
+   "inicio": 5.88,
+   "fin": 6.24
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 6.36,
+   "fin": 6.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.6,
+   "fin": 6.64
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.72,
+   "fin": 6.8
+  },
+  {
+   "palabra": "tornado",
+   "inicio": 6.84,
+   "fin": 7.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.32,
+   "fin": 7.36
+  },
+  {
+   "palabra": "Oklahoma,",
+   "inicio": 7.44,
+   "fin": 8.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.24,
+   "fin": 8.32
+  },
+  {
+   "palabra": "mil",
+   "inicio": 8.4,
+   "fin": 8.48
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 8.56,
+   "fin": 9.2
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 9.24,
+   "fin": 9.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.6,
+   "fin": 9.64
+  },
+  {
+   "palabra": "nueve:",
+   "inicio": 9.68,
+   "fin": 10.36
+  },
+  {
+   "palabra": "unos",
+   "inicio": 10.4,
+   "fin": 10.64
+  },
+  {
+   "palabra": "cuatrocientos",
+   "inicio": 10.72,
+   "fin": 11.6
+  },
+  {
+   "palabra": "ochenta",
+   "inicio": 11.72,
+   "fin": 12.08
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 12.16,
+   "fin": 12.88
+  },
+  {
+   "palabra": "por",
+   "inicio": 12.96,
+   "fin": 13.04
+  },
+  {
+   "palabra": "hora.",
+   "inicio": 13.12,
+   "fin": 13.88
+  },
+  {
+   "palabra": "En",
+   "inicio": 13.92,
+   "fin": 14
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.04,
+   "fin": 14.08
+  },
+  {
+   "palabra": "ecuador,",
+   "inicio": 14.16,
+   "fin": 14.92
+  },
+  {
+   "palabra": "este",
+   "inicio": 14.96,
+   "fin": 15.2
+  },
+  {
+   "palabra": "viento",
+   "inicio": 15.28,
+   "fin": 15.6
+  },
+  {
+   "palabra": "sería",
+   "inicio": 15.72,
+   "fin": 16
+  },
+  {
+   "palabra": "tres",
+   "inicio": 16.08,
+   "fin": 16.32
+  },
+  {
+   "palabra": "veces",
+   "inicio": 16.4,
+   "fin": 16.72
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.8,
+   "fin": 16.88
+  },
+  {
+   "palabra": "media",
+   "inicio": 17.08,
+   "fin": 17.28
+  },
+  {
+   "palabra": "más",
+   "inicio": 17.36,
+   "fin": 17.6
+  },
+  {
+   "palabra": "rápido.",
+   "inicio": 17.68,
+   "fin": 18.6
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.64,
+   "fin": 18.72
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.8,
+   "fin": 18.88
+  },
+  {
+   "palabra": "se",
+   "inicio": 18.96,
+   "fin": 19.04
+  },
+  {
+   "palabra": "quedaría",
+   "inicio": 19.08,
+   "fin": 19.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.52,
+   "fin": 19.6
+  },
+  {
+   "palabra": "una",
+   "inicio": 19.72,
+   "fin": 19.84
+  },
+  {
+   "palabra": "ciudad:",
+   "inicio": 19.88,
+   "fin": 20.68
+  },
+  {
+   "palabra": "barrería",
+   "inicio": 20.72,
+   "fin": 21.28
+  },
+  {
+   "palabra": "casi",
+   "inicio": 21.36,
+   "fin": 21.84
+  },
+  {
+   "palabra": "todo",
+   "inicio": 22,
+   "fin": 22.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.24,
+   "fin": 22.32
+  },
+  {
+   "palabra": "planeta.",
+   "inicio": 22.48,
+   "fin": 23.52
+  }
+ ]
+}

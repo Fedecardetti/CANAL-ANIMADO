@@ -1,0 +1,452 @@
+{
+ "escena": 4,
+ "nombre": "¿Qué tan rápido vas tú?",
+ "texto": "Ahora, ¿qué tan rápido vas tú? Depende de dónde vivas. La Tierra da una vuelta completa en casi veinticuatro horas. En el ecuador, eso significa recorrer cuarenta mil kilómetros en un día. Por eso en Quito vas a unos mil seiscientos setenta kilómetros por hora. En Ciudad de México, a unos mil quinientos ochenta. En Buenos Aires, a unos mil trescientos ochenta. En Madrid, a unos mil doscientos setenta y cinco. Y en los polos, casi a cero: ahí solo giras sobre ti mismo, como una bailarina muy lenta.",
+ "palabras": [
+  {
+   "palabra": "Ahora,",
+   "inicio": 0,
+   "fin": 0.8
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 0.827,
+   "fin": 0.88
+  },
+  {
+   "palabra": "tan",
+   "inicio": 0.96,
+   "fin": 1.2
+  },
+  {
+   "palabra": "rápido",
+   "inicio": 1.32,
+   "fin": 1.68
+  },
+  {
+   "palabra": "vas",
+   "inicio": 1.8,
+   "fin": 1.92
+  },
+  {
+   "palabra": "tú?",
+   "inicio": 1.96,
+   "fin": 2.72
+  },
+  {
+   "palabra": "Depende",
+   "inicio": 2.84,
+   "fin": 3.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.28,
+   "fin": 3.36
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 3.4,
+   "fin": 3.6
+  },
+  {
+   "palabra": "vivas.",
+   "inicio": 3.68,
+   "fin": 4.56
+  },
+  {
+   "palabra": "La",
+   "inicio": 4.64,
+   "fin": 4.72
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 4.8,
+   "fin": 5.12
+  },
+  {
+   "palabra": "da",
+   "inicio": 5.2,
+   "fin": 5.28
+  },
+  {
+   "palabra": "una",
+   "inicio": 5.36,
+   "fin": 5.44
+  },
+  {
+   "palabra": "vuelta",
+   "inicio": 5.52,
+   "fin": 5.84
+  },
+  {
+   "palabra": "completa",
+   "inicio": 5.96,
+   "fin": 6.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.4,
+   "fin": 6.56
+  },
+  {
+   "palabra": "casi",
+   "inicio": 6.6,
+   "fin": 6.88
+  },
+  {
+   "palabra": "veinticuatro",
+   "inicio": 6.92,
+   "fin": 7.68
+  },
+  {
+   "palabra": "horas.",
+   "inicio": 7.84,
+   "fin": 8.68
+  },
+  {
+   "palabra": "En",
+   "inicio": 8.72,
+   "fin": 8.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.84,
+   "fin": 8.88
+  },
+  {
+   "palabra": "ecuador,",
+   "inicio": 8.96,
+   "fin": 9.64
+  },
+  {
+   "palabra": "eso",
+   "inicio": 9.68,
+   "fin": 9.84
+  },
+  {
+   "palabra": "significa",
+   "inicio": 9.92,
+   "fin": 10.48
+  },
+  {
+   "palabra": "recorrer",
+   "inicio": 10.56,
+   "fin": 11.04
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 11.08,
+   "fin": 11.52
+  },
+  {
+   "palabra": "mil",
+   "inicio": 11.6,
+   "fin": 11.84
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 11.96,
+   "fin": 12.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.56,
+   "fin": 12.64
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.72,
+   "fin": 12.88
+  },
+  {
+   "palabra": "día.",
+   "inicio": 13.32,
+   "fin": 13.8
+  },
+  {
+   "palabra": "Por",
+   "inicio": 13.84,
+   "fin": 13.92
+  },
+  {
+   "palabra": "eso",
+   "inicio": 14,
+   "fin": 14.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.24,
+   "fin": 14.32
+  },
+  {
+   "palabra": "Quito",
+   "inicio": 14.36,
+   "fin": 14.72
+  },
+  {
+   "palabra": "vas",
+   "inicio": 14.8,
+   "fin": 14.88
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.96,
+   "fin": 15.04
+  },
+  {
+   "palabra": "unos",
+   "inicio": 15.2,
+   "fin": 15.36
+  },
+  {
+   "palabra": "mil",
+   "inicio": 15.44,
+   "fin": 15.6
+  },
+  {
+   "palabra": "seiscientos",
+   "inicio": 15.68,
+   "fin": 16.24
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 16.36,
+   "fin": 16.72
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 16.8,
+   "fin": 17.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 17.44,
+   "fin": 17.52
+  },
+  {
+   "palabra": "hora.",
+   "inicio": 17.6,
+   "fin": 18.28
+  },
+  {
+   "palabra": "En",
+   "inicio": 18.32,
+   "fin": 18.4
+  },
+  {
+   "palabra": "Ciudad",
+   "inicio": 18.48,
+   "fin": 18.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.84,
+   "fin": 18.88
+  },
+  {
+   "palabra": "México,",
+   "inicio": 18.96,
+   "fin": 19.56
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.6,
+   "fin": 19.64
+  },
+  {
+   "palabra": "unos",
+   "inicio": 19.68,
+   "fin": 20
+  },
+  {
+   "palabra": "mil",
+   "inicio": 20.12,
+   "fin": 20.24
+  },
+  {
+   "palabra": "quinientos",
+   "inicio": 20.32,
+   "fin": 20.72
+  },
+  {
+   "palabra": "ochenta.",
+   "inicio": 20.8,
+   "fin": 21.64
+  },
+  {
+   "palabra": "En",
+   "inicio": 21.68,
+   "fin": 21.76
+  },
+  {
+   "palabra": "Buenos",
+   "inicio": 21.8,
+   "fin": 22.08
+  },
+  {
+   "palabra": "Aires,",
+   "inicio": 22.16,
+   "fin": 22.587
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.613,
+   "fin": 22.64
+  },
+  {
+   "palabra": "unos",
+   "inicio": 22.84,
+   "fin": 23.04
+  },
+  {
+   "palabra": "mil",
+   "inicio": 23.16,
+   "fin": 23.28
+  },
+  {
+   "palabra": "trescientos",
+   "inicio": 23.4,
+   "fin": 23.92
+  },
+  {
+   "palabra": "ochenta.",
+   "inicio": 24,
+   "fin": 24.84
+  },
+  {
+   "palabra": "En",
+   "inicio": 24.88,
+   "fin": 25.04
+  },
+  {
+   "palabra": "Madrid,",
+   "inicio": 25.12,
+   "fin": 25.56
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.6,
+   "fin": 25.68
+  },
+  {
+   "palabra": "unos",
+   "inicio": 25.84,
+   "fin": 26
+  },
+  {
+   "palabra": "mil",
+   "inicio": 26.08,
+   "fin": 26.24
+  },
+  {
+   "palabra": "doscientos",
+   "inicio": 26.32,
+   "fin": 26.8
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 26.92,
+   "fin": 27.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.28,
+   "fin": 27.36
+  },
+  {
+   "palabra": "cinco.",
+   "inicio": 27.48,
+   "fin": 28.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 28.24,
+   "fin": 28.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 28.32,
+   "fin": 28.4
+  },
+  {
+   "palabra": "los",
+   "inicio": 28.52,
+   "fin": 28.64
+  },
+  {
+   "palabra": "polos,",
+   "inicio": 28.76,
+   "fin": 29.32
+  },
+  {
+   "palabra": "casi",
+   "inicio": 29.36,
+   "fin": 29.68
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.76,
+   "fin": 29.84
+  },
+  {
+   "palabra": "cero:",
+   "inicio": 29.92,
+   "fin": 30.6
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 30.64,
+   "fin": 30.88
+  },
+  {
+   "palabra": "solo",
+   "inicio": 30.92,
+   "fin": 31.2
+  },
+  {
+   "palabra": "giras",
+   "inicio": 31.24,
+   "fin": 31.52
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 31.56,
+   "fin": 31.84
+  },
+  {
+   "palabra": "ti",
+   "inicio": 31.92,
+   "fin": 32
+  },
+  {
+   "palabra": "mismo,",
+   "inicio": 32.08,
+   "fin": 32.88
+  },
+  {
+   "palabra": "como",
+   "inicio": 32.96,
+   "fin": 33.04
+  },
+  {
+   "palabra": "una",
+   "inicio": 33.12,
+   "fin": 33.28
+  },
+  {
+   "palabra": "bailarina",
+   "inicio": 33.32,
+   "fin": 34
+  },
+  {
+   "palabra": "muy",
+   "inicio": 34.04,
+   "fin": 34.32
+  },
+  {
+   "palabra": "lenta.",
+   "inicio": 34.4,
+   "fin": 35.52
+  }
+ ]
+}

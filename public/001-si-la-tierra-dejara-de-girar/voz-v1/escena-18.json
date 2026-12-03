@@ -1,0 +1,197 @@
+{
+ "escena": 18,
+ "nombre": "Cierre",
+ "texto": "Así que la próxima vez que te sirvas un café sin derramarlo, recuerda: vas a más de mil kilómetros por hora, y todo está en orden. ¿Qué otra cosa del planeta quieres que detengamos? Déjalo en los comentarios.",
+ "palabras": [
+  {
+   "palabra": "Así",
+   "inicio": 0,
+   "fin": 0.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.24,
+   "fin": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.48,
+   "fin": 0.64
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 0.68,
+   "fin": 1.04
+  },
+  {
+   "palabra": "vez",
+   "inicio": 1.12,
+   "fin": 1.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "te",
+   "inicio": 1.52,
+   "fin": 1.6
+  },
+  {
+   "palabra": "sirvas",
+   "inicio": 1.64,
+   "fin": 2
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "café",
+   "inicio": 2.24,
+   "fin": 2.56
+  },
+  {
+   "palabra": "sin",
+   "inicio": 2.68,
+   "fin": 2.8
+  },
+  {
+   "palabra": "derramarlo,",
+   "inicio": 2.88,
+   "fin": 3.72
+  },
+  {
+   "palabra": "recuerda:",
+   "inicio": 3.76,
+   "fin": 4.68
+  },
+  {
+   "palabra": "vas",
+   "inicio": 4.72,
+   "fin": 4.96
+  },
+  {
+   "palabra": "a",
+   "inicio": 5,
+   "fin": 5.04
+  },
+  {
+   "palabra": "más",
+   "inicio": 5.12,
+   "fin": 5.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.36,
+   "fin": 5.6
+  },
+  {
+   "palabra": "mil",
+   "inicio": 5.72,
+   "fin": 5.84
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 5.92,
+   "fin": 6.64
+  },
+  {
+   "palabra": "por",
+   "inicio": 6.72,
+   "fin": 6.8
+  },
+  {
+   "palabra": "hora,",
+   "inicio": 6.88,
+   "fin": 7.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.44,
+   "fin": 7.6
+  },
+  {
+   "palabra": "todo",
+   "inicio": 7.68,
+   "fin": 7.92
+  },
+  {
+   "palabra": "está",
+   "inicio": 8,
+   "fin": 8.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.32,
+   "fin": 8.4
+  },
+  {
+   "palabra": "orden.",
+   "inicio": 8.48,
+   "fin": 9.227
+  },
+  {
+   "palabra": "¿Qué",
+   "inicio": 9.253,
+   "fin": 9.36
+  },
+  {
+   "palabra": "otra",
+   "inicio": 9.44,
+   "fin": 9.68
+  },
+  {
+   "palabra": "cosa",
+   "inicio": 9.8,
+   "fin": 9.92
+  },
+  {
+   "palabra": "del",
+   "inicio": 10,
+   "fin": 10.08
+  },
+  {
+   "palabra": "planeta",
+   "inicio": 10.2,
+   "fin": 10.56
+  },
+  {
+   "palabra": "quieres",
+   "inicio": 10.64,
+   "fin": 10.8
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.88,
+   "fin": 10.96
+  },
+  {
+   "palabra": "detengamos?",
+   "inicio": 11.04,
+   "fin": 11.96
+  },
+  {
+   "palabra": "Déjalo",
+   "inicio": 12,
+   "fin": 12.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.36,
+   "fin": 12.4
+  },
+  {
+   "palabra": "los",
+   "inicio": 12.48,
+   "fin": 12.56
+  },
+  {
+   "palabra": "comentarios.",
+   "inicio": 12.64,
+   "fin": 13.68
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "episodio": "001-si-la-tierra-dejara-de-girar",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Gancho",
+   "archivo": "escena-01.mp3",
+   "duracion": 9.247347
+  },
+  {
+   "escena": 2,
+   "nombre": "La promesa",
+   "archivo": "escena-02.mp3",
+   "duracion": 17.162449
+  },
+  {
+   "escena": 3,
+   "nombre": "¿Por qué no lo sentimos?",
+   "archivo": "escena-03.mp3",
+   "duracion": 27.480816
+  },
+  {
+   "escena": 4,
+   "nombre": "¿Qué tan rápido vas tú?",
+   "archivo": "escena-04.mp3",
+   "duracion": 35.474286
+  },
+  {
+   "escena": 5,
+   "nombre": "Escenario 1: el frenazo",
+   "archivo": "escena-05.mp3",
+   "duracion": 28.995918
+  },
+  {
+   "escena": 6,
+   "nombre": "No, no saldrías al espacio",
+   "archivo": "escena-06.mp3",
+   "duracion": 16.195918
+  },
+  {
+   "escena": 7,
+   "nombre": "El viento",
+   "archivo": "escena-07.mp3",
+   "duracion": 23.484082
+  },
+  {
+   "escena": 8,
+   "nombre": "Los océanos",
+   "archivo": "escena-08.mp3",
+   "duracion": 24.920816
+  },
+  {
+   "escena": 9,
+   "nombre": "Escenario 2: despacio",
+   "archivo": "escena-09.mp3",
+   "duracion": 39.157551
+  },
+  {
+   "escena": 10,
+   "nombre": "Un día que dura un año",
+   "archivo": "escena-10.mp3",
+   "duracion": 21.55102
+  },
+  {
+   "escena": 11,
+   "nombre": "El mar se muda",
+   "archivo": "escena-11.mp3",
+   "duracion": 27.95102
+  },
+  {
+   "escena": 12,
+   "nombre": "El nuevo mapa del mundo",
+   "archivo": "escena-12.mp3",
+   "duracion": 18.755918
+  },
+  {
+   "escena": 13,
+   "nombre": "Clima y peso",
+   "archivo": "escena-13.mp3",
+   "duracion": 34.429388
+  },
+  {
+   "escena": 14,
+   "nombre": "La gran incógnita",
+   "archivo": "escena-14.mp3",
+   "duracion": 30.040816
+  },
+  {
+   "escena": 15,
+   "nombre": "Ya está pasando",
+   "archivo": "escena-15.mp3",
+   "duracion": 32.600816
+  },
+  {
+   "escena": 16,
+   "nombre": "Los días de los dinosaurios",
+   "archivo": "escena-16.mp3",
+   "duracion": 18.99102
+  },
+  {
+   "escena": 17,
+   "nombre": "¿Se detendrá algún día?",
+   "archivo": "escena-17.mp3",
+   "duracion": 29.64898
+  },
+  {
+   "escena": 18,
+   "nombre": "Cierre",
+   "archivo": "escena-18.mp3",
+   "duracion": 13.635918
+  }
+ ]
+}

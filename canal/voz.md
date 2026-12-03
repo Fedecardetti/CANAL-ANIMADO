@@ -1,0 +1,71 @@
+# Perfil de voz del canal
+
+Lo leen todas las skills `yt-*` (en lugar de `~/.claude/youtube/voice.md`) y todo guion
+del canal. El narrador es una **voz sintética**: este archivo define cómo habla, no
+cómo habla una persona en cámara.
+
+_Estado: borrador (2026-12-03). Completar lo marcado como PENDIENTE._
+
+## A quién le hablamos
+
+Una persona curiosa de 16 a 45 años, de cualquier país de habla hispana, que ve el video
+en el celular en un rato libre. Le gusta entender cómo funcionan las cosas pero no es
+especialista: no sabe física ni biología más allá del colegio, y abandona si siente que
+le están dando una clase.
+
+## Cómo habla el narrador
+
+- Variante de español: **español neutro latinoamericano** (decidido 2026-12-03).
+  Nada de voseo ni de modismos regionales: "tú", "ustedes", "computadora", "auto".
+- Tuteo al espectador: "¿alguna vez te preguntaste…?", "imagina", "fíjate".
+- Frases cortas, una idea por frase. Se escribe para el oído, no para leer.
+- Tono: entusiasmo tranquilo, como alguien que te cuenta algo que le voló la cabeza.
+  Humor seco y ocasional, nunca payaso.
+- Explica con comparaciones cotidianas antes que con términos técnicos. Si usa un
+  término técnico, lo explica en la misma frase.
+- Ritmo de referencia: ~150 palabras por minuto.
+
+## Palabras y recursos que NO usa
+
+- Saludos largos y presentaciones del canal al principio ("¡Hola a todos y bienvenidos!").
+- Pedir suscripción en los primeros 30 segundos.
+- Exageraciones vacías: "increíble", "alucinante", "impactante", "te va a volar la cabeza",
+  "nadie te lo dijo", "lo que no quieren que sepas".
+- Anglicismos innecesarios cuando hay palabra en español.
+- Modismos de un solo país que el resto no entiende.
+
+## Palabras y recursos que sí usa
+
+- Preguntas que el espectador se estaría haciendo: "¿Y por qué no nos damos cuenta?"
+- Cifras concretas con una comparación: "1.600 km/h: más rápido que un avión de pasajeros".
+- Remates cortos al final de cada bloque.
+
+## Lo que nunca afirma
+
+- Ningún dato sin fuente verificable (se anota en la tabla de fuentes del guion).
+- Nada de pseudociencia presentada como ciencia, ni teorías conspirativas.
+- Si la ciencia no tiene una respuesta cerrada, lo dice ("todavía se discute").
+- No inventa testimonios, estudios ni citas.
+
+## Formato
+
+- Videos largos de 6 a 10 minutos (mejor 8 o más). Shorts derivados de cada uno.
+- Sin presentador en cámara: un personaje animado recurrente presenta y reacciona
+  (diseño PENDIENTE).
+- Arranque: directo al gancho, sin intro del canal. Una sola llamada a la acción al final.
+- Sin malas palabras.
+
+## Voz sintética
+
+- Servicio: **ElevenLabs, plan Starter** (contratado 2026-12-03; incluye uso comercial).
+  La clave vive en `herramientas/.env`, nunca en el `.env` de la raíz (Remotion lo
+  inyecta en la página de vista previa).
+- Voz elegida: **Santiago** — `voice_id` `w7IU2bIH6xHcyfkUUWi3` (biblioteca de ElevenLabs,
+  español neutro latinoamericano, hombre adulto, sin costo extra, aviso de 730 días antes
+  de que el dueño pueda retirarla). Elegida el 2026-12-03 entre 4 muestras
+  (`canal/pruebas-de-voz/`). Se usa siempre la misma para que el canal sea reconocible.
+- Modelo y ajustes: `eleven_v4`, `language_code="es"`, `stability` 0.7,
+  `similarity_boost` 0.5 (los de la muestra aprobada). Ritmo medido: ~155 palabras por minuto.
+- Si Santiago llegara a retirarse de la biblioteca (ElevenLabs avisa con 730 días), hay que
+  elegir una voz nueva con tiempo y avisar en el canal; no cambiar de voz a mitad de serie
+  sin decidirlo.

@@ -1,0 +1,222 @@
+{
+ "escena": 6,
+ "nombre": "No, no saldrías al espacio",
+ "texto": "Y antes de que lo preguntes: no, no saldrías volando al espacio. Para escapar de la gravedad de la Tierra harían falta más de cuarenta mil kilómetros por hora. Te quedarías aquí abajo. Lo cual, en este caso, no es una buena noticia.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "antes",
+   "inicio": 0.16,
+   "fin": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.44,
+   "fin": 0.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.56,
+   "fin": 0.64
+  },
+  {
+   "palabra": "lo",
+   "inicio": 0.68,
+   "fin": 0.72
+  },
+  {
+   "palabra": "preguntes:",
+   "inicio": 0.8,
+   "fin": 1.76
+  },
+  {
+   "palabra": "no,",
+   "inicio": 1.84,
+   "fin": 2.4
+  },
+  {
+   "palabra": "no",
+   "inicio": 2.48,
+   "fin": 2.64
+  },
+  {
+   "palabra": "saldrías",
+   "inicio": 2.76,
+   "fin": 3.2
+  },
+  {
+   "palabra": "volando",
+   "inicio": 3.28,
+   "fin": 3.68
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.76,
+   "fin": 3.84
+  },
+  {
+   "palabra": "espacio.",
+   "inicio": 3.96,
+   "fin": 4.96
+  },
+  {
+   "palabra": "Para",
+   "inicio": 5.04,
+   "fin": 5.12
+  },
+  {
+   "palabra": "escapar",
+   "inicio": 5.2,
+   "fin": 5.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.6,
+   "fin": 5.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.68,
+   "fin": 5.72
+  },
+  {
+   "palabra": "gravedad",
+   "inicio": 5.76,
+   "fin": 6.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.28,
+   "fin": 6.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.36,
+   "fin": 6.4
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 6.48,
+   "fin": 6.88
+  },
+  {
+   "palabra": "harían",
+   "inicio": 6.96,
+   "fin": 7.28
+  },
+  {
+   "palabra": "falta",
+   "inicio": 7.32,
+   "fin": 7.68
+  },
+  {
+   "palabra": "más",
+   "inicio": 7.72,
+   "fin": 7.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.92,
+   "fin": 8
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 8.08,
+   "fin": 8.56
+  },
+  {
+   "palabra": "mil",
+   "inicio": 8.64,
+   "fin": 8.8
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 8.88,
+   "fin": 9.52
+  },
+  {
+   "palabra": "por",
+   "inicio": 9.6,
+   "fin": 9.68
+  },
+  {
+   "palabra": "hora.",
+   "inicio": 10.04,
+   "fin": 10.44
+  },
+  {
+   "palabra": "Te",
+   "inicio": 10.48,
+   "fin": 10.56
+  },
+  {
+   "palabra": "quedarías",
+   "inicio": 10.6,
+   "fin": 11.12
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 11.2,
+   "fin": 11.4
+  },
+  {
+   "palabra": "abajo.",
+   "inicio": 11.44,
+   "fin": 12.52
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 12.56,
+   "fin": 12.64
+  },
+  {
+   "palabra": "cual,",
+   "inicio": 12.72,
+   "fin": 13.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.28,
+   "fin": 13.36
+  },
+  {
+   "palabra": "este",
+   "inicio": 13.48,
+   "fin": 13.6
+  },
+  {
+   "palabra": "caso,",
+   "inicio": 13.68,
+   "fin": 14.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 14.24,
+   "fin": 14.4
+  },
+  {
+   "palabra": "es",
+   "inicio": 14.48,
+   "fin": 14.56
+  },
+  {
+   "palabra": "una",
+   "inicio": 14.64,
+   "fin": 14.8
+  },
+  {
+   "palabra": "buena",
+   "inicio": 14.88,
+   "fin": 15.12
+  },
+  {
+   "palabra": "noticia.",
+   "inicio": 15.24,
+   "fin": 16.24
+  }
+ ]
+}
