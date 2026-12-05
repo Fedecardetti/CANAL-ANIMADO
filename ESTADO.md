@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-03 · Lo leen Claude Code y Codex al empezar cada sesión (ver `AGENTS.md`).
+_Última actualización: 2026-12-05 · Lo leen Claude Code y Codex al empezar cada sesión (ver `AGENTS.md`).
 Las reglas del canal están en `CLAUDE.md`; este archivo solo dice dónde estamos._
 
 ## En una línea
@@ -9,7 +9,34 @@ El video **001 "¿Qué pasaría si la Tierra dejara de girar?"** está animado c
 narración y música) y exportado a MP4. Es un **borrador**: al usuario le gustó, pero todavía no
 lo aprobó.
 
+El **002 sobre El Niño 2026–27 está en pausa**: el 2026-12-05 el usuario pidió cambiar de tema por
+"algo más interesante". Su guion v1, su narración v1 y una animación a medias quedan guardados
+(ver "Problemas conocidos").
+
+El video **003 "Voyager 1"** (elegido por el usuario el 2026-12-05 en lugar de El Niño) tiene su
+**guion v1 aprobado** (2026-12-05). Falta la narración, que gasta créditos y espera el visto bueno del usuario.
+
 ## Próxima tarea
+
+**003 · Voyager 1** (lo más urgente: el día luz fue noticia el 18 de noviembre y la nave está
+fallando ahora):
+
+- ~~El usuario revisa el guion v1~~ → **aprobado el 2026-12-05** (solo lectura). Falta el commit
+  `Aprobado: 003 guion v1` (propuesto al usuario).
+- **Antes de narrar, revisar el estado de la nave** en el blog de la NASA
+  (https://science.nasa.gov/blogs/voyager/). Desde el 14 de noviembre de 2026 manda su señal pero sin
+  datos. El guion trae en "Notas" qué cambiar si la NASA recupera los datos o si se pierde el contacto
+  (escenas 1, 14, 15 y 17 y el título).
+- Después: narración con `narrar.mjs 003-voyager-1 v1` (**≈ 2.900 créditos**: preguntar antes). Probar
+  primero cómo pronuncia Santiago "Voyager". Luego la animación en `src/episodios/003-voyager-1/v1/`.
+  La sonda y los planetas nuevos conviene hacerlos en `src/comun/espacio/`.
+- **Número de episodio:** es el **003** porque el código del 002 El Niño ya está registrado como
+  `Ep002-…` en `src/Root.tsx`. El número es interno: no tiene que coincidir con el orden de publicación.
+- **El Niño en pausa:** guion v1 (borrador, nunca aprobado), narración v1 y animación parcial en
+  `episodios/002-el-nino/`, `public/002-el-nino/` y `src/episodios/002-el-nino/v1/`. No borrar nada sin
+  que el usuario lo diga. Si se retoma: actualizar cifras con la NOAA del 10 de diciembre y el ENFEN.
+
+**001** (pendiente desde el 2026-12-03):
 
 1. **El usuario mira el MP4 y decide si lo aprueba**
    (`episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-v1.mp4`,
@@ -31,6 +58,7 @@ lo aprobó.
 | Pieza | Ruta | Aprobado | Protección |
 |---|---|---|---|
 | Guion 001 v1 | `episodios/001-si-la-tierra-dejara-de-girar/guion/001-si-la-tierra-dejara-de-girar-guion-v1.md` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
+| Guion 003 v1, "Voyager 1: lo más lejos que llegamos" (17 escenas, 1.289 palabras, ≈ 8:55 de video estimado; gancho 70/100; 24 datos con fuente o cálculo) | `episodios/003-voyager-1/guion/003-voyager-1-guion-v1.md` | 2026-12-05 | Solo lectura · commit pendiente |
 | Narración 001 v1 (18 escenas, 7:30, voz Santiago) | `public/001-si-la-tierra-dejara-de-girar/voz-v1/` (`escena-NN.mp3`, `escena-NN.json` con el tiempo de cada palabra, `narracion.json` con las duraciones) · todo junto en `episodios/001-si-la-tierra-dejara-de-girar/narracion/001-si-la-tierra-dejara-de-girar-narracion-v1.mp3` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Personaje Ajo v1 (6 expresiones, 6 poses, movimientos propios) | `src/comun/ajo/Ajo.tsx` · hoja `canal/personaje/ajo-hoja-v1.png` · hoja y demostración en `src/canal/personaje/ajo-v1/` (composiciones `Canal-Personaje-Ajo-Hoja-v1`, `Canal-Personaje-Ajo-Animacion-v1`) | 2026-12-03 | PNG solo lectura · commit `bfa78b7` |
 | Paleta del canal | `src/comun/paleta.ts` (colores también en `CLAUDE.md`) | 2026-12-03 | Commit `bfa78b7` |
@@ -48,6 +76,7 @@ lo aprobó.
 | Exportación del 001 v1 (84,1 MB, H.264 + AAC estéreo 48 kHz) | `episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-v1.mp4` | Exportada y verificada (2026-12-03); borrador, no aprobada; no está en git |
 | Recursos externos y licencias del 001 (narración, tipografías, música) | `episodios/001-si-la-tierra-dejara-de-girar/recursos.md` | Al día |
 | Piezas compartidas del canal | `src/comun/espacio/` (`Tierra.tsx` con giro y proyección esférica, `proyeccion.ts`, `continentes.ts`, `Luna.tsx` con caras, `Sol.tsx`, `Estrellas.tsx`, `MapaPlano.tsx`) · `src/comun/graficos/` (`Texto`, `Barra`, `Velocimetro`, `Ficha`, `Fondo`) · `src/comun/objetos/` (`Hogar.tsx`: sala y taza · `Accesorios.tsx`: gorros de Ajo · `Instrumentos.tsx`: reloj, calendario, termómetro, balanza, celular) · `src/comun/fuentes.ts` (tipografías y `formatearNumero`) | Borrador · lámina de referencia en la composición `Canal-Piezas-v1` (`src/canal/piezas-v1/Piezas.tsx`) |
+| **Guion 002 v1**, "El Niño más fuerte desde 1950" (17 escenas, 1.347 palabras, ≈ 9:20 de video estimado; gancho 72/100; 22 datos con fuente) | `episodios/002-el-nino/guion/002-el-nino-guion-v1.md` | Borrador (2026-12-05); **en pausa** porque el usuario pidió otro tema |
 | Perfil de voz del narrador | `canal/voz.md` | Borrador, en uso por los guiones |
 | Prueba técnica 000 (no se publica) | `src/episodios/000-prueba-canal/v1/` · `episodios/000-prueba-canal/exportado/000-prueba-canal-v1.mp4` | Prueba |
 
@@ -93,8 +122,62 @@ música 750 · música completa del 001 6.089.
 - **Shorts**: hay tres ideas en el guion (escenas 3–4, 11–12 y 15–16); nada armado.
 - **Música en las escenas sueltas**: hoy solo suena en `Ep001-Video-v1`.
 - Decisiones del canal todavía abiertas: **nombre del canal** y **frecuencia de publicación**.
+- **Ideas para próximos videos** (análisis de tendencias del 2026-12-05; la 1 se eligió para el 002):
+  1. **El Niño 2026–27** → **elegida para el 002** (guion v1 en borrador). Señales: AsapSCIENCE
+     "Nobody has EVER seen an El Niño like this" 10,5× su mediana; CdeCiencia "El SuperNiño de 2026"
+     2,2×. NOAA (12-nov) da ≈ 60 % de que sea el más fuerte desde 1950; ENFEN (Perú) lo mantiene
+     "extraordinario" hasta febrero de 2027. Publicar en diciembre o enero. Verificar cifras en NOAA CPC y ENFEN.
+  2. **Eclipse anular ("anillo de fuego") del 6 de febrero de 2027**, visible en Chile, Argentina,
+     Uruguay y Brasil: por qué la Luna a veces no tapa todo el Sol y cómo mirarlo sin dañarse la vista.
+     Usa `Sol`, `Luna`, `Tierra` y `MapaPlano`. Publicar a fines de enero.
+  3. **"En enero la Tierra está más cerca del Sol… ¿y por qué hace frío en el norte?"** (perihelio:
+     3 de enero de 2027, 02:33 UTC; Navidad con verano en el sur y con invierno en el norte). Mejor como
+     Short antes del 2 de enero, o como video largo para el año que viene.
+  4. Sin fecha: "¿Qué le hace X a tu cuerpo?" (el tipo de video que más rinde en el nicho: CuriosaMente
+     "bebidas energéticas" 5,6×, TED-Ed "comida con moho" 8×). Hace falta ilustrar el cuerpo humano desde cero.
+- **Segunda ronda de ideas** (2026-12-05, después de que el usuario pidió "algo más interesante" que
+  El Niño; mismos datos de tendencias). Cifras de las ideas sacadas de búsquedas rápidas: volver a
+  verificarlas en la fuente al escribir el guion.
+  1. **Voyager 1: lo más lejos que llegó algo hecho por humanos** → **elegida para el 003** (guion v1 aprobado el 2026-12-05). Gancho: "Hay algo que
+     construimos nosotros tan lejos que un mensaje tarda un día entero en llegar." El 18 de noviembre
+     de 2026 llegó a un día luz de la Tierra (≈ 25.900 millones de km, NASA). Lanzada en 1977, con una
+     computadora de unos 69 KB, transmite a 160 bits por segundo y pierde unos 4 W de energía por año;
+     en abril de 2026 la NASA apagó otro instrumento y le quedan dos. Próximo gancho de fecha: el
+     4 de febrero de 2027 queda a un día luz del Sol (EarthSky); en septiembre de 2027 cumple 50 años.
+     Señales: Short de QuantumFracture sobre el día luz 3,1×; espacio rinde (Astrum "Hubble" 4,9×,
+     Kurzgesagt "asteroide" 2,3×). Se dibuja con fondos oscuros y estrellas, como la paleta del canal.
+  2. **"¿Por qué Ajo puede regenerar su cuerpo y tú no?"** El ajolote regenera patas, médula y
+     partes del corazón y del cerebro. Su genoma es diez veces más grande que el humano (Nature,
+     2018). En 2025 se publicaron estudios sobre cómo la pata "recuerda" qué parte le falta. En
+     Xochimilco pasaron de unos 6.000 por km² (1998) a 36 (2014). Sin fecha: refuerza la marca porque
+     el protagonista es de la especie de Ajo. Sigue el patrón "qué pasa en tu cuerpo".
+  3. **"¿Por qué todavía nadie puede predecir un terremoto?"** El USGS dice que nadie predijo nunca
+     un gran terremoto; lo que existe son probabilidades y alertas de segundos. Muy cercano para
+     México, Chile, Perú y Ecuador. Señal: "Los 16 terremotos más destructivos" 6,5×. Para que sea
+     apto para anunciantes: ciencia de placas y ondas, sin víctimas ni destrucción.
+  4. **"¿Qué le hace el café a tu cerebro?"** Patrón "¿Qué le hace X a tu cuerpo?" (5,6×, 8× y
+     2,3× en el nicho). Hay que dibujar el cuerpo humano desde cero.
+  - Método: feed RSS público (últimos 15 videos) de 17 canales; solo videos de 7 días o más; Shorts
+    aparte; cada video contra la mediana de su canal (skill `yt-viral`). Canales en español:
+    CuriosaMente, QuantumFracture, CdeCiencia, Date un Vlog, La Hiperactina, El Robot de Platón,
+    Astrum Español, Doctor Fisión, CienciaDeSofa, En Pocas Palabras – Kurzgesagt, Pero eso es otra
+    Historia. En inglés: Kurzgesagt, Veritasium, AsapSCIENCE, MinuteEarth, MinutePhysics, TED-Ed.
 
 ## Problemas conocidos
+
+- **Esta bitácora no registra parte del trabajo del 001.** Al 2026-12-05 hay carpetas y archivos sin
+  commit que este archivo no menciona: `episodios/001-…/portada/`, `publicacion/`,
+  `revision-publicacion-v1/`, `subtitulos/`, `public/001-…/efectos/`, `shorts-v1/`, `subtitulos-v1/`,
+  `src/episodios/001-…/v1/Portada.tsx`, `Short.tsx`, `Efectos.tsx` y dos herramientas nuevas. Quien los
+  hizo debería anotar aquí su estado.
+- **El 002 El Niño se narró y se empezó a animar sin que quedara anotado.** El 2026-12-05, entre
+  las 11:01 y las 11:20, otro asistente generó `public/002-el-nino/voz-v1/` (17 escenas, **créditos
+  gastados**) y `episodios/002-el-nino/narracion/002-el-nino-narracion-v1.mp3`. También hizo
+  `herramientas/preparar-002.mjs`, `public/002-el-nino/sincronia-v1.json`, el código en
+  `src/episodios/002-el-nino/v1/` y fotogramas en `episodios/002-el-nino/revision-v1/`. A esa hora
+  había procesos de Codex abiertos, así que probablemente fue Codex. El guion nunca se aprobó (la
+  regla es narrar solo guiones aprobados). La sesión de Claude Code que escribió el guion no
+  generó audio.
 
 - **Los últimos 6 s de la pantalla final quedan en silencio**: la pista generada termina con su
   propio fundido a los 8:01 y el video dura 8:07. Arreglarlo requiere regenerar o extender la
@@ -149,6 +232,10 @@ música 750 · música completa del 001 6.089.
 | 2026-12-03 | Personaje: **Ajo**, ajolote científico con lupa; Ajo v1 aprobado | Elegido entre tres propuestas (Nico, Ajo, Bit) |
 | 2026-12-03 | Paleta del canal aprobada (Noche, Índigo, Ámbar, Turquesa, Coral, Violeta, Crema) | Toma los colores de la prueba 000; el usuario la aprobó junto con la elección de Ajo |
 | 2026-12-03 | Música del 001: estilo A, "electrónica curiosa" | El usuario pidió música "atrapante, no tan invasiva" y eligió entre dos muestras |
+| 2026-12-05 | Video 002: El Niño 2026–27 (slug `002-el-nino`) | Elegido por el usuario entre cuatro ideas del análisis de tendencias; era la recomendada |
+| 2026-12-05 | El Niño queda en pausa: el usuario pidió cambiar de tema por "algo más interesante" | Se propuso una segunda ronda de ideas |
+| 2026-12-05 | Próximo video: Voyager 1 a un día luz (slug `003-voyager-1`) | Elegido por el usuario entre las cuatro ideas de la segunda ronda; era la recomendada. Número 003 porque el 002 ya está ocupado por El Niño en `Root.tsx` |
+| 2026-12-05 | Guion 003 v1 aprobado | Revisado por el usuario |
 
 ### Técnicas (tomadas durante el trabajo, sin objeción del usuario)
 
@@ -245,3 +332,27 @@ música 750 · música completa del 001 6.089.
 - Commit `5c281e5` en `produccion` con todo el trabajo del 001 v1 (todavía borrador).
 - El usuario creó el repositorio privado https://github.com/Fedecardetti/CANAL-ANIMADO y se
   subieron las ramas `produccion` y `main`.
+
+### 2026-12-05
+- El usuario pidió analizar tendencias e ideas para el próximo video. Se compararon 280 videos de
+  17 canales del nicho y los eventos científicos de diciembre de 2026 a febrero de 2027. Las cuatro
+  ideas están en "Ideas y pendientes" (recomendada: El Niño 2026–27).
+- El usuario eligió El Niño para el 002. Se escribió el guion v1 con la skill `yt-script`: quince
+  ganchos probados en tres rondas (el elegido sacó 72/100 sobre su traducción al inglés), datos
+  verificados en NOAA, OMM, ENFEN, IDEAM, SMN de México, NASA, Copernicus y otras (tabla de fuentes
+  en el guion). Se dejaron fuera tres datos que no se pudieron confirmar (iguanas marinas, mecanismo
+  de los huracanes, cifras de daños). El récord "desde 1950" se le atribuye a la OMM porque el índice
+  oficial de la NOAA todavía no lo muestra.
+- El usuario pidió "cambiemos de temática… algo más interesante". El Niño quedó en pausa (no se
+  borró nada) y se propusieron cuatro ideas nuevas con búsquedas rápidas: Voyager 1 a un día luz
+  (recomendada), la regeneración del ajolote, por qué no se pueden predecir los terremotos y el café
+  en el cerebro. Se encontró que el 002 ya estaba narrado y a medio animar por otro asistente
+  (ver "Problemas conocidos").
+- El usuario eligió la Voyager 1. Se escribió el guion v1 del 003 con la skill `yt-script`: diecinueve
+  ganchos en cuatro rondas (el elegido sacó 70/100 sobre su traducción al inglés) y datos verificados
+  en NASA, JPL, ESA y NIST. Al investigar apareció que la nave no manda datos desde el 14 de noviembre
+  (solo la señal); el guion lo cuenta como "al momento de hacer este video" y trae instrucciones por si
+  cambia. Se dejaron fuera cinco datos sin fuente firme (potencia de la señal que llega, tamaño y peso,
+  New Horizons, por qué se llama "1").
+- El usuario aprobó el guion v1 del 003 (marcado como aprobado y de solo lectura). Se comprobó, sin
+  gastar créditos, que `narrar.mjs` lee bien sus 17 escenas (7.158 caracteres).
