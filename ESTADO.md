@@ -14,7 +14,11 @@ El **002 sobre El Niño 2026–27 está en pausa**: el 2026-12-05 el usuario pid
 (ver "Problemas conocidos").
 
 El video **003 "Voyager 1"** (elegido por el usuario el 2026-12-05 en lugar de El Niño) tiene su
-**guion v1 y narración v1 aprobados** (2026-12-05). Sigue la animación.
+**guion v1 y narración v1 aprobados** (2026-12-05). La **animación v1 está completa en borrador**
+(17 escenas + pantalla final, 8:57, todavía sin música ni efectos) y espera la revisión del usuario.
+
+Cuatro **Shorts originales "¿Qué pasaría si…?" de 30 s** (004 a 007, elegidos por el usuario el
+2026-12-05) tienen su **guion v1 aprobado** (2026-12-05); sigue la narración.
 
 ## Próxima tarea
 
@@ -28,14 +32,39 @@ fallando ahora):
   (escenas 1, 14, 15 y 17 y el título).
 - **Narración v1 aprobada** (2026-12-05): 17 escenas, 8:22, en `public/003-voyager-1/voz-v1/` y
   `episodios/003-voyager-1/narracion/` (solo lectura).
-- Después: la animación en `src/episodios/003-voyager-1/v1/` (composiciones `Ep003-…`). La sonda y los
-  planetas nuevos conviene hacerlos en `src/comun/espacio/`. Si la NASA informa algo nuevo antes de
-  publicar, ver "Notas" del guion (cambiar escenas exige guion v2 y volver a narrar esas escenas).
+- **Animación v1 (borrador, 2026-12-05):** `Ep003-Video-v1` (16.120 fotogramas = 8:57) y cada escena
+  suelta en la carpeta `Ep003-v1-escenas` de Studio (`npm run dev`). Código en
+  `src/episodios/003-voyager-1/v1/`. Hojas con 48 fotogramas de revisión en
+  `episodios/003-voyager-1/revision-v1/`. **Siguiente: el usuario la mira y pide ajustes.**
+- **Título y portada v1 (borrador, 2026-12-05):** "¿Podemos perder la Voyager 1?" con la portada
+  `episodios/003-voyager-1/portada/003-voyager-1-portada-v1.png` (composición `Ep003-Portada-v1`, Ajo
+  preocupado diciendo "¿HOLA?"). Detalle y alternativas en `episodios/003-voyager-1/publicacion/titulo-v1.txt`.
+  Falta que el usuario los apruebe.
+- Después, preguntando antes porque gastan créditos: música (como la del 001, ≈ 12,5 créditos por
+  segundo: ≈ 6.700 para 8:57) y efectos de sonido. Sin créditos: descripción y capítulos.
+- Si la NASA informa algo nuevo antes de publicar, ver "Notas" del guion (cambiar escenas exige guion v2
+  y volver a narrar esas escenas). La escena 14 (`E14Ahora.tsx`) es la que cuenta la falla actual.
 - **Número de episodio:** es el **003** porque el código del 002 El Niño ya está registrado como
   `Ep002-…` en `src/Root.tsx`. El número es interno: no tiene que coincidir con el orden de publicación.
 - **El Niño en pausa:** guion v1 (borrador, nunca aprobado), narración v1 y animación parcial en
   `episodios/002-el-nino/`, `public/002-el-nino/` y `src/episodios/002-el-nino/v1/`. No borrar nada sin
   que el usuario lo diga. Si se retoma: actualizar cifras con la NOAA del 10 de diciembre y el ENFEN.
+
+**Shorts "¿Qué pasaría si…?" 004–007** (guiones v1 **aprobados el 2026-12-05**, solo lectura):
+
+- El usuario eligió las ideas 1, 2, 6 y 8. Cada una tiene su guion de ≈ 30 s (70–73 palabras, tres
+  escenas: gancho, respuesta y remate que empalma con el principio para el loop):
+  - `episodios/004-si-el-sol-desapareciera/guion/004-si-el-sol-desapareciera-guion-v1.md`
+  - `episodios/005-tunel-a-traves-de-la-tierra/guion/005-tunel-a-traves-de-la-tierra-guion-v1.md`
+  - `episodios/006-tocar-una-nube/guion/006-tocar-una-nube-guion-v1.md`
+  - `episodios/007-regenerarte-como-un-ajolote/guion/007-regenerarte-como-un-ajolote-guion-v1.md`
+- ~~El usuario revisa los cuatro guiones~~ → **aprobados los cuatro el 2026-12-05**. Al aprobarlos
+  respondió a "¿Apruebas los cuatro guiones para narrarlos?" (≈ 645 créditos), así que se narran con
+  `node narrar.mjs <slug> v1`. En el 007, escuchar cómo dice "Xochimilco" (escena 3).
+- Después: animación vertical 1080×1920 en `src/episodios/<slug>/v1/`, composición `Ep00N-Short-v1`,
+  con el rótulo **¿QUÉ PASARÍA SI…?** y subtítulos grandes como los Shorts del 001.
+- La idea 1 cambió de "se apagara" a "desapareciera": si el Sol solo se apagara, su masa seguiría ahí y
+  la Tierra seguiría en órbita, así que lo de la gravedad no sería cierto.
 
 **001** (pendiente desde el 2026-12-03):
 
@@ -60,7 +89,8 @@ fallando ahora):
 |---|---|---|---|
 | Guion 001 v1 | `episodios/001-si-la-tierra-dejara-de-girar/guion/001-si-la-tierra-dejara-de-girar-guion-v1.md` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Guion 003 v1, "Voyager 1: lo más lejos que llegamos" (17 escenas, 1.289 palabras, ≈ 8:55 de video estimado; gancho 70/100; 24 datos con fuente o cálculo) | `episodios/003-voyager-1/guion/003-voyager-1-guion-v1.md` | 2026-12-05 | Solo lectura · commit `7e94991` |
-| Narración 003 v1 (17 escenas, 8:22, voz Santiago; niveles parejos: −17,7 a −18,2 dBFS RMS, picos ≤ −2,2 dBFS) | `public/003-voyager-1/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/003-voyager-1/narracion/003-voyager-1-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `Aprobado: 003 narración v1` |
+| Narración 003 v1 (17 escenas, 8:22, voz Santiago; niveles parejos: −17,7 a −18,2 dBFS RMS, picos ≤ −2,2 dBFS) | `public/003-voyager-1/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/003-voyager-1/narracion/003-voyager-1-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `66ba24b` |
+| Guiones v1 de los Shorts 004–007 "¿Qué pasaría si…?" de 30 s: Sol que desaparece (73 palabras), túnel que atraviesa la Tierra (73), tocar una nube (73), regenerarte como un ajolote (70) | `episodios/004-si-el-sol-desapareciera/guion/004-si-el-sol-desapareciera-guion-v1.md` · `episodios/005-tunel-a-traves-de-la-tierra/guion/005-tunel-a-traves-de-la-tierra-guion-v1.md` · `episodios/006-tocar-una-nube/guion/006-tocar-una-nube-guion-v1.md` · `episodios/007-regenerarte-como-un-ajolote/guion/007-regenerarte-como-un-ajolote-guion-v1.md` | 2026-12-05 | Solo lectura · commit "Aprobado: 004–007 guiones v1" |
 | Narración 001 v1 (18 escenas, 7:30, voz Santiago) | `public/001-si-la-tierra-dejara-de-girar/voz-v1/` (`escena-NN.mp3`, `escena-NN.json` con el tiempo de cada palabra, `narracion.json` con las duraciones) · todo junto en `episodios/001-si-la-tierra-dejara-de-girar/narracion/001-si-la-tierra-dejara-de-girar-narracion-v1.mp3` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Personaje Ajo v1 (6 expresiones, 6 poses, movimientos propios) | `src/comun/ajo/Ajo.tsx` · hoja `canal/personaje/ajo-hoja-v1.png` · hoja y demostración en `src/canal/personaje/ajo-v1/` (composiciones `Canal-Personaje-Ajo-Hoja-v1`, `Canal-Personaje-Ajo-Animacion-v1`) | 2026-12-03 | PNG solo lectura · commit `bfa78b7` |
 | Paleta del canal | `src/comun/paleta.ts` (colores también en `CLAUDE.md`) | 2026-12-03 | Commit `bfa78b7` |
@@ -78,6 +108,11 @@ fallando ahora):
 | Exportación del 001 v1 (84,1 MB, H.264 + AAC estéreo 48 kHz) | `episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-v1.mp4` | Exportada y verificada (2026-12-03); borrador, no aprobada; no está en git |
 | Recursos externos y licencias del 001 (narración, tipografías, música) | `episodios/001-si-la-tierra-dejara-de-girar/recursos.md` | Al día |
 | Piezas compartidas del canal | `src/comun/espacio/` (`Tierra.tsx` con giro y proyección esférica, `proyeccion.ts`, `continentes.ts`, `Luna.tsx` con caras, `Sol.tsx`, `Estrellas.tsx`, `MapaPlano.tsx`) · `src/comun/graficos/` (`Texto`, `Barra`, `Velocimetro`, `Ficha`, `Fondo`) · `src/comun/objetos/` (`Hogar.tsx`: sala y taza · `Accesorios.tsx`: gorros de Ajo · `Instrumentos.tsx`: reloj, calendario, termómetro, balanza, celular) · `src/comun/fuentes.ts` (tipografías y `formatearNumero`) | Borrador · lámina de referencia en la composición `Canal-Piezas-v1` (`src/canal/piezas-v1/Piezas.tsx`) |
+| **Video 003 v1** completo: 17 escenas + pantalla final de 20 s (dos videos sugeridos y botón de suscripción), fundidos de 12 fotogramas, 16.120 fotogramas = 8:57 a 30 fps, 1920×1080; sin música ni efectos todavía | Composición `Ep003-Video-v1` → `src/episodios/003-voyager-1/v1/Video.tsx`; registro de todas sus composiciones en `v1/Registro.tsx` | Borrador (2026-12-05); falta la revisión del usuario |
+| Escenas sueltas del 003 (cada una con su voz) | `src/episodios/003-voyager-1/v1/escenas/E01Gancho.tsx` … `E17Cierre.tsx` y `Final.tsx`; composiciones `Ep003-v1-E01` … `Ep003-v1-E17` y `Ep003-v1-Final` (carpeta `Ep003-v1-escenas`) | Borrador |
+| Título y portada 003 v1: "¿Podemos perder la Voyager 1?" (29 caracteres, 100/100 en `title.py`) + portada 1280×720 con "¿HOLA?" (592 KB, se lee a 168×94) | `episodios/003-voyager-1/portada/003-voyager-1-portada-v1.png` · `src/episodios/003-voyager-1/v1/Portada.tsx` (composición `Ep003-Portada-v1`) · `episodios/003-voyager-1/publicacion/titulo-v1.txt` y `titulos-candidatos-v1.txt` | Borrador (2026-12-05) |
+| Objetos y ayudas propios del 003 | `src/episodios/003-voyager-1/v1/objetos/Objetos.tsx` (disco de oro y su tapa, cohete, antena de 70 m, cinta, generador de plutonio, refrigerador, botella, íconos) · `v1/animar.ts` (aparecer, entrar con rebote, avanzar, punto de una curva) | Borrador |
+| Piezas compartidas nuevas (2026-12-05) | `src/comun/espacio/Voyager.tsx` (la sonda, con señal, disco y cámara) · `src/comun/espacio/Planeta.tsx` (Júpiter, Saturno con anillos, Titán, etc.) · `Auriculares` y `Radio` en `src/comun/objetos/Accesorios.tsx` | Borrador · no cambian nada de lo que ya usaba el 001 |
 | **Guion 002 v1**, "El Niño más fuerte desde 1950" (17 escenas, 1.347 palabras, ≈ 9:20 de video estimado; gancho 72/100; 22 datos con fuente) | `episodios/002-el-nino/guion/002-el-nino-guion-v1.md` | Borrador (2026-12-05); **en pausa** porque el usuario pidió otro tema |
 | Perfil de voz del narrador | `canal/voz.md` | Borrador, en uso por los guiones |
 | Prueba técnica 000 (no se publica) | `src/episodios/000-prueba-canal/v1/` · `episodios/000-prueba-canal/exportado/000-prueba-canal-v1.mp4` | Prueba |
@@ -164,6 +199,37 @@ música 750 · música completa del 001 6.089.
     CuriosaMente, QuantumFracture, CdeCiencia, Date un Vlog, La Hiperactina, El Robot de Platón,
     Astrum Español, Doctor Fisión, CienciaDeSofa, En Pocas Palabras – Kurzgesagt, Pero eso es otra
     Historia. En inglés: Kurzgesagt, Veritasium, AsapSCIENCE, MinuteEarth, MinutePhysics, TED-Ed.
+- **Shorts "¿Qué pasaría si…?" de 30 s** (pedidos por el usuario el 2026-12-05; **eligió la 1, la 2,
+  la 6 y la 8**, que ya tienen guion como 004, 005, 006 y 007; las demás quedan para más adelante). Son Shorts originales, no recortes de un video largo: cada uno necesita su propio guion
+  (CLAUDE.md lo exige para no caer en "contenido repetitivo"). Forma: pregunta en pantalla con Ajo
+  reaccionando (0–2 s), respuesta en dos o tres pasos con un número cada uno (2–22 s) y un remate que
+  vuelve al principio para que el loop funcione (22–30 s). Unas 70 palabras, ≈ 450 caracteres de
+  narración (≈ 180 créditos cada uno). Las cifras se vuelven a verificar al escribir cada guion.
+  1. **¿Y si el Sol se apagara ahora?** Durante 8 minutos y 20 segundos no notarías nada: la luz y la
+     gravedad tardan eso en llegar. Después, la Tierra sale derecho, como una piedra que suelta una
+     honda. Usa `Sol`, `Tierra`, `Reloj`. Fuentes: NASA (8 min 20 s) · LIGO, 2017 (la gravedad viaja a la
+     velocidad de la luz).
+  2. **¿Y si cayeras por un túnel que atraviesa la Tierra?** Llegarías al otro lado en unos 38 minutos y
+     volverías a caer: irías y vendrías para siempre (sin aire en el túnel). Usa `Tierra`, `Reloj`.
+     Fuente: Klotz, American Journal of Physics, 2015 (https://arxiv.org/abs/1308.1342).
+  3. **¿Y si la Luna desapareciera?** Mareas mucho más chicas (quedarían solo las del Sol, menos de la
+     mitad) y noches mucho más oscuras. Remate: ya se está yendo, 3,8 cm por año. Usa `Luna` (con
+     caras), `Tierra`. Fuentes: NOAA (mareas), NASA (3,8 cm por año).
+  4. **¿Y si llamaras a alguien a Marte?** Tu "hola" tardaría entre 3 y 22 minutos, según dónde estén
+     los planetas. Remate: a la Voyager 1, un día entero → lleva al video 003. Usa `Tierra`, `Planeta`,
+     `Voyager`. Fuente: NASA.
+  5. **¿Y si saltaras en la Luna?** La gravedad es un sexto de la de la Tierra: subirías unas seis veces
+     más alto y tardarías mucho más en bajar. Remate: con el traje puesto, los astronautas casi no
+     saltaban (verificar el peso del traje). Usa `Luna`, `Ajo`.
+  6. **¿Y si tocaras una nube?** Solo te mojarías: es niebla. Pero una nube chica de 1 km³ tiene unas
+     500 toneladas de agua, repartida en gotitas diminutas. Hay que dibujar la nube. Fuente: USGS
+     (https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh).
+  7. **¿Y si la Tierra girara el doble de rápido?** Días de 12 horas y pesarías alrededor de 1 % menos en
+     el ecuador (cálculo con datos de la NASA). Es la continuación al revés del 001 y lleva a ese video.
+     Usa `Tierra`, `Reloj`, `Balanza`.
+  8. **¿Y si pudieras regenerarte como Ajo?** El ajolote regenera patas, médula y partes del corazón;
+     tú solo el hígado (y en parte). Refuerza la marca. Hay que dibujar el proceso.
+  - Recomendados para empezar: 1, 2 y 4. Usan piezas que ya existen y el 4 empuja al 003.
 
 ## Problemas conocidos
 
@@ -239,6 +305,8 @@ música 750 · música completa del 001 6.089.
 | 2026-12-05 | Próximo video: Voyager 1 a un día luz (slug `003-voyager-1`) | Elegido por el usuario entre las cuatro ideas de la segunda ronda; era la recomendada. Número 003 porque el 002 ya está ocupado por El Niño en `Root.tsx` |
 | 2026-12-05 | Guion 003 v1 aprobado | Revisado por el usuario |
 | 2026-12-05 | Narración 003 v1 aprobada | Escuchada por el usuario |
+| 2026-12-05 | Shorts originales "¿Qué pasaría si…?" de 30 s: ideas 1 (Sol), 2 (túnel), 6 (nube) y 8 (ajolote) | Elegidas por el usuario entre ocho ideas |
+| 2026-12-05 | Guiones v1 de los Shorts 004, 005, 006 y 007 aprobados | Revisados por el usuario ("apruebo los 4") |
 
 ### Técnicas (tomadas durante el trabajo, sin objeción del usuario)
 
@@ -259,6 +327,7 @@ música 750 · música completa del 001 6.089.
 | 2026-12-03 | Las animaciones se sincronizan con los tiempos por palabra de `escena-NN.json` | Que cada imagen aparezca cuando la voz la nombra |
 | 2026-12-03 | Recursos externos que aparecen después del guion aprobado se anotan en `episodios/<NNN-slug>/recursos.md` | El guion aprobado es de solo lectura |
 | 2026-12-03 | Música: una pista completa generada por tramos (no un loop), nivelada por tramo, unos 13 dB debajo de la voz, +5 dB en las pausas, corte en seco en "¡DE GOLPE!" | "No tan invasiva" y sin repetición; el corte refuerza el frenazo |
+| 2026-12-05 | Cada Short original (no recortado de un video largo) lleva su propio número de episodio: 004–007. Guion `<NNN-slug>-guion-v1.md`, composición `Ep<NNN>-Short-v1`, exportado `<NNN-slug>-short-v1.mp4` | Así `narrar.mjs` y la estructura de carpetas funcionan igual que con los videos largos. El número es interno |
 
 ## Historial
 
@@ -365,4 +434,27 @@ música 750 · música completa del 001 6.089.
   8:22, palabras alineadas en las 17 escenas, sin cortes ni pausas raras (la más larga, 0,64 s) y niveles
   parejos. Créditos de la cuenta: **15.644 de 40.000** usados al 2026-12-05 (incluye lo que gastó el otro
   asistente con El Niño); se renuevan el 2027-01-03.
-- El usuario aprobó la narración v1 del 003 (MP3 y JSON marcados como solo lectura).
+- El usuario aprobó la narración v1 del 003 (MP3 y JSON marcados como solo lectura). Commit `66ba24b`.
+- Se animó el 003 v1 completo (borrador, sin música): 17 escenas + pantalla final de 20 s, 8:57 en
+  total, cada momento sincronizado con la palabra que lo nombra. Piezas nuevas compartidas: la sonda
+  (`Voyager.tsx`), planetas (`Planeta.tsx`), auriculares y radio para Ajo. Las "fotos" de Ío y del
+  punto azul pálido son dibujos propios (se aclara en pantalla), no las imágenes de la NASA. La escena 14
+  lleva el cartel "al momento de hacer este video". Las composiciones del 003 se registran en
+  `v1/Registro.tsx` (como hizo el otro asistente con el 002), así `Root.tsx` solo suma una línea.
+  Se revisaron 48 fotogramas (hojas en `episodios/003-voyager-1/revision-v1/`) y se corrigieron textos
+  encimados en las escenas 3, 4 y 10 y la cara de Ajo en el cierre. `npm run lint` pasa sin errores.
+- El usuario va a revisar la animación. Pidió el título, la portada e ideas de Shorts "¿qué pasaría si…?"
+  de 30 s. Con la skill `yt-package` se probaron diez títulos y se eligió "¿Podemos perder la Voyager 1?"
+  (sirve aunque la NASA recupere los datos). La portada lleva una sola palabra, "¿HOLA?". Se comprobó que
+  al 2026-12-05 la nave sigue sin mandar datos. Las ocho ideas de Shorts están en "Ideas y pendientes".
+  Se agregó `.claude/launch.json` para abrir Remotion Studio desde el panel del navegador.
+- El usuario eligió los Shorts 1, 2, 6 y 8. Se escribieron sus guiones v1 (004 a 007), en borrador, sin
+  gastar créditos. Cada uno tiene ≈ 30 s en tres escenas y el remate empalma con el principio para el
+  loop. Para cada uno se puntuaron de 5 a 11 ganchos con `hookscore.py`, sobre traducciones al inglés, y
+  se presentan los dos mejores. Los títulos se revisaron con `title.py` (98/100 los cuatro) y cada
+  guion tiene su texto para los primeros 2 s. Datos verificados en NASA, Smithsonian, LIGO (2017),
+  Klotz (2015), USGS, NOAA, Universidad de Wisconsin-Madison, Live Science, Conservation International,
+  NewYork-Presbyterian y EvoDevo (2019). En la idea 1, "se apagara" pasó a "desapareciera" para que
+  lo de la gravedad sea cierto.
+- El usuario aprobó los cuatro guiones ("apruebo los 4"). Se marcaron como aprobados, se protegieron
+  como solo lectura (`attrib +R`) y se hizo el commit "Aprobado: 004–007 guiones v1".
