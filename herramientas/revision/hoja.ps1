@@ -1,9 +1,10 @@
-# Uso: powershell -NoProfile -ExecutionPolicy Bypass -File herramientas/revision/hoja.ps1 <carpeta-con-jpg> <salida.jpg> [columnas]
-# Junta fotogramas en una hoja de contacto (640x360 cada uno, con el nombre del archivo).
-param([string]$Carpeta, [string]$Salida, [int]$Columnas = 3)
+# Uso: powershell -NoProfile -ExecutionPolicy Bypass -File herramientas/revision/hoja.ps1 <carpeta-con-jpg> <salida.jpg> [columnas] [ancho] [alto]
+# Junta fotogramas en una hoja de contacto (640x360 cada uno por defecto, con el nombre del archivo).
+# Para Shorts verticales: ... <salida.jpg> 6 270 480
+param([string]$Carpeta, [string]$Salida, [int]$Columnas = 3, [int]$Ancho = 640, [int]$Alto = 360)
 Add-Type -AssemblyName System.Drawing
 $archivos = Get-ChildItem -Path $Carpeta -File | Where-Object { $_.Extension -in '.jpeg', '.jpg', '.png' } | Sort-Object Name
-$w = 640; $h = 360
+$w = $Ancho; $h = $Alto
 $filas = [math]::Ceiling($archivos.Count / $Columnas)
 $hoja = New-Object System.Drawing.Bitmap ($w * $Columnas), ($h * $filas)
 $g = [System.Drawing.Graphics]::FromImage($hoja)

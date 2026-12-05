@@ -1,0 +1,462 @@
+{
+ "escena": 5,
+ "nombre": "El regalo del agua fría",
+ "texto": "¿Y del lado de Sudamérica? Si el viento se lleva el agua de arriba, alguien tiene que ocupar su lugar. Así que sube agua fría desde lo profundo. A eso se le llama afloramiento, y es un regalo: esa agua viene cargada de nutrientes. Por eso el mar de Perú está lleno de anchovetas, peces pequeños que alimentan a aves, a lobos marinos y a toda una industria pesquera. Y ese mar frío explica algo más: Lima, a su lado, recibe menos de un centímetro de lluvia en todo un año.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "del",
+   "inicio": 0.16,
+   "fin": 0.32
+  },
+  {
+   "palabra": "lado",
+   "inicio": 0.4,
+   "fin": 0.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.6,
+   "fin": 0.64
+  },
+  {
+   "palabra": "Sudamérica?",
+   "inicio": 0.72,
+   "fin": 1.68
+  },
+  {
+   "palabra": "Si",
+   "inicio": 2,
+   "fin": 2.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.16,
+   "fin": 2.2
+  },
+  {
+   "palabra": "viento",
+   "inicio": 2.24,
+   "fin": 2.56
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.64,
+   "fin": 2.72
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 2.76,
+   "fin": 3.04
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.08,
+   "fin": 3.12
+  },
+  {
+   "palabra": "agua",
+   "inicio": 3.2,
+   "fin": 3.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.48,
+   "fin": 3.52
+  },
+  {
+   "palabra": "arriba,",
+   "inicio": 3.6,
+   "fin": 4.32
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 4.44,
+   "fin": 4.8
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 4.84,
+   "fin": 5.04
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.12,
+   "fin": 5.2
+  },
+  {
+   "palabra": "ocupar",
+   "inicio": 5.36,
+   "fin": 5.6
+  },
+  {
+   "palabra": "su",
+   "inicio": 5.68,
+   "fin": 5.76
+  },
+  {
+   "palabra": "lugar.",
+   "inicio": 5.8,
+   "fin": 6.64
+  },
+  {
+   "palabra": "Así",
+   "inicio": 6.76,
+   "fin": 6.92
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.96,
+   "fin": 7.12
+  },
+  {
+   "palabra": "sube",
+   "inicio": 7.2,
+   "fin": 7.48
+  },
+  {
+   "palabra": "agua",
+   "inicio": 7.52,
+   "fin": 7.76
+  },
+  {
+   "palabra": "fría",
+   "inicio": 7.84,
+   "fin": 8.16
+  },
+  {
+   "palabra": "desde",
+   "inicio": 8.24,
+   "fin": 8.48
+  },
+  {
+   "palabra": "lo",
+   "inicio": 8.56,
+   "fin": 8.64
+  },
+  {
+   "palabra": "profundo.",
+   "inicio": 8.76,
+   "fin": 9.76
+  },
+  {
+   "palabra": "A",
+   "inicio": 9.84,
+   "fin": 9.92
+  },
+  {
+   "palabra": "eso",
+   "inicio": 10,
+   "fin": 10.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.28,
+   "fin": 10.32
+  },
+  {
+   "palabra": "le",
+   "inicio": 10.4,
+   "fin": 10.48
+  },
+  {
+   "palabra": "llama",
+   "inicio": 10.56,
+   "fin": 10.96
+  },
+  {
+   "palabra": "afloramiento,",
+   "inicio": 11.04,
+   "fin": 12.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.36,
+   "fin": 12.4
+  },
+  {
+   "palabra": "es",
+   "inicio": 12.48,
+   "fin": 12.56
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.64,
+   "fin": 12.72
+  },
+  {
+   "palabra": "regalo:",
+   "inicio": 12.84,
+   "fin": 13.56
+  },
+  {
+   "palabra": "esa",
+   "inicio": 13.6,
+   "fin": 13.84
+  },
+  {
+   "palabra": "agua",
+   "inicio": 13.92,
+   "fin": 14.24
+  },
+  {
+   "palabra": "viene",
+   "inicio": 14.28,
+   "fin": 14.56
+  },
+  {
+   "palabra": "cargada",
+   "inicio": 14.6,
+   "fin": 15.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.16,
+   "fin": 15.2
+  },
+  {
+   "palabra": "nutrientes.",
+   "inicio": 15.28,
+   "fin": 16.4
+  },
+  {
+   "palabra": "Por",
+   "inicio": 16.44,
+   "fin": 16.48
+  },
+  {
+   "palabra": "eso",
+   "inicio": 16.56,
+   "fin": 16.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.88,
+   "fin": 16.96
+  },
+  {
+   "palabra": "mar",
+   "inicio": 17.04,
+   "fin": 17.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.2,
+   "fin": 17.28
+  },
+  {
+   "palabra": "Perú",
+   "inicio": 17.36,
+   "fin": 17.6
+  },
+  {
+   "palabra": "está",
+   "inicio": 17.72,
+   "fin": 18
+  },
+  {
+   "palabra": "lleno",
+   "inicio": 18.08,
+   "fin": 18.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.36,
+   "fin": 18.4
+  },
+  {
+   "palabra": "anchovetas,",
+   "inicio": 18.52,
+   "fin": 19.52
+  },
+  {
+   "palabra": "peces",
+   "inicio": 19.6,
+   "fin": 19.76
+  },
+  {
+   "palabra": "pequeños",
+   "inicio": 19.84,
+   "fin": 20.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.36,
+   "fin": 20.4
+  },
+  {
+   "palabra": "alimentan",
+   "inicio": 20.48,
+   "fin": 20.96
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.04,
+   "fin": 21.12
+  },
+  {
+   "palabra": "aves,",
+   "inicio": 21.44,
+   "fin": 21.787
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.813,
+   "fin": 21.84
+  },
+  {
+   "palabra": "lobos",
+   "inicio": 21.92,
+   "fin": 22.24
+  },
+  {
+   "palabra": "marinos",
+   "inicio": 22.36,
+   "fin": 22.96
+  },
+  {
+   "palabra": "y",
+   "inicio": 23,
+   "fin": 23.04
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.12,
+   "fin": 23.2
+  },
+  {
+   "palabra": "toda",
+   "inicio": 23.28,
+   "fin": 23.52
+  },
+  {
+   "palabra": "una",
+   "inicio": 23.6,
+   "fin": 23.76
+  },
+  {
+   "palabra": "industria",
+   "inicio": 23.88,
+   "fin": 24.32
+  },
+  {
+   "palabra": "pesquera.",
+   "inicio": 24.44,
+   "fin": 25.413
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.467,
+   "fin": 25.52
+  },
+  {
+   "palabra": "ese",
+   "inicio": 25.6,
+   "fin": 25.76
+  },
+  {
+   "palabra": "mar",
+   "inicio": 25.84,
+   "fin": 26.08
+  },
+  {
+   "palabra": "frío",
+   "inicio": 26.16,
+   "fin": 26.4
+  },
+  {
+   "palabra": "explica",
+   "inicio": 26.56,
+   "fin": 27.04
+  },
+  {
+   "palabra": "algo",
+   "inicio": 27.12,
+   "fin": 27.44
+  },
+  {
+   "palabra": "más:",
+   "inicio": 27.48,
+   "fin": 28.16
+  },
+  {
+   "palabra": "Lima,",
+   "inicio": 28.24,
+   "fin": 28.84
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.88,
+   "fin": 28.96
+  },
+  {
+   "palabra": "su",
+   "inicio": 29.04,
+   "fin": 29.12
+  },
+  {
+   "palabra": "lado,",
+   "inicio": 29.16,
+   "fin": 29.8
+  },
+  {
+   "palabra": "recibe",
+   "inicio": 29.84,
+   "fin": 30.24
+  },
+  {
+   "palabra": "menos",
+   "inicio": 30.32,
+   "fin": 30.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.68,
+   "fin": 30.72
+  },
+  {
+   "palabra": "un",
+   "inicio": 30.8,
+   "fin": 30.88
+  },
+  {
+   "palabra": "centímetro",
+   "inicio": 30.96,
+   "fin": 31.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.6,
+   "fin": 31.68
+  },
+  {
+   "palabra": "lluvia",
+   "inicio": 31.76,
+   "fin": 32.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.24,
+   "fin": 32.48
+  },
+  {
+   "palabra": "todo",
+   "inicio": 32.64,
+   "fin": 32.8
+  },
+  {
+   "palabra": "un",
+   "inicio": 32.88,
+   "fin": 32.96
+  },
+  {
+   "palabra": "año.",
+   "inicio": 33.04,
+   "fin": 33.84
+  }
+ ]
+}

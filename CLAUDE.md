@@ -23,8 +23,9 @@ reproducciones. Toda la producción se hace desde la computadora, con
 
 Decidida el 2026-12-03 (ver `ESTADO.md`). Todo video nuevo la sigue salvo que el usuario diga otra cosa.
 
-- **Nombre:** **Curiosolote**, identificador **@Curiosolote** (elegido el 2026-12-05). Promesa del canal:
-  "Cada semana, una pregunta nueva". Foto, banner, descripción y hashtags en `canal/youtube/`.
+- **Nombre:** **Curiosolote**, identificador **@Curiosolote** (elegido el 2026-12-05). Lema del canal:
+  "Tú preguntas, Ajo investiga" (sin prometer frecuencia de publicación). Foto, banner, descripción y
+  hashtags en `canal/youtube/`.
 - **Temática:** curiosidades y ciencia explicadas ("¿por qué…?", "¿qué pasaría si…?")
   para público general hispanohablante, no infantil.
 - **Narración:** voz sintética (ElevenLabs, plan Starter) en **español neutro
@@ -202,6 +203,7 @@ después de revisarlas, así que `npx skills update` no las actualiza.
 | Voz sintética | `text-to-speech` (ElevenLabs); primera configuración con `onboarding`, clave rota con `setup-api-key` |
 | Música y efectos | `music`, `sound-effects` (ElevenLabs) |
 | Animación | `remotion-best-practices`, `remotion-markup`, `remotion-interactivity`, `remotion-elements` |
+| Dirección de escenas y actuación de Ajo | `animated-video` y `svg-character-animation` (instaladas a mano; prueba en `000-prueba-skills`) |
 | Subtítulos | `remotion-captions` (transcribe localmente con Whisper, gratis) |
 | Vista previa y exportación | `remotion-studio`, `remotion-render` |
 | Título y portada | `yt-package` |

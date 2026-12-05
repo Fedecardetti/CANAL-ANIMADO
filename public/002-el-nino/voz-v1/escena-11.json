@@ -1,0 +1,427 @@
+{
+ "escena": 11,
+ "nombre": "Lluvia en el desierto",
+ "texto": "¿Y qué significa todo esto para ti? Depende de dónde vivas. Empecemos donde empezó todo: la costa de Perú y Ecuador. Ahí, el mar caliente trae lluvia a un desierto que no está preparado para recibirla. En Perú, la comisión que estudia El Niño espera lluvias por encima de lo normal en toda la costa durante este verano, y en el norte podrían batir récords. Mientras tanto, las anchovetas buscan el agua fría que les queda: más cerca de la costa y más abajo.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "qué",
+   "inicio": 0.16,
+   "fin": 0.24
+  },
+  {
+   "palabra": "significa",
+   "inicio": 0.32,
+   "fin": 0.88
+  },
+  {
+   "palabra": "todo",
+   "inicio": 0.96,
+   "fin": 1.2
+  },
+  {
+   "palabra": "esto",
+   "inicio": 1.28,
+   "fin": 1.52
+  },
+  {
+   "palabra": "para",
+   "inicio": 1.6,
+   "fin": 1.76
+  },
+  {
+   "palabra": "ti?",
+   "inicio": 1.84,
+   "fin": 2.56
+  },
+  {
+   "palabra": "Depende",
+   "inicio": 2.64,
+   "fin": 3.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.2,
+   "fin": 3.28
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 3.32,
+   "fin": 3.6
+  },
+  {
+   "palabra": "vivas.",
+   "inicio": 3.64,
+   "fin": 4.56
+  },
+  {
+   "palabra": "Empecemos",
+   "inicio": 4.64,
+   "fin": 5.2
+  },
+  {
+   "palabra": "donde",
+   "inicio": 5.28,
+   "fin": 5.44
+  },
+  {
+   "palabra": "empezó",
+   "inicio": 5.52,
+   "fin": 5.92
+  },
+  {
+   "palabra": "todo:",
+   "inicio": 6.08,
+   "fin": 6.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.72,
+   "fin": 6.8
+  },
+  {
+   "palabra": "costa",
+   "inicio": 6.88,
+   "fin": 7.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.28,
+   "fin": 7.36
+  },
+  {
+   "palabra": "Perú",
+   "inicio": 7.48,
+   "fin": 7.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.8,
+   "fin": 7.84
+  },
+  {
+   "palabra": "Ecuador.",
+   "inicio": 7.92,
+   "fin": 9.08
+  },
+  {
+   "palabra": "Ahí,",
+   "inicio": 9.12,
+   "fin": 9.64
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.68,
+   "fin": 9.76
+  },
+  {
+   "palabra": "mar",
+   "inicio": 9.84,
+   "fin": 10
+  },
+  {
+   "palabra": "caliente",
+   "inicio": 10.08,
+   "fin": 10.48
+  },
+  {
+   "palabra": "trae",
+   "inicio": 10.56,
+   "fin": 10.8
+  },
+  {
+   "palabra": "lluvia",
+   "inicio": 10.88,
+   "fin": 11.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.36,
+   "fin": 11.44
+  },
+  {
+   "palabra": "un",
+   "inicio": 11.52,
+   "fin": 11.6
+  },
+  {
+   "palabra": "desierto",
+   "inicio": 11.72,
+   "fin": 12.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 12.28,
+   "fin": 12.4
+  },
+  {
+   "palabra": "no",
+   "inicio": 12.48,
+   "fin": 12.56
+  },
+  {
+   "palabra": "está",
+   "inicio": 12.64,
+   "fin": 12.88
+  },
+  {
+   "palabra": "preparado",
+   "inicio": 13,
+   "fin": 13.52
+  },
+  {
+   "palabra": "para",
+   "inicio": 13.6,
+   "fin": 13.68
+  },
+  {
+   "palabra": "recibirla.",
+   "inicio": 13.8,
+   "fin": 14.92
+  },
+  {
+   "palabra": "En",
+   "inicio": 14.96,
+   "fin": 15.04
+  },
+  {
+   "palabra": "Perú,",
+   "inicio": 15.12,
+   "fin": 15.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.68,
+   "fin": 15.76
+  },
+  {
+   "palabra": "comisión",
+   "inicio": 15.84,
+   "fin": 16.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.32,
+   "fin": 16.4
+  },
+  {
+   "palabra": "estudia",
+   "inicio": 16.52,
+   "fin": 16.88
+  },
+  {
+   "palabra": "El",
+   "inicio": 16.96,
+   "fin": 17.04
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 17.16,
+   "fin": 17.52
+  },
+  {
+   "palabra": "espera",
+   "inicio": 17.6,
+   "fin": 18
+  },
+  {
+   "palabra": "lluvias",
+   "inicio": 18.04,
+   "fin": 18.4
+  },
+  {
+   "palabra": "por",
+   "inicio": 18.44,
+   "fin": 18.48
+  },
+  {
+   "palabra": "encima",
+   "inicio": 18.56,
+   "fin": 18.96
+  },
+  {
+   "palabra": "de",
+   "inicio": 19,
+   "fin": 19.04
+  },
+  {
+   "palabra": "lo",
+   "inicio": 19.12,
+   "fin": 19.16
+  },
+  {
+   "palabra": "normal",
+   "inicio": 19.2,
+   "fin": 19.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.68,
+   "fin": 19.92
+  },
+  {
+   "palabra": "toda",
+   "inicio": 19.96,
+   "fin": 20.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.24,
+   "fin": 20.32
+  },
+  {
+   "palabra": "costa",
+   "inicio": 20.48,
+   "fin": 20.72
+  },
+  {
+   "palabra": "durante",
+   "inicio": 20.8,
+   "fin": 21.12
+  },
+  {
+   "palabra": "este",
+   "inicio": 21.2,
+   "fin": 21.36
+  },
+  {
+   "palabra": "verano,",
+   "inicio": 21.44,
+   "fin": 22.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.24,
+   "fin": 22.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.32,
+   "fin": 22.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.48,
+   "fin": 22.56
+  },
+  {
+   "palabra": "norte",
+   "inicio": 22.6,
+   "fin": 23.04
+  },
+  {
+   "palabra": "podrían",
+   "inicio": 23.16,
+   "fin": 23.52
+  },
+  {
+   "palabra": "batir",
+   "inicio": 23.6,
+   "fin": 24
+  },
+  {
+   "palabra": "récords.",
+   "inicio": 24.08,
+   "fin": 25.227
+  },
+  {
+   "palabra": "Mientras",
+   "inicio": 25.253,
+   "fin": 25.6
+  },
+  {
+   "palabra": "tanto,",
+   "inicio": 25.64,
+   "fin": 26.2
+  },
+  {
+   "palabra": "las",
+   "inicio": 26.24,
+   "fin": 26.32
+  },
+  {
+   "palabra": "anchovetas",
+   "inicio": 26.4,
+   "fin": 27.04
+  },
+  {
+   "palabra": "buscan",
+   "inicio": 27.16,
+   "fin": 27.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.44,
+   "fin": 27.52
+  },
+  {
+   "palabra": "agua",
+   "inicio": 27.64,
+   "fin": 27.76
+  },
+  {
+   "palabra": "fría",
+   "inicio": 27.84,
+   "fin": 28.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.2,
+   "fin": 28.24
+  },
+  {
+   "palabra": "les",
+   "inicio": 28.36,
+   "fin": 28.48
+  },
+  {
+   "palabra": "queda:",
+   "inicio": 28.8,
+   "fin": 29.2
+  },
+  {
+   "palabra": "más",
+   "inicio": 29.24,
+   "fin": 29.44
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 29.56,
+   "fin": 29.76
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.8,
+   "fin": 29.84
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.92,
+   "fin": 30
+  },
+  {
+   "palabra": "costa",
+   "inicio": 30.16,
+   "fin": 30.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.64,
+   "fin": 30.72
+  },
+  {
+   "palabra": "más",
+   "inicio": 30.8,
+   "fin": 30.96
+  },
+  {
+   "palabra": "abajo.",
+   "inicio": 31.04,
+   "fin": 32.08
+  }
+ ]
+}

@@ -1,0 +1,482 @@
+{
+ "escena": 10,
+ "nombre": "El más fuerte desde 1950",
+ "texto": "Ahora mira el de este año. Desde mil novecientos cincuenta hubo tres Niños gigantes: el de mil novecientos ochenta y dos, el de mil novecientos noventa y siete y el de dos mil quince. Según la Organización Meteorológica Mundial, el de ahora ya los superó a todos: es el más fuerte desde que hay registros modernos. En las últimas mediciones, esa franja llegó a dos grados y medio por encima de lo normal. Y cerca de la costa de Sudamérica, a más de cuatro. Su clasificación es muy fuerte: no existe una categoría más alta.",
+ "palabras": [
+  {
+   "palabra": "Ahora",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "mira",
+   "inicio": 0.4,
+   "fin": 0.64
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.68,
+   "fin": 0.72
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.8,
+   "fin": 0.88
+  },
+  {
+   "palabra": "este",
+   "inicio": 0.96,
+   "fin": 1.2
+  },
+  {
+   "palabra": "año.",
+   "inicio": 1.28,
+   "fin": 2.08
+  },
+  {
+   "palabra": "Desde",
+   "inicio": 2.16,
+   "fin": 2.4
+  },
+  {
+   "palabra": "mil",
+   "inicio": 2.48,
+   "fin": 2.56
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 2.6,
+   "fin": 3.2
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 3.28,
+   "fin": 3.84
+  },
+  {
+   "palabra": "hubo",
+   "inicio": 3.92,
+   "fin": 4.24
+  },
+  {
+   "palabra": "tres",
+   "inicio": 4.32,
+   "fin": 4.56
+  },
+  {
+   "palabra": "Niños",
+   "inicio": 4.64,
+   "fin": 5.04
+  },
+  {
+   "palabra": "gigantes:",
+   "inicio": 5.08,
+   "fin": 6.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.16,
+   "fin": 6.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.32,
+   "fin": 6.4
+  },
+  {
+   "palabra": "mil",
+   "inicio": 6.48,
+   "fin": 6.56
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 6.64,
+   "fin": 7.2
+  },
+  {
+   "palabra": "ochenta",
+   "inicio": 7.28,
+   "fin": 7.6
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.64,
+   "fin": 7.68
+  },
+  {
+   "palabra": "dos,",
+   "inicio": 7.8,
+   "fin": 8.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.4,
+   "fin": 8.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.56,
+   "fin": 8.64
+  },
+  {
+   "palabra": "mil",
+   "inicio": 8.72,
+   "fin": 8.8
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 8.88,
+   "fin": 9.44
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 9.52,
+   "fin": 9.84
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.92,
+   "fin": 10
+  },
+  {
+   "palabra": "siete",
+   "inicio": 10.04,
+   "fin": 10.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.72,
+   "fin": 10.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.8,
+   "fin": 10.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.96,
+   "fin": 11.04
+  },
+  {
+   "palabra": "dos",
+   "inicio": 11.12,
+   "fin": 11.2
+  },
+  {
+   "palabra": "mil",
+   "inicio": 11.36,
+   "fin": 11.44
+  },
+  {
+   "palabra": "quince.",
+   "inicio": 11.6,
+   "fin": 12.48
+  },
+  {
+   "palabra": "Según",
+   "inicio": 12.56,
+   "fin": 12.88
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.92,
+   "fin": 12.96
+  },
+  {
+   "palabra": "Organización",
+   "inicio": 13.08,
+   "fin": 13.6
+  },
+  {
+   "palabra": "Meteorológica",
+   "inicio": 13.68,
+   "fin": 14.4
+  },
+  {
+   "palabra": "Mundial,",
+   "inicio": 14.48,
+   "fin": 15.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.28,
+   "fin": 15.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.44,
+   "fin": 15.52
+  },
+  {
+   "palabra": "ahora",
+   "inicio": 15.6,
+   "fin": 16
+  },
+  {
+   "palabra": "ya",
+   "inicio": 16.08,
+   "fin": 16.24
+  },
+  {
+   "palabra": "los",
+   "inicio": 16.32,
+   "fin": 16.4
+  },
+  {
+   "palabra": "superó",
+   "inicio": 16.48,
+   "fin": 16.84
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.88,
+   "fin": 17.04
+  },
+  {
+   "palabra": "todos:",
+   "inicio": 17.44,
+   "fin": 17.88
+  },
+  {
+   "palabra": "es",
+   "inicio": 17.92,
+   "fin": 18.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.2,
+   "fin": 18.32
+  },
+  {
+   "palabra": "más",
+   "inicio": 18.36,
+   "fin": 18.64
+  },
+  {
+   "palabra": "fuerte",
+   "inicio": 18.72,
+   "fin": 19.04
+  },
+  {
+   "palabra": "desde",
+   "inicio": 19.12,
+   "fin": 19.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.36,
+   "fin": 19.44
+  },
+  {
+   "palabra": "hay",
+   "inicio": 19.52,
+   "fin": 19.6
+  },
+  {
+   "palabra": "registros",
+   "inicio": 19.68,
+   "fin": 20.24
+  },
+  {
+   "palabra": "modernos.",
+   "inicio": 20.32,
+   "fin": 21.32
+  },
+  {
+   "palabra": "En",
+   "inicio": 21.36,
+   "fin": 21.44
+  },
+  {
+   "palabra": "las",
+   "inicio": 21.52,
+   "fin": 21.6
+  },
+  {
+   "palabra": "últimas",
+   "inicio": 21.68,
+   "fin": 22
+  },
+  {
+   "palabra": "mediciones,",
+   "inicio": 22.08,
+   "fin": 23
+  },
+  {
+   "palabra": "esa",
+   "inicio": 23.04,
+   "fin": 23.28
+  },
+  {
+   "palabra": "franja",
+   "inicio": 23.32,
+   "fin": 23.6
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 23.68,
+   "fin": 23.973
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.027,
+   "fin": 24.08
+  },
+  {
+   "palabra": "dos",
+   "inicio": 24.16,
+   "fin": 24.4
+  },
+  {
+   "palabra": "grados",
+   "inicio": 24.48,
+   "fin": 24.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.84,
+   "fin": 24.88
+  },
+  {
+   "palabra": "medio",
+   "inicio": 24.96,
+   "fin": 25.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 25.44,
+   "fin": 25.52
+  },
+  {
+   "palabra": "encima",
+   "inicio": 25.68,
+   "fin": 26
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.08,
+   "fin": 26.12
+  },
+  {
+   "palabra": "lo",
+   "inicio": 26.16,
+   "fin": 26.24
+  },
+  {
+   "palabra": "normal.",
+   "inicio": 26.64,
+   "fin": 27.12
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.16,
+   "fin": 27.2
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 27.28,
+   "fin": 27.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.6,
+   "fin": 27.68
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.72,
+   "fin": 27.76
+  },
+  {
+   "palabra": "costa",
+   "inicio": 27.84,
+   "fin": 28.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.16,
+   "fin": 28.24
+  },
+  {
+   "palabra": "Sudamérica,",
+   "inicio": 28.28,
+   "fin": 29.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.2,
+   "fin": 29.36
+  },
+  {
+   "palabra": "más",
+   "inicio": 29.4,
+   "fin": 29.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.72,
+   "fin": 29.84
+  },
+  {
+   "palabra": "cuatro.",
+   "inicio": 29.92,
+   "fin": 30.68
+  },
+  {
+   "palabra": "Su",
+   "inicio": 30.72,
+   "fin": 30.8
+  },
+  {
+   "palabra": "clasificación",
+   "inicio": 30.88,
+   "fin": 31.68
+  },
+  {
+   "palabra": "es",
+   "inicio": 31.8,
+   "fin": 31.92
+  },
+  {
+   "palabra": "muy",
+   "inicio": 32,
+   "fin": 32.24
+  },
+  {
+   "palabra": "fuerte:",
+   "inicio": 32.32,
+   "fin": 33.08
+  },
+  {
+   "palabra": "no",
+   "inicio": 33.12,
+   "fin": 33.2
+  },
+  {
+   "palabra": "existe",
+   "inicio": 33.32,
+   "fin": 33.68
+  },
+  {
+   "palabra": "una",
+   "inicio": 33.76,
+   "fin": 33.92
+  },
+  {
+   "palabra": "categoría",
+   "inicio": 33.96,
+   "fin": 34.56
+  },
+  {
+   "palabra": "más",
+   "inicio": 34.6,
+   "fin": 34.8
+  },
+  {
+   "palabra": "alta.",
+   "inicio": 34.88,
+   "fin": 35.76
+  }
+ ]
+}

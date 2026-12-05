@@ -1,0 +1,37 @@
+EPISODIO 003 — TÍTULO Y PORTADA v1
+Estado: borrador (2026-12-05), pendiente de aprobación del usuario. Nada publicado.
+
+TÍTULO ELEGIDO
+¿Podemos perder la Voyager 1?
+
+PORTADA
+../portada/003-voyager-1-portada-v1.png (1280×720, PNG, 592 KB)
+Composición Ep003-Portada-v1 → src/episodios/003-voyager-1/v1/Portada.tsx
+Ajo, preocupado, con auriculares y su radio, le dice «¿HOLA?» (globo Ámbar) a la Voyager 1, chiquita
+arriba a la derecha. Una línea punteada une a los dos y la respuesta llega cortada en estática.
+Abajo a la derecha queda vacío, donde YouTube pone la duración. Se probó achicada a 246×138 y 168×94:
+«¿HOLA?», Ajo y la sonda se siguen leyendo.
+
+TÍTULO Y PORTADA COMO CONJUNTO
+El título hace la pregunta («¿podemos perderla?») y la portada muestra el problema (le hablamos y no
+contesta). No repiten palabras. La portada tiene una sola palabra.
+
+Se revisaron diez títulos con .claude/skills/yt-package/title.py (ver titulos-candidatos-v1.txt).
+Los tres mejores:
+1. ¿Podemos perder la Voyager 1? — 29 caracteres, 100/100. Elegido: entero en el celular, es la
+   pregunta del gancho y el video la contesta de verdad (escena 15: tarde o temprano, sí, por la
+   energía). Sirve aunque la NASA recupere los datos antes de publicar.
+2. ¿Qué le pasa a la Voyager 1 a un día luz? — 41 caracteres, 98/100. En el celular se corta en
+   «a un día…».
+3. Voyager 1 a un día luz: ¿la estamos perdiendo? — 46 caracteres, 98/100. Suena más alarmista.
+Los dos títulos del guion («La Voyager 1 llegó a un día luz… y dejó de mandar datos» y «La Voyager 1
+está tan lejos que un mensaje tarda un día») sacaron 94/100: en el celular se pierde el final.
+Los puntajes son comprobaciones mecánicas de una herramienta en inglés; no predicen visitas.
+
+«DÍA LUZ» PARA LA BÚSQUEDA
+El título no dice «día luz»: va en las primeras líneas de la descripción (yt-seo), que es lo que se
+busca desde el 18 de noviembre.
+
+ANTES DE PUBLICAR
+Revisar el blog de la NASA (https://science.nasa.gov/blogs/voyager/). Al 2026-12-05 la nave sigue
+mandando la señal sin datos y la NASA todavía no encontró la causa.

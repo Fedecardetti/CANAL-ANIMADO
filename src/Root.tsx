@@ -1,4 +1,15 @@
 import {Composition, Folder, Still} from 'remotion';
+import {PruebaSkills} from './episodios/000-prueba-skills/v1/Video';
+import {Episodio002} from './episodios/002-el-nino/v1/Registro';
+import {Episodio003} from './episodios/003-voyager-1/v1/Registro';
+import {Episodio004} from './episodios/004-si-el-sol-desapareciera/v1/Registro';
+import {Episodio005} from './episodios/005-tunel-a-traves-de-la-tierra/v1/Registro';
+import {Episodio006} from './episodios/006-tocar-una-nube/v1/Registro';
+import {Episodio007} from './episodios/007-regenerarte-como-un-ajolote/v1/Registro';
+import {Portada001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Portada';
+import {Short001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Short';
+import {CanalYouTube} from './canal/youtube-v1/Registro';
+import {CanalYouTubeV2} from './canal/youtube-v2/Registro';
 import {AjoAnimacion} from './canal/personaje/ajo-v1/AjoAnimacion';
 import {HojaAjo} from './canal/personaje/ajo-v1/HojaAjo';
 import {Piezas} from './canal/piezas-v1/Piezas';
@@ -31,15 +42,16 @@ import {PruebaCanal} from './episodios/000-prueba-canal/v1/PruebaCanal';
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="Ep000-PruebaSkills-v1" component={PruebaSkills} durationInFrames={300} fps={30} width={1920} height={1080} />
+      <Episodio002 />
+      {/* Ep003 v1 · "Voyager 1" (borrador): 17 escenas + pantalla final, 8 min 57 s */}
+      <Episodio003 />
+      {/* Shorts originales "¿Qué pasaría si…?" de 30 s (borrador): 004 Sol, 005 túnel, 006 nube, 007 ajolote */}
+      <Episodio004 />
+      <Episodio005 />
+      <Episodio006 />
+      <Episodio007 />
       {/* 000 · Prueba del canal (ensayo técnico, no se publica) */}
-      <Composition
-        id="Ep000-Video-v1"
-        component={PruebaCanal}
-        durationInFrames={240}
-        fps={30}
-        width={1920}
-        height={1080}
-      />
 
       {/* Canal · propuestas de personaje y paleta (lámina fija) */}
       <Still
@@ -49,8 +61,23 @@ export const RemotionRoot: React.FC = () => {
         height={1080}
       />
 
-      {/* Ep001 v1 · video completo (borrador): 18 escenas + pantalla final, 8 min 7 s */}
-      <Composition id="Ep001-Video-v1" component={Video001v1} durationInFrames={DURACION_001_V1} fps={30} width={1920} height={1080} />
+      {/* Ep001 v1 · video completo (borrador): 18 escenas + pantalla final, 8 min 1 s */}
+      <Folder name="EP001">
+        <Composition id="Ep001-Short-v1" component={Short001v1} durationInFrames={792} fps={30} width={1080} height={1920} defaultProps={{numero: 1, titulo: 'La Tierra gira. ¿Por qué no lo sientes?'}} />
+        <Composition id="Ep001-Video-v1" component={Video001v1} durationInFrames={DURACION_001_V1} fps={30} width={1920} height={1080} />
+        <Composition id="Ep001-Short02-v1" component={Short001v1} durationInFrames={1374} fps={30} width={1080} height={1920} defaultProps={{numero: 2, titulo: 'Sin giro, el mar cambiaría de lugar'}} />
+        <Composition id="Ep001-Short03-v1" component={Short001v1} durationInFrames={1372} fps={30} width={1080} height={1920} defaultProps={{numero: 3, titulo: 'La Luna está frenando la Tierra'}} />
+        <Composition
+          id="Ep000-Video-v1"
+          component={PruebaCanal}
+          durationInFrames={240}
+          fps={30}
+          width={1920}
+          height={1080}
+        />
+        <Still id="Ep001-Portada-v1" component={Portada001v1} width={1280} height={720} />
+        <Still id="Canal-Piezas-v1" component={Piezas} width={1920} height={1080} />
+      </Folder>
 
       {/* Ep001 v1 · escenas por separado (cada una con su voz), para revisarlas y editarlas solas */}
       <Folder name="Ep001-v1-escenas">
@@ -72,11 +99,15 @@ export const RemotionRoot: React.FC = () => {
         <Composition id="Ep001-v1-E16" component={Escena16} durationInFrames={606} fps={30} width={1920} height={1080} defaultProps={{style: {backgroundColor: '#0b0d17'}}} />
         <Composition id="Ep001-v1-E17" component={Escena17} durationInFrames={938} fps={30} width={1920} height={1080} defaultProps={{style: {backgroundColor: '#0b0d17'}}} />
         <Composition id="Ep001-v1-E18" component={Escena18} durationInFrames={446} fps={30} width={1920} height={1080} defaultProps={{style: {backgroundColor: '#0b0d17'}}} />
-        <Composition id="Ep001-v1-Final" component={PantallaFinal} durationInFrames={600} fps={30} width={1920} height={1080} defaultProps={{style: {backgroundColor: '#0b0d17'}}} />
+        <Composition id="Ep001-v1-Final" component={PantallaFinal} durationInFrames={420} fps={30} width={1920} height={1080} defaultProps={{style: {backgroundColor: '#0b0d17'}}} />
       </Folder>
 
       {/* Canal · piezas reutilizables de src/comun/ (Tierra, Luna, Sol, gráficos) */}
-      <Still id="Canal-Piezas-v1" component={Piezas} width={1920} height={1080} />
+
+      {/* Canal · YouTube v1 (Curiosolote): foto de perfil, banner, marca de agua y lámina de revisión */}
+      <CanalYouTube />
+      {/* Canal · YouTube v2: banner con el lema "Tú preguntas, Ajo investiga" */}
+      <CanalYouTubeV2 />
 
       {/* Canal · Ajo, el personaje: hoja de expresiones y poses, y demostración en movimiento */}
       <Still id="Canal-Personaje-Ajo-Hoja-v1" component={HojaAjo} width={1920} height={1080} />

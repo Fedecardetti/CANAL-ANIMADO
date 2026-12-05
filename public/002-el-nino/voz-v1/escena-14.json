@@ -1,0 +1,607 @@
+{
+ "escena": 14,
+ "nombre": "Un empujón de calor",
+ "texto": "Y hay un efecto que sí llega a todo el planeta: el calor. Durante El Niño, parte del calor que guarda el Pacífico pasa del mar al aire, como cuando destapas una olla. La NASA calculó que el gran Niño de dos mil quince le sumó al planeta, en dos mil dieciséis, poco más de una décima de grado. Y en dos mil veinticuatro, después de un Niño fuerte pero no excepcional, el mundo tuvo el año más caliente desde que hay registros. Según el servicio europeo Copernicus, fue el primero en pasar un grado y medio por encima de la época preindustrial. Ojo: el calentamiento de fondo lo ponemos los humanos. El Niño solo le da un empujón extra.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "hay",
+   "inicio": 0.16,
+   "fin": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.32,
+   "fin": 0.36
+  },
+  {
+   "palabra": "efecto",
+   "inicio": 0.4,
+   "fin": 0.88
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.96,
+   "fin": 1.12
+  },
+  {
+   "palabra": "sí",
+   "inicio": 1.2,
+   "fin": 1.36
+  },
+  {
+   "palabra": "llega",
+   "inicio": 1.44,
+   "fin": 1.72
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.76,
+   "fin": 1.92
+  },
+  {
+   "palabra": "todo",
+   "inicio": 2.04,
+   "fin": 2.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.2,
+   "fin": 2.24
+  },
+  {
+   "palabra": "planeta:",
+   "inicio": 2.32,
+   "fin": 3.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.28,
+   "fin": 3.44
+  },
+  {
+   "palabra": "calor.",
+   "inicio": 3.52,
+   "fin": 4.52
+  },
+  {
+   "palabra": "Durante",
+   "inicio": 4.56,
+   "fin": 4.88
+  },
+  {
+   "palabra": "El",
+   "inicio": 4.96,
+   "fin": 5.04
+  },
+  {
+   "palabra": "Niño,",
+   "inicio": 5.16,
+   "fin": 5.72
+  },
+  {
+   "palabra": "parte",
+   "inicio": 5.76,
+   "fin": 6
+  },
+  {
+   "palabra": "del",
+   "inicio": 6.08,
+   "fin": 6.16
+  },
+  {
+   "palabra": "calor",
+   "inicio": 6.24,
+   "fin": 6.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.56,
+   "fin": 6.72
+  },
+  {
+   "palabra": "guarda",
+   "inicio": 6.84,
+   "fin": 7
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.04,
+   "fin": 7.12
+  },
+  {
+   "palabra": "Pacífico",
+   "inicio": 7.16,
+   "fin": 7.84
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 7.88,
+   "fin": 8.16
+  },
+  {
+   "palabra": "del",
+   "inicio": 8.28,
+   "fin": 8.4
+  },
+  {
+   "palabra": "mar",
+   "inicio": 8.56,
+   "fin": 8.72
+  },
+  {
+   "palabra": "al",
+   "inicio": 8.8,
+   "fin": 8.88
+  },
+  {
+   "palabra": "aire,",
+   "inicio": 8.96,
+   "fin": 9.48
+  },
+  {
+   "palabra": "como",
+   "inicio": 9.52,
+   "fin": 9.76
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 9.8,
+   "fin": 10
+  },
+  {
+   "palabra": "destapas",
+   "inicio": 10.08,
+   "fin": 10.56
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.64,
+   "fin": 10.72
+  },
+  {
+   "palabra": "olla.",
+   "inicio": 10.8,
+   "fin": 11.72
+  },
+  {
+   "palabra": "La",
+   "inicio": 11.76,
+   "fin": 11.84
+  },
+  {
+   "palabra": "NASA",
+   "inicio": 11.92,
+   "fin": 12.16
+  },
+  {
+   "palabra": "calculó",
+   "inicio": 12.36,
+   "fin": 12.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 12.72,
+   "fin": 12.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.84,
+   "fin": 12.88
+  },
+  {
+   "palabra": "gran",
+   "inicio": 12.96,
+   "fin": 13.2
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 13.28,
+   "fin": 13.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.52,
+   "fin": 13.6
+  },
+  {
+   "palabra": "dos",
+   "inicio": 13.68,
+   "fin": 13.76
+  },
+  {
+   "palabra": "mil",
+   "inicio": 13.84,
+   "fin": 13.92
+  },
+  {
+   "palabra": "quince",
+   "inicio": 14.08,
+   "fin": 14.56
+  },
+  {
+   "palabra": "le",
+   "inicio": 14.64,
+   "fin": 14.72
+  },
+  {
+   "palabra": "sumó",
+   "inicio": 14.8,
+   "fin": 15.04
+  },
+  {
+   "palabra": "al",
+   "inicio": 15.12,
+   "fin": 15.2
+  },
+  {
+   "palabra": "planeta,",
+   "inicio": 15.32,
+   "fin": 15.973
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.027,
+   "fin": 16.08
+  },
+  {
+   "palabra": "dos",
+   "inicio": 16.16,
+   "fin": 16.24
+  },
+  {
+   "palabra": "mil",
+   "inicio": 16.32,
+   "fin": 16.48
+  },
+  {
+   "palabra": "dieciséis,",
+   "inicio": 16.56,
+   "fin": 17.4
+  },
+  {
+   "palabra": "poco",
+   "inicio": 17.44,
+   "fin": 17.68
+  },
+  {
+   "palabra": "más",
+   "inicio": 17.76,
+   "fin": 17.92
+  },
+  {
+   "palabra": "de",
+   "inicio": 18,
+   "fin": 18.08
+  },
+  {
+   "palabra": "una",
+   "inicio": 18.2,
+   "fin": 18.32
+  },
+  {
+   "palabra": "décima",
+   "inicio": 18.4,
+   "fin": 18.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.92,
+   "fin": 18.96
+  },
+  {
+   "palabra": "grado.",
+   "inicio": 19.04,
+   "fin": 19.96
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20,
+   "fin": 20.04
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.08,
+   "fin": 20.16
+  },
+  {
+   "palabra": "dos",
+   "inicio": 20.24,
+   "fin": 20.32
+  },
+  {
+   "palabra": "mil",
+   "inicio": 20.4,
+   "fin": 20.48
+  },
+  {
+   "palabra": "veinticuatro,",
+   "inicio": 20.56,
+   "fin": 21.48
+  },
+  {
+   "palabra": "después",
+   "inicio": 21.52,
+   "fin": 21.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.92,
+   "fin": 22
+  },
+  {
+   "palabra": "un",
+   "inicio": 22.08,
+   "fin": 22.16
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 22.24,
+   "fin": 22.48
+  },
+  {
+   "palabra": "fuerte",
+   "inicio": 22.56,
+   "fin": 22.96
+  },
+  {
+   "palabra": "pero",
+   "inicio": 23.04,
+   "fin": 23.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 23.28,
+   "fin": 23.36
+  },
+  {
+   "palabra": "excepcional,",
+   "inicio": 23.44,
+   "fin": 24.533
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.587,
+   "fin": 24.64
+  },
+  {
+   "palabra": "mundo",
+   "inicio": 24.68,
+   "fin": 24.96
+  },
+  {
+   "palabra": "tuvo",
+   "inicio": 25.04,
+   "fin": 25.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.24,
+   "fin": 25.28
+  },
+  {
+   "palabra": "año",
+   "inicio": 25.36,
+   "fin": 25.68
+  },
+  {
+   "palabra": "más",
+   "inicio": 25.72,
+   "fin": 25.92
+  },
+  {
+   "palabra": "caliente",
+   "inicio": 26,
+   "fin": 26.48
+  },
+  {
+   "palabra": "desde",
+   "inicio": 26.56,
+   "fin": 26.8
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.88,
+   "fin": 26.96
+  },
+  {
+   "palabra": "hay",
+   "inicio": 27.04,
+   "fin": 27.12
+  },
+  {
+   "palabra": "registros.",
+   "inicio": 27.2,
+   "fin": 28.52
+  },
+  {
+   "palabra": "Según",
+   "inicio": 28.56,
+   "fin": 28.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.84,
+   "fin": 28.88
+  },
+  {
+   "palabra": "servicio",
+   "inicio": 28.96,
+   "fin": 29.36
+  },
+  {
+   "palabra": "europeo",
+   "inicio": 29.44,
+   "fin": 29.92
+  },
+  {
+   "palabra": "Copernicus,",
+   "inicio": 30,
+   "fin": 31
+  },
+  {
+   "palabra": "fue",
+   "inicio": 31.04,
+   "fin": 31.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 31.2,
+   "fin": 31.28
+  },
+  {
+   "palabra": "primero",
+   "inicio": 31.44,
+   "fin": 31.68
+  },
+  {
+   "palabra": "en",
+   "inicio": 31.76,
+   "fin": 31.84
+  },
+  {
+   "palabra": "pasar",
+   "inicio": 31.92,
+   "fin": 32.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 32.4,
+   "fin": 32.48
+  },
+  {
+   "palabra": "grado",
+   "inicio": 32.56,
+   "fin": 32.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.88,
+   "fin": 32.96
+  },
+  {
+   "palabra": "medio",
+   "inicio": 33.08,
+   "fin": 33.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 33.4,
+   "fin": 33.44
+  },
+  {
+   "palabra": "encima",
+   "inicio": 33.52,
+   "fin": 33.92
+  },
+  {
+   "palabra": "de",
+   "inicio": 34,
+   "fin": 34.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.12,
+   "fin": 34.16
+  },
+  {
+   "palabra": "época",
+   "inicio": 34.24,
+   "fin": 34.56
+  },
+  {
+   "palabra": "preindustrial.",
+   "inicio": 34.64,
+   "fin": 36.04
+  },
+  {
+   "palabra": "Ojo:",
+   "inicio": 36.08,
+   "fin": 36.933
+  },
+  {
+   "palabra": "el",
+   "inicio": 36.987,
+   "fin": 37.04
+  },
+  {
+   "palabra": "calentamiento",
+   "inicio": 37.12,
+   "fin": 37.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 37.76,
+   "fin": 37.84
+  },
+  {
+   "palabra": "fondo",
+   "inicio": 37.92,
+   "fin": 38.24
+  },
+  {
+   "palabra": "lo",
+   "inicio": 38.32,
+   "fin": 38.4
+  },
+  {
+   "palabra": "ponemos",
+   "inicio": 38.52,
+   "fin": 38.88
+  },
+  {
+   "palabra": "los",
+   "inicio": 38.96,
+   "fin": 39.04
+  },
+  {
+   "palabra": "humanos.",
+   "inicio": 39.24,
+   "fin": 40.04
+  },
+  {
+   "palabra": "El",
+   "inicio": 40.08,
+   "fin": 40.16
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 40.28,
+   "fin": 40.56
+  },
+  {
+   "palabra": "solo",
+   "inicio": 40.64,
+   "fin": 40.88
+  },
+  {
+   "palabra": "le",
+   "inicio": 40.96,
+   "fin": 41.04
+  },
+  {
+   "palabra": "da",
+   "inicio": 41.08,
+   "fin": 41.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 41.2,
+   "fin": 41.28
+  },
+  {
+   "palabra": "empujón",
+   "inicio": 41.4,
+   "fin": 41.84
+  },
+  {
+   "palabra": "extra.",
+   "inicio": 41.92,
+   "fin": 42.88
+  }
+ ]
+}

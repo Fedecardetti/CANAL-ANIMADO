@@ -1,0 +1,202 @@
+{
+ "escena": 1,
+ "nombre": "Gancho",
+ "texto": "Un mar que quizá nunca viste puede decidir cuánto llueve en tu ciudad. Y ahora mismo, partes de ese mar están más de tres grados más calientes que lo normal. ¿Cómo puede un poco de agua tibia hacer tanto?",
+ "palabras": [
+  {
+   "palabra": "Un",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "mar",
+   "inicio": 0.24,
+   "fin": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.48,
+   "fin": 0.56
+  },
+  {
+   "palabra": "quizá",
+   "inicio": 0.68,
+   "fin": 0.88
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 1.04,
+   "fin": 1.36
+  },
+  {
+   "palabra": "viste",
+   "inicio": 1.4,
+   "fin": 1.84
+  },
+  {
+   "palabra": "puede",
+   "inicio": 2.08,
+   "fin": 2.32
+  },
+  {
+   "palabra": "decidir",
+   "inicio": 2.4,
+   "fin": 2.8
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 2.88,
+   "fin": 3.2
+  },
+  {
+   "palabra": "llueve",
+   "inicio": 3.28,
+   "fin": 3.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.68,
+   "fin": 3.76
+  },
+  {
+   "palabra": "tu",
+   "inicio": 3.8,
+   "fin": 3.84
+  },
+  {
+   "palabra": "ciudad.",
+   "inicio": 3.92,
+   "fin": 4.56
+  },
+  {
+   "palabra": "Y",
+   "inicio": 4.8,
+   "fin": 4.88
+  },
+  {
+   "palabra": "ahora",
+   "inicio": 4.96,
+   "fin": 5.2
+  },
+  {
+   "palabra": "mismo,",
+   "inicio": 5.28,
+   "fin": 5.92
+  },
+  {
+   "palabra": "partes",
+   "inicio": 6.04,
+   "fin": 6.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.36,
+   "fin": 6.4
+  },
+  {
+   "palabra": "ese",
+   "inicio": 6.48,
+   "fin": 6.64
+  },
+  {
+   "palabra": "mar",
+   "inicio": 6.72,
+   "fin": 6.88
+  },
+  {
+   "palabra": "están",
+   "inicio": 6.96,
+   "fin": 7.28
+  },
+  {
+   "palabra": "más",
+   "inicio": 7.32,
+   "fin": 7.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.52,
+   "fin": 7.68
+  },
+  {
+   "palabra": "tres",
+   "inicio": 7.76,
+   "fin": 7.92
+  },
+  {
+   "palabra": "grados",
+   "inicio": 8,
+   "fin": 8.4
+  },
+  {
+   "palabra": "más",
+   "inicio": 8.48,
+   "fin": 8.64
+  },
+  {
+   "palabra": "calientes",
+   "inicio": 8.72,
+   "fin": 9.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.36,
+   "fin": 9.44
+  },
+  {
+   "palabra": "lo",
+   "inicio": 9.48,
+   "fin": 9.52
+  },
+  {
+   "palabra": "normal.",
+   "inicio": 9.6,
+   "fin": 10
+  },
+  {
+   "palabra": "¿Cómo",
+   "inicio": 10.48,
+   "fin": 10.72
+  },
+  {
+   "palabra": "puede",
+   "inicio": 10.8,
+   "fin": 11.04
+  },
+  {
+   "palabra": "un",
+   "inicio": 11.12,
+   "fin": 11.2
+  },
+  {
+   "palabra": "poco",
+   "inicio": 11.24,
+   "fin": 11.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.52,
+   "fin": 11.6
+  },
+  {
+   "palabra": "agua",
+   "inicio": 11.68,
+   "fin": 11.84
+  },
+  {
+   "palabra": "tibia",
+   "inicio": 12,
+   "fin": 12.32
+  },
+  {
+   "palabra": "hacer",
+   "inicio": 12.36,
+   "fin": 12.64
+  },
+  {
+   "palabra": "tanto?",
+   "inicio": 12.8,
+   "fin": 13.36
+  }
+ ]
+}

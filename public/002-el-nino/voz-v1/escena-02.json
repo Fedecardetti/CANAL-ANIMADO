@@ -1,0 +1,262 @@
+{
+ "escena": 2,
+ "nombre": "La promesa",
+ "texto": "Ese mar es el océano Pacífico, frente a Perú y Ecuador. Y lo que le está pasando tiene nombre: El Niño. Hoy vamos a entender cómo funciona, qué le hace al clima de tu país… y por qué el de este año es el más fuerte desde que hay mediciones modernas.",
+ "palabras": [
+  {
+   "palabra": "Ese",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "mar",
+   "inicio": 0.48,
+   "fin": 0.64
+  },
+  {
+   "palabra": "es",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "océano",
+   "inicio": 1.08,
+   "fin": 1.44
+  },
+  {
+   "palabra": "Pacífico,",
+   "inicio": 1.52,
+   "fin": 2.36
+  },
+  {
+   "palabra": "frente",
+   "inicio": 2.4,
+   "fin": 2.64
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.72,
+   "fin": 2.76
+  },
+  {
+   "palabra": "Perú",
+   "inicio": 2.8,
+   "fin": 3.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.28,
+   "fin": 3.32
+  },
+  {
+   "palabra": "Ecuador.",
+   "inicio": 3.36,
+   "fin": 4.267
+  },
+  {
+   "palabra": "Y",
+   "inicio": 4.293,
+   "fin": 4.32
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.4,
+   "fin": 4.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.52,
+   "fin": 4.56
+  },
+  {
+   "palabra": "le",
+   "inicio": 4.6,
+   "fin": 4.64
+  },
+  {
+   "palabra": "está",
+   "inicio": 4.72,
+   "fin": 4.96
+  },
+  {
+   "palabra": "pasando",
+   "inicio": 5.08,
+   "fin": 5.52
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 5.6,
+   "fin": 5.92
+  },
+  {
+   "palabra": "nombre:",
+   "inicio": 6.32,
+   "fin": 6.8
+  },
+  {
+   "palabra": "El",
+   "inicio": 6.88,
+   "fin": 7.04
+  },
+  {
+   "palabra": "Niño.",
+   "inicio": 7.16,
+   "fin": 8.12
+  },
+  {
+   "palabra": "Hoy",
+   "inicio": 8.16,
+   "fin": 8.32
+  },
+  {
+   "palabra": "vamos",
+   "inicio": 8.36,
+   "fin": 8.64
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.667,
+   "fin": 8.693
+  },
+  {
+   "palabra": "entender",
+   "inicio": 8.72,
+   "fin": 9.28
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 9.32,
+   "fin": 9.6
+  },
+  {
+   "palabra": "funciona,",
+   "inicio": 9.76,
+   "fin": 10.587
+  },
+  {
+   "palabra": "qué",
+   "inicio": 10.613,
+   "fin": 10.64
+  },
+  {
+   "palabra": "le",
+   "inicio": 10.72,
+   "fin": 10.8
+  },
+  {
+   "palabra": "hace",
+   "inicio": 10.88,
+   "fin": 11.04
+  },
+  {
+   "palabra": "al",
+   "inicio": 11.12,
+   "fin": 11.28
+  },
+  {
+   "palabra": "clima",
+   "inicio": 11.32,
+   "fin": 11.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.64,
+   "fin": 11.68
+  },
+  {
+   "palabra": "tu",
+   "inicio": 11.76,
+   "fin": 11.84
+  },
+  {
+   "palabra": "país…",
+   "inicio": 11.96,
+   "fin": 12.773
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.827,
+   "fin": 12.88
+  },
+  {
+   "palabra": "por",
+   "inicio": 13,
+   "fin": 13.12
+  },
+  {
+   "palabra": "qué",
+   "inicio": 13.16,
+   "fin": 13.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.28,
+   "fin": 13.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.4,
+   "fin": 13.44
+  },
+  {
+   "palabra": "este",
+   "inicio": 13.52,
+   "fin": 13.76
+  },
+  {
+   "palabra": "año",
+   "inicio": 13.84,
+   "fin": 14.08
+  },
+  {
+   "palabra": "es",
+   "inicio": 14.16,
+   "fin": 14.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.36,
+   "fin": 14.48
+  },
+  {
+   "palabra": "más",
+   "inicio": 14.52,
+   "fin": 14.72
+  },
+  {
+   "palabra": "fuerte",
+   "inicio": 14.8,
+   "fin": 15.2
+  },
+  {
+   "palabra": "desde",
+   "inicio": 15.28,
+   "fin": 15.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 15.56,
+   "fin": 15.6
+  },
+  {
+   "palabra": "hay",
+   "inicio": 15.68,
+   "fin": 15.76
+  },
+  {
+   "palabra": "mediciones",
+   "inicio": 15.84,
+   "fin": 16.48
+  },
+  {
+   "palabra": "modernas.",
+   "inicio": 16.68,
+   "fin": 17.84
+  }
+ ]
+}

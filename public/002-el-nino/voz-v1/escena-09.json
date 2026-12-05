@@ -1,0 +1,357 @@
+{
+ "escena": 9,
+ "nombre": "Cómo se mide",
+ "texto": "¿Y cómo saben los científicos que llegó? Vigilan, día a día, una franja del Pacífico justo sobre el ecuador, de más de cinco mil kilómetros de largo. Si el agua ahí se mantiene medio grado por encima de lo normal durante varios meses, hay Niño. Y cuanto más se calienta, más fuerte es. Medio grado parece nada. Pero en un océano de ese tamaño, es una cantidad enorme de calor.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 0.16,
+   "fin": 0.4
+  },
+  {
+   "palabra": "saben",
+   "inicio": 0.48,
+   "fin": 0.72
+  },
+  {
+   "palabra": "los",
+   "inicio": 0.8,
+   "fin": 0.88
+  },
+  {
+   "palabra": "científicos",
+   "inicio": 1,
+   "fin": 1.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.6,
+   "fin": 1.68
+  },
+  {
+   "palabra": "llegó?",
+   "inicio": 1.76,
+   "fin": 2.72
+  },
+  {
+   "palabra": "Vigilan,",
+   "inicio": 2.8,
+   "fin": 3.6
+  },
+  {
+   "palabra": "día",
+   "inicio": 3.68,
+   "fin": 3.92
+  },
+  {
+   "palabra": "a",
+   "inicio": 4,
+   "fin": 4.08
+  },
+  {
+   "palabra": "día,",
+   "inicio": 4.16,
+   "fin": 4.72
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.84,
+   "fin": 4.96
+  },
+  {
+   "palabra": "franja",
+   "inicio": 5.04,
+   "fin": 5.36
+  },
+  {
+   "palabra": "del",
+   "inicio": 5.44,
+   "fin": 5.52
+  },
+  {
+   "palabra": "Pacífico",
+   "inicio": 5.56,
+   "fin": 6.16
+  },
+  {
+   "palabra": "justo",
+   "inicio": 6.24,
+   "fin": 6.64
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 6.68,
+   "fin": 6.88
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.92,
+   "fin": 6.96
+  },
+  {
+   "palabra": "ecuador,",
+   "inicio": 7.04,
+   "fin": 7.76
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.84,
+   "fin": 7.92
+  },
+  {
+   "palabra": "más",
+   "inicio": 7.96,
+   "fin": 8.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.2,
+   "fin": 8.24
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 8.32,
+   "fin": 8.56
+  },
+  {
+   "palabra": "mil",
+   "inicio": 8.72,
+   "fin": 8.88
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 8.96,
+   "fin": 9.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.64,
+   "fin": 9.68
+  },
+  {
+   "palabra": "largo.",
+   "inicio": 9.72,
+   "fin": 10.56
+  },
+  {
+   "palabra": "Si",
+   "inicio": 10.64,
+   "fin": 10.72
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.76,
+   "fin": 10.8
+  },
+  {
+   "palabra": "agua",
+   "inicio": 10.88,
+   "fin": 11.12
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 11.2,
+   "fin": 11.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.44,
+   "fin": 11.52
+  },
+  {
+   "palabra": "mantiene",
+   "inicio": 11.6,
+   "fin": 12.08
+  },
+  {
+   "palabra": "medio",
+   "inicio": 12.16,
+   "fin": 12.48
+  },
+  {
+   "palabra": "grado",
+   "inicio": 12.56,
+   "fin": 12.8
+  },
+  {
+   "palabra": "por",
+   "inicio": 12.88,
+   "fin": 12.96
+  },
+  {
+   "palabra": "encima",
+   "inicio": 13.08,
+   "fin": 13.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.4,
+   "fin": 13.44
+  },
+  {
+   "palabra": "lo",
+   "inicio": 13.52,
+   "fin": 13.6
+  },
+  {
+   "palabra": "normal",
+   "inicio": 13.8,
+   "fin": 14
+  },
+  {
+   "palabra": "durante",
+   "inicio": 14.08,
+   "fin": 14.4
+  },
+  {
+   "palabra": "varios",
+   "inicio": 14.48,
+   "fin": 14.8
+  },
+  {
+   "palabra": "meses,",
+   "inicio": 14.96,
+   "fin": 15.56
+  },
+  {
+   "palabra": "hay",
+   "inicio": 15.6,
+   "fin": 15.84
+  },
+  {
+   "palabra": "Niño.",
+   "inicio": 15.92,
+   "fin": 16.747
+  },
+  {
+   "palabra": "Y",
+   "inicio": 16.773,
+   "fin": 16.8
+  },
+  {
+   "palabra": "cuanto",
+   "inicio": 16.88,
+   "fin": 17.2
+  },
+  {
+   "palabra": "más",
+   "inicio": 17.28,
+   "fin": 17.44
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.52,
+   "fin": 17.6
+  },
+  {
+   "palabra": "calienta,",
+   "inicio": 17.68,
+   "fin": 18.44
+  },
+  {
+   "palabra": "más",
+   "inicio": 18.48,
+   "fin": 18.72
+  },
+  {
+   "palabra": "fuerte",
+   "inicio": 18.8,
+   "fin": 19.2
+  },
+  {
+   "palabra": "es.",
+   "inicio": 19.28,
+   "fin": 20.2
+  },
+  {
+   "palabra": "Medio",
+   "inicio": 20.24,
+   "fin": 20.56
+  },
+  {
+   "palabra": "grado",
+   "inicio": 20.64,
+   "fin": 20.96
+  },
+  {
+   "palabra": "parece",
+   "inicio": 21.08,
+   "fin": 21.36
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 21.4,
+   "fin": 22.04
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 22.08,
+   "fin": 22.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.24,
+   "fin": 22.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 22.36,
+   "fin": 22.4
+  },
+  {
+   "palabra": "océano",
+   "inicio": 22.48,
+   "fin": 22.96
+  },
+  {
+   "palabra": "de",
+   "inicio": 23,
+   "fin": 23.04
+  },
+  {
+   "palabra": "ese",
+   "inicio": 23.12,
+   "fin": 23.28
+  },
+  {
+   "palabra": "tamaño,",
+   "inicio": 23.36,
+   "fin": 24.053
+  },
+  {
+   "palabra": "es",
+   "inicio": 24.107,
+   "fin": 24.16
+  },
+  {
+   "palabra": "una",
+   "inicio": 24.24,
+   "fin": 24.32
+  },
+  {
+   "palabra": "cantidad",
+   "inicio": 24.4,
+   "fin": 24.96
+  },
+  {
+   "palabra": "enorme",
+   "inicio": 25.04,
+   "fin": 25.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.6,
+   "fin": 25.68
+  },
+  {
+   "palabra": "calor.",
+   "inicio": 25.8,
+   "fin": 26.72
+  }
+ ]
+}

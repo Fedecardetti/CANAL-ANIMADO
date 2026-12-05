@@ -1,0 +1,382 @@
+{
+ "escena": 6,
+ "nombre": "La lluvia sigue al calor",
+ "texto": "Y ahora, la clave de todo: la lluvia sigue al agua tibia. Sobre un mar caliente, el aire se calienta, sube, se enfría allá arriba y forma nubes enormes. Por eso en Indonesia llueve tanto. Sobre el mar frío pasa lo contrario: el aire baja, seco, y casi no se forman nubes de lluvia. Así que, en un año normal, el Pacífico tiene un lado lluvioso, el de Asia, y un lado seco: el nuestro.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "ahora,",
+   "inicio": 0.16,
+   "fin": 0.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "clave",
+   "inicio": 0.96,
+   "fin": 1.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "todo:",
+   "inicio": 1.6,
+   "fin": 2.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.4,
+   "fin": 2.48
+  },
+  {
+   "palabra": "lluvia",
+   "inicio": 2.56,
+   "fin": 3.12
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 3.2,
+   "fin": 3.44
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.52,
+   "fin": 3.68
+  },
+  {
+   "palabra": "agua",
+   "inicio": 3.76,
+   "fin": 4
+  },
+  {
+   "palabra": "tibia.",
+   "inicio": 4.08,
+   "fin": 5.08
+  },
+  {
+   "palabra": "Sobre",
+   "inicio": 5.12,
+   "fin": 5.36
+  },
+  {
+   "palabra": "un",
+   "inicio": 5.44,
+   "fin": 5.52
+  },
+  {
+   "palabra": "mar",
+   "inicio": 5.64,
+   "fin": 5.76
+  },
+  {
+   "palabra": "caliente,",
+   "inicio": 5.84,
+   "fin": 6.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.56,
+   "fin": 6.64
+  },
+  {
+   "palabra": "aire",
+   "inicio": 6.72,
+   "fin": 6.96
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.04,
+   "fin": 7.12
+  },
+  {
+   "palabra": "calienta,",
+   "inicio": 7.2,
+   "fin": 7.96
+  },
+  {
+   "palabra": "sube,",
+   "inicio": 8,
+   "fin": 8.68
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.72,
+   "fin": 8.8
+  },
+  {
+   "palabra": "enfría",
+   "inicio": 8.88,
+   "fin": 9.2
+  },
+  {
+   "palabra": "allá",
+   "inicio": 9.28,
+   "fin": 9.52
+  },
+  {
+   "palabra": "arriba",
+   "inicio": 9.6,
+   "fin": 10.08
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.16,
+   "fin": 10.24
+  },
+  {
+   "palabra": "forma",
+   "inicio": 10.32,
+   "fin": 10.64
+  },
+  {
+   "palabra": "nubes",
+   "inicio": 10.72,
+   "fin": 11.12
+  },
+  {
+   "palabra": "enormes.",
+   "inicio": 11.2,
+   "fin": 12.133
+  },
+  {
+   "palabra": "Por",
+   "inicio": 12.187,
+   "fin": 12.24
+  },
+  {
+   "palabra": "eso",
+   "inicio": 12.32,
+   "fin": 12.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.56,
+   "fin": 12.64
+  },
+  {
+   "palabra": "Indonesia",
+   "inicio": 12.72,
+   "fin": 13.28
+  },
+  {
+   "palabra": "llueve",
+   "inicio": 13.36,
+   "fin": 13.76
+  },
+  {
+   "palabra": "tanto.",
+   "inicio": 13.8,
+   "fin": 14.76
+  },
+  {
+   "palabra": "Sobre",
+   "inicio": 14.8,
+   "fin": 15.04
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.08,
+   "fin": 15.12
+  },
+  {
+   "palabra": "mar",
+   "inicio": 15.2,
+   "fin": 15.36
+  },
+  {
+   "palabra": "frío",
+   "inicio": 15.44,
+   "fin": 15.76
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 15.8,
+   "fin": 16
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.08,
+   "fin": 16.16
+  },
+  {
+   "palabra": "contrario:",
+   "inicio": 16.32,
+   "fin": 17.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.12,
+   "fin": 17.2
+  },
+  {
+   "palabra": "aire",
+   "inicio": 17.28,
+   "fin": 17.52
+  },
+  {
+   "palabra": "baja,",
+   "inicio": 17.56,
+   "fin": 18.24
+  },
+  {
+   "palabra": "seco,",
+   "inicio": 18.32,
+   "fin": 19
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.04,
+   "fin": 19.12
+  },
+  {
+   "palabra": "casi",
+   "inicio": 19.2,
+   "fin": 19.52
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.6,
+   "fin": 19.68
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.76,
+   "fin": 19.84
+  },
+  {
+   "palabra": "forman",
+   "inicio": 19.92,
+   "fin": 20.24
+  },
+  {
+   "palabra": "nubes",
+   "inicio": 20.32,
+   "fin": 20.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.68,
+   "fin": 20.72
+  },
+  {
+   "palabra": "lluvia.",
+   "inicio": 20.8,
+   "fin": 21.8
+  },
+  {
+   "palabra": "Así",
+   "inicio": 21.84,
+   "fin": 22.08
+  },
+  {
+   "palabra": "que,",
+   "inicio": 22.28,
+   "fin": 22.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.56,
+   "fin": 22.64
+  },
+  {
+   "palabra": "un",
+   "inicio": 22.72,
+   "fin": 22.8
+  },
+  {
+   "palabra": "año",
+   "inicio": 22.88,
+   "fin": 23.04
+  },
+  {
+   "palabra": "normal,",
+   "inicio": 23.12,
+   "fin": 23.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.84,
+   "fin": 23.92
+  },
+  {
+   "palabra": "Pacífico",
+   "inicio": 24,
+   "fin": 24.48
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 24.56,
+   "fin": 24.8
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.84,
+   "fin": 24.88
+  },
+  {
+   "palabra": "lado",
+   "inicio": 24.96,
+   "fin": 25.2
+  },
+  {
+   "palabra": "lluvioso,",
+   "inicio": 25.28,
+   "fin": 26.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.16,
+   "fin": 26.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.32,
+   "fin": 26.4
+  },
+  {
+   "palabra": "Asia,",
+   "inicio": 26.48,
+   "fin": 27.08
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.12,
+   "fin": 27.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 27.28,
+   "fin": 27.36
+  },
+  {
+   "palabra": "lado",
+   "inicio": 27.4,
+   "fin": 27.68
+  },
+  {
+   "palabra": "seco:",
+   "inicio": 27.8,
+   "fin": 28.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.48,
+   "fin": 28.64
+  },
+  {
+   "palabra": "nuestro.",
+   "inicio": 28.68,
+   "fin": 29.76
+  }
+ ]
+}

@@ -4,7 +4,7 @@ import {Estrellas} from '../../../../comun/espacio/Estrellas';
 import {Fondo} from '../../../../comun/graficos/Fondo';
 import {Texto} from '../../../../comun/graficos/Texto';
 
-// Pantalla final (600 fotogramas = 20 s, sin narración).
+// Pantalla final (420 fotogramas = 14 s, sin narración).
 // Deja libres los lugares donde se ponen los elementos de pantalla final de YouTube:
 // un video (16:9) a la derecha y el botón de suscripción (círculo) debajo.
 // Los marcos son solo guías: en YouTube Studio se colocan los elementos encima.

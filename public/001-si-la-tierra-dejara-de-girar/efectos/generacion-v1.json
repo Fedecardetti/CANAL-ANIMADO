@@ -1,0 +1,23 @@
+{
+  "modelo": "eleven_text_to_sound_v3",
+  "antes": 9793,
+  "despues": 9873,
+  "consumoObservado": 80,
+  "pedidos": [
+    {
+      "archivo": "viento-v1.mp3",
+      "durationSeconds": 3,
+      "text": "Soft stylized gust of wind sweeping past, airy and smooth, educational animation, no voices, no music, gentle onset and fade out."
+    },
+    {
+      "archivo": "agua-v1.mp3",
+      "durationSeconds": 3,
+      "text": "A small soft ocean wave washing and receding, clean gentle water swish for a science animation, no voices, no music, gentle onset and fade out."
+    },
+    {
+      "archivo": "campana-v1.mp3",
+      "durationSeconds": 2,
+      "text": "One delicate glass bell ding with a soft short decay, friendly scientific discovery, not a melody, no voices, no music, no harsh attack."
+    }
+  ]
+}

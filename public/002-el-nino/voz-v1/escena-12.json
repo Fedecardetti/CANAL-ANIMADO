@@ -1,0 +1,507 @@
+{
+ "escena": 12,
+ "nombre": "El resto de Latinoamérica",
+ "texto": "Más al norte, el efecto se invierte. En Colombia, El Niño suele traer menos lluvia y más calor. En el Corredor Seco de Centroamérica, la pausa de lluvias de mitad de año, la canícula, se alarga, y las cosechas sufren. En la Amazonía, el Niño anterior, sumado a un Atlántico muy caliente, ayudó a provocar una de las peores sequías registradas. Más al sur, cambia otra vez: el sur de Brasil, Uruguay y el noreste de Argentina suelen recibir más lluvia en primavera y verano. Y en México, un Niño fuerte suele traer inviernos más lluviosos… y veranos más secos.",
+ "palabras": [
+  {
+   "palabra": "Más",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "al",
+   "inicio": 0.32,
+   "fin": 0.4
+  },
+  {
+   "palabra": "norte,",
+   "inicio": 0.44,
+   "fin": 1.04
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.08,
+   "fin": 1.12
+  },
+  {
+   "palabra": "efecto",
+   "inicio": 1.2,
+   "fin": 1.68
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.76,
+   "fin": 1.84
+  },
+  {
+   "palabra": "invierte.",
+   "inicio": 1.92,
+   "fin": 2.96
+  },
+  {
+   "palabra": "En",
+   "inicio": 3.04,
+   "fin": 3.12
+  },
+  {
+   "palabra": "Colombia,",
+   "inicio": 3.24,
+   "fin": 3.84
+  },
+  {
+   "palabra": "El",
+   "inicio": 3.92,
+   "fin": 4
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 4.08,
+   "fin": 4.32
+  },
+  {
+   "palabra": "suele",
+   "inicio": 4.36,
+   "fin": 4.64
+  },
+  {
+   "palabra": "traer",
+   "inicio": 4.72,
+   "fin": 5.04
+  },
+  {
+   "palabra": "menos",
+   "inicio": 5.16,
+   "fin": 5.36
+  },
+  {
+   "palabra": "lluvia",
+   "inicio": 5.44,
+   "fin": 5.92
+  },
+  {
+   "palabra": "y",
+   "inicio": 6,
+   "fin": 6.08
+  },
+  {
+   "palabra": "más",
+   "inicio": 6.12,
+   "fin": 6.32
+  },
+  {
+   "palabra": "calor.",
+   "inicio": 6.4,
+   "fin": 7.4
+  },
+  {
+   "palabra": "En",
+   "inicio": 7.44,
+   "fin": 7.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.56,
+   "fin": 7.6
+  },
+  {
+   "palabra": "Corredor",
+   "inicio": 7.68,
+   "fin": 8.08
+  },
+  {
+   "palabra": "Seco",
+   "inicio": 8.16,
+   "fin": 8.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.44,
+   "fin": 8.48
+  },
+  {
+   "palabra": "Centroamérica,",
+   "inicio": 8.56,
+   "fin": 9.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.68,
+   "fin": 9.84
+  },
+  {
+   "palabra": "pausa",
+   "inicio": 9.88,
+   "fin": 10.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.24,
+   "fin": 10.32
+  },
+  {
+   "palabra": "lluvias",
+   "inicio": 10.36,
+   "fin": 10.72
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.76,
+   "fin": 10.8
+  },
+  {
+   "palabra": "mitad",
+   "inicio": 10.88,
+   "fin": 11.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.28,
+   "fin": 11.36
+  },
+  {
+   "palabra": "año,",
+   "inicio": 11.44,
+   "fin": 11.88
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.92,
+   "fin": 12
+  },
+  {
+   "palabra": "canícula,",
+   "inicio": 12.08,
+   "fin": 12.84
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.88,
+   "fin": 12.96
+  },
+  {
+   "palabra": "alarga,",
+   "inicio": 13.04,
+   "fin": 13.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.84,
+   "fin": 13.92
+  },
+  {
+   "palabra": "las",
+   "inicio": 14,
+   "fin": 14.08
+  },
+  {
+   "palabra": "cosechas",
+   "inicio": 14.16,
+   "fin": 14.72
+  },
+  {
+   "palabra": "sufren.",
+   "inicio": 14.76,
+   "fin": 15.8
+  },
+  {
+   "palabra": "En",
+   "inicio": 15.84,
+   "fin": 15.92
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.96,
+   "fin": 16
+  },
+  {
+   "palabra": "Amazonía,",
+   "inicio": 16.08,
+   "fin": 17
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.04,
+   "fin": 17.12
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 17.2,
+   "fin": 17.36
+  },
+  {
+   "palabra": "anterior,",
+   "inicio": 17.44,
+   "fin": 18.12
+  },
+  {
+   "palabra": "sumado",
+   "inicio": 18.16,
+   "fin": 18.56
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.6,
+   "fin": 18.64
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.68,
+   "fin": 18.72
+  },
+  {
+   "palabra": "Atlántico",
+   "inicio": 18.8,
+   "fin": 19.52
+  },
+  {
+   "palabra": "muy",
+   "inicio": 19.56,
+   "fin": 19.76
+  },
+  {
+   "palabra": "caliente,",
+   "inicio": 19.88,
+   "fin": 20.6
+  },
+  {
+   "palabra": "ayudó",
+   "inicio": 20.64,
+   "fin": 20.987
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.013,
+   "fin": 21.04
+  },
+  {
+   "palabra": "provocar",
+   "inicio": 21.12,
+   "fin": 21.52
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.6,
+   "fin": 21.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.76,
+   "fin": 21.84
+  },
+  {
+   "palabra": "las",
+   "inicio": 21.96,
+   "fin": 22.08
+  },
+  {
+   "palabra": "peores",
+   "inicio": 22.2,
+   "fin": 22.56
+  },
+  {
+   "palabra": "sequías",
+   "inicio": 22.72,
+   "fin": 23.12
+  },
+  {
+   "palabra": "registradas.",
+   "inicio": 23.36,
+   "fin": 24.6
+  },
+  {
+   "palabra": "Más",
+   "inicio": 24.64,
+   "fin": 24.8
+  },
+  {
+   "palabra": "al",
+   "inicio": 24.88,
+   "fin": 24.96
+  },
+  {
+   "palabra": "sur,",
+   "inicio": 25.04,
+   "fin": 25.48
+  },
+  {
+   "palabra": "cambia",
+   "inicio": 25.52,
+   "fin": 25.92
+  },
+  {
+   "palabra": "otra",
+   "inicio": 26,
+   "fin": 26.24
+  },
+  {
+   "palabra": "vez:",
+   "inicio": 26.64,
+   "fin": 27.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.12,
+   "fin": 27.28
+  },
+  {
+   "palabra": "sur",
+   "inicio": 27.36,
+   "fin": 27.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.52,
+   "fin": 27.6
+  },
+  {
+   "palabra": "Brasil,",
+   "inicio": 27.68,
+   "fin": 28.36
+  },
+  {
+   "palabra": "Uruguay",
+   "inicio": 28.4,
+   "fin": 29.04
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.08,
+   "fin": 29.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.2,
+   "fin": 29.28
+  },
+  {
+   "palabra": "noreste",
+   "inicio": 29.4,
+   "fin": 29.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.76,
+   "fin": 29.8
+  },
+  {
+   "palabra": "Argentina",
+   "inicio": 29.84,
+   "fin": 30.72
+  },
+  {
+   "palabra": "suelen",
+   "inicio": 30.8,
+   "fin": 31.04
+  },
+  {
+   "palabra": "recibir",
+   "inicio": 31.12,
+   "fin": 31.6
+  },
+  {
+   "palabra": "más",
+   "inicio": 31.64,
+   "fin": 31.84
+  },
+  {
+   "palabra": "lluvia",
+   "inicio": 31.92,
+   "fin": 32.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.24,
+   "fin": 32.32
+  },
+  {
+   "palabra": "primavera",
+   "inicio": 32.44,
+   "fin": 32.88
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.92,
+   "fin": 32.96
+  },
+  {
+   "palabra": "verano.",
+   "inicio": 33.04,
+   "fin": 34.04
+  },
+  {
+   "palabra": "Y",
+   "inicio": 34.08,
+   "fin": 34.12
+  },
+  {
+   "palabra": "en",
+   "inicio": 34.16,
+   "fin": 34.24
+  },
+  {
+   "palabra": "México,",
+   "inicio": 34.32,
+   "fin": 35.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.12,
+   "fin": 35.2
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 35.28,
+   "fin": 35.52
+  },
+  {
+   "palabra": "fuerte",
+   "inicio": 35.6,
+   "fin": 36
+  },
+  {
+   "palabra": "suele",
+   "inicio": 36.04,
+   "fin": 36.24
+  },
+  {
+   "palabra": "traer",
+   "inicio": 36.32,
+   "fin": 36.56
+  },
+  {
+   "palabra": "inviernos",
+   "inicio": 36.64,
+   "fin": 37.28
+  },
+  {
+   "palabra": "más",
+   "inicio": 37.32,
+   "fin": 37.52
+  },
+  {
+   "palabra": "lluviosos…",
+   "inicio": 37.56,
+   "fin": 38.68
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.72,
+   "fin": 38.8
+  },
+  {
+   "palabra": "veranos",
+   "inicio": 38.92,
+   "fin": 39.52
+  },
+  {
+   "palabra": "más",
+   "inicio": 39.56,
+   "fin": 39.76
+  },
+  {
+   "palabra": "secos.",
+   "inicio": 39.92,
+   "fin": 40.8
+  }
+ ]
+}

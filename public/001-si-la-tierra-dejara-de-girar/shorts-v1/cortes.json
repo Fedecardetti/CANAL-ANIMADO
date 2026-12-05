@@ -1,0 +1,423 @@
+[
+  {
+    "id": 1,
+    "titulo": "La Tierra gira. ¿Por qué no lo sientes?",
+    "segmentos": [
+      {
+        "escena": 3,
+        "desde": 69,
+        "hasta": 861,
+        "inicio": 0
+      }
+    ],
+    "captions": [
+      {
+        "text": "si vamos tan rápido, ¿por qué no lo",
+        "startMs": 20,
+        "endMs": 2180,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "notamos?",
+        "startMs": 2300,
+        "endMs": 3300,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Por la misma razón que no lo notas en un",
+        "startMs": 3380,
+        "endMs": 5540,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "avión.",
+        "startMs": 5620,
+        "endMs": 6460,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "A novecientos kilómetros por hora,",
+        "startMs": 6500,
+        "endMs": 8460,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "puedes servirte un vaso de agua sin",
+        "startMs": 8500,
+        "endMs": 10340,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "derramar una gota.",
+        "startMs": 10380,
+        "endMs": 12140,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "El cuerpo no siente la velocidad.",
+        "startMs": 12180,
+        "endMs": 14620,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Siente los cambios de velocidad: los",
+        "startMs": 14660,
+        "endMs": 16980,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "arranques, las curvas, los frenazos.",
+        "startMs": 17060,
+        "endMs": 20207,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Y la Tierra lleva miles de millones de",
+        "startMs": 20233,
+        "endMs": 22340,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "años girando sin dar un solo frenazo.",
+        "startMs": 22420,
+        "endMs": 25620,
+        "timestampMs": null,
+        "confidence": null
+      }
+    ],
+    "duracion": 792
+  },
+  {
+    "id": 2,
+    "titulo": "Sin giro, el mar cambiaría de lugar",
+    "segmentos": [
+      {
+        "escena": 11,
+        "desde": 100,
+        "hasta": 875,
+        "inicio": 0
+      },
+      {
+        "escena": 12,
+        "desde": 0,
+        "hasta": 599,
+        "inicio": 775
+      }
+    ],
+    "captions": [
+      {
+        "text": "el mar se mudaría.",
+        "startMs": 27,
+        "endMs": 1827,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "La Tierra no es una esfera perfecta.",
+        "startMs": 2267,
+        "endMs": 4907,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Al girar, se ensancha en el ecuador,",
+        "startMs": 4987,
+        "endMs": 7227,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "como una masa de pizza que haces girar",
+        "startMs": 7347,
+        "endMs": 9307,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "en el aire.",
+        "startMs": 9387,
+        "endMs": 10427,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Hoy, el nivel del mar en el ecuador está",
+        "startMs": 10467,
+        "endMs": 12787,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "unos veintiún kilómetros más lejos del",
+        "startMs": 12827,
+        "endMs": 15227,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "centro del planeta que en los polos.",
+        "startMs": 15307,
+        "endMs": 17627,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Sin el giro, el agua buscaría los",
+        "startMs": 17947,
+        "endMs": 19867,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "lugares más cercanos al centro de la",
+        "startMs": 19947,
+        "endMs": 21947,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Tierra.",
+        "startMs": 22027,
+        "endMs": 22427,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Y esos lugares son los polos.",
+        "startMs": 22827,
+        "endMs": 24987,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Un análisis de la empresa de mapas Esri",
+        "startMs": 26233,
+        "endMs": 28713,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "simuló el resultado.",
+        "startMs": 28793,
+        "endMs": 30633,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Dos océanos enormes, uno en cada",
+        "startMs": 30753,
+        "endMs": 33513,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "polo.",
+        "startMs": 33593,
+        "endMs": 34420,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Y en el medio, un único supercontinente",
+        "startMs": 34446,
+        "endMs": 37033,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "que rodea el planeta entero a lo largo",
+        "startMs": 37113,
+        "endMs": 39353,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "del ecuador.",
+        "startMs": 39433,
+        "endMs": 40513,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Curiosamente, el océano del sur sería el",
+        "startMs": 40553,
+        "endMs": 43193,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "más grande de los dos.",
+        "startMs": 43273,
+        "endMs": 45033,
+        "timestampMs": null,
+        "confidence": null
+      }
+    ],
+    "duracion": 1374
+  },
+  {
+    "id": 3,
+    "titulo": "La Luna está frenando la Tierra",
+    "segmentos": [
+      {
+        "escena": 15,
+        "desde": 249,
+        "hasta": 1015,
+        "inicio": 0
+      },
+      {
+        "escena": 16,
+        "desde": 0,
+        "hasta": 606,
+        "inicio": 766
+      }
+    ],
+    "captions": [
+      {
+        "text": "la Tierra sí se está frenando.",
+        "startMs": 20,
+        "endMs": 2260,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Ahora mismo.",
+        "startMs": 2340,
+        "endMs": 3833,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "La principal culpable es la Luna.",
+        "startMs": 3887,
+        "endMs": 6260,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Su gravedad levanta las mareas, y el",
+        "startMs": 6340,
+        "endMs": 8820,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "roce de esas mareas funciona como un",
+        "startMs": 8900,
+        "endMs": 10980,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "freno muy suave.",
+        "startMs": 11060,
+        "endMs": 12700,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Cada siglo, el día se alarga casi dos",
+        "startMs": 12740,
+        "endMs": 15300,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "milésimas de segundo.",
+        "startMs": 15380,
+        "endMs": 17100,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Y a cambio, la Luna se aleja de nosotros",
+        "startMs": 17140,
+        "endMs": 19700,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "casi cuatro centímetros por año.",
+        "startMs": 19740,
+        "endMs": 22220,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Más o menos lo que crecen tus uñas.",
+        "startMs": 22260,
+        "endMs": 24740,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Parece nada, pero se acumula.",
+        "startMs": 25933,
+        "endMs": 28293,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Hace setenta millones de años, cuando",
+        "startMs": 28573,
+        "endMs": 30973,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "todavía había dinosaurios, el día duraba",
+        "startMs": 31053,
+        "endMs": 33693,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "unas veintitrés horas y media, y el año",
+        "startMs": 33853,
+        "endMs": 36493,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "tenía trescientos setenta y dos días.",
+        "startMs": 36573,
+        "endMs": 39293,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Lo sabemos porque una almeja fósil",
+        "startMs": 39373,
+        "endMs": 41373,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "guardó en su concha una capa por cada",
+        "startMs": 41453,
+        "endMs": 43773,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "día que vivió.",
+        "startMs": 43853,
+        "endMs": 44893,
+        "timestampMs": null,
+        "confidence": null
+      }
+    ],
+    "duracion": 1372
+  }
+]

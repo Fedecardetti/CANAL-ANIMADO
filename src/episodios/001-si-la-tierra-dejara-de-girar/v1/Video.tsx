@@ -22,6 +22,7 @@ import { Escena17 } from "./escenas/E17Futuro";
 import { Escena18 } from "./escenas/E18Cierre";
 import { PantallaFinal } from "./escenas/Final";
 import { Musica001v1 } from "./Musica";
+import { Efectos001v1 } from "./Efectos";
 
 // Ep001 v1 · "¿Qué pasaría si la Tierra dejara de girar?" completo.
 // Cada escena dura lo que su narración (public/001-…/voz-v1/narracion.json) + 12 fotogramas antes
@@ -51,12 +52,12 @@ export const ESCENAS_001_V1: {
   { nombre: "16 · Dinosaurios", Componente: Escena16, duracion: 606 },
   { nombre: "17 · El futuro", Componente: Escena17, duracion: 938 },
   { nombre: "18 · Cierre", Componente: Escena18, duracion: 446 },
-  { nombre: "Pantalla final", Componente: PantallaFinal, duracion: 600 },
+  { nombre: "Pantalla final", Componente: PantallaFinal, duracion: 420 },
 ];
 
 const FUNDIDO = 12;
 
-// 14.613 fotogramas = 8 min 7 s a 30 fps.
+// 14.433 fotogramas = 8 min 1,1 s a 30 fps; el cierre termina con la música.
 export const DURACION_001_V1 =
   ESCENAS_001_V1.reduce((total, e) => total + e.duracion, 0) -
   FUNDIDO * (ESCENAS_001_V1.length - 1);
@@ -88,6 +89,7 @@ export const Video001v1: React.FC = () => {
         ))}
       </TransitionSeries>
       <Musica001v1 inicios={INICIOS} duracionTotal={DURACION_001_V1} />
+      <Efectos001v1 inicios={INICIOS} />
     </>
   );
 };

@@ -1,0 +1,402 @@
+{
+ "escena": 8,
+ "nombre": "Un círculo que se alimenta solo",
+ "texto": "Lo más curioso es que El Niño se alimenta a sí mismo. Los alisios soplan, en parte, porque un lado del Pacífico está más frío que el otro. Si el agua del este se calienta, esa diferencia se achica, y el viento se debilita todavía más. Y con menos viento, llega más agua tibia. El meteorólogo Jacob Bjerknes describió este círculo en mil novecientos sesenta y nueve. Por eso, una vez que arranca, El Niño puede crecer durante meses.",
+ "palabras": [
+  {
+   "palabra": "Lo",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "más",
+   "inicio": 0.16,
+   "fin": 0.32
+  },
+  {
+   "palabra": "curioso",
+   "inicio": 0.44,
+   "fin": 0.88
+  },
+  {
+   "palabra": "es",
+   "inicio": 0.96,
+   "fin": 1.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.2,
+   "fin": 1.28
+  },
+  {
+   "palabra": "El",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 1.56,
+   "fin": 1.84
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.88,
+   "fin": 1.92
+  },
+  {
+   "palabra": "alimenta",
+   "inicio": 2,
+   "fin": 2.56
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.6,
+   "fin": 2.64
+  },
+  {
+   "palabra": "sí",
+   "inicio": 2.72,
+   "fin": 2.88
+  },
+  {
+   "palabra": "mismo.",
+   "inicio": 2.92,
+   "fin": 3.84
+  },
+  {
+   "palabra": "Los",
+   "inicio": 3.92,
+   "fin": 4
+  },
+  {
+   "palabra": "alisios",
+   "inicio": 4.08,
+   "fin": 4.56
+  },
+  {
+   "palabra": "soplan,",
+   "inicio": 4.6,
+   "fin": 5.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.28,
+   "fin": 5.44
+  },
+  {
+   "palabra": "parte,",
+   "inicio": 5.6,
+   "fin": 6.04
+  },
+  {
+   "palabra": "porque",
+   "inicio": 6.08,
+   "fin": 6.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.4,
+   "fin": 6.48
+  },
+  {
+   "palabra": "lado",
+   "inicio": 6.52,
+   "fin": 6.72
+  },
+  {
+   "palabra": "del",
+   "inicio": 6.8,
+   "fin": 6.88
+  },
+  {
+   "palabra": "Pacífico",
+   "inicio": 6.96,
+   "fin": 7.44
+  },
+  {
+   "palabra": "está",
+   "inicio": 7.52,
+   "fin": 7.84
+  },
+  {
+   "palabra": "más",
+   "inicio": 7.92,
+   "fin": 8.16
+  },
+  {
+   "palabra": "frío",
+   "inicio": 8.24,
+   "fin": 8.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.52,
+   "fin": 8.56
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.64,
+   "fin": 8.72
+  },
+  {
+   "palabra": "otro.",
+   "inicio": 8.8,
+   "fin": 9.56
+  },
+  {
+   "palabra": "Si",
+   "inicio": 9.6,
+   "fin": 9.68
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.76,
+   "fin": 9.84
+  },
+  {
+   "palabra": "agua",
+   "inicio": 9.96,
+   "fin": 10.08
+  },
+  {
+   "palabra": "del",
+   "inicio": 10.16,
+   "fin": 10.24
+  },
+  {
+   "palabra": "este",
+   "inicio": 10.32,
+   "fin": 10.56
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.64,
+   "fin": 10.72
+  },
+  {
+   "palabra": "calienta,",
+   "inicio": 10.84,
+   "fin": 11.56
+  },
+  {
+   "palabra": "esa",
+   "inicio": 11.6,
+   "fin": 11.76
+  },
+  {
+   "palabra": "diferencia",
+   "inicio": 11.84,
+   "fin": 12.4
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.48,
+   "fin": 12.56
+  },
+  {
+   "palabra": "achica,",
+   "inicio": 12.68,
+   "fin": 13.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.44,
+   "fin": 13.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.52,
+   "fin": 13.68
+  },
+  {
+   "palabra": "viento",
+   "inicio": 13.72,
+   "fin": 14
+  },
+  {
+   "palabra": "se",
+   "inicio": 14.08,
+   "fin": 14.16
+  },
+  {
+   "palabra": "debilita",
+   "inicio": 14.24,
+   "fin": 14.8
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 14.92,
+   "fin": 15.44
+  },
+  {
+   "palabra": "más.",
+   "inicio": 15.52,
+   "fin": 16.2
+  },
+  {
+   "palabra": "Y",
+   "inicio": 16.24,
+   "fin": 16.32
+  },
+  {
+   "palabra": "con",
+   "inicio": 16.4,
+   "fin": 16.48
+  },
+  {
+   "palabra": "menos",
+   "inicio": 16.56,
+   "fin": 16.88
+  },
+  {
+   "palabra": "viento,",
+   "inicio": 16.92,
+   "fin": 17.547
+  },
+  {
+   "palabra": "llega",
+   "inicio": 17.573,
+   "fin": 17.92
+  },
+  {
+   "palabra": "más",
+   "inicio": 18,
+   "fin": 18.24
+  },
+  {
+   "palabra": "agua",
+   "inicio": 18.32,
+   "fin": 18.56
+  },
+  {
+   "palabra": "tibia.",
+   "inicio": 18.64,
+   "fin": 19.56
+  },
+  {
+   "palabra": "El",
+   "inicio": 19.6,
+   "fin": 19.68
+  },
+  {
+   "palabra": "meteorólogo",
+   "inicio": 19.88,
+   "fin": 20.4
+  },
+  {
+   "palabra": "Jacob",
+   "inicio": 20.48,
+   "fin": 20.88
+  },
+  {
+   "palabra": "Bjerknes",
+   "inicio": 20.92,
+   "fin": 21.52
+  },
+  {
+   "palabra": "describió",
+   "inicio": 21.64,
+   "fin": 22
+  },
+  {
+   "palabra": "este",
+   "inicio": 22.08,
+   "fin": 22.32
+  },
+  {
+   "palabra": "círculo",
+   "inicio": 22.4,
+   "fin": 22.72
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.8,
+   "fin": 22.96
+  },
+  {
+   "palabra": "mil",
+   "inicio": 23.04,
+   "fin": 23.12
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 23.2,
+   "fin": 23.84
+  },
+  {
+   "palabra": "sesenta",
+   "inicio": 23.92,
+   "fin": 24.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.32,
+   "fin": 24.347
+  },
+  {
+   "palabra": "nueve.",
+   "inicio": 24.373,
+   "fin": 25.12
+  },
+  {
+   "palabra": "Por",
+   "inicio": 25.2,
+   "fin": 25.28
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 25.52,
+   "fin": 25.8
+  },
+  {
+   "palabra": "una",
+   "inicio": 25.84,
+   "fin": 26
+  },
+  {
+   "palabra": "vez",
+   "inicio": 26.08,
+   "fin": 26.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.28,
+   "fin": 26.32
+  },
+  {
+   "palabra": "arranca,",
+   "inicio": 26.4,
+   "fin": 27.16
+  },
+  {
+   "palabra": "El",
+   "inicio": 27.2,
+   "fin": 27.36
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 27.44,
+   "fin": 27.68
+  },
+  {
+   "palabra": "puede",
+   "inicio": 27.76,
+   "fin": 27.92
+  },
+  {
+   "palabra": "crecer",
+   "inicio": 28.04,
+   "fin": 28.4
+  },
+  {
+   "palabra": "durante",
+   "inicio": 28.48,
+   "fin": 28.88
+  },
+  {
+   "palabra": "meses.",
+   "inicio": 29.04,
+   "fin": 29.92
+  }
+ ]
+}

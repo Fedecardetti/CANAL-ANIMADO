@@ -1,0 +1,31 @@
+BORRADORES PARA REVISIÓN — tres piezas con la narración aprobada y sin generar voz nueva.
+
+SHORT 01
+Título: La Tierra gira. ¿Por qué no lo sientes?
+Texto inicial en pantalla: La Tierra gira. ¿Por qué no lo sientes?
+Primera frase hablada: «Si vamos tan rápido, ¿por qué no lo notamos?»
+Duración: 26,4 s. Escena 3 desde el fotograma 69.
+Descripción: No sentimos la velocidad constante, sino sus cambios. Un vaso de agua en un avión ayuda a entender por qué no notamos la rotación de la Tierra. Animación original con Ajo. #Ciencia #Tierra #Shorts
+Cierre: «…sin dar un solo frenazo» enlaza con la pregunta inicial.
+
+SHORT 02
+Título: Si la Tierra no girara, el mar se mudaría
+Texto inicial en pantalla: Sin giro, el mar cambiaría de lugar
+Primera frase hablada: «El mar se mudaría».
+Duración: 45,8 s. Escena 11 desde el fotograma 100 + escena 12.
+Descripción: En un modelo idealizado de una Tierra sin rotación, el agua se redistribuiría hacia los polos. La ilustración está basada en el análisis de W. Fraczek (Esri): https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning #Ciencia #Océanos #Shorts
+Cierre: dos océanos polares; vuelve al planteo del mar que cambia de lugar.
+
+SHORT 03
+Título: La Luna frena la Tierra: una concha guarda la prueba
+Texto inicial en pantalla: La Luna está frenando la Tierra
+Primera frase hablada: «La Tierra sí se está frenando. Ahora mismo».
+Duración: 45,73 s. Escena 15 desde el fotograma 249 + escena 16.
+Descripción: Las mareas frenan lentamente la rotación de la Tierra. Una concha fósil permite estimar que, hace 70 millones de años, el día duraba unas 23,5 horas. Estudio de de Winter et al. (2020): https://news.agu.org/press-release/ancient-shell-shows-days-were-half-hour-shorter-70-million-years-ago/ #Ciencia #Luna #Shorts
+Cierre: las capas de la concha conectan con el cambio de duración del día del comienzo.
+
+Los tres conservan la animación horizontal completa dentro de una composición vertical de 1080×1920, sin recortar gráficos ni etiquetas. Los subtítulos grandes están fuera de la imagen, lejos de los controles laterales. Sus tiempos se generan desde los JSON por palabra; el texto de esos subtítulos se edita en los datos, no directamente en el lienzo de Studio.
+
+Otros candidatos revisados, no exportados: escena 4 (velocidad por ciudad) y escena 10 (un día de un año). Se priorizaron las tres ideas ya previstas en el guion por su combinación de pregunta, explicación y remate. El primer Short usa solo la escena 3 para conservar una idea completa en menos de un minuto.
+
+Los nuevos ganchos se escribieron en pantalla y se eligieron nuevos puntos de entrada de la voz existente. No se añadieron frases habladas al guion aprobado.

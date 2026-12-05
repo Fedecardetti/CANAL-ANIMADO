@@ -1,0 +1,417 @@
+{
+ "escena": 7,
+ "nombre": "Llega El Niño",
+ "texto": "¿Y qué pasa cuando llega El Niño? Cada dos a siete años, más o menos, los alisios se debilitan. Y el agua tibia amontonada en Asia hace lo mismo que la sopa cuando dejas de soplar: vuelve. Una enorme masa de agua caliente cruza el Pacífico hacia Sudamérica. El agua fría deja de subir, y los nutrientes se quedan abajo. Y las nubes, que siguen al calor, se mudan con ella. Los lugares secos se mojan. Y los lugares lluviosos se secan.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "qué",
+   "inicio": 0.16,
+   "fin": 0.24
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 0.32,
+   "fin": 0.56
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 0.64,
+   "fin": 0.88
+  },
+  {
+   "palabra": "llega",
+   "inicio": 0.96,
+   "fin": 1.2
+  },
+  {
+   "palabra": "El",
+   "inicio": 1.24,
+   "fin": 1.28
+  },
+  {
+   "palabra": "Niño?",
+   "inicio": 1.36,
+   "fin": 1.76
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 2.32,
+   "fin": 2.56
+  },
+  {
+   "palabra": "dos",
+   "inicio": 2.64,
+   "fin": 2.88
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.96,
+   "fin": 3.04
+  },
+  {
+   "palabra": "siete",
+   "inicio": 3.12,
+   "fin": 3.36
+  },
+  {
+   "palabra": "años,",
+   "inicio": 3.44,
+   "fin": 3.92
+  },
+  {
+   "palabra": "más",
+   "inicio": 4,
+   "fin": 4.16
+  },
+  {
+   "palabra": "o",
+   "inicio": 4.187,
+   "fin": 4.213
+  },
+  {
+   "palabra": "menos,",
+   "inicio": 4.24,
+   "fin": 4.88
+  },
+  {
+   "palabra": "los",
+   "inicio": 4.96,
+   "fin": 5.12
+  },
+  {
+   "palabra": "alisios",
+   "inicio": 5.2,
+   "fin": 5.68
+  },
+  {
+   "palabra": "se",
+   "inicio": 5.76,
+   "fin": 5.84
+  },
+  {
+   "palabra": "debilitan.",
+   "inicio": 5.92,
+   "fin": 6.8
+  },
+  {
+   "palabra": "Y",
+   "inicio": 7.04,
+   "fin": 7.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.2,
+   "fin": 7.28
+  },
+  {
+   "palabra": "agua",
+   "inicio": 7.36,
+   "fin": 7.52
+  },
+  {
+   "palabra": "tibia",
+   "inicio": 7.6,
+   "fin": 8
+  },
+  {
+   "palabra": "amontonada",
+   "inicio": 8.08,
+   "fin": 8.72
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.8,
+   "fin": 8.88
+  },
+  {
+   "palabra": "Asia",
+   "inicio": 8.96,
+   "fin": 9.28
+  },
+  {
+   "palabra": "hace",
+   "inicio": 9.44,
+   "fin": 9.68
+  },
+  {
+   "palabra": "lo",
+   "inicio": 9.72,
+   "fin": 9.76
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 9.84,
+   "fin": 10.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.24,
+   "fin": 10.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.36,
+   "fin": 10.4
+  },
+  {
+   "palabra": "sopa",
+   "inicio": 10.56,
+   "fin": 10.8
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 10.88,
+   "fin": 11.2
+  },
+  {
+   "palabra": "dejas",
+   "inicio": 11.28,
+   "fin": 11.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.6,
+   "fin": 11.64
+  },
+  {
+   "palabra": "soplar:",
+   "inicio": 11.68,
+   "fin": 12.64
+  },
+  {
+   "palabra": "vuelve.",
+   "inicio": 12.72,
+   "fin": 13.48
+  },
+  {
+   "palabra": "Una",
+   "inicio": 13.76,
+   "fin": 13.92
+  },
+  {
+   "palabra": "enorme",
+   "inicio": 14,
+   "fin": 14.48
+  },
+  {
+   "palabra": "masa",
+   "inicio": 14.56,
+   "fin": 14.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.92,
+   "fin": 14.96
+  },
+  {
+   "palabra": "agua",
+   "inicio": 15.04,
+   "fin": 15.2
+  },
+  {
+   "palabra": "caliente",
+   "inicio": 15.28,
+   "fin": 15.84
+  },
+  {
+   "palabra": "cruza",
+   "inicio": 15.92,
+   "fin": 16.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.28,
+   "fin": 16.32
+  },
+  {
+   "palabra": "Pacífico",
+   "inicio": 16.4,
+   "fin": 16.96
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 17,
+   "fin": 17.2
+  },
+  {
+   "palabra": "Sudamérica.",
+   "inicio": 17.28,
+   "fin": 18.2
+  },
+  {
+   "palabra": "El",
+   "inicio": 18.48,
+   "fin": 18.64
+  },
+  {
+   "palabra": "agua",
+   "inicio": 18.76,
+   "fin": 18.88
+  },
+  {
+   "palabra": "fría",
+   "inicio": 18.96,
+   "fin": 19.28
+  },
+  {
+   "palabra": "deja",
+   "inicio": 19.36,
+   "fin": 19.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.68,
+   "fin": 19.76
+  },
+  {
+   "palabra": "subir,",
+   "inicio": 19.88,
+   "fin": 20.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.52,
+   "fin": 20.56
+  },
+  {
+   "palabra": "los",
+   "inicio": 20.64,
+   "fin": 20.72
+  },
+  {
+   "palabra": "nutrientes",
+   "inicio": 20.8,
+   "fin": 21.44
+  },
+  {
+   "palabra": "se",
+   "inicio": 21.52,
+   "fin": 21.6
+  },
+  {
+   "palabra": "quedan",
+   "inicio": 21.68,
+   "fin": 22
+  },
+  {
+   "palabra": "abajo.",
+   "inicio": 22.2,
+   "fin": 22.48
+  },
+  {
+   "palabra": "Y",
+   "inicio": 22.96,
+   "fin": 23.04
+  },
+  {
+   "palabra": "las",
+   "inicio": 23.12,
+   "fin": 23.2
+  },
+  {
+   "palabra": "nubes,",
+   "inicio": 23.28,
+   "fin": 23.84
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.92,
+   "fin": 24
+  },
+  {
+   "palabra": "siguen",
+   "inicio": 24.08,
+   "fin": 24.4
+  },
+  {
+   "palabra": "al",
+   "inicio": 24.44,
+   "fin": 24.48
+  },
+  {
+   "palabra": "calor,",
+   "inicio": 24.56,
+   "fin": 25.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 25.28,
+   "fin": 25.36
+  },
+  {
+   "palabra": "mudan",
+   "inicio": 25.44,
+   "fin": 25.76
+  },
+  {
+   "palabra": "con",
+   "inicio": 25.84,
+   "fin": 26
+  },
+  {
+   "palabra": "ella.",
+   "inicio": 26.16,
+   "fin": 26.6
+  },
+  {
+   "palabra": "Los",
+   "inicio": 26.88,
+   "fin": 26.96
+  },
+  {
+   "palabra": "lugares",
+   "inicio": 27.04,
+   "fin": 27.44
+  },
+  {
+   "palabra": "secos",
+   "inicio": 27.56,
+   "fin": 28
+  },
+  {
+   "palabra": "se",
+   "inicio": 28.08,
+   "fin": 28.16
+  },
+  {
+   "palabra": "mojan.",
+   "inicio": 28.24,
+   "fin": 28.84
+  },
+  {
+   "palabra": "Y",
+   "inicio": 29.04,
+   "fin": 29.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 29.2,
+   "fin": 29.28
+  },
+  {
+   "palabra": "lugares",
+   "inicio": 29.36,
+   "fin": 29.68
+  },
+  {
+   "palabra": "lluviosos",
+   "inicio": 29.76,
+   "fin": 30.48
+  },
+  {
+   "palabra": "se",
+   "inicio": 30.56,
+   "fin": 30.64
+  },
+  {
+   "palabra": "secan.",
+   "inicio": 30.72,
+   "fin": 31.28
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "escena": 16,
+ "nombre": "¿Cuánto va a durar?",
+ "texto": "¿Y cuánto va a durar? El Niño suele llegar a su punto máximo entre noviembre y febrero. O sea, cerca de Navidad, como decían los marineros de Paita. Según la NOAA, este empezaría a debilitarse a principios de dos mil veintisiete. Y en la costa de Perú, sus efectos podrían durar hasta julio. Después, el Pacífico vuelve a la calma… hasta que, unos años más tarde, El Niño regresa. Aunque a veces, en su lugar, llega su hermana: La Niña, que hace lo contrario y enfría ese mismo mar.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 0.24,
+   "fin": 0.56
+  },
+  {
+   "palabra": "va",
+   "inicio": 0.64,
+   "fin": 0.72
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.747,
+   "fin": 0.773
+  },
+  {
+   "palabra": "durar?",
+   "inicio": 0.8,
+   "fin": 1.64
+  },
+  {
+   "palabra": "El",
+   "inicio": 2.08,
+   "fin": 2.24
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 2.32,
+   "fin": 2.56
+  },
+  {
+   "palabra": "suele",
+   "inicio": 2.64,
+   "fin": 2.88
+  },
+  {
+   "palabra": "llegar",
+   "inicio": 2.92,
+   "fin": 3.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.24,
+   "fin": 3.28
+  },
+  {
+   "palabra": "su",
+   "inicio": 3.36,
+   "fin": 3.44
+  },
+  {
+   "palabra": "punto",
+   "inicio": 3.48,
+   "fin": 3.76
+  },
+  {
+   "palabra": "máximo",
+   "inicio": 3.84,
+   "fin": 4.32
+  },
+  {
+   "palabra": "entre",
+   "inicio": 4.4,
+   "fin": 4.64
+  },
+  {
+   "palabra": "noviembre",
+   "inicio": 4.72,
+   "fin": 5.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.36,
+   "fin": 5.44
+  },
+  {
+   "palabra": "febrero.",
+   "inicio": 5.52,
+   "fin": 6.4
+  },
+  {
+   "palabra": "O",
+   "inicio": 6.44,
+   "fin": 6.48
+  },
+  {
+   "palabra": "sea,",
+   "inicio": 6.56,
+   "fin": 7.04
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 7.12,
+   "fin": 7.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.48,
+   "fin": 7.52
+  },
+  {
+   "palabra": "Navidad,",
+   "inicio": 7.6,
+   "fin": 8.24
+  },
+  {
+   "palabra": "como",
+   "inicio": 8.36,
+   "fin": 8.48
+  },
+  {
+   "palabra": "decían",
+   "inicio": 8.56,
+   "fin": 8.88
+  },
+  {
+   "palabra": "los",
+   "inicio": 8.96,
+   "fin": 9.04
+  },
+  {
+   "palabra": "marineros",
+   "inicio": 9.12,
+   "fin": 9.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.64,
+   "fin": 9.68
+  },
+  {
+   "palabra": "Paita.",
+   "inicio": 9.76,
+   "fin": 10.52
+  },
+  {
+   "palabra": "Según",
+   "inicio": 10.96,
+   "fin": 11.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.36,
+   "fin": 11.44
+  },
+  {
+   "palabra": "NOAA,",
+   "inicio": 11.52,
+   "fin": 12.08
+  },
+  {
+   "palabra": "este",
+   "inicio": 12.24,
+   "fin": 12.4
+  },
+  {
+   "palabra": "empezaría",
+   "inicio": 12.48,
+   "fin": 12.96
+  },
+  {
+   "palabra": "a",
+   "inicio": 13,
+   "fin": 13.04
+  },
+  {
+   "palabra": "debilitarse",
+   "inicio": 13.12,
+   "fin": 13.76
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.8,
+   "fin": 13.84
+  },
+  {
+   "palabra": "principios",
+   "inicio": 13.88,
+   "fin": 14.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.52,
+   "fin": 14.56
+  },
+  {
+   "palabra": "dos",
+   "inicio": 14.64,
+   "fin": 14.8
+  },
+  {
+   "palabra": "mil",
+   "inicio": 14.88,
+   "fin": 14.96
+  },
+  {
+   "palabra": "veintisiete.",
+   "inicio": 15.04,
+   "fin": 16.16
+  },
+  {
+   "palabra": "Y",
+   "inicio": 16.2,
+   "fin": 16.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.32,
+   "fin": 16.36
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.4,
+   "fin": 16.48
+  },
+  {
+   "palabra": "costa",
+   "inicio": 16.56,
+   "fin": 16.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.88,
+   "fin": 16.96
+  },
+  {
+   "palabra": "Perú,",
+   "inicio": 17.04,
+   "fin": 17.52
+  },
+  {
+   "palabra": "sus",
+   "inicio": 17.6,
+   "fin": 17.68
+  },
+  {
+   "palabra": "efectos",
+   "inicio": 17.76,
+   "fin": 18.16
+  },
+  {
+   "palabra": "podrían",
+   "inicio": 18.24,
+   "fin": 18.64
+  },
+  {
+   "palabra": "durar",
+   "inicio": 18.72,
+   "fin": 19.04
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 19.08,
+   "fin": 19.36
+  },
+  {
+   "palabra": "julio.",
+   "inicio": 19.44,
+   "fin": 20.32
+  },
+  {
+   "palabra": "Después,",
+   "inicio": 20.8,
+   "fin": 21.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.6,
+   "fin": 21.68
+  },
+  {
+   "palabra": "Pacífico",
+   "inicio": 21.76,
+   "fin": 22.32
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 22.4,
+   "fin": 22.8
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.84,
+   "fin": 22.88
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.92,
+   "fin": 22.96
+  },
+  {
+   "palabra": "calma…",
+   "inicio": 23.12,
+   "fin": 24
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 24.04,
+   "fin": 24.32
+  },
+  {
+   "palabra": "que,",
+   "inicio": 24.4,
+   "fin": 24.8
+  },
+  {
+   "palabra": "unos",
+   "inicio": 24.96,
+   "fin": 25.12
+  },
+  {
+   "palabra": "años",
+   "inicio": 25.2,
+   "fin": 25.44
+  },
+  {
+   "palabra": "más",
+   "inicio": 25.52,
+   "fin": 25.68
+  },
+  {
+   "palabra": "tarde,",
+   "inicio": 25.76,
+   "fin": 26.4
+  },
+  {
+   "palabra": "El",
+   "inicio": 26.48,
+   "fin": 26.64
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 26.72,
+   "fin": 27.04
+  },
+  {
+   "palabra": "regresa.",
+   "inicio": 27.12,
+   "fin": 27.76
+  },
+  {
+   "palabra": "Aunque",
+   "inicio": 28.32,
+   "fin": 28.56
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.6,
+   "fin": 28.64
+  },
+  {
+   "palabra": "veces,",
+   "inicio": 28.72,
+   "fin": 29.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 29.28,
+   "fin": 29.36
+  },
+  {
+   "palabra": "su",
+   "inicio": 29.44,
+   "fin": 29.52
+  },
+  {
+   "palabra": "lugar,",
+   "inicio": 29.56,
+   "fin": 30.08
+  },
+  {
+   "palabra": "llega",
+   "inicio": 30.16,
+   "fin": 30.4
+  },
+  {
+   "palabra": "su",
+   "inicio": 30.48,
+   "fin": 30.56
+  },
+  {
+   "palabra": "hermana:",
+   "inicio": 30.64,
+   "fin": 31.44
+  },
+  {
+   "palabra": "La",
+   "inicio": 31.52,
+   "fin": 31.6
+  },
+  {
+   "palabra": "Niña,",
+   "inicio": 31.68,
+   "fin": 32.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 32.4,
+   "fin": 32.48
+  },
+  {
+   "palabra": "hace",
+   "inicio": 32.52,
+   "fin": 32.72
+  },
+  {
+   "palabra": "lo",
+   "inicio": 32.76,
+   "fin": 32.8
+  },
+  {
+   "palabra": "contrario",
+   "inicio": 32.88,
+   "fin": 33.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.6,
+   "fin": 33.68
+  },
+  {
+   "palabra": "enfría",
+   "inicio": 33.8,
+   "fin": 34.24
+  },
+  {
+   "palabra": "ese",
+   "inicio": 34.4,
+   "fin": 34.56
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 34.64,
+   "fin": 34.96
+  },
+  {
+   "palabra": "mar.",
+   "inicio": 35.04,
+   "fin": 35.52
+  }
+ ]
+}

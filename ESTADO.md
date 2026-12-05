@@ -5,6 +5,21 @@ Las reglas del canal están en `CLAUDE.md`; este archivo solo dice dónde estamo
 
 ## En una línea
 
+**Actualización del hilo de producción de El Niño (2026-12-05):** el usuario pidió
+realizar `002-el-nino-guion-v1.md` y eligió «Solo voz; reutilizar música del canal».
+Se completaron las 17 escenas y la pantalla final (9:13,33, voz Santiago y música
+del 001). MP4 exportado en `episodios/002-el-nino/exportado/002-el-nino-v1.mp4`
+(66.662.160 bytes, H.264 Full HD a 30 fps, AAC estéreo a 48 kHz; metadatos verificados).
+Decodificación completa con FFmpeg sin errores y fotograma del MP4 revisado a los 300 s.
+Código en `src/episodios/002-el-nino/v1/`;
+verificación y licencias en `episodios/002-el-nino/recursos.md`. Sigue en borrador.
+Las notas de pausa y prioridades de otra sesión que aparecen debajo se conservan;
+esta actualización documenta lo producido en este hilo, sin cambiar esas decisiones.
+
+Próximo paso de este hilo: el usuario revisa el MP4, especialmente pronunciación y
+mezcla de oído, y pide cambios o lo aprueba. Como idea, se recomendaron las skills
+externas `animated-video` y `svg-character-animation`; no se instalaron ni probaron.
+
 El video **001 "¿Qué pasaría si la Tierra dejara de girar?"** está animado completo (8:07, con
 narración y música) y exportado a MP4. Es un **borrador**: al usuario le gustó, pero todavía no
 lo aprobó.
@@ -18,9 +33,50 @@ El video **003 "Voyager 1"** (elegido por el usuario el 2026-12-05 en lugar de E
 (17 escenas + pantalla final, 8:57, todavía sin música ni efectos) y espera la revisión del usuario.
 
 Cuatro **Shorts originales "¿Qué pasaría si…?" de 30 s** (004 a 007, elegidos por el usuario el
-2026-12-05) tienen su **guion v1** y su **narración v1 aprobados** (2026-12-05); se están animando.
+2026-12-05) tienen su **guion v1** y su **narración v1 aprobados** (2026-12-05) y su **animación v1 en
+borrador** (2026-12-05), que espera la revisión del usuario.
+
+El **canal de YouTube** se llama **Curiosolote** (@Curiosolote). Su identidad v1 está **aprobada**
+(2026-12-05): foto de perfil turquesa, banner, marca de agua, descripción, palabras clave, hashtags y valores
+de subida, en `canal/youtube/`. El canal **ya existe y está configurado** con la v1 (2026-12-05):
+https://www.youtube.com/@Curiosolote, sin videos todavía. Después el usuario pidió sacar la promesa "Cada
+semana, una pregunta nueva" y eligió el lema **"Tú preguntas, Ajo investiga"**: la **v2** (banner y textos) está
+**aprobada** (2026-12-05) y **cargada en el canal** en lugar de la v1.
 
 ## Próxima tarea
+
+**Canal de YouTube · Curiosolote** (v1 **aprobada** el 2026-12-05):
+
+- ~~El usuario elige la foto de perfil y aprueba~~ → eligió la **B, turquesa**, y aprobó todo ("turquesa y
+  apruebo todo"). Archivos de `canal/youtube/` en solo lectura · commit `4433b31` ("Aprobado: canal YouTube v1").
+  El registro `<CanalYouTube />` en `src/Root.tsx` todavía no está en git: ese archivo tiene trabajo sin guardar de
+  otras sesiones (002 y Shorts 004–005); entra en el próximo commit que lo incluya.
+- ~~El usuario crea el canal~~ → lo creó el 2026-12-05 con una cuenta de Google propia del canal (no la
+  personal), y subió él la foto turquesa. ID `UCJQUnu0V1hmCYEnJdISzSvw`, https://www.youtube.com/@Curiosolote.
+  Esa cuenta está abierta en el Chrome del usuario junto a la personal: en YouTube Studio, revisar arriba a
+  la izquierda que diga "Curiosolote" antes de cambiar algo.
+- **Cargado por Claude en YouTube Studio el 2026-12-05** (a pedido del usuario): banner, marca de agua (todo el
+  video), descripción (igual al texto aprobado, verificada carácter por carácter), 16 palabras clave, audiencia
+  "No creado para niños" y valores predeterminados de subida (plantilla de descripción, visibilidad Privado,
+  etiquetas, Ciencia y tecnología, Español (Latinoamérica) para video y textos, licencia estándar, comentarios
+  activados con moderación básica). Lo demás quedó como venía (mejoras de calidad activadas, entrenamiento de
+  IA de terceros desactivado).
+- **Le queda al usuario** (piden datos personales o decisiones suyas): verificar el teléfono en Configuración →
+  Canal → Acceso a funciones (las funciones intermedias, que incluyen las portadas personalizadas, figuran
+  "Disponibles", no habilitadas); activar la verificación en dos pasos de esa cuenta de Google; elegir el país
+  de residencia (Configuración → Canal → Información básica); opcional, un correo de contacto.
+- Cuando haya videos: listas "¿Qué pasaría si…?" y "El espacio", tráiler del canal, y en cada subida marcar
+  "Contenido alterado o sintético: Sí" (ver sección 7 de `canal/youtube/canal-youtube-v1.md`).
+- **v2 aprobada y cargada (2026-12-05, "Sí, apruebo y carga"):** lema "Tú preguntas, Ajo investiga" en lugar
+  de "Cada semana, una pregunta nueva". Banner `canal/youtube/banner-v2.png` (composición `Canal-Banner-v2`,
+  código en `src/canal/youtube-v2/`) y textos en `canal/youtube/canal-youtube-v2.md`, los dos en solo lectura.
+  Claude cargó en Studio el banner v2, la descripción v2 (la página pública la muestra igual al texto aprobado,
+  más un salto de línea invisible al final que pone el editor de Studio) y la plantilla de descripción de los
+  valores de subida (verificada después de guardar). Lo demás de la v1 sigue igual en el canal. Falta el
+  commit `Aprobado: canal YouTube v2`.
+- País de residencia: se le explicó al usuario que va el país donde vive de verdad, sin VPN (sección 7 de la v2).
+- Falta sumar `#Curiosolote` y el enlace de suscripción a las descripciones del 001
+  (`episodios/001-…/publicacion/descripcion-v1.txt`) y del 003 cuando se preparen.
 
 **003 · Voyager 1** (lo más urgente: el día luz fue noticia el 18 de noviembre y la nave está
 fallando ahora):
@@ -63,9 +119,25 @@ fallando ahora):
 - **Narración v1 aprobada el 2026-12-05** (solo lectura): 004 = 0:33 · 005 = 0:29 · 006 = 0:27 ·
   007 = 0:29. Cada una en `public/<slug>/voz-v1/` (tres escenas con tiempos por palabra) y todo junto
   en `episodios/<slug>/narracion/<slug>-narracion-v1.mp3`.
-- **Animación (en curso):** vertical 1080×1920 en `src/episodios/<slug>/v1/`, composición
-  `Ep00N-Short-v1`, con el rótulo **¿QUÉ PASARÍA SI…?** y subtítulos grandes como los Shorts del 001.
-  El usuario pidió que sean "entretenidas y con un fondo correspondiente a lo que se habla".
+- **Animación v1 (borrador, 2026-12-05):** el usuario pidió que sean "entretenidas y con un fondo
+  correspondiente a lo que se habla". Verticales 1080×1920 a 30 fps, con el rótulo **¿QUÉ PASARÍA SI…?**,
+  el texto del gancho, subtítulos grandes palabra por palabra y un final que empalma con el primer cuadro:
+  - `Ep004-Short-v1` (0:34): espacio; la Tierra en órbita, el Sol desaparece, luz y gravedad llegan juntas,
+    cuenta regresiva de 8:20, la Tierra sale en línea recta (honda) y se "rebobina".
+  - `Ep005-Short-v1` (0:30): la Tierra cortada al medio con sus capas; la cámara se aleja desde el borde
+    del túnel, Ajo cae con velocímetro y minutero, asoma del otro lado y vuelve.
+  - `Ep006-Short-v1` (0:29): cielo de día; Ajo en globo mete la mano en una nube con cara, la cámara baja a
+    una calle con niebla ("niebla = nube"), cubo de 1 km, lupa con gotitas que flotan, gota de lluvia que cae
+    sobre el paraguas de Ajo.
+  - `Ep007-Short-v1` (0:31): bajo el agua de un canal; silueta con el hígado que se vacía y vuelve con otra
+    forma, la pata de Ajo que se rellena, corazón y cerebro; la cámara sube a Xochimilco (chinampas,
+    ahuejotes, trajinera), mapa de México y ajolotes silvestres oscuros.
+  - Código en `src/episodios/<slug>/v1/` (`Short.tsx` y `Registro.tsx`); piezas comunes en
+    `src/comun/shorts/`. Hojas de revisión en `episodios/<slug>/revision-v1/<slug>-short-v1-hoja.jpg`.
+  - Música: un tramo de la pista del 001 bajo la voz (sin gastar créditos). Sin efectos de sonido: costarían
+    créditos y se preguntan antes.
+  - **Siguiente: el usuario los mira en Studio (`npm run dev`, carpetas EP004–EP007) y pide ajustes o los
+    aprueba.** Después: exportar (`<slug>-short-v1.mp4`), título y descripción.
 - La idea 1 cambió de "se apagara" a "desapareciera": si el Sol solo se apagara, su masa seguiría ahí y
   la Tierra seguiría en órbita, así que lo de la gravedad no sería cierto.
 
@@ -94,11 +166,13 @@ fallando ahora):
 | Guion 003 v1, "Voyager 1: lo más lejos que llegamos" (17 escenas, 1.289 palabras, ≈ 8:55 de video estimado; gancho 70/100; 24 datos con fuente o cálculo) | `episodios/003-voyager-1/guion/003-voyager-1-guion-v1.md` | 2026-12-05 | Solo lectura · commit `7e94991` |
 | Narración 003 v1 (17 escenas, 8:22, voz Santiago; niveles parejos: −17,7 a −18,2 dBFS RMS, picos ≤ −2,2 dBFS) | `public/003-voyager-1/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/003-voyager-1/narracion/003-voyager-1-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `66ba24b` |
 | Guiones v1 de los Shorts 004–007 "¿Qué pasaría si…?" de 30 s: Sol que desaparece (73 palabras), túnel que atraviesa la Tierra (73), tocar una nube (73), regenerarte como un ajolote (70) | `episodios/004-si-el-sol-desapareciera/guion/004-si-el-sol-desapareciera-guion-v1.md` · `episodios/005-tunel-a-traves-de-la-tierra/guion/005-tunel-a-traves-de-la-tierra-guion-v1.md` · `episodios/006-tocar-una-nube/guion/006-tocar-una-nube-guion-v1.md` · `episodios/007-regenerarte-como-un-ajolote/guion/007-regenerarte-como-un-ajolote-guion-v1.md` | 2026-12-05 | Solo lectura · commit `b5cb4df` |
-| Narración v1 de los Shorts 004–007 (voz Santiago, tres escenas cada uno): 004 = 32,99 s · 005 = 28,97 s · 006 = 27,48 s · 007 = 29,49 s; niveles parejos (−17,6 a −18,7 dBFS RMS, picos ≤ −2,4 dBFS) | `public/004-si-el-sol-desapareciera/voz-v1/` … `public/007-regenerarte-como-un-ajolote/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/<slug>/narracion/<slug>-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit "Aprobado: 004–007 narración v1" |
+| Narración v1 de los Shorts 004–007 (voz Santiago, tres escenas cada uno): 004 = 32,99 s · 005 = 28,97 s · 006 = 27,48 s · 007 = 29,49 s; niveles parejos (−17,6 a −18,7 dBFS RMS, picos ≤ −2,4 dBFS) | `public/004-si-el-sol-desapareciera/voz-v1/` … `public/007-regenerarte-como-un-ajolote/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/<slug>/narracion/<slug>-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `e6d4377` |
 | Narración 001 v1 (18 escenas, 7:30, voz Santiago) | `public/001-si-la-tierra-dejara-de-girar/voz-v1/` (`escena-NN.mp3`, `escena-NN.json` con el tiempo de cada palabra, `narracion.json` con las duraciones) · todo junto en `episodios/001-si-la-tierra-dejara-de-girar/narracion/001-si-la-tierra-dejara-de-girar-narracion-v1.mp3` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Personaje Ajo v1 (6 expresiones, 6 poses, movimientos propios) | `src/comun/ajo/Ajo.tsx` · hoja `canal/personaje/ajo-hoja-v1.png` · hoja y demostración en `src/canal/personaje/ajo-v1/` (composiciones `Canal-Personaje-Ajo-Hoja-v1`, `Canal-Personaje-Ajo-Animacion-v1`) | 2026-12-03 | PNG solo lectura · commit `bfa78b7` |
 | Paleta del canal | `src/comun/paleta.ts` (colores también en `CLAUDE.md`) | 2026-12-03 | Commit `bfa78b7` |
 | Propuestas de personaje (se eligió la B, Ajo) | `canal/personaje/propuestas-personaje-v1.png` · código en `src/canal/personaje/propuestas-v1/` | 2026-12-03 | Solo lectura · commit `bfa78b7` |
+| **Canal de YouTube v2 (Curiosolote)**: lema "Tú preguntas, Ajo investiga" en lugar de la promesa semanal; cambian el banner (franja amarilla), la descripción (792 caracteres), el texto corto y la plantilla de subida. Foto de perfil, marca de agua, palabras clave y hashtags siguen siendo los de la v1 | Banner `canal/youtube/banner-v2.png` · textos `canal/youtube/canal-youtube-v2.md` · código en `src/canal/youtube-v2/` (composición `Canal-Banner-v2`, carpeta `Canal-YouTube-v2` de Studio) | 2026-12-05 | Solo lectura |
+| **Canal de YouTube v1 (Curiosolote)**: foto de perfil **B turquesa** (la elegida; la A, noche, queda como referencia), banner (2560 × 1440, 2,9 MB, texto dentro de la zona segura de 1546 × 423), marca de agua (300 × 300, transparente) y lámina de revisión; descripción (816 caracteres), texto corto, palabras clave, reglas de hashtags, valores predeterminados de subida y lista de configuración | Imágenes en `canal/youtube/` (`perfil-turquesa-v1.png`, `perfil-v1.png`, `banner-v1.png`, `marca-de-agua-v1.png`, `vista-previa-v1.png`) · textos en `canal/youtube/canal-youtube-v1.md` · código en `src/canal/youtube-v1/` (composiciones `Canal-PerfilTurquesa-v1`, `Canal-Perfil-v1`, `Canal-Banner-v1`, `Canal-MarcaDeAgua-v1`, `Canal-YouTube-Vista-v1`, carpeta `Canal-YouTube-v1` de Studio) | 2026-12-05 | Todo `canal/youtube/` en solo lectura · commit `4433b31` |
 | Estilo de música del 001: muestra A, "electrónica curiosa" | Muestra en `canal/pruebas-de-musica/a-electronica-curiosa.mp3` | 2026-12-03 (elegida) | — |
 
 ### En borrador (se edita directamente)
@@ -118,8 +192,12 @@ fallando ahora):
 | Objetos y ayudas propios del 003 | `src/episodios/003-voyager-1/v1/objetos/Objetos.tsx` (disco de oro y su tapa, cohete, antena de 70 m, cinta, generador de plutonio, refrigerador, botella, íconos) · `v1/animar.ts` (aparecer, entrar con rebote, avanzar, punto de una curva) | Borrador |
 | Piezas compartidas nuevas (2026-12-05) | `src/comun/espacio/Voyager.tsx` (la sonda, con señal, disco y cámara) · `src/comun/espacio/Planeta.tsx` (Júpiter, Saturno con anillos, Titán, etc.) · `Auriculares` y `Radio` en `src/comun/objetos/Accesorios.tsx` | Borrador · no cambian nada de lo que ya usaba el 001 |
 | **Guion 002 v1**, "El Niño más fuerte desde 1950" (17 escenas, 1.347 palabras, ≈ 9:20 de video estimado; gancho 72/100; 22 datos con fuente) | `episodios/002-el-nino/guion/002-el-nino-guion-v1.md` | Borrador (2026-12-05); **en pausa** porque el usuario pidió otro tema |
-| Perfil de voz del narrador | `canal/voz.md` | Borrador, en uso por los guiones |
-| Prueba técnica 000 (no se publica) | `src/episodios/000-prueba-canal/v1/` · `episodios/000-prueba-canal/exportado/000-prueba-canal-v1.mp4` | Prueba |
+| **Animación 002 v1 completa**, 17 escenas + pantalla final, 16.600 fotogramas = 9:13,33, 1920×1080 a 30 fps | `src/episodios/002-el-nino/v1/` · `Ep002-Video-v1` y composiciones sueltas `Ep002-v1-E01`…`E17`; MP4 en `episodios/002-el-nino/exportado/002-el-nino-v1.mp4` | Borrador exportado y verificado; sin aprobación final |
+| **Narración 002 v1**, Santiago, 17 escenas, 8:32,68 | `public/002-el-nino/voz-v1/` · `episodios/002-el-nino/narracion/002-el-nino-narracion-v1.mp3` | Generación autorizada en este hilo; revisión auditiva pendiente. No generar música: se reutilizó la del 001 por elección del usuario |
+| Verificación de sincronización del 002 | `herramientas/preparar-002.mjs` → `public/002-el-nino/sincronia-v1.json` · `episodios/002-el-nino/recursos.md` | 17 textos idénticos al guion, alineaciones válidas, 66 marcas; lint sin errores; fotogramas de todas las escenas revisados; muestra final de audio: RMS −18,6 / pico −1,3 dBFS |
+| **Shorts 004–007 v1** animados, 1080×1920 a 30 fps: 004 = 1.032 fotogramas (0:34,4) · 005 = 911 (0:30,4) · 006 = 866 (0:28,9) · 007 = 926 (0:30,9); voz aprobada, música = tramo de la pista del 001 (004 desde 303 s, 005 desde 95 s, 006 desde 234 s, 007 desde 372 s) | Composiciones `Ep004-Short-v1` … `Ep007-Short-v1` (carpetas EP004–EP007) → `src/episodios/<slug>/v1/Short.tsx` · hojas en `episodios/<slug>/revision-v1/` | Borrador (2026-12-05); falta la revisión del usuario; no exportados |
+| Piezas comunes de los Shorts "¿Qué pasaría si…?" | `src/comun/shorts/`: `tiempos.ts` (duración y `cue()`: el fotograma en que la voz dice cada palabra), `MarcoShort.tsx` (rótulo de la serie, subtítulos palabra por palabra, voz por escenas, tramo de música), `animar.ts` (aparecer, entrar con rebote, avanzar) | Borrador · no cambian nada de lo anterior |
+| Perfil de voz del narrador | `canal/voz.md` | Borrador, en uso por los guiones || Prueba técnica 000 (no se publica) | `src/episodios/000-prueba-canal/v1/` · `episodios/000-prueba-canal/exportado/000-prueba-canal-v1.mp4` | Prueba |
 
 ### Herramientas
 
@@ -131,7 +209,7 @@ fallando ahora):
 | Narración de un guion, una escena por archivo, con tiempos por palabra (`--forzar 5,7` regenera escenas; `--solo 1` narra solo esas, para probar pronunciación) | `herramientas/narrar.mjs` | Sí |
 | Música: muestras cortas o pista completa desde un plan por tramos; no pisa archivos; informa los créditos que gastó | `herramientas/musica.mjs` | Sí (≈ 12,5 créditos por segundo) |
 | Exportar varios fotogramas en JPEG empaquetando una sola vez | `herramientas/revision/fotogramas.mjs` | No |
-| Hoja de contacto con esos fotogramas | `herramientas/revision/hoja.ps1` | No |
+| Hoja de contacto con esos fotogramas (ancho y alto de cada cuadro opcionales: `… <salida.jpg> 6 270 480` para Shorts verticales) | `herramientas/revision/hoja.ps1` | No |
 | Nivel de audio de un WAV (RMS total, o cada N segundos) | `herramientas/revision/rms.mjs`, `herramientas/revision/perfil.mjs` | No |
 
 Los comandos exactos están en la tabla "Comandos" de `CLAUDE.md`.
@@ -164,7 +242,8 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
 - **Subtítulos**: un SRT armado con los `escena-NN.json` (tiempos por palabra) o con `remotion-captions`.
 - **Shorts**: hay tres ideas en el guion (escenas 3–4, 11–12 y 15–16); nada armado.
 - **Música en las escenas sueltas**: hoy solo suena en `Ep001-Video-v1`.
-- Decisiones del canal todavía abiertas: **nombre del canal** y **frecuencia de publicación**.
+- ~~Decisiones del canal todavía abiertas: nombre del canal y frecuencia de publicación~~ → decididas el
+  2026-12-05: **Curiosolote**, y el canal no promete frecuencia; lema "Tú preguntas, Ajo investiga" (ver "Decisiones").
 - **Ideas para próximos videos** (análisis de tendencias del 2026-12-05; la 1 se eligió para el 002):
   1. **El Niño 2026–27** → **elegida para el 002** (guion v1 en borrador). Señales: AsapSCIENCE
      "Nobody has EVER seen an El Niño like this" 10,5× su mediana; CdeCiencia "El SuperNiño de 2026"
@@ -253,6 +332,13 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   regla es narrar solo guiones aprobados). La sesión de Claude Code que escribió el guion no
   generó audio.
 
+  **Aclaración del hilo de Codex (2026-12-05):** aquí el usuario indicó
+  `C:\Users\pablo\Downloads\002-el-nino-guion-v1.md ahora realiza este video` y,
+  ante la consulta concreta sobre créditos, respondió **«Solo voz; reutilizar música
+  del canal»**. La producción y el gasto de voz sí estaban autorizados en este hilo;
+  eso no marca el guion ni el video como aprobados para publicación. La animación
+  ya está completa, con pruebas registradas en `episodios/002-el-nino/recursos.md`.
+
 - **Los últimos 6 s de la pantalla final quedan en silencio**: la pista generada termina con su
   propio fundido a los 8:01 y el video dura 8:07. Arreglarlo requiere regenerar o extender la
   música (gasta créditos) o acortar la pantalla final.
@@ -314,6 +400,10 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
 | 2026-12-05 | Shorts originales "¿Qué pasaría si…?" de 30 s: ideas 1 (Sol), 2 (túnel), 6 (nube) y 8 (ajolote) | Elegidas por el usuario entre ocho ideas |
 | 2026-12-05 | Guiones v1 de los Shorts 004, 005, 006 y 007 aprobados | Revisados por el usuario ("apruebo los 4") |
 | 2026-12-05 | Narración v1 de los Shorts 004–007 aprobada; animarlos "entretenidos y con un fondo correspondiente a lo que se habla" | Escuchada por el usuario ("apruebo las 4 genera las animaciones…") |
+| 2026-12-05 | Nombre del canal: **Curiosolote**, identificador **@Curiosolote** | Elegido por el usuario entre Ajolote Sapiens (la recomendada), Curiosolote y La Lupa de Ajo. "Ajolab" y "El Ajolote Curioso" ya existían en YouTube; "Ciencia con Ajo" se confundía con canales de cocina |
+| 2026-12-05 | La descripción del canal promete "Cada semana, una pregunta nueva" (vale un video largo o un Short) | Elegida por el usuario; los créditos de ElevenLabs alcanzan para unos 4 videos largos con música por mes |
+| 2026-12-05 | Identidad del canal v1 aprobada, con la foto de perfil B (fondo turquesa) | Revisada por el usuario en la lámina de vista previa ("turquesa y apruebo todo"); la B se distingue en los temas claro y oscuro de YouTube y a 24 px |
+| 2026-12-05 | Se saca la promesa "Cada semana, una pregunta nueva" (reemplaza la decisión de arriba); lema nuevo: **"Tú preguntas, Ajo investiga"** | Al usuario no le gustó prometer un video por semana; eligió el lema entre cuatro opciones (era el recomendado). Invita a dejar preguntas en los comentarios |
 
 ### Técnicas (tomadas durante el trabajo, sin objeción del usuario)
 
@@ -335,6 +425,8 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
 | 2026-12-03 | Recursos externos que aparecen después del guion aprobado se anotan en `episodios/<NNN-slug>/recursos.md` | El guion aprobado es de solo lectura |
 | 2026-12-03 | Música: una pista completa generada por tramos (no un loop), nivelada por tramo, unos 13 dB debajo de la voz, +5 dB en las pausas, corte en seco en "¡DE GOLPE!" | "No tan invasiva" y sin repetición; el corte refuerza el frenazo |
 | 2026-12-05 | Cada Short original (no recortado de un video largo) lleva su propio número de episodio: 004–007. Guion `<NNN-slug>-guion-v1.md`, composición `Ep<NNN>-Short-v1`, exportado `<NNN-slug>-short-v1.mp4` | Así `narrar.mjs` y la estructura de carpetas funcionan igual que con los videos largos. El número es interno |
+| 2026-12-05 | Shorts 004–007: duración = narración + 6 fotogramas antes, 8 entre escenas y 18 al final; zona segura vertical (nada importante abajo de 1.500 ni a la derecha de 950); el último cuadro repite el primero | El loop de los Shorts y los botones de YouTube |
+| 2026-12-05 | Música de los Shorts 004–007: tramos de la pista del 001 (generada con el plan Starter) | Música con licencia sin gastar créditos; si el usuario quiere una propia, se genera preguntando antes |
 
 ## Historial
 
@@ -473,3 +565,35 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
 - El usuario aprobó las cuatro narraciones y pidió las animaciones, "entretenidas y con un fondo
   correspondiente a lo que se habla". Narraciones protegidas como solo lectura y commit
   "Aprobado: 004–007 narración v1".
+- El usuario pidió centrarse en armar el canal de YouTube (nombre, descripción, foto, portada, hashtags).
+  Se revisó en YouTube qué nombres estaban libres y el usuario eligió **Curiosolote** (@Curiosolote) y la
+  promesa "Cada semana, una pregunta nueva". Se dibujaron en Remotion la foto de perfil (Ajo con lupa
+  llenando el círculo, en dos fondos), el banner (nombre, Ajo, lema y promesa dentro de la zona segura;
+  Tierra, Luna y Saturno a los costados; Sol y Voyager solo en televisor) y la marca de agua, con una lámina
+  que muestra cada recorte y la foto a 98, 40 y 24 px en los temas claro y oscuro de YouTube. Se escribieron
+  la descripción, el texto corto, las palabras clave, las reglas de hashtags, los valores de subida y la
+  lista de configuración (`canal/youtube/canal-youtube-v1.md`). No se gastaron créditos. `npm run lint`
+  pasa sin errores. Todo en borrador.
+- El usuario eligió la foto de perfil turquesa y aprobó todo ("turquesa y apruebo todo"). Se marcó como
+  aprobado y se protegieron como solo lectura (`attrib +R`) todos los archivos de `canal/youtube/`.
+  Commit `4433b31` ("Aprobado: canal YouTube v1") solo con `canal/youtube/`, `src/canal/youtube-v1/` y
+  `CLAUDE.md`; `src/Root.tsx` y esta bitácora quedaron afuera porque mezclan trabajo de otras sesiones.
+- El usuario pidió configurar el canal en YouTube Studio desde su Chrome. Su cuenta personal solo tenía su
+  canal propio; se empezó a crear ahí un canal nuevo, pero el usuario frenó antes de confirmar (no se creó
+  nada) porque tenía una cuenta de Google dedicada. Con esa cuenta ya había creado "Curiosolote"
+  (@Curiosolote) y subido la foto. Entró él con su contraseña y Claude cargó el resto (detalle en "Próxima
+  tarea"). La página pública del canal muestra banner, foto, nombre, identificador y descripción.
+- Al usuario no le gustó prometer un video por semana y eligió el lema "Tú preguntas, Ajo investiga". Se hizo
+  la v2 (borrador) del banner y de los textos sin tocar la v1 aprobada; `npm run lint` pasa sin errores. Preguntó
+  qué país de residencia poner y si conviene una VPN: el país real, sin VPN.
+- El usuario aprobó la v2 y pidió cargarla ("Sí, apruebo y carga"). Se marcó como aprobada, Claude cargó en
+  YouTube Studio el banner v2, la descripción del canal y la plantilla de descripción de subida, y se comprobó
+  en la página pública y en la configuración guardada. `banner-v2.png` y `canal-youtube-v2.md` quedaron en
+  solo lectura.
+- Se animaron los cuatro Shorts (004–007, v1 en borrador): composiciones `Ep004-Short-v1` a
+  `Ep007-Short-v1`, cada una con su fondo (espacio, la Tierra cortada al medio, cielo y calle con niebla,
+  canal de Xochimilco), Ajo como protagonista y animaciones sincronizadas con cada palabra de la
+  narración aprobada. Piezas comunes nuevas en `src/comun/shorts/`; `hoja.ps1` acepta ancho y alto
+  de cuadro para hojas verticales. Música: tramos de la pista del 001; sin efectos (gastarían créditos).
+  Se revisaron fotogramas de los cuatro (hojas en `episodios/<slug>/revision-v1/`) y se corrigieron
+  textos encimados o cortados y tamaños de Ajo. `npm run lint` pasa sin errores. No se exportó ningún MP4.

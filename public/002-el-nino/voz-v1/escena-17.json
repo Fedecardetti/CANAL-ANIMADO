@@ -1,0 +1,217 @@
+{
+ "escena": 17,
+ "nombre": "Cierre",
+ "texto": "Así que, si esta Navidad llueve donde casi nunca llueve, hace un calor raro o el río de tu ciudad está más bajo que nunca, ya sabes quién llegó. ¿Cómo se está sintiendo El Niño en tu país? Cuéntanos en los comentarios.",
+ "palabras": [
+  {
+   "palabra": "Así",
+   "inicio": 0,
+   "fin": 0.28
+  },
+  {
+   "palabra": "que,",
+   "inicio": 0.32,
+   "fin": 0.72
+  },
+  {
+   "palabra": "si",
+   "inicio": 0.8,
+   "fin": 0.88
+  },
+  {
+   "palabra": "esta",
+   "inicio": 1,
+   "fin": 1.12
+  },
+  {
+   "palabra": "Navidad",
+   "inicio": 1.2,
+   "fin": 1.68
+  },
+  {
+   "palabra": "llueve",
+   "inicio": 1.72,
+   "fin": 2.08
+  },
+  {
+   "palabra": "donde",
+   "inicio": 2.16,
+   "fin": 2.4
+  },
+  {
+   "palabra": "casi",
+   "inicio": 2.48,
+   "fin": 2.8
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 2.88,
+   "fin": 3.2
+  },
+  {
+   "palabra": "llueve,",
+   "inicio": 3.28,
+   "fin": 3.92
+  },
+  {
+   "palabra": "hace",
+   "inicio": 4,
+   "fin": 4.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.32,
+   "fin": 4.4
+  },
+  {
+   "palabra": "calor",
+   "inicio": 4.48,
+   "fin": 4.72
+  },
+  {
+   "palabra": "raro",
+   "inicio": 4.8,
+   "fin": 5.28
+  },
+  {
+   "palabra": "o",
+   "inicio": 5.32,
+   "fin": 5.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.44,
+   "fin": 5.52
+  },
+  {
+   "palabra": "río",
+   "inicio": 5.6,
+   "fin": 5.76
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.84,
+   "fin": 5.92
+  },
+  {
+   "palabra": "tu",
+   "inicio": 6,
+   "fin": 6.08
+  },
+  {
+   "palabra": "ciudad",
+   "inicio": 6.12,
+   "fin": 6.4
+  },
+  {
+   "palabra": "está",
+   "inicio": 6.48,
+   "fin": 6.8
+  },
+  {
+   "palabra": "más",
+   "inicio": 6.84,
+   "fin": 7.04
+  },
+  {
+   "palabra": "bajo",
+   "inicio": 7.12,
+   "fin": 7.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.44,
+   "fin": 7.6
+  },
+  {
+   "palabra": "nunca,",
+   "inicio": 7.64,
+   "fin": 8.36
+  },
+  {
+   "palabra": "ya",
+   "inicio": 8.4,
+   "fin": 8.56
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 8.64,
+   "fin": 9.04
+  },
+  {
+   "palabra": "quién",
+   "inicio": 9.12,
+   "fin": 9.36
+  },
+  {
+   "palabra": "llegó.",
+   "inicio": 9.4,
+   "fin": 10.7
+  },
+  {
+   "palabra": "¿Cómo",
+   "inicio": 10.76,
+   "fin": 10.88
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.92,
+   "fin": 10.96
+  },
+  {
+   "palabra": "está",
+   "inicio": 11.04,
+   "fin": 11.28
+  },
+  {
+   "palabra": "sintiendo",
+   "inicio": 11.32,
+   "fin": 11.84
+  },
+  {
+   "palabra": "El",
+   "inicio": 11.92,
+   "fin": 12
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 12.12,
+   "fin": 12.32
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.36,
+   "fin": 12.4
+  },
+  {
+   "palabra": "tu",
+   "inicio": 12.48,
+   "fin": 12.56
+  },
+  {
+   "palabra": "país?",
+   "inicio": 12.64,
+   "fin": 13.4
+  },
+  {
+   "palabra": "Cuéntanos",
+   "inicio": 13.44,
+   "fin": 13.84
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.92,
+   "fin": 13.96
+  },
+  {
+   "palabra": "los",
+   "inicio": 14,
+   "fin": 14.08
+  },
+  {
+   "palabra": "comentarios.",
+   "inicio": 14.16,
+   "fin": 15.28
+  }
+ ]
+}

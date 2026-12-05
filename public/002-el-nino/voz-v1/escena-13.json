@@ -1,0 +1,392 @@
+{
+ "escena": 13,
+ "nombre": "Del otro lado del mundo",
+ "texto": "Y no termina en nuestro continente. Del otro lado del Pacífico, Indonesia y Australia tienden a sufrir sequías, igual que el sur de África. En el Atlántico suele haber menos huracanes. Y bajo el agua, los corales sufren. Cuando el mar se calienta demasiado, expulsan las algas que les dan color y alimento, y se quedan blancos. Desde mil novecientos noventa y ocho, cada Niño fuerte vino acompañado de un blanqueamiento de corales en todo el mundo.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.16,
+   "fin": 0.24
+  },
+  {
+   "palabra": "termina",
+   "inicio": 0.32,
+   "fin": 0.72
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.76,
+   "fin": 0.8
+  },
+  {
+   "palabra": "nuestro",
+   "inicio": 0.84,
+   "fin": 1.12
+  },
+  {
+   "palabra": "continente.",
+   "inicio": 1.2,
+   "fin": 2.32
+  },
+  {
+   "palabra": "Del",
+   "inicio": 2.4,
+   "fin": 2.48
+  },
+  {
+   "palabra": "otro",
+   "inicio": 2.56,
+   "fin": 2.8
+  },
+  {
+   "palabra": "lado",
+   "inicio": 2.84,
+   "fin": 3.04
+  },
+  {
+   "palabra": "del",
+   "inicio": 3.12,
+   "fin": 3.2
+  },
+  {
+   "palabra": "Pacífico,",
+   "inicio": 3.28,
+   "fin": 4.08
+  },
+  {
+   "palabra": "Indonesia",
+   "inicio": 4.16,
+   "fin": 4.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.84,
+   "fin": 4.88
+  },
+  {
+   "palabra": "Australia",
+   "inicio": 4.96,
+   "fin": 5.6
+  },
+  {
+   "palabra": "tienden",
+   "inicio": 5.64,
+   "fin": 5.92
+  },
+  {
+   "palabra": "a",
+   "inicio": 6,
+   "fin": 6.04
+  },
+  {
+   "palabra": "sufrir",
+   "inicio": 6.08,
+   "fin": 6.48
+  },
+  {
+   "palabra": "sequías,",
+   "inicio": 6.64,
+   "fin": 7.4
+  },
+  {
+   "palabra": "igual",
+   "inicio": 7.44,
+   "fin": 7.84
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.88,
+   "fin": 7.92
+  },
+  {
+   "palabra": "el",
+   "inicio": 8,
+   "fin": 8.08
+  },
+  {
+   "palabra": "sur",
+   "inicio": 8.16,
+   "fin": 8.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.4,
+   "fin": 8.48
+  },
+  {
+   "palabra": "África.",
+   "inicio": 8.56,
+   "fin": 9.547
+  },
+  {
+   "palabra": "En",
+   "inicio": 9.573,
+   "fin": 9.6
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.68,
+   "fin": 9.76
+  },
+  {
+   "palabra": "Atlántico",
+   "inicio": 9.88,
+   "fin": 10.4
+  },
+  {
+   "palabra": "suele",
+   "inicio": 10.44,
+   "fin": 10.64
+  },
+  {
+   "palabra": "haber",
+   "inicio": 10.72,
+   "fin": 11.04
+  },
+  {
+   "palabra": "menos",
+   "inicio": 11.12,
+   "fin": 11.44
+  },
+  {
+   "palabra": "huracanes.",
+   "inicio": 11.493,
+   "fin": 12.52
+  },
+  {
+   "palabra": "Y",
+   "inicio": 12.56,
+   "fin": 12.64
+  },
+  {
+   "palabra": "bajo",
+   "inicio": 12.68,
+   "fin": 12.88
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.96,
+   "fin": 13.04
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 13.12,
+   "fin": 13.64
+  },
+  {
+   "palabra": "los",
+   "inicio": 13.68,
+   "fin": 13.84
+  },
+  {
+   "palabra": "corales",
+   "inicio": 13.92,
+   "fin": 14.4
+  },
+  {
+   "palabra": "sufren.",
+   "inicio": 14.48,
+   "fin": 15.56
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 15.6,
+   "fin": 15.84
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.88,
+   "fin": 15.92
+  },
+  {
+   "palabra": "mar",
+   "inicio": 16,
+   "fin": 16.16
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.24,
+   "fin": 16.32
+  },
+  {
+   "palabra": "calienta",
+   "inicio": 16.4,
+   "fin": 16.76
+  },
+  {
+   "palabra": "demasiado,",
+   "inicio": 16.8,
+   "fin": 17.787
+  },
+  {
+   "palabra": "expulsan",
+   "inicio": 17.893,
+   "fin": 18.24
+  },
+  {
+   "palabra": "las",
+   "inicio": 18.32,
+   "fin": 18.48
+  },
+  {
+   "palabra": "algas",
+   "inicio": 18.56,
+   "fin": 18.88
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.92,
+   "fin": 18.96
+  },
+  {
+   "palabra": "les",
+   "inicio": 19.04,
+   "fin": 19.12
+  },
+  {
+   "palabra": "dan",
+   "inicio": 19.2,
+   "fin": 19.36
+  },
+  {
+   "palabra": "color",
+   "inicio": 19.44,
+   "fin": 19.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.84,
+   "fin": 19.92
+  },
+  {
+   "palabra": "alimento,",
+   "inicio": 20,
+   "fin": 20.84
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.88,
+   "fin": 20.92
+  },
+  {
+   "palabra": "se",
+   "inicio": 20.96,
+   "fin": 21.12
+  },
+  {
+   "palabra": "quedan",
+   "inicio": 21.16,
+   "fin": 21.52
+  },
+  {
+   "palabra": "blancos.",
+   "inicio": 21.6,
+   "fin": 22.907
+  },
+  {
+   "palabra": "Desde",
+   "inicio": 23.013,
+   "fin": 23.12
+  },
+  {
+   "palabra": "mil",
+   "inicio": 23.2,
+   "fin": 23.28
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 23.32,
+   "fin": 23.92
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 24,
+   "fin": 24.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.4,
+   "fin": 24.44
+  },
+  {
+   "palabra": "ocho,",
+   "inicio": 24.48,
+   "fin": 25
+  },
+  {
+   "palabra": "cada",
+   "inicio": 25.04,
+   "fin": 25.28
+  },
+  {
+   "palabra": "Niño",
+   "inicio": 25.36,
+   "fin": 25.68
+  },
+  {
+   "palabra": "fuerte",
+   "inicio": 25.72,
+   "fin": 26.16
+  },
+  {
+   "palabra": "vino",
+   "inicio": 26.2,
+   "fin": 26.4
+  },
+  {
+   "palabra": "acompañado",
+   "inicio": 26.52,
+   "fin": 27.04
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.12,
+   "fin": 27.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 27.28,
+   "fin": 27.36
+  },
+  {
+   "palabra": "blanqueamiento",
+   "inicio": 27.44,
+   "fin": 28.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.24,
+   "fin": 28.32
+  },
+  {
+   "palabra": "corales",
+   "inicio": 28.4,
+   "fin": 28.88
+  },
+  {
+   "palabra": "en",
+   "inicio": 28.96,
+   "fin": 29.2
+  },
+  {
+   "palabra": "todo",
+   "inicio": 29.32,
+   "fin": 29.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.52,
+   "fin": 29.6
+  },
+  {
+   "palabra": "mundo.",
+   "inicio": 29.68,
+   "fin": 30.64
+  }
+ ]
+}

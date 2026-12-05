@@ -1,0 +1,48 @@
+EPISODIO 001 — PAQUETE DE PUBLICACIÓN v1
+Estado: borrador, pendiente de aprobación del usuario. Nada publicado.
+
+PARA EL VIDEO LARGO
+Video: ../exportado/001-si-la-tierra-dejara-de-girar-v1.mp4
+Portada: ../portada/001-si-la-tierra-dejara-de-girar-portada-v1.png
+Título elegido: ¿Y si la Tierra dejara de girar?
+Descripción para copiar, con capítulos y fuentes: descripcion-v1.txt
+Etiquetas para copiar: etiquetas-v1.txt
+Subtítulos en español para importar con tiempos: ../subtitulos/001-si-la-tierra-dejara-de-girar-subtitulos-v1.srt
+
+El video largo conserva los subtítulos como archivo separado para no tapar infografías.
+Los Shorts llevan subtítulos visibles y también tienen un SRT independiente.
+La pantalla final dura 14 segundos, desde 07:47,1 hasta 08:01,1; en YouTube se superponen los elementos de suscripción y video sugerido. Si este es el primer video del canal, el espacio del video sugerido se podrá usar cuando haya otro publicado.
+
+TÍTULO Y PORTADA COMO CONJUNTO
+Portada: «¡ALTO!» sobre la Tierra y «¡TODO SIGUE!» junto a Ajo sorprendido, con una flecha que representa la inercia. Fondo oscuro, texto crema y ámbar. La imagen no repite el título.
+Se analizaron diez títulos con .agents/skills/yt-package/title.py. Los tres mejor considerados:
+1. ¿Y si la Tierra dejara de girar? — 32 caracteres, 98/100. Elegido: cabe en el umbral móvil orientativo. El script penaliza que no haya un número; no hace falta añadir uno a esta pregunta.
+2. Si la Tierra se detuviera: ¿qué pasaría? — 40 caracteres, 98/100. Alternativa conservada; mismo aviso de ausencia de cifra.
+3. La Tierra se detiene: tú sigues a 1.674 km/h — 44 caracteres, 98/100. Descartado: posible corte móvil y la cifra solo corresponde al ecuador, condición que el título omite.
+Los puntajes son comprobaciones mecánicas de una herramienta en inglés; no predicen visitas ni CTR. El candidato que decía «día eterno» se descartó por impreciso: el episodio explica un día de un año.
+
+CONSULTAS QUE ORIENTAN LA DESCRIPCIÓN
+«qué pasaría si la Tierra dejara de girar»
+«rotación de la Tierra»
+«la Luna está frenando la Tierra»
+Las dos primeras líneas de la descripción incluyen estos conceptos. Los capítulos salen del montaje real, no de los tiempos estimados del guion.
+Reglas de capítulos verificadas: https://support.google.com/youtube/answer/9884579?hl=es
+
+SHORTS
+Textos para cada pieza: shorts-publicacion-v1.txt
+Archivos: ../exportado/001-si-la-tierra-dejara-de-girar-short-v1.mp4
+          ../exportado/001-si-la-tierra-dejara-de-girar-short-02-v1.mp4
+          ../exportado/001-si-la-tierra-dejara-de-girar-short-03-v1.mp4
+El primero conserva el ID Ep001-Short-v1; los otros usan Ep001-Short02-v1 y Ep001-Short03-v1 para distinguir piezas, no versiones.
+
+CAMBIOS DEL BORRADOR
+Pantalla final recortada seis segundos, sin gastar créditos musicales.
+Tres efectos discretos en viento, océano y balanza: 80 créditos de ElevenLabs.
+Guion, voz, paleta y personaje aprobados conservados sin cambios.
+
+REPRODUCIR LOS DERIVADOS
+node herramientas/preparar-publicacion-001.mjs
+El script comprueba la igualdad de duraciones entre escenas y montaje, cada palabra contra el texto de narración, el orden de los tiempos, los límites de los subtítulos y las reglas de capítulos.
+Para exportar de nuevo el video completo desde el código, usar el comando habitual de CLAUDE.md; --overwrite solo mientras siga en borrador.
+
+La aprobación final y la publicación las hace el usuario. ¿Lo aprobás o querés ajustes?

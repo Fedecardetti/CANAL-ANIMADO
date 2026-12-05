@@ -40,6 +40,31 @@ const GorroChefInner: React.FC<AccesorioProps> = ({color, voltear, style}) => (
   </Lienzo>
 );
 
+// Auriculares grandes, sobre la cabeza (vincha arriba y una almohadilla a cada lado).
+const AuricularesInner: React.FC<AccesorioProps> = ({color, voltear, style}) => (
+  <Lienzo voltear={voltear} style={style}>
+    <path d="M 74 236 Q 66 118 180 112 Q 294 118 286 236" stroke="#2b3160" strokeWidth={16} strokeLinecap="round" fill="none" />
+    <rect x={52} y={206} width={40} height={70} rx={16} fill={color} />
+    <rect x={268} y={206} width={40} height={70} rx={16} fill={color} />
+    <rect x={60} y={216} width={10} height={50} rx={5} fill="#ffffff" opacity={0.25} />
+    <rect x={276} y={216} width={10} height={50} rx={5} fill="#ffffff" opacity={0.25} />
+  </Lienzo>
+);
+
+// Radio de mano, en la mano derecha de la pose "reposo" (la mano queda en x = 260, y = 446).
+const RadioInner: React.FC<AccesorioProps> = ({color, voltear, style}) => (
+  <Lienzo voltear={voltear} style={style}>
+    <line x1={274} y1={392} x2={274} y2={338} stroke="#2b3160" strokeWidth={7} strokeLinecap="round" />
+    <circle cx={274} cy={336} r={7} fill="#e63946" />
+    <rect x={238} y={388} width={50} height={78} rx={12} fill={color} />
+    <rect x={246} y={398} width={34} height={20} rx={5} fill="#a8e6df" />
+    {[428, 438, 448].map((y) => (
+      <line key={`rejilla-${y}`} x1={248} y1={y} x2={278} y2={y} stroke="#0b0d17" strokeOpacity={0.35} strokeWidth={4} strokeLinecap="round" />
+    ))}
+    <circle cx={248} cy={452} r={13} fill="#f6a5c0" />
+  </Lienzo>
+);
+
 const schemaAccesorio = (color: string) =>
   ({
     color: {type: 'color', default: color, description: 'Color'},
@@ -56,4 +81,16 @@ export const GorroChef = Interactive.create({
   Component: GorroChefInner,
   layout: 'none',
   schema: schemaAccesorio('#fff9ee'),
+});
+
+export const Auriculares = Interactive.create({
+  Component: AuricularesInner,
+  layout: 'none',
+  schema: schemaAccesorio('#2a9d8f'),
+});
+
+export const Radio = Interactive.create({
+  Component: RadioInner,
+  layout: 'none',
+  schema: schemaAccesorio('#2b3160'),
 });

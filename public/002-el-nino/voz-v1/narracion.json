@@ -1,0 +1,110 @@
+{
+ "episodio": "002-el-nino",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Gancho",
+   "archivo": "escena-01.mp3",
+   "duracion": 13.400816
+  },
+  {
+   "escena": 2,
+   "nombre": "La promesa",
+   "archivo": "escena-02.mp3",
+   "duracion": 17.789388
+  },
+  {
+   "escena": 3,
+   "nombre": "Un nombre de Navidad",
+   "archivo": "escena-03.mp3",
+   "duracion": 30.197551
+  },
+  {
+   "escena": 4,
+   "nombre": "Un océano en pendiente",
+   "archivo": "escena-04.mp3",
+   "duracion": 33.227755
+  },
+  {
+   "escena": 5,
+   "nombre": "El regalo del agua fría",
+   "archivo": "escena-05.mp3",
+   "duracion": 33.802449
+  },
+  {
+   "escena": 6,
+   "nombre": "La lluvia sigue al calor",
+   "archivo": "escena-06.mp3",
+   "duracion": 29.727347
+  },
+  {
+   "escena": 7,
+   "nombre": "Llega El Niño",
+   "archivo": "escena-07.mp3",
+   "duracion": 31.320816
+  },
+  {
+   "escena": 8,
+   "nombre": "Un círculo que se alimenta solo",
+   "archivo": "escena-08.mp3",
+   "duracion": 29.884082
+  },
+  {
+   "escena": 9,
+   "nombre": "Cómo se mide",
+   "archivo": "escena-09.mp3",
+   "duracion": 26.67102
+  },
+  {
+   "escena": 10,
+   "nombre": "El más fuerte desde 1950",
+   "archivo": "escena-10.mp3",
+   "duracion": 35.709388
+  },
+  {
+   "escena": 11,
+   "nombre": "Lluvia en el desierto",
+   "archivo": "escena-11.mp3",
+   "duracion": 32.026122
+  },
+  {
+   "escena": 12,
+   "nombre": "El resto de Latinoamérica",
+   "archivo": "escena-12.mp3",
+   "duracion": 40.75102
+  },
+  {
+   "escena": 13,
+   "nombre": "Del otro lado del mundo",
+   "archivo": "escena-13.mp3",
+   "duracion": 30.589388
+  },
+  {
+   "escena": 14,
+   "nombre": "Un empujón de calor",
+   "archivo": "escena-14.mp3",
+   "duracion": 42.840816
+  },
+  {
+   "escena": 15,
+   "nombre": "La gran incógnita",
+   "archivo": "escena-15.mp3",
+   "duracion": 33.959184
+  },
+  {
+   "escena": 16,
+   "nombre": "¿Cuánto va a durar?",
+   "archivo": "escena-16.mp3",
+   "duracion": 35.552653
+  },
+  {
+   "escena": 17,
+   "nombre": "Cierre",
+   "archivo": "escena-17.mp3",
+   "duracion": 15.229388
+  }
+ ]
+}

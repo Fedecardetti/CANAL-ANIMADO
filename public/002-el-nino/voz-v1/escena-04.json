@@ -1,0 +1,457 @@
+{
+ "escena": 4,
+ "nombre": "Un océano en pendiente",
+ "texto": "Primero, veamos un año normal. Sobre el ecuador soplan los vientos alisios, de este a oeste: de Sudamérica hacia Asia. Y van empujando el agua de la superficie, que es la más tibia. Como cuando soplas la sopa y se te va hacia el otro lado del plato. Tanto la empujan que el agua tibia se amontona del lado de Asia. Frente a Indonesia, el mar está unos ocho grados más caliente que frente a Sudamérica. Y su nivel está medio metro más alto. Sí: el océano tiene una pendiente.",
+ "palabras": [
+  {
+   "palabra": "Primero,",
+   "inicio": 0,
+   "fin": 0.64
+  },
+  {
+   "palabra": "veamos",
+   "inicio": 0.72,
+   "fin": 1.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.16,
+   "fin": 1.2
+  },
+  {
+   "palabra": "año",
+   "inicio": 1.28,
+   "fin": 1.44
+  },
+  {
+   "palabra": "normal.",
+   "inicio": 1.52,
+   "fin": 2.48
+  },
+  {
+   "palabra": "Sobre",
+   "inicio": 2.52,
+   "fin": 2.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.84,
+   "fin": 2.88
+  },
+  {
+   "palabra": "ecuador",
+   "inicio": 2.96,
+   "fin": 3.44
+  },
+  {
+   "palabra": "soplan",
+   "inicio": 3.547,
+   "fin": 3.76
+  },
+  {
+   "palabra": "los",
+   "inicio": 3.84,
+   "fin": 4
+  },
+  {
+   "palabra": "vientos",
+   "inicio": 4.04,
+   "fin": 4.4
+  },
+  {
+   "palabra": "alisios,",
+   "inicio": 4.48,
+   "fin": 5.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.36,
+   "fin": 5.44
+  },
+  {
+   "palabra": "este",
+   "inicio": 5.52,
+   "fin": 5.92
+  },
+  {
+   "palabra": "a",
+   "inicio": 6,
+   "fin": 6.08
+  },
+  {
+   "palabra": "oeste:",
+   "inicio": 6.16,
+   "fin": 7
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.04,
+   "fin": 7.12
+  },
+  {
+   "palabra": "Sudamérica",
+   "inicio": 7.16,
+   "fin": 7.92
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 8,
+   "fin": 8.24
+  },
+  {
+   "palabra": "Asia.",
+   "inicio": 8.32,
+   "fin": 9.16
+  },
+  {
+   "palabra": "Y",
+   "inicio": 9.2,
+   "fin": 9.24
+  },
+  {
+   "palabra": "van",
+   "inicio": 9.28,
+   "fin": 9.36
+  },
+  {
+   "palabra": "empujando",
+   "inicio": 9.44,
+   "fin": 10
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.08,
+   "fin": 10.16
+  },
+  {
+   "palabra": "agua",
+   "inicio": 10.28,
+   "fin": 10.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.44,
+   "fin": 10.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.56,
+   "fin": 10.64
+  },
+  {
+   "palabra": "superficie,",
+   "inicio": 10.8,
+   "fin": 11.56
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.6,
+   "fin": 11.68
+  },
+  {
+   "palabra": "es",
+   "inicio": 11.76,
+   "fin": 11.92
+  },
+  {
+   "palabra": "la",
+   "inicio": 12,
+   "fin": 12.08
+  },
+  {
+   "palabra": "más",
+   "inicio": 12.12,
+   "fin": 12.32
+  },
+  {
+   "palabra": "tibia.",
+   "inicio": 12.4,
+   "fin": 13.28
+  },
+  {
+   "palabra": "Como",
+   "inicio": 13.36,
+   "fin": 13.44
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 13.52,
+   "fin": 13.76
+  },
+  {
+   "palabra": "soplas",
+   "inicio": 13.84,
+   "fin": 14.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.24,
+   "fin": 14.32
+  },
+  {
+   "palabra": "sopa",
+   "inicio": 14.4,
+   "fin": 14.72
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.76,
+   "fin": 14.8
+  },
+  {
+   "palabra": "se",
+   "inicio": 14.88,
+   "fin": 14.96
+  },
+  {
+   "palabra": "te",
+   "inicio": 15.04,
+   "fin": 15.12
+  },
+  {
+   "palabra": "va",
+   "inicio": 15.2,
+   "fin": 15.28
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 15.36,
+   "fin": 15.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.56,
+   "fin": 15.6
+  },
+  {
+   "palabra": "otro",
+   "inicio": 15.68,
+   "fin": 15.92
+  },
+  {
+   "palabra": "lado",
+   "inicio": 15.96,
+   "fin": 16.16
+  },
+  {
+   "palabra": "del",
+   "inicio": 16.24,
+   "fin": 16.32
+  },
+  {
+   "palabra": "plato.",
+   "inicio": 16.4,
+   "fin": 17.227
+  },
+  {
+   "palabra": "Tanto",
+   "inicio": 17.253,
+   "fin": 17.6
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.64,
+   "fin": 17.68
+  },
+  {
+   "palabra": "empujan",
+   "inicio": 17.8,
+   "fin": 18.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.4,
+   "fin": 18.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.52,
+   "fin": 18.56
+  },
+  {
+   "palabra": "agua",
+   "inicio": 18.64,
+   "fin": 18.88
+  },
+  {
+   "palabra": "tibia",
+   "inicio": 18.96,
+   "fin": 19.28
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.36,
+   "fin": 19.44
+  },
+  {
+   "palabra": "amontona",
+   "inicio": 19.52,
+   "fin": 20.08
+  },
+  {
+   "palabra": "del",
+   "inicio": 20.16,
+   "fin": 20.24
+  },
+  {
+   "palabra": "lado",
+   "inicio": 20.32,
+   "fin": 20.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.64,
+   "fin": 20.72
+  },
+  {
+   "palabra": "Asia.",
+   "inicio": 20.8,
+   "fin": 21.68
+  },
+  {
+   "palabra": "Frente",
+   "inicio": 21.72,
+   "fin": 22
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.04,
+   "fin": 22.08
+  },
+  {
+   "palabra": "Indonesia,",
+   "inicio": 22.16,
+   "fin": 23
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.04,
+   "fin": 23.12
+  },
+  {
+   "palabra": "mar",
+   "inicio": 23.2,
+   "fin": 23.28
+  },
+  {
+   "palabra": "está",
+   "inicio": 23.36,
+   "fin": 23.56
+  },
+  {
+   "palabra": "unos",
+   "inicio": 23.6,
+   "fin": 23.92
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 24,
+   "fin": 24.24
+  },
+  {
+   "palabra": "grados",
+   "inicio": 24.32,
+   "fin": 24.64
+  },
+  {
+   "palabra": "más",
+   "inicio": 24.72,
+   "fin": 24.96
+  },
+  {
+   "palabra": "caliente",
+   "inicio": 25.08,
+   "fin": 25.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.52,
+   "fin": 25.6
+  },
+  {
+   "palabra": "frente",
+   "inicio": 25.68,
+   "fin": 25.92
+  },
+  {
+   "palabra": "a",
+   "inicio": 26,
+   "fin": 26.04
+  },
+  {
+   "palabra": "Sudamérica.",
+   "inicio": 26.08,
+   "fin": 27.147
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.173,
+   "fin": 27.2
+  },
+  {
+   "palabra": "su",
+   "inicio": 27.28,
+   "fin": 27.36
+  },
+  {
+   "palabra": "nivel",
+   "inicio": 27.56,
+   "fin": 27.76
+  },
+  {
+   "palabra": "está",
+   "inicio": 27.84,
+   "fin": 28.24
+  },
+  {
+   "palabra": "medio",
+   "inicio": 28.36,
+   "fin": 28.64
+  },
+  {
+   "palabra": "metro",
+   "inicio": 28.84,
+   "fin": 29.04
+  },
+  {
+   "palabra": "más",
+   "inicio": 29.08,
+   "fin": 29.28
+  },
+  {
+   "palabra": "alto.",
+   "inicio": 29.36,
+   "fin": 30.12
+  },
+  {
+   "palabra": "Sí:",
+   "inicio": 30.16,
+   "fin": 30.773
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.827,
+   "fin": 30.88
+  },
+  {
+   "palabra": "océano",
+   "inicio": 31,
+   "fin": 31.44
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 31.52,
+   "fin": 31.76
+  },
+  {
+   "palabra": "una",
+   "inicio": 31.84,
+   "fin": 32.08
+  },
+  {
+   "palabra": "pendiente.",
+   "inicio": 32.2,
+   "fin": 33.28
+  }
+ ]
+}

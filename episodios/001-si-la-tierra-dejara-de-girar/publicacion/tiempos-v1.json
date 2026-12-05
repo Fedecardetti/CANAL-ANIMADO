@@ -1,0 +1,157 @@
+{
+  "fps": 30,
+  "totalFotogramas": 14433,
+  "inicios": [
+    0,
+    317,
+    856,
+    1705,
+    2812,
+    3706,
+    4216,
+    4945,
+    5735,
+    6934,
+    7605,
+    8468,
+    9055,
+    10112,
+    11056,
+    12059,
+    12653,
+    13579,
+    14013
+  ],
+  "duraciones": [
+    329,
+    551,
+    861,
+    1119,
+    906,
+    522,
+    741,
+    802,
+    1211,
+    683,
+    875,
+    599,
+    1069,
+    956,
+    1015,
+    606,
+    938,
+    446,
+    420
+  ],
+  "capitulos": [
+    {
+      "segundos": 0,
+      "nombre": "Si la Tierra se detuviera"
+    },
+    {
+      "segundos": 28,
+      "nombre": "Por qué no sentimos girar"
+    },
+    {
+      "segundos": 56,
+      "nombre": "A qué velocidad viajamos"
+    },
+    {
+      "segundos": 93,
+      "nombre": "El frenazo y sus consecuencias"
+    },
+    {
+      "segundos": 140,
+      "nombre": "El viento y los océanos"
+    },
+    {
+      "segundos": 191,
+      "nombre": "Si se detuviera despacio"
+    },
+    {
+      "segundos": 231,
+      "nombre": "Un día de un año"
+    },
+    {
+      "segundos": 253,
+      "nombre": "El mar cambiaría de lugar"
+    },
+    {
+      "segundos": 301,
+      "nombre": "Cambiarían el clima y tu peso"
+    },
+    {
+      "segundos": 337,
+      "nombre": "La incógnita del campo magnético"
+    },
+    {
+      "segundos": 368,
+      "nombre": "La Luna ya nos frena"
+    },
+    {
+      "segundos": 401,
+      "nombre": "Los días de los dinosaurios"
+    },
+    {
+      "segundos": 421,
+      "nombre": "¿Se detendrá algún día?"
+    },
+    {
+      "segundos": 452,
+      "nombre": "El café sigue en orden"
+    }
+  ],
+  "shorts": [
+    {
+      "id": 1,
+      "titulo": "La Tierra gira. ¿Por qué no lo sientes?",
+      "segmentos": [
+        {
+          "escena": 3,
+          "desde": 69,
+          "hasta": 861,
+          "inicio": 0
+        }
+      ],
+      "duracion": 792
+    },
+    {
+      "id": 2,
+      "titulo": "Sin giro, el mar cambiaría de lugar",
+      "segmentos": [
+        {
+          "escena": 11,
+          "desde": 100,
+          "hasta": 875,
+          "inicio": 0
+        },
+        {
+          "escena": 12,
+          "desde": 0,
+          "hasta": 599,
+          "inicio": 775
+        }
+      ],
+      "duracion": 1374
+    },
+    {
+      "id": 3,
+      "titulo": "La Luna está frenando la Tierra",
+      "segmentos": [
+        {
+          "escena": 15,
+          "desde": 249,
+          "hasta": 1015,
+          "inicio": 0
+        },
+        {
+          "escena": 16,
+          "desde": 0,
+          "hasta": 606,
+          "inicio": 766
+        }
+      ],
+      "duracion": 1372
+    }
+  ]
+}
