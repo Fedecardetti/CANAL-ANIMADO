@@ -1,0 +1,26 @@
+{
+ "episodio": "006-tocar-una-nube",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Gancho",
+   "archivo": "escena-01.mp3",
+   "duracion": 6.034286
+  },
+  {
+   "escena": 2,
+   "nombre": "Niebla en el cielo",
+   "archivo": "escena-02.mp3",
+   "duracion": 15.647347
+  },
+  {
+   "escena": 3,
+   "nombre": "Remate",
+   "archivo": "escena-03.mp3",
+   "duracion": 5.799184
+  }
+ ]
+}

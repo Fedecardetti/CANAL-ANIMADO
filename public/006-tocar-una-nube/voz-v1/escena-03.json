@@ -1,0 +1,87 @@
+{
+ "escena": 3,
+ "nombre": "Remate",
+ "texto": "Cuando un millón de ellas se juntan en una gota de lluvia… ahí sí, se cae.",
+ "palabras": [
+  {
+   "palabra": "Cuando",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.4,
+   "fin": 0.48
+  },
+  {
+   "palabra": "millón",
+   "inicio": 0.6,
+   "fin": 0.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "ellas",
+   "inicio": 1.04,
+   "fin": 1.36
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.44,
+   "fin": 1.52
+  },
+  {
+   "palabra": "juntan",
+   "inicio": 1.56,
+   "fin": 1.92
+  },
+  {
+   "palabra": "en",
+   "inicio": 2,
+   "fin": 2.08
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.2,
+   "fin": 2.32
+  },
+  {
+   "palabra": "gota",
+   "inicio": 2.48,
+   "fin": 2.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.72,
+   "fin": 2.8
+  },
+  {
+   "palabra": "lluvia…",
+   "inicio": 2.84,
+   "fin": 3.76
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 3.84,
+   "fin": 4.16
+  },
+  {
+   "palabra": "sí,",
+   "inicio": 4.24,
+   "fin": 4.76
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.8,
+   "fin": 4.96
+  },
+  {
+   "palabra": "cae.",
+   "inicio": 5.04,
+   "fin": 5.84
+  }
+ ]
+}

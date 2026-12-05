@@ -1,0 +1,127 @@
+{
+ "escena": 1,
+ "nombre": "Gancho",
+ "texto": "¿Y si saltaras a un túnel que atraviesa la Tierra? En treinta y ocho minutos llegarías al otro lado… y nunca dejarías de caer.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "si",
+   "inicio": 0.16,
+   "fin": 0.24
+  },
+  {
+   "palabra": "saltaras",
+   "inicio": 0.36,
+   "fin": 0.72
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.76,
+   "fin": 0.8
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.84,
+   "fin": 0.88
+  },
+  {
+   "palabra": "túnel",
+   "inicio": 1.04,
+   "fin": 1.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.4,
+   "fin": 1.44
+  },
+  {
+   "palabra": "atraviesa",
+   "inicio": 1.52,
+   "fin": 2
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "Tierra?",
+   "inicio": 2.24,
+   "fin": 2.84
+  },
+  {
+   "palabra": "En",
+   "inicio": 3.12,
+   "fin": 3.28
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 3.36,
+   "fin": 3.6
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.653,
+   "fin": 3.707
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 3.76,
+   "fin": 3.84
+  },
+  {
+   "palabra": "minutos",
+   "inicio": 4,
+   "fin": 4.48
+  },
+  {
+   "palabra": "llegarías",
+   "inicio": 4.56,
+   "fin": 5.12
+  },
+  {
+   "palabra": "al",
+   "inicio": 5.2,
+   "fin": 5.28
+  },
+  {
+   "palabra": "otro",
+   "inicio": 5.36,
+   "fin": 5.52
+  },
+  {
+   "palabra": "lado…",
+   "inicio": 5.6,
+   "fin": 6.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.48,
+   "fin": 6.56
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 6.72,
+   "fin": 7.04
+  },
+  {
+   "palabra": "dejarías",
+   "inicio": 7.12,
+   "fin": 7.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.76,
+   "fin": 7.84
+  },
+  {
+   "palabra": "caer.",
+   "inicio": 7.92,
+   "fin": 8.4
+  }
+ ]
+}

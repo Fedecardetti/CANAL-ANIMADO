@@ -1,0 +1,127 @@
+{
+ "escena": 1,
+ "nombre": "Gancho",
+ "texto": "¿Y si pudieras regenerarte como un ajolote? Tu hígado casi puede: si donaras dos tercios, en unas ocho semanas volvería casi a su tamaño.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "si",
+   "inicio": 0.16,
+   "fin": 0.24
+  },
+  {
+   "palabra": "pudieras",
+   "inicio": 0.32,
+   "fin": 0.72
+  },
+  {
+   "palabra": "regenerarte",
+   "inicio": 0.8,
+   "fin": 1.44
+  },
+  {
+   "palabra": "como",
+   "inicio": 1.52,
+   "fin": 1.68
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.76,
+   "fin": 1.84
+  },
+  {
+   "palabra": "ajolote?",
+   "inicio": 1.92,
+   "fin": 2.76
+  },
+  {
+   "palabra": "Tu",
+   "inicio": 3.04,
+   "fin": 3.2
+  },
+  {
+   "palabra": "hígado",
+   "inicio": 3.24,
+   "fin": 3.6
+  },
+  {
+   "palabra": "casi",
+   "inicio": 3.68,
+   "fin": 4
+  },
+  {
+   "palabra": "puede:",
+   "inicio": 4.16,
+   "fin": 4.72
+  },
+  {
+   "palabra": "si",
+   "inicio": 4.96,
+   "fin": 5.04
+  },
+  {
+   "palabra": "donaras",
+   "inicio": 5.12,
+   "fin": 5.52
+  },
+  {
+   "palabra": "dos",
+   "inicio": 5.6,
+   "fin": 5.76
+  },
+  {
+   "palabra": "tercios,",
+   "inicio": 5.84,
+   "fin": 6.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.56,
+   "fin": 6.64
+  },
+  {
+   "palabra": "unas",
+   "inicio": 6.72,
+   "fin": 6.96
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 7.04,
+   "fin": 7.2
+  },
+  {
+   "palabra": "semanas",
+   "inicio": 7.28,
+   "fin": 7.76
+  },
+  {
+   "palabra": "volvería",
+   "inicio": 7.84,
+   "fin": 8.4
+  },
+  {
+   "palabra": "casi",
+   "inicio": 8.44,
+   "fin": 8.72
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.76,
+   "fin": 8.8
+  },
+  {
+   "palabra": "su",
+   "inicio": 8.88,
+   "fin": 8.96
+  },
+  {
+   "palabra": "tamaño.",
+   "inicio": 9,
+   "fin": 9.6
+  }
+ ]
+}

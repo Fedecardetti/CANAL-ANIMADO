@@ -1,0 +1,77 @@
+{
+ "escena": 3,
+ "nombre": "Remate",
+ "texto": "Si nadie te agarra… vuelves a caer. Y así, ida y vuelta, para siempre.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 0.24,
+   "fin": 0.48
+  },
+  {
+   "palabra": "te",
+   "inicio": 0.56,
+   "fin": 0.64
+  },
+  {
+   "palabra": "agarra…",
+   "inicio": 0.8,
+   "fin": 1.68
+  },
+  {
+   "palabra": "vuelves",
+   "inicio": 1.76,
+   "fin": 2.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.2,
+   "fin": 2.24
+  },
+  {
+   "palabra": "caer.",
+   "inicio": 2.32,
+   "fin": 3.12
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.2,
+   "fin": 3.28
+  },
+  {
+   "palabra": "así,",
+   "inicio": 3.4,
+   "fin": 4
+  },
+  {
+   "palabra": "ida",
+   "inicio": 4.08,
+   "fin": 4.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.44,
+   "fin": 4.48
+  },
+  {
+   "palabra": "vuelta,",
+   "inicio": 4.56,
+   "fin": 5.36
+  },
+  {
+   "palabra": "para",
+   "inicio": 5.48,
+   "fin": 5.6
+  },
+  {
+   "palabra": "siempre.",
+   "inicio": 5.76,
+   "fin": 6.48
+  }
+ ]
+}

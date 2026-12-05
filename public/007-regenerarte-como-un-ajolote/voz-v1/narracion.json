@@ -1,0 +1,26 @@
+{
+ "episodio": "007-regenerarte-como-un-ajolote",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Gancho",
+   "archivo": "escena-01.mp3",
+   "duracion": 9.639184
+  },
+  {
+   "escena": 2,
+   "nombre": "Lo que hace el ajolote",
+   "archivo": "escena-02.mp3",
+   "duracion": 10.762449
+  },
+  {
+   "escena": 3,
+   "nombre": "Remate",
+   "archivo": "escena-03.mp3",
+   "duracion": 9.090612
+  }
+ ]
+}

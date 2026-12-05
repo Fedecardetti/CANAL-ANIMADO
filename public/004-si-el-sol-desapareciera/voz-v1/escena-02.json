@@ -1,0 +1,227 @@
+{
+ "escena": 2,
+ "nombre": "Ocho minutos sin enterarte",
+ "texto": "Su luz tarda ocho minutos y veinte segundos en llegar. Y su gravedad viaja igual de rápido. Mientras tanto, la Tierra seguiría girando alrededor de… nada. Después, todo a oscuras. Y la Tierra saldría en línea recta, como una piedra al soltar la honda.",
+ "palabras": [
+  {
+   "palabra": "Su",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "luz",
+   "inicio": 0.24,
+   "fin": 0.48
+  },
+  {
+   "palabra": "tarda",
+   "inicio": 0.52,
+   "fin": 0.88
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 0.96,
+   "fin": 1.2
+  },
+  {
+   "palabra": "minutos",
+   "inicio": 1.28,
+   "fin": 1.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.84,
+   "fin": 1.92
+  },
+  {
+   "palabra": "veinte",
+   "inicio": 1.96,
+   "fin": 2.24
+  },
+  {
+   "palabra": "segundos",
+   "inicio": 2.32,
+   "fin": 2.8
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.88,
+   "fin": 2.96
+  },
+  {
+   "palabra": "llegar.",
+   "inicio": 3.04,
+   "fin": 3.84
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.88,
+   "fin": 3.92
+  },
+  {
+   "palabra": "su",
+   "inicio": 4,
+   "fin": 4.08
+  },
+  {
+   "palabra": "gravedad",
+   "inicio": 4.16,
+   "fin": 4.72
+  },
+  {
+   "palabra": "viaja",
+   "inicio": 4.8,
+   "fin": 5.12
+  },
+  {
+   "palabra": "igual",
+   "inicio": 5.2,
+   "fin": 5.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.6,
+   "fin": 5.68
+  },
+  {
+   "palabra": "rápido.",
+   "inicio": 5.76,
+   "fin": 6.64
+  },
+  {
+   "palabra": "Mientras",
+   "inicio": 6.68,
+   "fin": 7.04
+  },
+  {
+   "palabra": "tanto,",
+   "inicio": 7.12,
+   "fin": 7.72
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.76,
+   "fin": 7.92
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 7.96,
+   "fin": 8.24
+  },
+  {
+   "palabra": "seguiría",
+   "inicio": 8.32,
+   "fin": 8.72
+  },
+  {
+   "palabra": "girando",
+   "inicio": 8.8,
+   "fin": 9.2
+  },
+  {
+   "palabra": "alrededor",
+   "inicio": 9.28,
+   "fin": 9.84
+  },
+  {
+   "palabra": "de…",
+   "inicio": 9.92,
+   "fin": 10.88
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 10.92,
+   "fin": 11.92
+  },
+  {
+   "palabra": "Después,",
+   "inicio": 12,
+   "fin": 12.76
+  },
+  {
+   "palabra": "todo",
+   "inicio": 12.8,
+   "fin": 13.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.2,
+   "fin": 13.24
+  },
+  {
+   "palabra": "oscuras.",
+   "inicio": 13.28,
+   "fin": 14.347
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.373,
+   "fin": 14.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.48,
+   "fin": 14.56
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 14.64,
+   "fin": 14.96
+  },
+  {
+   "palabra": "saldría",
+   "inicio": 15.08,
+   "fin": 15.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.52,
+   "fin": 15.6
+  },
+  {
+   "palabra": "línea",
+   "inicio": 15.68,
+   "fin": 16
+  },
+  {
+   "palabra": "recta,",
+   "inicio": 16.16,
+   "fin": 16.72
+  },
+  {
+   "palabra": "como",
+   "inicio": 16.8,
+   "fin": 16.88
+  },
+  {
+   "palabra": "una",
+   "inicio": 16.96,
+   "fin": 17.2
+  },
+  {
+   "palabra": "piedra",
+   "inicio": 17.24,
+   "fin": 17.52
+  },
+  {
+   "palabra": "al",
+   "inicio": 17.6,
+   "fin": 17.68
+  },
+  {
+   "palabra": "soltar",
+   "inicio": 17.72,
+   "fin": 18.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.16,
+   "fin": 18.24
+  },
+  {
+   "palabra": "honda.",
+   "inicio": 18.32,
+   "fin": 19.12
+  }
+ ]
+}

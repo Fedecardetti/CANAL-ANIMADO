@@ -1,0 +1,207 @@
+{
+ "escena": 2,
+ "nombre": "Niebla en el cielo",
+ "texto": "La niebla es una nube a ras del suelo. Si alguna vez caminaste en ella, ya tocaste una. Esas quinientas toneladas están repartidas en gotitas tan finas que caen tres milímetros por segundo, y el aire que sube las sostiene.",
+ "palabras": [
+  {
+   "palabra": "La",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "niebla",
+   "inicio": 0.24,
+   "fin": 0.64
+  },
+  {
+   "palabra": "es",
+   "inicio": 0.72,
+   "fin": 0.88
+  },
+  {
+   "palabra": "una",
+   "inicio": 1,
+   "fin": 1.12
+  },
+  {
+   "palabra": "nube",
+   "inicio": 1.16,
+   "fin": 1.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.52,
+   "fin": 1.6
+  },
+  {
+   "palabra": "ras",
+   "inicio": 1.72,
+   "fin": 1.84
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.92,
+   "fin": 2
+  },
+  {
+   "palabra": "suelo.",
+   "inicio": 2.08,
+   "fin": 2.96
+  },
+  {
+   "palabra": "Si",
+   "inicio": 3,
+   "fin": 3.04
+  },
+  {
+   "palabra": "alguna",
+   "inicio": 3.12,
+   "fin": 3.44
+  },
+  {
+   "palabra": "vez",
+   "inicio": 3.56,
+   "fin": 3.68
+  },
+  {
+   "palabra": "caminaste",
+   "inicio": 3.76,
+   "fin": 4.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.28,
+   "fin": 4.32
+  },
+  {
+   "palabra": "ella,",
+   "inicio": 4.4,
+   "fin": 4.88
+  },
+  {
+   "palabra": "ya",
+   "inicio": 4.96,
+   "fin": 5.04
+  },
+  {
+   "palabra": "tocaste",
+   "inicio": 5.12,
+   "fin": 5.6
+  },
+  {
+   "palabra": "una.",
+   "inicio": 5.68,
+   "fin": 6.48
+  },
+  {
+   "palabra": "Esas",
+   "inicio": 6.56,
+   "fin": 6.8
+  },
+  {
+   "palabra": "quinientas",
+   "inicio": 6.88,
+   "fin": 7.36
+  },
+  {
+   "palabra": "toneladas",
+   "inicio": 7.44,
+   "fin": 8.08
+  },
+  {
+   "palabra": "están",
+   "inicio": 8.16,
+   "fin": 8.4
+  },
+  {
+   "palabra": "repartidas",
+   "inicio": 8.48,
+   "fin": 9.12
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.16,
+   "fin": 9.2
+  },
+  {
+   "palabra": "gotitas",
+   "inicio": 9.28,
+   "fin": 9.92
+  },
+  {
+   "palabra": "tan",
+   "inicio": 10.08,
+   "fin": 10.24
+  },
+  {
+   "palabra": "finas",
+   "inicio": 10.36,
+   "fin": 10.8
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.88,
+   "fin": 10.96
+  },
+  {
+   "palabra": "caen",
+   "inicio": 11.04,
+   "fin": 11.28
+  },
+  {
+   "palabra": "tres",
+   "inicio": 11.36,
+   "fin": 11.6
+  },
+  {
+   "palabra": "milímetros",
+   "inicio": 11.68,
+   "fin": 12.32
+  },
+  {
+   "palabra": "por",
+   "inicio": 12.4,
+   "fin": 12.48
+  },
+  {
+   "palabra": "segundo,",
+   "inicio": 12.56,
+   "fin": 13.307
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.333,
+   "fin": 13.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.44,
+   "fin": 13.52
+  },
+  {
+   "palabra": "aire",
+   "inicio": 13.64,
+   "fin": 13.76
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.84,
+   "fin": 14
+  },
+  {
+   "palabra": "sube",
+   "inicio": 14.12,
+   "fin": 14.4
+  },
+  {
+   "palabra": "las",
+   "inicio": 14.48,
+   "fin": 14.64
+  },
+  {
+   "palabra": "sostiene.",
+   "inicio": 14.68,
+   "fin": 15.68
+  }
+ ]
+}

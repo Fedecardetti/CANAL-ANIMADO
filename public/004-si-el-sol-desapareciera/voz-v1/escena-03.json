@@ -1,0 +1,87 @@
+{
+ "escena": 3,
+ "nombre": "Remate",
+ "texto": "Tranquilidad: el Sol no puede desaparecer así. Pero si pasara justo ahora… todavía no lo sabrías.",
+ "palabras": [
+  {
+   "palabra": "Tranquilidad:",
+   "inicio": 0,
+   "fin": 1.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.28,
+   "fin": 1.36
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 1.44,
+   "fin": 1.68
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.76,
+   "fin": 1.92
+  },
+  {
+   "palabra": "puede",
+   "inicio": 2,
+   "fin": 2.24
+  },
+  {
+   "palabra": "desaparecer",
+   "inicio": 2.36,
+   "fin": 2.96
+  },
+  {
+   "palabra": "así.",
+   "inicio": 3.04,
+   "fin": 3.867
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 3.893,
+   "fin": 4.24
+  },
+  {
+   "palabra": "si",
+   "inicio": 4.32,
+   "fin": 4.48
+  },
+  {
+   "palabra": "pasara",
+   "inicio": 4.6,
+   "fin": 4.96
+  },
+  {
+   "palabra": "justo",
+   "inicio": 5.16,
+   "fin": 5.44
+  },
+  {
+   "palabra": "ahora…",
+   "inicio": 5.52,
+   "fin": 6.44
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 6.48,
+   "fin": 7.04
+  },
+  {
+   "palabra": "no",
+   "inicio": 7.12,
+   "fin": 7.2
+  },
+  {
+   "palabra": "lo",
+   "inicio": 7.28,
+   "fin": 7.36
+  },
+  {
+   "palabra": "sabrías.",
+   "inicio": 7.4,
+   "fin": 8.48
+  }
+ ]
+}

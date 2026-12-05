@@ -18,7 +18,7 @@ El video **003 "Voyager 1"** (elegido por el usuario el 2026-12-05 en lugar de E
 (17 escenas + pantalla final, 8:57, todavía sin música ni efectos) y espera la revisión del usuario.
 
 Cuatro **Shorts originales "¿Qué pasaría si…?" de 30 s** (004 a 007, elegidos por el usuario el
-2026-12-05) tienen su **guion v1 aprobado** (2026-12-05); sigue la narración.
+2026-12-05) tienen su **guion v1** y su **narración v1 aprobados** (2026-12-05); se están animando.
 
 ## Próxima tarea
 
@@ -59,10 +59,13 @@ fallando ahora):
   - `episodios/006-tocar-una-nube/guion/006-tocar-una-nube-guion-v1.md`
   - `episodios/007-regenerarte-como-un-ajolote/guion/007-regenerarte-como-un-ajolote-guion-v1.md`
 - ~~El usuario revisa los cuatro guiones~~ → **aprobados los cuatro el 2026-12-05**. Al aprobarlos
-  respondió a "¿Apruebas los cuatro guiones para narrarlos?" (≈ 645 créditos), así que se narran con
-  `node narrar.mjs <slug> v1`. En el 007, escuchar cómo dice "Xochimilco" (escena 3).
-- Después: animación vertical 1080×1920 en `src/episodios/<slug>/v1/`, composición `Ep00N-Short-v1`,
-  con el rótulo **¿QUÉ PASARÍA SI…?** y subtítulos grandes como los Shorts del 001.
+  respondió a "¿Apruebas los cuatro guiones para narrarlos?" (≈ 645 créditos), así que se narraron.
+- **Narración v1 aprobada el 2026-12-05** (solo lectura): 004 = 0:33 · 005 = 0:29 · 006 = 0:27 ·
+  007 = 0:29. Cada una en `public/<slug>/voz-v1/` (tres escenas con tiempos por palabra) y todo junto
+  en `episodios/<slug>/narracion/<slug>-narracion-v1.mp3`.
+- **Animación (en curso):** vertical 1080×1920 en `src/episodios/<slug>/v1/`, composición
+  `Ep00N-Short-v1`, con el rótulo **¿QUÉ PASARÍA SI…?** y subtítulos grandes como los Shorts del 001.
+  El usuario pidió que sean "entretenidas y con un fondo correspondiente a lo que se habla".
 - La idea 1 cambió de "se apagara" a "desapareciera": si el Sol solo se apagara, su masa seguiría ahí y
   la Tierra seguiría en órbita, así que lo de la gravedad no sería cierto.
 
@@ -90,7 +93,8 @@ fallando ahora):
 | Guion 001 v1 | `episodios/001-si-la-tierra-dejara-de-girar/guion/001-si-la-tierra-dejara-de-girar-guion-v1.md` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Guion 003 v1, "Voyager 1: lo más lejos que llegamos" (17 escenas, 1.289 palabras, ≈ 8:55 de video estimado; gancho 70/100; 24 datos con fuente o cálculo) | `episodios/003-voyager-1/guion/003-voyager-1-guion-v1.md` | 2026-12-05 | Solo lectura · commit `7e94991` |
 | Narración 003 v1 (17 escenas, 8:22, voz Santiago; niveles parejos: −17,7 a −18,2 dBFS RMS, picos ≤ −2,2 dBFS) | `public/003-voyager-1/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/003-voyager-1/narracion/003-voyager-1-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `66ba24b` |
-| Guiones v1 de los Shorts 004–007 "¿Qué pasaría si…?" de 30 s: Sol que desaparece (73 palabras), túnel que atraviesa la Tierra (73), tocar una nube (73), regenerarte como un ajolote (70) | `episodios/004-si-el-sol-desapareciera/guion/004-si-el-sol-desapareciera-guion-v1.md` · `episodios/005-tunel-a-traves-de-la-tierra/guion/005-tunel-a-traves-de-la-tierra-guion-v1.md` · `episodios/006-tocar-una-nube/guion/006-tocar-una-nube-guion-v1.md` · `episodios/007-regenerarte-como-un-ajolote/guion/007-regenerarte-como-un-ajolote-guion-v1.md` | 2026-12-05 | Solo lectura · commit "Aprobado: 004–007 guiones v1" |
+| Guiones v1 de los Shorts 004–007 "¿Qué pasaría si…?" de 30 s: Sol que desaparece (73 palabras), túnel que atraviesa la Tierra (73), tocar una nube (73), regenerarte como un ajolote (70) | `episodios/004-si-el-sol-desapareciera/guion/004-si-el-sol-desapareciera-guion-v1.md` · `episodios/005-tunel-a-traves-de-la-tierra/guion/005-tunel-a-traves-de-la-tierra-guion-v1.md` · `episodios/006-tocar-una-nube/guion/006-tocar-una-nube-guion-v1.md` · `episodios/007-regenerarte-como-un-ajolote/guion/007-regenerarte-como-un-ajolote-guion-v1.md` | 2026-12-05 | Solo lectura · commit `b5cb4df` |
+| Narración v1 de los Shorts 004–007 (voz Santiago, tres escenas cada uno): 004 = 32,99 s · 005 = 28,97 s · 006 = 27,48 s · 007 = 29,49 s; niveles parejos (−17,6 a −18,7 dBFS RMS, picos ≤ −2,4 dBFS) | `public/004-si-el-sol-desapareciera/voz-v1/` … `public/007-regenerarte-como-un-ajolote/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/<slug>/narracion/<slug>-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit "Aprobado: 004–007 narración v1" |
 | Narración 001 v1 (18 escenas, 7:30, voz Santiago) | `public/001-si-la-tierra-dejara-de-girar/voz-v1/` (`escena-NN.mp3`, `escena-NN.json` con el tiempo de cada palabra, `narracion.json` con las duraciones) · todo junto en `episodios/001-si-la-tierra-dejara-de-girar/narracion/001-si-la-tierra-dejara-de-girar-narracion-v1.mp3` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Personaje Ajo v1 (6 expresiones, 6 poses, movimientos propios) | `src/comun/ajo/Ajo.tsx` · hoja `canal/personaje/ajo-hoja-v1.png` · hoja y demostración en `src/canal/personaje/ajo-v1/` (composiciones `Canal-Personaje-Ajo-Hoja-v1`, `Canal-Personaje-Ajo-Animacion-v1`) | 2026-12-03 | PNG solo lectura · commit `bfa78b7` |
 | Paleta del canal | `src/comun/paleta.ts` (colores también en `CLAUDE.md`) | 2026-12-03 | Commit `bfa78b7` |
@@ -146,8 +150,10 @@ Los comandos exactos están en la tabla "Comandos" de `CLAUDE.md`.
 
 ### Créditos de ElevenLabs (plan Starter, 40.000 por mes, se renueva el 2027-01-03)
 
-Usados: **9.793**. Desglose: muestras de voz 424 · narración 001 v1 ≈ 2.530 · dos muestras de
-música 750 · música completa del 001 6.089.
+Usados: **16.284 de 40.000** (consultado a la API el 2026-12-05, después de narrar los Shorts 004–007;
+quedan **23.716**). Desglose conocido: muestras de voz 424 · narración 001 v1 ≈ 2.530 · dos muestras
+de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asistente) · narración 003 v1
+(7.158 caracteres) · narración de los Shorts 004–007 (1.598 caracteres en total).
 
 ## Ideas y pendientes que NO están implementados
 
@@ -307,6 +313,7 @@ música 750 · música completa del 001 6.089.
 | 2026-12-05 | Narración 003 v1 aprobada | Escuchada por el usuario |
 | 2026-12-05 | Shorts originales "¿Qué pasaría si…?" de 30 s: ideas 1 (Sol), 2 (túnel), 6 (nube) y 8 (ajolote) | Elegidas por el usuario entre ocho ideas |
 | 2026-12-05 | Guiones v1 de los Shorts 004, 005, 006 y 007 aprobados | Revisados por el usuario ("apruebo los 4") |
+| 2026-12-05 | Narración v1 de los Shorts 004–007 aprobada; animarlos "entretenidos y con un fondo correspondiente a lo que se habla" | Escuchada por el usuario ("apruebo las 4 genera las animaciones…") |
 
 ### Técnicas (tomadas durante el trabajo, sin objeción del usuario)
 
@@ -458,3 +465,11 @@ música 750 · música completa del 001 6.089.
   lo de la gravedad sea cierto.
 - El usuario aprobó los cuatro guiones ("apruebo los 4"). Se marcaron como aprobados, se protegieron
   como solo lectura (`attrib +R`) y se hizo el commit "Aprobado: 004–007 guiones v1".
+- Se narraron los cuatro Shorts con `narrar.mjs` (1.598 caracteres; la cuenta lleva 16.284 de 40.000
+  créditos del mes). Duraciones: 004 = 0:33, 005 = 0:29, 006 = 0:27, 007 = 0:29. El 004 quedó más
+  largo porque la voz respeta las pausas de los "…". Niveles parejos entre escenas: −17,6 a
+  −18,7 dBFS RMS, picos ≤ −2,4 dBFS. "Xochimilco" dura 0,84 s en la escena 3 del 007; la pronunciación
+  la tiene que confirmar el usuario de oído. Narración en borrador hasta que la apruebe.
+- El usuario aprobó las cuatro narraciones y pidió las animaciones, "entretenidas y con un fondo
+  correspondiente a lo que se habla". Narraciones protegidas como solo lectura y commit
+  "Aprobado: 004–007 narración v1".

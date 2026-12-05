@@ -1,0 +1,72 @@
+{
+ "escena": 1,
+ "nombre": "Gancho",
+ "texto": "¿Y si el Sol desapareciera ahora mismo? Tendrías ocho minutos antes de notarlo.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "si",
+   "inicio": 0.16,
+   "fin": 0.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.32,
+   "fin": 0.4
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 0.48,
+   "fin": 0.64
+  },
+  {
+   "palabra": "desapareciera",
+   "inicio": 0.72,
+   "fin": 1.44
+  },
+  {
+   "palabra": "ahora",
+   "inicio": 1.6,
+   "fin": 1.92
+  },
+  {
+   "palabra": "mismo?",
+   "inicio": 2,
+   "fin": 2.4
+  },
+  {
+   "palabra": "Tendrías",
+   "inicio": 2.88,
+   "fin": 3.44
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 3.52,
+   "fin": 3.68
+  },
+  {
+   "palabra": "minutos",
+   "inicio": 3.84,
+   "fin": 4.32
+  },
+  {
+   "palabra": "antes",
+   "inicio": 4.4,
+   "fin": 4.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.68,
+   "fin": 4.72
+  },
+  {
+   "palabra": "notarlo.",
+   "inicio": 4.8,
+   "fin": 5.44
+  }
+ ]
+}

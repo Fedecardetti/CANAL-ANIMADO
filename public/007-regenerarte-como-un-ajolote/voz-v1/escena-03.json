@@ -1,0 +1,117 @@
+{
+ "escena": 3,
+ "nombre": "Remate",
+ "texto": "Y en la naturaleza casi no quedan: viven en los canales de Xochimilco, en México. Ojalá aprendamos su truco antes de perderlos.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.16,
+   "fin": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.28,
+   "fin": 0.32
+  },
+  {
+   "palabra": "naturaleza",
+   "inicio": 0.36,
+   "fin": 1.04
+  },
+  {
+   "palabra": "casi",
+   "inicio": 1.12,
+   "fin": 1.44
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.52,
+   "fin": 1.68
+  },
+  {
+   "palabra": "quedan:",
+   "inicio": 1.72,
+   "fin": 2.6
+  },
+  {
+   "palabra": "viven",
+   "inicio": 2.64,
+   "fin": 2.88
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.96,
+   "fin": 3
+  },
+  {
+   "palabra": "los",
+   "inicio": 3.04,
+   "fin": 3.2
+  },
+  {
+   "palabra": "canales",
+   "inicio": 3.24,
+   "fin": 3.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.64,
+   "fin": 3.68
+  },
+  {
+   "palabra": "Xochimilco,",
+   "inicio": 3.76,
+   "fin": 4.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.64,
+   "fin": 4.72
+  },
+  {
+   "palabra": "México.",
+   "inicio": 4.8,
+   "fin": 5.8
+  },
+  {
+   "palabra": "Ojalá",
+   "inicio": 5.84,
+   "fin": 6.24
+  },
+  {
+   "palabra": "aprendamos",
+   "inicio": 6.32,
+   "fin": 6.88
+  },
+  {
+   "palabra": "su",
+   "inicio": 6.96,
+   "fin": 7.04
+  },
+  {
+   "palabra": "truco",
+   "inicio": 7.12,
+   "fin": 7.44
+  },
+  {
+   "palabra": "antes",
+   "inicio": 7.52,
+   "fin": 7.76
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.84,
+   "fin": 7.92
+  },
+  {
+   "palabra": "perderlos.",
+   "inicio": 8,
+   "fin": 9.12
+  }
+ ]
+}

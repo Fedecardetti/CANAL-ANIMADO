@@ -1,0 +1,26 @@
+{
+ "episodio": "004-si-el-sol-desapareciera",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Gancho",
+   "archivo": "escena-01.mp3",
+   "duracion": 5.485714
+  },
+  {
+   "escena": 2,
+   "nombre": "Ocho minutos sin enterarte",
+   "archivo": "escena-02.mp3",
+   "duracion": 19.069388
+  },
+  {
+   "escena": 3,
+   "nombre": "Remate",
+   "archivo": "escena-03.mp3",
+   "duracion": 8.437551
+  }
+ ]
+}

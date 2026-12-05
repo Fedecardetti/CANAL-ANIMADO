@@ -1,0 +1,127 @@
+{
+ "escena": 2,
+ "nombre": "Lo que hace el ajolote",
+ "texto": "Eso sí: vuelve con otra forma. El ajolote, en cambio, rehace una pata entera, sin cicatriz, y partes del corazón y hasta del cerebro.",
+ "palabras": [
+  {
+   "palabra": "Eso",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "sí:",
+   "inicio": 0.32,
+   "fin": 0.96
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 1.04,
+   "fin": 1.36
+  },
+  {
+   "palabra": "con",
+   "inicio": 1.44,
+   "fin": 1.6
+  },
+  {
+   "palabra": "otra",
+   "inicio": 1.68,
+   "fin": 1.92
+  },
+  {
+   "palabra": "forma.",
+   "inicio": 2,
+   "fin": 2.92
+  },
+  {
+   "palabra": "El",
+   "inicio": 2.96,
+   "fin": 3.04
+  },
+  {
+   "palabra": "ajolote,",
+   "inicio": 3.12,
+   "fin": 3.813
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.867,
+   "fin": 3.92
+  },
+  {
+   "palabra": "cambio,",
+   "inicio": 4,
+   "fin": 4.68
+  },
+  {
+   "palabra": "rehace",
+   "inicio": 4.72,
+   "fin": 5.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 5.24,
+   "fin": 5.36
+  },
+  {
+   "palabra": "pata",
+   "inicio": 5.4,
+   "fin": 5.68
+  },
+  {
+   "palabra": "entera,",
+   "inicio": 5.92,
+   "fin": 6.44
+  },
+  {
+   "palabra": "sin",
+   "inicio": 6.48,
+   "fin": 6.72
+  },
+  {
+   "palabra": "cicatriz,",
+   "inicio": 6.76,
+   "fin": 7.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.68,
+   "fin": 7.84
+  },
+  {
+   "palabra": "partes",
+   "inicio": 7.96,
+   "fin": 8.16
+  },
+  {
+   "palabra": "del",
+   "inicio": 8.24,
+   "fin": 8.32
+  },
+  {
+   "palabra": "corazón",
+   "inicio": 8.4,
+   "fin": 9.04
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.08,
+   "fin": 9.12
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 9.2,
+   "fin": 9.44
+  },
+  {
+   "palabra": "del",
+   "inicio": 9.56,
+   "fin": 9.68
+  },
+  {
+   "palabra": "cerebro.",
+   "inicio": 9.72,
+   "fin": 10.8
+  }
+ ]
+}
