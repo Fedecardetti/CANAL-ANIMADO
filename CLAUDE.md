@@ -23,6 +23,8 @@ reproducciones. Toda la producción se hace desde la computadora, con
 
 Decidida el 2026-12-03 (ver `ESTADO.md`). Todo video nuevo la sigue salvo que el usuario diga otra cosa.
 
+- **Nombre:** **Curiosolote**, identificador **@Curiosolote** (elegido el 2026-12-05). Promesa del canal:
+  "Cada semana, una pregunta nueva". Foto, banner, descripción y hashtags en `canal/youtube/`.
 - **Temática:** curiosidades y ciencia explicadas ("¿por qué…?", "¿qué pasaría si…?")
   para público general hispanohablante, no infantil.
 - **Narración:** voz sintética (ElevenLabs, plan Starter) en **español neutro
@@ -77,7 +79,8 @@ canal-animado/
 │   ├── voz.md                    perfil de voz del narrador (lo usan los guiones y las skills yt-*)
 │   ├── pruebas-de-voz/           muestras usadas para elegir la voz
 │   ├── pruebas-de-musica/        muestras usadas para elegir el estilo de música
-│   └── personaje/                láminas de diseño del personaje (PNG exportados)
+│   ├── personaje/                láminas de diseño del personaje (PNG exportados)
+│   └── youtube/                  identidad del canal en YouTube: foto, banner, marca de agua y textos
 ├── plantillas/guion.md           plantilla para los guiones
 ├── episodios/<NNN-slug>/         ENTREGABLES de cada video
 │   ├── guion/                    <NNN-slug>-guion-v<N>.md
@@ -142,6 +145,7 @@ Todos se ejecutan en PowerShell desde la carpeta del proyecto (`C:\Users\pablo\c
 | **Exportar la portada** | `npx remotion still Ep001-Portada-v1 episodios/001-slug/portada/001-slug-portada-v1.png` |
 | Exportar la lámina de propuestas del personaje | `npx remotion still Canal-Personaje-Propuestas-v1 canal/personaje/propuestas-personaje-v1.png` |
 | Exportar la hoja de personaje de Ajo | `npx remotion still Canal-Personaje-Ajo-Hoja-v1 canal/personaje/ajo-hoja-v1.png` |
+| Exportar las imágenes del canal de YouTube (foto, banner, marca de agua, lámina) | `npx remotion still Canal-Banner-v1 canal/youtube/banner-v1.png` (igual con `Canal-Perfil-v1`, `Canal-PerfilTurquesa-v1`, `Canal-MarcaDeAgua-v1` y `Canal-YouTube-Vista-v1`; nombres de archivo en `canal/youtube/canal-youtube-v1.md`) |
 | Exportar un solo fotograma para revisar | `npx remotion still Ep001-Video-v1 revision.png --frame=120` |
 | Exportar varios fotogramas de una vez (empaqueta una sola vez) | `node herramientas/revision/fotogramas.mjs <carpeta> Ep001-v1-E07:50,260,400 Ep001-Video-v1:300` |
 | Juntar esos fotogramas en una hoja de contacto | `powershell -NoProfile -ExecutionPolicy Bypass -File herramientas/revision/hoja.ps1 <carpeta> <hoja.jpg>` |
