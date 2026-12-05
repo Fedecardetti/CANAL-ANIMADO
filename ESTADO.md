@@ -72,8 +72,8 @@ semana, una pregunta nueva" y eligió el lema **"Tú preguntas, Ajo investiga"**
   código en `src/canal/youtube-v2/`) y textos en `canal/youtube/canal-youtube-v2.md`, los dos en solo lectura.
   Claude cargó en Studio el banner v2, la descripción v2 (la página pública la muestra igual al texto aprobado,
   más un salto de línea invisible al final que pone el editor de Studio) y la plantilla de descripción de los
-  valores de subida (verificada después de guardar). Lo demás de la v1 sigue igual en el canal. Falta el
-  commit `Aprobado: canal YouTube v2`.
+  valores de subida (verificada después de guardar). Lo demás de la v1 sigue igual en el canal. Commit
+  `3428d7e` (junto con los borradores de 001 a 007, a pedido del usuario).
 - País de residencia: se le explicó al usuario que va el país donde vive de verdad, sin VPN (sección 7 de la v2).
 - Falta sumar `#Curiosolote` y el enlace de suscripción a las descripciones del 001
   (`episodios/001-…/publicacion/descripcion-v1.txt`) y del 003 cuando se preparen.
@@ -171,7 +171,7 @@ fallando ahora):
 | Personaje Ajo v1 (6 expresiones, 6 poses, movimientos propios) | `src/comun/ajo/Ajo.tsx` · hoja `canal/personaje/ajo-hoja-v1.png` · hoja y demostración en `src/canal/personaje/ajo-v1/` (composiciones `Canal-Personaje-Ajo-Hoja-v1`, `Canal-Personaje-Ajo-Animacion-v1`) | 2026-12-03 | PNG solo lectura · commit `bfa78b7` |
 | Paleta del canal | `src/comun/paleta.ts` (colores también en `CLAUDE.md`) | 2026-12-03 | Commit `bfa78b7` |
 | Propuestas de personaje (se eligió la B, Ajo) | `canal/personaje/propuestas-personaje-v1.png` · código en `src/canal/personaje/propuestas-v1/` | 2026-12-03 | Solo lectura · commit `bfa78b7` |
-| **Canal de YouTube v2 (Curiosolote)**: lema "Tú preguntas, Ajo investiga" en lugar de la promesa semanal; cambian el banner (franja amarilla), la descripción (792 caracteres), el texto corto y la plantilla de subida. Foto de perfil, marca de agua, palabras clave y hashtags siguen siendo los de la v1 | Banner `canal/youtube/banner-v2.png` · textos `canal/youtube/canal-youtube-v2.md` · código en `src/canal/youtube-v2/` (composición `Canal-Banner-v2`, carpeta `Canal-YouTube-v2` de Studio) | 2026-12-05 | Solo lectura |
+| **Canal de YouTube v2 (Curiosolote)**: lema "Tú preguntas, Ajo investiga" en lugar de la promesa semanal; cambian el banner (franja amarilla), la descripción (792 caracteres), el texto corto y la plantilla de subida. Foto de perfil, marca de agua, palabras clave y hashtags siguen siendo los de la v1 | Banner `canal/youtube/banner-v2.png` · textos `canal/youtube/canal-youtube-v2.md` · código en `src/canal/youtube-v2/` (composición `Canal-Banner-v2`, carpeta `Canal-YouTube-v2` de Studio) | 2026-12-05 | Solo lectura · commit `3428d7e` |
 | **Canal de YouTube v1 (Curiosolote)**: foto de perfil **B turquesa** (la elegida; la A, noche, queda como referencia), banner (2560 × 1440, 2,9 MB, texto dentro de la zona segura de 1546 × 423), marca de agua (300 × 300, transparente) y lámina de revisión; descripción (816 caracteres), texto corto, palabras clave, reglas de hashtags, valores predeterminados de subida y lista de configuración | Imágenes en `canal/youtube/` (`perfil-turquesa-v1.png`, `perfil-v1.png`, `banner-v1.png`, `marca-de-agua-v1.png`, `vista-previa-v1.png`) · textos en `canal/youtube/canal-youtube-v1.md` · código en `src/canal/youtube-v1/` (composiciones `Canal-PerfilTurquesa-v1`, `Canal-Perfil-v1`, `Canal-Banner-v1`, `Canal-MarcaDeAgua-v1`, `Canal-YouTube-Vista-v1`, carpeta `Canal-YouTube-v1` de Studio) | 2026-12-05 | Todo `canal/youtube/` en solo lectura · commit `4433b31` |
 | Estilo de música del 001: muestra A, "electrónica curiosa" | Muestra en `canal/pruebas-de-musica/a-electronica-curiosa.mp3` | 2026-12-03 (elegida) | — |
 
@@ -589,7 +589,9 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
 - El usuario aprobó la v2 y pidió cargarla ("Sí, apruebo y carga"). Se marcó como aprobada, Claude cargó en
   YouTube Studio el banner v2, la descripción del canal y la plantilla de descripción de subida, y se comprobó
   en la página pública y en la configuración guardada. `banner-v2.png` y `canal-youtube-v2.md` quedaron en
-  solo lectura.
+  solo lectura. A pedido del usuario se hizo un solo commit con todo el árbol de trabajo (`3428d7e`): la v2
+  del canal y los borradores pendientes de 001 a 007, skills y herramientas. Quedaron afuera los dos WAV de
+  revisión del 002 (`episodios/002-el-nino/revision-v1/mezcla-final*.wav`, 45 MB, solo para medir niveles).
 - Se animaron los cuatro Shorts (004–007, v1 en borrador): composiciones `Ep004-Short-v1` a
   `Ep007-Short-v1`, cada una con su fondo (espacio, la Tierra cortada al medio, cielo y calle con niebla,
   canal de Xochimilco), Ajo como protagonista y animaciones sincronizadas con cada palabra de la
