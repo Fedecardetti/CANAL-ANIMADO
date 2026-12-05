@@ -1,0 +1,407 @@
+{
+ "escena": 9,
+ "nombre": "Un mensaje en una botella",
+ "texto": "La Voyager lleva algo más: un disco de cobre bañado en oro, de unos treinta centímetros. Tiene saludos en cincuenta y cinco idiomas. En español dice: \"Hola y saludos a todos\". También tiene ciento quince imágenes, sonidos de la Tierra, como olas, viento, truenos, pájaros y ballenas, y noventa minutos de música. En la tapa hay dibujos que explican cómo reproducirlo y cómo encontrar la Tierra. Es como un mensaje en una botella, tirado al océano más grande que existe.",
+ "palabras": [
+  {
+   "palabra": "La",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "Voyager",
+   "inicio": 0.24,
+   "fin": 0.8
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 0.88,
+   "fin": 1.2
+  },
+  {
+   "palabra": "algo",
+   "inicio": 1.36,
+   "fin": 1.52
+  },
+  {
+   "palabra": "más:",
+   "inicio": 1.6,
+   "fin": 2.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.4,
+   "fin": 2.48
+  },
+  {
+   "palabra": "disco",
+   "inicio": 2.6,
+   "fin": 2.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.88,
+   "fin": 2.96
+  },
+  {
+   "palabra": "cobre",
+   "inicio": 3.04,
+   "fin": 3.36
+  },
+  {
+   "palabra": "bañado",
+   "inicio": 3.44,
+   "fin": 3.84
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.92,
+   "fin": 4
+  },
+  {
+   "palabra": "oro,",
+   "inicio": 4.08,
+   "fin": 4.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.64,
+   "fin": 4.72
+  },
+  {
+   "palabra": "unos",
+   "inicio": 4.8,
+   "fin": 5.04
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 5.12,
+   "fin": 5.36
+  },
+  {
+   "palabra": "centímetros.",
+   "inicio": 5.44,
+   "fin": 6.6
+  },
+  {
+   "palabra": "Tiene",
+   "inicio": 6.64,
+   "fin": 6.88
+  },
+  {
+   "palabra": "saludos",
+   "inicio": 7,
+   "fin": 7.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.44,
+   "fin": 7.52
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 7.56,
+   "fin": 8
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.08,
+   "fin": 8.24
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 8.36,
+   "fin": 8.56
+  },
+  {
+   "palabra": "idiomas.",
+   "inicio": 8.64,
+   "fin": 9.573
+  },
+  {
+   "palabra": "En",
+   "inicio": 9.627,
+   "fin": 9.68
+  },
+  {
+   "palabra": "español",
+   "inicio": 9.76,
+   "fin": 10.16
+  },
+  {
+   "palabra": "dice:",
+   "inicio": 10.24,
+   "fin": 10.987
+  },
+  {
+   "palabra": "\"Hola",
+   "inicio": 11.013,
+   "fin": 11.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.52,
+   "fin": 11.6
+  },
+  {
+   "palabra": "saludos",
+   "inicio": 11.68,
+   "fin": 12.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.2,
+   "fin": 12.24
+  },
+  {
+   "palabra": "todos\".",
+   "inicio": 12.32,
+   "fin": 13.2
+  },
+  {
+   "palabra": "También",
+   "inicio": 13.24,
+   "fin": 13.6
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 13.68,
+   "fin": 14
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 14.04,
+   "fin": 14.4
+  },
+  {
+   "palabra": "quince",
+   "inicio": 14.48,
+   "fin": 14.8
+  },
+  {
+   "palabra": "imágenes,",
+   "inicio": 14.88,
+   "fin": 15.8
+  },
+  {
+   "palabra": "sonidos",
+   "inicio": 15.84,
+   "fin": 16.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.36,
+   "fin": 16.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.48,
+   "fin": 16.56
+  },
+  {
+   "palabra": "Tierra,",
+   "inicio": 16.64,
+   "fin": 17.227
+  },
+  {
+   "palabra": "como",
+   "inicio": 17.333,
+   "fin": 17.44
+  },
+  {
+   "palabra": "olas,",
+   "inicio": 17.6,
+   "fin": 18.2
+  },
+  {
+   "palabra": "viento,",
+   "inicio": 18.24,
+   "fin": 19
+  },
+  {
+   "palabra": "truenos,",
+   "inicio": 19.04,
+   "fin": 19.8
+  },
+  {
+   "palabra": "pájaros",
+   "inicio": 19.84,
+   "fin": 20.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.44,
+   "fin": 20.48
+  },
+  {
+   "palabra": "ballenas,",
+   "inicio": 20.56,
+   "fin": 21.547
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.573,
+   "fin": 21.6
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 21.68,
+   "fin": 22.16
+  },
+  {
+   "palabra": "minutos",
+   "inicio": 22.24,
+   "fin": 22.72
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.8,
+   "fin": 22.88
+  },
+  {
+   "palabra": "música.",
+   "inicio": 22.92,
+   "fin": 23.88
+  },
+  {
+   "palabra": "En",
+   "inicio": 23.92,
+   "fin": 24
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.08,
+   "fin": 24.16
+  },
+  {
+   "palabra": "tapa",
+   "inicio": 24.2,
+   "fin": 24.56
+  },
+  {
+   "palabra": "hay",
+   "inicio": 24.64,
+   "fin": 24.72
+  },
+  {
+   "palabra": "dibujos",
+   "inicio": 24.76,
+   "fin": 25.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.28,
+   "fin": 25.36
+  },
+  {
+   "palabra": "explican",
+   "inicio": 25.48,
+   "fin": 26
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 26.04,
+   "fin": 26.24
+  },
+  {
+   "palabra": "reproducirlo",
+   "inicio": 26.32,
+   "fin": 27.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.28,
+   "fin": 27.36
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 27.44,
+   "fin": 27.6
+  },
+  {
+   "palabra": "encontrar",
+   "inicio": 27.68,
+   "fin": 28.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.32,
+   "fin": 28.4
+  },
+  {
+   "palabra": "Tierra.",
+   "inicio": 28.48,
+   "fin": 29.333
+  },
+  {
+   "palabra": "Es",
+   "inicio": 29.387,
+   "fin": 29.44
+  },
+  {
+   "palabra": "como",
+   "inicio": 29.56,
+   "fin": 29.68
+  },
+  {
+   "palabra": "un",
+   "inicio": 29.76,
+   "fin": 29.84
+  },
+  {
+   "palabra": "mensaje",
+   "inicio": 30.12,
+   "fin": 30.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.44,
+   "fin": 30.48
+  },
+  {
+   "palabra": "una",
+   "inicio": 30.56,
+   "fin": 30.72
+  },
+  {
+   "palabra": "botella,",
+   "inicio": 30.88,
+   "fin": 31.64
+  },
+  {
+   "palabra": "tirado",
+   "inicio": 31.68,
+   "fin": 32
+  },
+  {
+   "palabra": "al",
+   "inicio": 32.08,
+   "fin": 32.16
+  },
+  {
+   "palabra": "océano",
+   "inicio": 32.28,
+   "fin": 32.8
+  },
+  {
+   "palabra": "más",
+   "inicio": 32.84,
+   "fin": 33.12
+  },
+  {
+   "palabra": "grande",
+   "inicio": 33.2,
+   "fin": 33.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 33.6,
+   "fin": 33.68
+  },
+  {
+   "palabra": "existe.",
+   "inicio": 33.8,
+   "fin": 34.72
+  }
+ ]
+}

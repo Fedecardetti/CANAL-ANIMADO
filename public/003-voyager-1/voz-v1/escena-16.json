@@ -1,0 +1,367 @@
+{
+ "escena": 16,
+ "nombre": "Un viaje de cuarenta mil años",
+ "texto": "En unos trescientos años llegará a esa nube helada, y tardará unos treinta mil años más en cruzarla. En unos cuarenta mil años pasará a menos de dos años luz de una estrella pequeña de la constelación de la Jirafa. Para entonces será lo que en la NASA llaman un embajador silencioso: un objeto que viaja entre las estrellas con un mensaje nuestro. Y entre sus saludos, hay un \"hola\" en español.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "unos",
+   "inicio": 0.16,
+   "fin": 0.4
+  },
+  {
+   "palabra": "trescientos",
+   "inicio": 0.52,
+   "fin": 1.04
+  },
+  {
+   "palabra": "años",
+   "inicio": 1.12,
+   "fin": 1.52
+  },
+  {
+   "palabra": "llegará",
+   "inicio": 1.6,
+   "fin": 2
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "esa",
+   "inicio": 2.24,
+   "fin": 2.48
+  },
+  {
+   "palabra": "nube",
+   "inicio": 2.56,
+   "fin": 2.8
+  },
+  {
+   "palabra": "helada,",
+   "inicio": 2.92,
+   "fin": 3.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.68,
+   "fin": 3.76
+  },
+  {
+   "palabra": "tardará",
+   "inicio": 3.8,
+   "fin": 4.16
+  },
+  {
+   "palabra": "unos",
+   "inicio": 4.24,
+   "fin": 4.48
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 4.56,
+   "fin": 4.88
+  },
+  {
+   "palabra": "mil",
+   "inicio": 4.96,
+   "fin": 5.12
+  },
+  {
+   "palabra": "años",
+   "inicio": 5.2,
+   "fin": 5.52
+  },
+  {
+   "palabra": "más",
+   "inicio": 5.6,
+   "fin": 5.76
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.84,
+   "fin": 5.92
+  },
+  {
+   "palabra": "cruzarla.",
+   "inicio": 6,
+   "fin": 7.067
+  },
+  {
+   "palabra": "En",
+   "inicio": 7.093,
+   "fin": 7.12
+  },
+  {
+   "palabra": "unos",
+   "inicio": 7.2,
+   "fin": 7.44
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 7.48,
+   "fin": 7.88
+  },
+  {
+   "palabra": "mil",
+   "inicio": 7.92,
+   "fin": 8.16
+  },
+  {
+   "palabra": "años",
+   "inicio": 8.24,
+   "fin": 8.72
+  },
+  {
+   "palabra": "pasará",
+   "inicio": 8.84,
+   "fin": 9.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.16,
+   "fin": 9.2
+  },
+  {
+   "palabra": "menos",
+   "inicio": 9.28,
+   "fin": 9.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.68,
+   "fin": 9.76
+  },
+  {
+   "palabra": "dos",
+   "inicio": 9.88,
+   "fin": 10
+  },
+  {
+   "palabra": "años",
+   "inicio": 10.08,
+   "fin": 10.4
+  },
+  {
+   "palabra": "luz",
+   "inicio": 10.48,
+   "fin": 10.72
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.76,
+   "fin": 10.8
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.88,
+   "fin": 10.96
+  },
+  {
+   "palabra": "estrella",
+   "inicio": 11.04,
+   "fin": 11.44
+  },
+  {
+   "palabra": "pequeña",
+   "inicio": 11.52,
+   "fin": 12
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.04,
+   "fin": 12.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.16,
+   "fin": 12.24
+  },
+  {
+   "palabra": "constelación",
+   "inicio": 12.36,
+   "fin": 12.96
+  },
+  {
+   "palabra": "de",
+   "inicio": 13,
+   "fin": 13.04
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.12,
+   "fin": 13.2
+  },
+  {
+   "palabra": "Jirafa.",
+   "inicio": 13.24,
+   "fin": 14.2
+  },
+  {
+   "palabra": "Para",
+   "inicio": 14.24,
+   "fin": 14.4
+  },
+  {
+   "palabra": "entonces",
+   "inicio": 14.52,
+   "fin": 15.12
+  },
+  {
+   "palabra": "será",
+   "inicio": 15.2,
+   "fin": 15.32
+  },
+  {
+   "palabra": "lo",
+   "inicio": 15.36,
+   "fin": 15.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 15.52,
+   "fin": 15.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.64,
+   "fin": 15.68
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.76,
+   "fin": 15.84
+  },
+  {
+   "palabra": "NASA",
+   "inicio": 16,
+   "fin": 16.16
+  },
+  {
+   "palabra": "llaman",
+   "inicio": 16.24,
+   "fin": 16.72
+  },
+  {
+   "palabra": "un",
+   "inicio": 16.8,
+   "fin": 16.88
+  },
+  {
+   "palabra": "embajador",
+   "inicio": 16.96,
+   "fin": 17.6
+  },
+  {
+   "palabra": "silencioso:",
+   "inicio": 17.68,
+   "fin": 18.84
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.88,
+   "fin": 18.96
+  },
+  {
+   "palabra": "objeto",
+   "inicio": 19.04,
+   "fin": 19.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.6,
+   "fin": 19.68
+  },
+  {
+   "palabra": "viaja",
+   "inicio": 19.8,
+   "fin": 20
+  },
+  {
+   "palabra": "entre",
+   "inicio": 20.08,
+   "fin": 20.24
+  },
+  {
+   "palabra": "las",
+   "inicio": 20.32,
+   "fin": 20.4
+  },
+  {
+   "palabra": "estrellas",
+   "inicio": 20.48,
+   "fin": 21.28
+  },
+  {
+   "palabra": "con",
+   "inicio": 21.36,
+   "fin": 21.44
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.52,
+   "fin": 21.6
+  },
+  {
+   "palabra": "mensaje",
+   "inicio": 21.88,
+   "fin": 22.16
+  },
+  {
+   "palabra": "nuestro.",
+   "inicio": 22.24,
+   "fin": 23.16
+  },
+  {
+   "palabra": "Y",
+   "inicio": 23.2,
+   "fin": 23.28
+  },
+  {
+   "palabra": "entre",
+   "inicio": 23.44,
+   "fin": 23.6
+  },
+  {
+   "palabra": "sus",
+   "inicio": 23.68,
+   "fin": 23.76
+  },
+  {
+   "palabra": "saludos,",
+   "inicio": 23.88,
+   "fin": 24.6
+  },
+  {
+   "palabra": "hay",
+   "inicio": 24.64,
+   "fin": 24.8
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.88,
+   "fin": 25.2
+  },
+  {
+   "palabra": "\"hola\"",
+   "inicio": 25.28,
+   "fin": 25.867
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.893,
+   "fin": 25.92
+  },
+  {
+   "palabra": "español.",
+   "inicio": 26,
+   "fin": 27.2
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "escena": 2,
+ "nombre": "La promesa",
+ "texto": "La Voyager 1 es el objeto hecho por humanos que más lejos llegó. Salió de la Tierra en mil novecientos setenta y siete, y todavía funciona. En este video vas a ver cómo llegó tan lejos, qué descubrió en el camino, qué lleva guardado por si alguien la encuentra, y qué le está pasando ahora.",
+ "palabras": [
+  {
+   "palabra": "La",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "Voyager",
+   "inicio": 0.16,
+   "fin": 0.64
+  },
+  {
+   "palabra": "1",
+   "inicio": 0.72,
+   "fin": 1.04
+  },
+  {
+   "palabra": "es",
+   "inicio": 1.12,
+   "fin": 1.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.28,
+   "fin": 1.32
+  },
+  {
+   "palabra": "objeto",
+   "inicio": 1.36,
+   "fin": 1.76
+  },
+  {
+   "palabra": "hecho",
+   "inicio": 1.84,
+   "fin": 2.08
+  },
+  {
+   "palabra": "por",
+   "inicio": 2.16,
+   "fin": 2.24
+  },
+  {
+   "palabra": "humanos",
+   "inicio": 2.44,
+   "fin": 2.8
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.92,
+   "fin": 3.04
+  },
+  {
+   "palabra": "más",
+   "inicio": 3.08,
+   "fin": 3.28
+  },
+  {
+   "palabra": "lejos",
+   "inicio": 3.36,
+   "fin": 3.68
+  },
+  {
+   "palabra": "llegó.",
+   "inicio": 3.76,
+   "fin": 4.68
+  },
+  {
+   "palabra": "Salió",
+   "inicio": 4.72,
+   "fin": 5
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.04,
+   "fin": 5.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.16,
+   "fin": 5.2
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 5.28,
+   "fin": 5.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.68,
+   "fin": 5.76
+  },
+  {
+   "palabra": "mil",
+   "inicio": 5.84,
+   "fin": 5.92
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 6,
+   "fin": 6.64
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 6.72,
+   "fin": 7.04
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.08,
+   "fin": 7.12
+  },
+  {
+   "palabra": "siete,",
+   "inicio": 7.2,
+   "fin": 7.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.84,
+   "fin": 8
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 8.12,
+   "fin": 8.64
+  },
+  {
+   "palabra": "funciona.",
+   "inicio": 8.76,
+   "fin": 9.867
+  },
+  {
+   "palabra": "En",
+   "inicio": 9.893,
+   "fin": 9.92
+  },
+  {
+   "palabra": "este",
+   "inicio": 10,
+   "fin": 10.24
+  },
+  {
+   "palabra": "video",
+   "inicio": 10.44,
+   "fin": 10.64
+  },
+  {
+   "palabra": "vas",
+   "inicio": 10.72,
+   "fin": 10.8
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.84,
+   "fin": 10.88
+  },
+  {
+   "palabra": "ver",
+   "inicio": 10.96,
+   "fin": 11.2
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 11.24,
+   "fin": 11.44
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 11.52,
+   "fin": 11.92
+  },
+  {
+   "palabra": "tan",
+   "inicio": 12.04,
+   "fin": 12.16
+  },
+  {
+   "palabra": "lejos,",
+   "inicio": 12.24,
+   "fin": 13
+  },
+  {
+   "palabra": "qué",
+   "inicio": 13.04,
+   "fin": 13.12
+  },
+  {
+   "palabra": "descubrió",
+   "inicio": 13.2,
+   "fin": 13.68
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.76,
+   "fin": 13.84
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.92,
+   "fin": 14
+  },
+  {
+   "palabra": "camino,",
+   "inicio": 14.12,
+   "fin": 14.827
+  },
+  {
+   "palabra": "qué",
+   "inicio": 14.853,
+   "fin": 14.88
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 14.96,
+   "fin": 15.28
+  },
+  {
+   "palabra": "guardado",
+   "inicio": 15.44,
+   "fin": 15.84
+  },
+  {
+   "palabra": "por",
+   "inicio": 15.92,
+   "fin": 16
+  },
+  {
+   "palabra": "si",
+   "inicio": 16.08,
+   "fin": 16.16
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 16.24,
+   "fin": 16.56
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.6,
+   "fin": 16.64
+  },
+  {
+   "palabra": "encuentra,",
+   "inicio": 16.76,
+   "fin": 17.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.6,
+   "fin": 17.76
+  },
+  {
+   "palabra": "qué",
+   "inicio": 17.84,
+   "fin": 17.92
+  },
+  {
+   "palabra": "le",
+   "inicio": 18,
+   "fin": 18.08
+  },
+  {
+   "palabra": "está",
+   "inicio": 18.2,
+   "fin": 18.4
+  },
+  {
+   "palabra": "pasando",
+   "inicio": 18.56,
+   "fin": 18.88
+  },
+  {
+   "palabra": "ahora.",
+   "inicio": 18.96,
+   "fin": 20
+  }
+ ]
+}

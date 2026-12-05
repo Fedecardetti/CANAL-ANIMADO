@@ -1,0 +1,437 @@
+{
+ "escena": 7,
+ "nombre": "La decisión de Saturno",
+ "texto": "En noviembre de mil novecientos ochenta llegó a Saturno. Ahí la NASA tuvo que elegir. Podía mandar la nave hacia Plutón o hacerla pasar muy cerca de Titán, la luna más grande de Saturno, que tiene una atmósfera espesa. Eligió Titán. La nave pasó a unos seis mil quinientos kilómetros, y la gravedad de Saturno la desvió hacia el norte, fuera del plano donde giran los planetas. Desde ese día, la Voyager 1 no volvió a pasar cerca de ningún planeta. Su viaje era hacia afuera.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "noviembre",
+   "inicio": 0.24,
+   "fin": 0.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "mil",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 1,
+   "fin": 1.6
+  },
+  {
+   "palabra": "ochenta",
+   "inicio": 1.68,
+   "fin": 2.24
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 2.32,
+   "fin": 2.64
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.68,
+   "fin": 2.72
+  },
+  {
+   "palabra": "Saturno.",
+   "inicio": 2.8,
+   "fin": 3.96
+  },
+  {
+   "palabra": "Ahí",
+   "inicio": 4,
+   "fin": 4.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.48,
+   "fin": 4.56
+  },
+  {
+   "palabra": "NASA",
+   "inicio": 4.64,
+   "fin": 4.96
+  },
+  {
+   "palabra": "tuvo",
+   "inicio": 5.04,
+   "fin": 5.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.44,
+   "fin": 5.52
+  },
+  {
+   "palabra": "elegir.",
+   "inicio": 5.56,
+   "fin": 6.6
+  },
+  {
+   "palabra": "Podía",
+   "inicio": 6.64,
+   "fin": 6.96
+  },
+  {
+   "palabra": "mandar",
+   "inicio": 7.08,
+   "fin": 7.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.36,
+   "fin": 7.44
+  },
+  {
+   "palabra": "nave",
+   "inicio": 7.52,
+   "fin": 7.76
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 7.84,
+   "fin": 8
+  },
+  {
+   "palabra": "Plutón",
+   "inicio": 8.08,
+   "fin": 8.72
+  },
+  {
+   "palabra": "o",
+   "inicio": 8.8,
+   "fin": 8.84
+  },
+  {
+   "palabra": "hacerla",
+   "inicio": 8.88,
+   "fin": 9.28
+  },
+  {
+   "palabra": "pasar",
+   "inicio": 9.36,
+   "fin": 9.76
+  },
+  {
+   "palabra": "muy",
+   "inicio": 9.84,
+   "fin": 10.08
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 10.2,
+   "fin": 10.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.48,
+   "fin": 10.56
+  },
+  {
+   "palabra": "Titán,",
+   "inicio": 10.68,
+   "fin": 11.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.44,
+   "fin": 11.52
+  },
+  {
+   "palabra": "luna",
+   "inicio": 11.56,
+   "fin": 11.84
+  },
+  {
+   "palabra": "más",
+   "inicio": 11.92,
+   "fin": 12.16
+  },
+  {
+   "palabra": "grande",
+   "inicio": 12.24,
+   "fin": 12.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.56,
+   "fin": 12.64
+  },
+  {
+   "palabra": "Saturno,",
+   "inicio": 12.76,
+   "fin": 13.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.44,
+   "fin": 13.52
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 13.6,
+   "fin": 13.84
+  },
+  {
+   "palabra": "una",
+   "inicio": 13.92,
+   "fin": 14
+  },
+  {
+   "palabra": "atmósfera",
+   "inicio": 14.12,
+   "fin": 14.64
+  },
+  {
+   "palabra": "espesa.",
+   "inicio": 14.72,
+   "fin": 15.8
+  },
+  {
+   "palabra": "Eligió",
+   "inicio": 15.84,
+   "fin": 16.32
+  },
+  {
+   "palabra": "Titán.",
+   "inicio": 16.4,
+   "fin": 17.52
+  },
+  {
+   "palabra": "La",
+   "inicio": 17.56,
+   "fin": 17.6
+  },
+  {
+   "palabra": "nave",
+   "inicio": 17.68,
+   "fin": 17.92
+  },
+  {
+   "palabra": "pasó",
+   "inicio": 18,
+   "fin": 18.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.32,
+   "fin": 18.36
+  },
+  {
+   "palabra": "unos",
+   "inicio": 18.4,
+   "fin": 18.64
+  },
+  {
+   "palabra": "seis",
+   "inicio": 18.72,
+   "fin": 18.88
+  },
+  {
+   "palabra": "mil",
+   "inicio": 18.96,
+   "fin": 19.04
+  },
+  {
+   "palabra": "quinientos",
+   "inicio": 19.2,
+   "fin": 19.68
+  },
+  {
+   "palabra": "kilómetros,",
+   "inicio": 19.76,
+   "fin": 20.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.8,
+   "fin": 20.84
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.88,
+   "fin": 20.96
+  },
+  {
+   "palabra": "gravedad",
+   "inicio": 21.04,
+   "fin": 21.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.48,
+   "fin": 21.52
+  },
+  {
+   "palabra": "Saturno",
+   "inicio": 21.6,
+   "fin": 22.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.16,
+   "fin": 22.24
+  },
+  {
+   "palabra": "desvió",
+   "inicio": 22.36,
+   "fin": 22.68
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 22.72,
+   "fin": 22.96
+  },
+  {
+   "palabra": "el",
+   "inicio": 23,
+   "fin": 23.04
+  },
+  {
+   "palabra": "norte,",
+   "inicio": 23.12,
+   "fin": 23.8
+  },
+  {
+   "palabra": "fuera",
+   "inicio": 23.84,
+   "fin": 24.08
+  },
+  {
+   "palabra": "del",
+   "inicio": 24.16,
+   "fin": 24.32
+  },
+  {
+   "palabra": "plano",
+   "inicio": 24.4,
+   "fin": 24.64
+  },
+  {
+   "palabra": "donde",
+   "inicio": 24.72,
+   "fin": 24.96
+  },
+  {
+   "palabra": "giran",
+   "inicio": 25.04,
+   "fin": 25.28
+  },
+  {
+   "palabra": "los",
+   "inicio": 25.36,
+   "fin": 25.44
+  },
+  {
+   "palabra": "planetas.",
+   "inicio": 25.52,
+   "fin": 26.64
+  },
+  {
+   "palabra": "Desde",
+   "inicio": 26.8,
+   "fin": 26.96
+  },
+  {
+   "palabra": "ese",
+   "inicio": 27.08,
+   "fin": 27.2
+  },
+  {
+   "palabra": "día,",
+   "inicio": 27.48,
+   "fin": 27.8
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.84,
+   "fin": 27.92
+  },
+  {
+   "palabra": "Voyager",
+   "inicio": 28,
+   "fin": 28.48
+  },
+  {
+   "palabra": "1",
+   "inicio": 28.56,
+   "fin": 28.88
+  },
+  {
+   "palabra": "no",
+   "inicio": 28.96,
+   "fin": 29.04
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 29.12,
+   "fin": 29.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.48,
+   "fin": 29.52
+  },
+  {
+   "palabra": "pasar",
+   "inicio": 29.6,
+   "fin": 29.92
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 30,
+   "fin": 30.32
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.4,
+   "fin": 30.48
+  },
+  {
+   "palabra": "ningún",
+   "inicio": 30.64,
+   "fin": 30.96
+  },
+  {
+   "palabra": "planeta.",
+   "inicio": 31.08,
+   "fin": 31.92
+  },
+  {
+   "palabra": "Su",
+   "inicio": 32,
+   "fin": 32.08
+  },
+  {
+   "palabra": "viaje",
+   "inicio": 32.24,
+   "fin": 32.72
+  },
+  {
+   "palabra": "era",
+   "inicio": 32.8,
+   "fin": 33.04
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 33.147,
+   "fin": 33.36
+  },
+  {
+   "palabra": "afuera.",
+   "inicio": 33.44,
+   "fin": 34.48
+  }
+ ]
+}

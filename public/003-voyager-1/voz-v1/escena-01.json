@@ -1,0 +1,137 @@
+{
+ "escena": 1,
+ "nombre": "Gancho",
+ "texto": "Si hoy le mandaras un \"hola\" a la Voyager 1, esperarías dos días la respuesta. Pero el catorce de noviembre dejó de mandarnos datos. ¿Podemos perderla?",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "hoy",
+   "inicio": 0.24,
+   "fin": 0.32
+  },
+  {
+   "palabra": "le",
+   "inicio": 0.4,
+   "fin": 0.48
+  },
+  {
+   "palabra": "mandaras",
+   "inicio": 0.56,
+   "fin": 0.96
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.04,
+   "fin": 1.2
+  },
+  {
+   "palabra": "\"hola\"",
+   "inicio": 1.44,
+   "fin": 2
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.04,
+   "fin": 2.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.16,
+   "fin": 2.24
+  },
+  {
+   "palabra": "Voyager",
+   "inicio": 2.32,
+   "fin": 2.72
+  },
+  {
+   "palabra": "1,",
+   "inicio": 2.88,
+   "fin": 3.36
+  },
+  {
+   "palabra": "esperarías",
+   "inicio": 3.52,
+   "fin": 4.08
+  },
+  {
+   "palabra": "dos",
+   "inicio": 4.2,
+   "fin": 4.32
+  },
+  {
+   "palabra": "días",
+   "inicio": 4.4,
+   "fin": 4.72
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.76,
+   "fin": 4.8
+  },
+  {
+   "palabra": "respuesta.",
+   "inicio": 4.88,
+   "fin": 5.52
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 5.92,
+   "fin": 6.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.16,
+   "fin": 6.24
+  },
+  {
+   "palabra": "catorce",
+   "inicio": 6.28,
+   "fin": 6.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.72,
+   "fin": 6.8
+  },
+  {
+   "palabra": "noviembre",
+   "inicio": 6.88,
+   "fin": 7.36
+  },
+  {
+   "palabra": "dejó",
+   "inicio": 7.52,
+   "fin": 7.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.92,
+   "fin": 8
+  },
+  {
+   "palabra": "mandarnos",
+   "inicio": 8.12,
+   "fin": 8.64
+  },
+  {
+   "palabra": "datos.",
+   "inicio": 8.84,
+   "fin": 9.28
+  },
+  {
+   "palabra": "¿Podemos",
+   "inicio": 9.52,
+   "fin": 10
+  },
+  {
+   "palabra": "perderla?",
+   "inicio": 10.08,
+   "fin": 10.72
+  }
+ ]
+}

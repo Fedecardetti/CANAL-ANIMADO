@@ -1,0 +1,427 @@
+{
+ "escena": 6,
+ "nombre": "Un volcán en otra luna",
+ "texto": "En marzo de mil novecientos setenta y nueve, la Voyager 1 pasó junto a Júpiter. Días después, una ingeniera de navegación, Linda Morabito, revisaba una foto de Ío, una de sus lunas, para calcular dónde estaba la nave. En el borde vio una nube con forma de paraguas. Era un volcán en erupción. Fue la primera vez que alguien veía un volcán activo fuera de la Tierra. Y no era uno solo: Ío resultó ser el mundo con más actividad volcánica del sistema solar.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "marzo",
+   "inicio": 0.28,
+   "fin": 0.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.56,
+   "fin": 0.64
+  },
+  {
+   "palabra": "mil",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 0.88,
+   "fin": 1.52
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 1.6,
+   "fin": 1.92
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.96,
+   "fin": 2
+  },
+  {
+   "palabra": "nueve,",
+   "inicio": 2.04,
+   "fin": 2.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.72,
+   "fin": 2.8
+  },
+  {
+   "palabra": "Voyager",
+   "inicio": 2.84,
+   "fin": 3.36
+  },
+  {
+   "palabra": "1",
+   "inicio": 3.44,
+   "fin": 3.76
+  },
+  {
+   "palabra": "pasó",
+   "inicio": 3.92,
+   "fin": 4.16
+  },
+  {
+   "palabra": "junto",
+   "inicio": 4.24,
+   "fin": 4.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.52,
+   "fin": 4.56
+  },
+  {
+   "palabra": "Júpiter.",
+   "inicio": 4.64,
+   "fin": 5.8
+  },
+  {
+   "palabra": "Días",
+   "inicio": 5.84,
+   "fin": 6.08
+  },
+  {
+   "palabra": "después,",
+   "inicio": 6.16,
+   "fin": 6.92
+  },
+  {
+   "palabra": "una",
+   "inicio": 6.96,
+   "fin": 7.04
+  },
+  {
+   "palabra": "ingeniera",
+   "inicio": 7.12,
+   "fin": 7.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.64,
+   "fin": 7.68
+  },
+  {
+   "palabra": "navegación,",
+   "inicio": 7.76,
+   "fin": 8.68
+  },
+  {
+   "palabra": "Linda",
+   "inicio": 8.72,
+   "fin": 9.04
+  },
+  {
+   "palabra": "Morabito,",
+   "inicio": 9.16,
+   "fin": 9.96
+  },
+  {
+   "palabra": "revisaba",
+   "inicio": 10,
+   "fin": 10.48
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.56,
+   "fin": 10.72
+  },
+  {
+   "palabra": "foto",
+   "inicio": 10.88,
+   "fin": 11.04
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.12,
+   "fin": 11.2
+  },
+  {
+   "palabra": "Ío,",
+   "inicio": 11.36,
+   "fin": 11.88
+  },
+  {
+   "palabra": "una",
+   "inicio": 11.92,
+   "fin": 12.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.16,
+   "fin": 12.24
+  },
+  {
+   "palabra": "sus",
+   "inicio": 12.36,
+   "fin": 12.48
+  },
+  {
+   "palabra": "lunas,",
+   "inicio": 12.52,
+   "fin": 13.173
+  },
+  {
+   "palabra": "para",
+   "inicio": 13.227,
+   "fin": 13.28
+  },
+  {
+   "palabra": "calcular",
+   "inicio": 13.36,
+   "fin": 13.92
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 13.96,
+   "fin": 14.24
+  },
+  {
+   "palabra": "estaba",
+   "inicio": 14.32,
+   "fin": 14.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.72,
+   "fin": 14.8
+  },
+  {
+   "palabra": "nave.",
+   "inicio": 14.84,
+   "fin": 15.72
+  },
+  {
+   "palabra": "En",
+   "inicio": 15.76,
+   "fin": 15.84
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.92,
+   "fin": 16
+  },
+  {
+   "palabra": "borde",
+   "inicio": 16.08,
+   "fin": 16.48
+  },
+  {
+   "palabra": "vio",
+   "inicio": 16.56,
+   "fin": 16.64
+  },
+  {
+   "palabra": "una",
+   "inicio": 16.72,
+   "fin": 16.88
+  },
+  {
+   "palabra": "nube",
+   "inicio": 16.96,
+   "fin": 17.28
+  },
+  {
+   "palabra": "con",
+   "inicio": 17.4,
+   "fin": 17.52
+  },
+  {
+   "palabra": "forma",
+   "inicio": 17.68,
+   "fin": 17.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.92,
+   "fin": 18
+  },
+  {
+   "palabra": "paraguas.",
+   "inicio": 18.12,
+   "fin": 19.04
+  },
+  {
+   "palabra": "Era",
+   "inicio": 19.12,
+   "fin": 19.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.36,
+   "fin": 19.44
+  },
+  {
+   "palabra": "volcán",
+   "inicio": 19.6,
+   "fin": 19.92
+  },
+  {
+   "palabra": "en",
+   "inicio": 20,
+   "fin": 20.08
+  },
+  {
+   "palabra": "erupción.",
+   "inicio": 20.16,
+   "fin": 21.32
+  },
+  {
+   "palabra": "Fue",
+   "inicio": 21.36,
+   "fin": 21.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.52,
+   "fin": 21.6
+  },
+  {
+   "palabra": "primera",
+   "inicio": 21.68,
+   "fin": 22.08
+  },
+  {
+   "palabra": "vez",
+   "inicio": 22.2,
+   "fin": 22.32
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.4,
+   "fin": 22.48
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 22.56,
+   "fin": 22.8
+  },
+  {
+   "palabra": "veía",
+   "inicio": 22.88,
+   "fin": 23.2
+  },
+  {
+   "palabra": "un",
+   "inicio": 23.24,
+   "fin": 23.28
+  },
+  {
+   "palabra": "volcán",
+   "inicio": 23.36,
+   "fin": 23.68
+  },
+  {
+   "palabra": "activo",
+   "inicio": 23.76,
+   "fin": 24.24
+  },
+  {
+   "palabra": "fuera",
+   "inicio": 24.32,
+   "fin": 24.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.64,
+   "fin": 24.72
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.8,
+   "fin": 24.88
+  },
+  {
+   "palabra": "Tierra.",
+   "inicio": 24.96,
+   "fin": 25.72
+  },
+  {
+   "palabra": "Y",
+   "inicio": 25.76,
+   "fin": 25.84
+  },
+  {
+   "palabra": "no",
+   "inicio": 25.92,
+   "fin": 26.08
+  },
+  {
+   "palabra": "era",
+   "inicio": 26.16,
+   "fin": 26.32
+  },
+  {
+   "palabra": "uno",
+   "inicio": 26.4,
+   "fin": 26.64
+  },
+  {
+   "palabra": "solo:",
+   "inicio": 26.68,
+   "fin": 27.52
+  },
+  {
+   "palabra": "Ío",
+   "inicio": 27.6,
+   "fin": 27.76
+  },
+  {
+   "palabra": "resultó",
+   "inicio": 27.84,
+   "fin": 28.32
+  },
+  {
+   "palabra": "ser",
+   "inicio": 28.4,
+   "fin": 28.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.56,
+   "fin": 28.64
+  },
+  {
+   "palabra": "mundo",
+   "inicio": 28.68,
+   "fin": 28.96
+  },
+  {
+   "palabra": "con",
+   "inicio": 29.04,
+   "fin": 29.28
+  },
+  {
+   "palabra": "más",
+   "inicio": 29.32,
+   "fin": 29.52
+  },
+  {
+   "palabra": "actividad",
+   "inicio": 29.68,
+   "fin": 30.08
+  },
+  {
+   "palabra": "volcánica",
+   "inicio": 30.2,
+   "fin": 30.72
+  },
+  {
+   "palabra": "del",
+   "inicio": 30.8,
+   "fin": 30.96
+  },
+  {
+   "palabra": "sistema",
+   "inicio": 31,
+   "fin": 31.52
+  },
+  {
+   "palabra": "solar.",
+   "inicio": 31.56,
+   "fin": 32.48
+  }
+ ]
+}

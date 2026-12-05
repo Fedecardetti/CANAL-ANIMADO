@@ -3,6 +3,9 @@
 //
 //   node narrar.mjs <NNN-slug> <vN>                 # p. ej.: node narrar.mjs 001-si-la-tierra-dejara-de-girar v1
 //   node narrar.mjs <NNN-slug> <vN> --forzar 5,7    # regenera solo las escenas 5 y 7
+//   node narrar.mjs <NNN-slug> <vN> --solo 1        # narra solo la escena 1 (prueba barata de pronunciación);
+//                                                   # no arma índice ni archivo completo. Después, sin --solo,
+//                                                   # se narra el resto sin repetir la escena ya hecha.
 //
 // Lee:     episodios/<slug>/guion/<slug>-guion-<vN>.md  (las líneas "> " de "## Guion por escenas")
 // Escribe: public/<slug>/voz-<vN>/escena-NN.mp3        audio de cada escena
@@ -20,11 +23,13 @@ const VOZ_SANTIAGO = 'w7IU2bIH6xHcyfkUUWi3'; // ver canal/voz.md
 
 const [slug, version, ...resto] = process.argv.slice(2);
 if (!slug || !/^v\d+$/.test(version ?? '')) {
-  console.error('Uso: node narrar.mjs <NNN-slug> <vN> [--forzar 5,7]');
+  console.error('Uso: node narrar.mjs <NNN-slug> <vN> [--forzar 5,7] [--solo 1]');
   process.exit(1);
 }
 const iForzar = resto.indexOf('--forzar');
 const forzar = new Set(iForzar >= 0 ? resto[iForzar + 1].split(',').map(Number) : []);
+const iSolo = resto.indexOf('--solo');
+const solo = new Set(iSolo >= 0 ? resto[iSolo + 1].split(',').map(Number) : []);
 
 const raiz = fileURLToPath(new URL('../', import.meta.url));
 const guionPath = `${raiz}episodios/${slug}/guion/${slug}-guion-${version}.md`;
@@ -86,6 +91,7 @@ const palabras = ({characters, characterStartTimesSeconds: ini, characterEndTime
 // --- Generar ---
 let caracteres = 0;
 for (const [i, e] of escenas.entries()) {
+  if (solo.size && !solo.has(e.numero)) continue;
   const base = `${vozDir}escena-${nn(e.numero)}`;
   if (existsSync(`${base}.mp3`) && !forzar.has(e.numero)) {
     console.log(`escena ${nn(e.numero)}: ya existe, no se regenera`);
@@ -108,6 +114,19 @@ for (const [i, e] of escenas.entries()) {
   );
   caracteres += e.texto.length;
   console.log(`escena ${nn(e.numero)}: lista (${e.nombre})`);
+}
+
+// --- Modo --solo: informar y salir sin índice ni archivo completo ---
+if (solo.size) {
+  for (const n of solo) {
+    const archivo = `${vozDir}escena-${nn(n)}.mp3`;
+    if (existsSync(archivo)) console.log(`escena ${nn(n)}: ${duracion(archivo).toFixed(1)} s → public/${slug}/voz-${version}/escena-${nn(n)}.mp3`);
+    else console.log(`escena ${nn(n)}: no existe en el guion`);
+  }
+  console.log(`
+Caracteres enviados: ${caracteres}`);
+  console.log('Modo --solo: sin índice ni archivo completo. Para el resto, correr sin --solo.');
+  process.exit(0);
 }
 
 // --- Índice con duraciones reales ---

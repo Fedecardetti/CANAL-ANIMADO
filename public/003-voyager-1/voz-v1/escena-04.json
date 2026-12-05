@@ -1,0 +1,457 @@
+{
+ "escena": 4,
+ "nombre": "Una oportunidad cada ciento setenta y cinco años",
+ "texto": "¿Y cómo llegó hasta ahí? Con cálculo y con suerte. En mil novecientos sesenta y cinco, un estudiante que trabajaba para la NASA, Gary Flandro, notó algo: a fines de los setenta, Júpiter, Saturno, Urano y Neptuno iban a quedar ubicados de una forma que se repite más o menos cada ciento setenta y cinco años. Una nave podía pasar cerca de uno y usar su gravedad para salir disparada hacia el siguiente, como cuando te agarras de la mano de alguien que corre y te suelta con más velocidad.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 0.16,
+   "fin": 0.4
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 0.44,
+   "fin": 0.72
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 0.76,
+   "fin": 1.04
+  },
+  {
+   "palabra": "ahí?",
+   "inicio": 1.12,
+   "fin": 1.84
+  },
+  {
+   "palabra": "Con",
+   "inicio": 1.92,
+   "fin": 2
+  },
+  {
+   "palabra": "cálculo",
+   "inicio": 2.08,
+   "fin": 2.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.8,
+   "fin": 2.88
+  },
+  {
+   "palabra": "con",
+   "inicio": 2.96,
+   "fin": 3.12
+  },
+  {
+   "palabra": "suerte.",
+   "inicio": 3.2,
+   "fin": 3.68
+  },
+  {
+   "palabra": "En",
+   "inicio": 4.32,
+   "fin": 4.48
+  },
+  {
+   "palabra": "mil",
+   "inicio": 4.56,
+   "fin": 4.64
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 4.72,
+   "fin": 5.28
+  },
+  {
+   "palabra": "sesenta",
+   "inicio": 5.36,
+   "fin": 5.68
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.76,
+   "fin": 5.84
+  },
+  {
+   "palabra": "cinco,",
+   "inicio": 5.92,
+   "fin": 6.48
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.52,
+   "fin": 6.56
+  },
+  {
+   "palabra": "estudiante",
+   "inicio": 6.64,
+   "fin": 7.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.2,
+   "fin": 7.28
+  },
+  {
+   "palabra": "trabajaba",
+   "inicio": 7.36,
+   "fin": 7.84
+  },
+  {
+   "palabra": "para",
+   "inicio": 7.92,
+   "fin": 8.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.16,
+   "fin": 8.24
+  },
+  {
+   "palabra": "NASA,",
+   "inicio": 8.44,
+   "fin": 8.88
+  },
+  {
+   "palabra": "Gary",
+   "inicio": 8.96,
+   "fin": 9.2
+  },
+  {
+   "palabra": "Flandro,",
+   "inicio": 9.28,
+   "fin": 10
+  },
+  {
+   "palabra": "notó",
+   "inicio": 10.12,
+   "fin": 10.32
+  },
+  {
+   "palabra": "algo:",
+   "inicio": 10.4,
+   "fin": 11.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.32,
+   "fin": 11.36
+  },
+  {
+   "palabra": "fines",
+   "inicio": 11.44,
+   "fin": 11.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.76,
+   "fin": 11.8
+  },
+  {
+   "palabra": "los",
+   "inicio": 11.84,
+   "fin": 11.92
+  },
+  {
+   "palabra": "setenta,",
+   "inicio": 12.04,
+   "fin": 12.72
+  },
+  {
+   "palabra": "Júpiter,",
+   "inicio": 12.8,
+   "fin": 13.44
+  },
+  {
+   "palabra": "Saturno,",
+   "inicio": 13.52,
+   "fin": 14.24
+  },
+  {
+   "palabra": "Urano",
+   "inicio": 14.32,
+   "fin": 14.72
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.76,
+   "fin": 14.8
+  },
+  {
+   "palabra": "Neptuno",
+   "inicio": 14.88,
+   "fin": 15.28
+  },
+  {
+   "palabra": "iban",
+   "inicio": 15.68,
+   "fin": 15.92
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.96,
+   "fin": 16
+  },
+  {
+   "palabra": "quedar",
+   "inicio": 16.04,
+   "fin": 16.24
+  },
+  {
+   "palabra": "ubicados",
+   "inicio": 16.32,
+   "fin": 16.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.88,
+   "fin": 16.96
+  },
+  {
+   "palabra": "una",
+   "inicio": 17.04,
+   "fin": 17.12
+  },
+  {
+   "palabra": "forma",
+   "inicio": 17.28,
+   "fin": 17.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.6,
+   "fin": 17.68
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.76,
+   "fin": 17.84
+  },
+  {
+   "palabra": "repite",
+   "inicio": 17.92,
+   "fin": 18.32
+  },
+  {
+   "palabra": "más",
+   "inicio": 18.4,
+   "fin": 18.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 18.64,
+   "fin": 18.68
+  },
+  {
+   "palabra": "menos",
+   "inicio": 18.72,
+   "fin": 19.04
+  },
+  {
+   "palabra": "cada",
+   "inicio": 19.12,
+   "fin": 19.36
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 19.52,
+   "fin": 19.76
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 19.84,
+   "fin": 20.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.32,
+   "fin": 20.4
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 20.48,
+   "fin": 20.64
+  },
+  {
+   "palabra": "años.",
+   "inicio": 20.8,
+   "fin": 21.2
+  },
+  {
+   "palabra": "Una",
+   "inicio": 21.68,
+   "fin": 21.84
+  },
+  {
+   "palabra": "nave",
+   "inicio": 21.92,
+   "fin": 22.24
+  },
+  {
+   "palabra": "podía",
+   "inicio": 22.32,
+   "fin": 22.64
+  },
+  {
+   "palabra": "pasar",
+   "inicio": 22.72,
+   "fin": 22.96
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 23.04,
+   "fin": 23.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.4,
+   "fin": 23.44
+  },
+  {
+   "palabra": "uno",
+   "inicio": 23.6,
+   "fin": 23.84
+  },
+  {
+   "palabra": "y",
+   "inicio": 24,
+   "fin": 24.04
+  },
+  {
+   "palabra": "usar",
+   "inicio": 24.08,
+   "fin": 24.32
+  },
+  {
+   "palabra": "su",
+   "inicio": 24.4,
+   "fin": 24.48
+  },
+  {
+   "palabra": "gravedad",
+   "inicio": 24.56,
+   "fin": 25.04
+  },
+  {
+   "palabra": "para",
+   "inicio": 25.12,
+   "fin": 25.2
+  },
+  {
+   "palabra": "salir",
+   "inicio": 25.28,
+   "fin": 25.6
+  },
+  {
+   "palabra": "disparada",
+   "inicio": 25.72,
+   "fin": 26.24
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 26.28,
+   "fin": 26.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.56,
+   "fin": 26.64
+  },
+  {
+   "palabra": "siguiente,",
+   "inicio": 26.72,
+   "fin": 27.6
+  },
+  {
+   "palabra": "como",
+   "inicio": 27.68,
+   "fin": 27.84
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 27.92,
+   "fin": 28.16
+  },
+  {
+   "palabra": "te",
+   "inicio": 28.24,
+   "fin": 28.28
+  },
+  {
+   "palabra": "agarras",
+   "inicio": 28.32,
+   "fin": 28.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.68,
+   "fin": 28.72
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.76,
+   "fin": 28.8
+  },
+  {
+   "palabra": "mano",
+   "inicio": 28.88,
+   "fin": 29.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.12,
+   "fin": 29.2
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 29.28,
+   "fin": 29.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.6,
+   "fin": 29.68
+  },
+  {
+   "palabra": "corre",
+   "inicio": 29.76,
+   "fin": 30.08
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.24,
+   "fin": 30.32
+  },
+  {
+   "palabra": "te",
+   "inicio": 30.4,
+   "fin": 30.48
+  },
+  {
+   "palabra": "suelta",
+   "inicio": 30.56,
+   "fin": 30.96
+  },
+  {
+   "palabra": "con",
+   "inicio": 31.04,
+   "fin": 31.2
+  },
+  {
+   "palabra": "más",
+   "inicio": 31.28,
+   "fin": 31.44
+  },
+  {
+   "palabra": "velocidad.",
+   "inicio": 31.52,
+   "fin": 32.24
+  }
+ ]
+}

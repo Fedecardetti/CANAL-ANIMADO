@@ -1,0 +1,432 @@
+{
+ "escena": 10,
+ "nombre": "Fuera de la burbuja del Sol",
+ "texto": "Durante décadas siguió alejándose. El Sol no solo da luz: también sopla un viento de partículas que forma una burbuja enorme alrededor de los planetas. El veinticinco de agosto de dos mil doce, la Voyager 1 salió de esa burbuja. Fue lo primero hecho por humanos en llegar al espacio entre las estrellas. Ojo: eso no quiere decir que haya salido del sistema solar. Más allá habría una nube de cuerpos helados que todavía nadie vio directamente, y le faltan unos trescientos años para llegar.",
+ "palabras": [
+  {
+   "palabra": "Durante",
+   "inicio": 0,
+   "fin": 0.4
+  },
+  {
+   "palabra": "décadas",
+   "inicio": 0.48,
+   "fin": 1.04
+  },
+  {
+   "palabra": "siguió",
+   "inicio": 1.12,
+   "fin": 1.52
+  },
+  {
+   "palabra": "alejándose.",
+   "inicio": 1.64,
+   "fin": 2.88
+  },
+  {
+   "palabra": "El",
+   "inicio": 2.96,
+   "fin": 3.04
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 3.12,
+   "fin": 3.36
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.44,
+   "fin": 3.52
+  },
+  {
+   "palabra": "solo",
+   "inicio": 3.6,
+   "fin": 3.92
+  },
+  {
+   "palabra": "da",
+   "inicio": 4,
+   "fin": 4.08
+  },
+  {
+   "palabra": "luz:",
+   "inicio": 4.12,
+   "fin": 4.88
+  },
+  {
+   "palabra": "también",
+   "inicio": 4.96,
+   "fin": 5.36
+  },
+  {
+   "palabra": "sopla",
+   "inicio": 5.44,
+   "fin": 5.76
+  },
+  {
+   "palabra": "un",
+   "inicio": 5.84,
+   "fin": 5.92
+  },
+  {
+   "palabra": "viento",
+   "inicio": 5.96,
+   "fin": 6.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.32,
+   "fin": 6.4
+  },
+  {
+   "palabra": "partículas",
+   "inicio": 6.52,
+   "fin": 7.04
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.12,
+   "fin": 7.28
+  },
+  {
+   "palabra": "forma",
+   "inicio": 7.44,
+   "fin": 7.6
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.72,
+   "fin": 7.84
+  },
+  {
+   "palabra": "burbuja",
+   "inicio": 7.88,
+   "fin": 8.4
+  },
+  {
+   "palabra": "enorme",
+   "inicio": 8.52,
+   "fin": 8.933
+  },
+  {
+   "palabra": "alrededor",
+   "inicio": 8.987,
+   "fin": 9.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.56,
+   "fin": 9.6
+  },
+  {
+   "palabra": "los",
+   "inicio": 9.68,
+   "fin": 9.76
+  },
+  {
+   "palabra": "planetas.",
+   "inicio": 9.88,
+   "fin": 10.88
+  },
+  {
+   "palabra": "El",
+   "inicio": 10.92,
+   "fin": 10.96
+  },
+  {
+   "palabra": "veinticinco",
+   "inicio": 11.04,
+   "fin": 11.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.68,
+   "fin": 11.72
+  },
+  {
+   "palabra": "agosto",
+   "inicio": 11.76,
+   "fin": 12.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.2,
+   "fin": 12.24
+  },
+  {
+   "palabra": "dos",
+   "inicio": 12.32,
+   "fin": 12.4
+  },
+  {
+   "palabra": "mil",
+   "inicio": 12.48,
+   "fin": 12.56
+  },
+  {
+   "palabra": "doce,",
+   "inicio": 12.72,
+   "fin": 13.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.36,
+   "fin": 13.44
+  },
+  {
+   "palabra": "Voyager",
+   "inicio": 13.52,
+   "fin": 14
+  },
+  {
+   "palabra": "1",
+   "inicio": 14.08,
+   "fin": 14.48
+  },
+  {
+   "palabra": "salió",
+   "inicio": 14.52,
+   "fin": 14.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.96,
+   "fin": 15.04
+  },
+  {
+   "palabra": "esa",
+   "inicio": 15.12,
+   "fin": 15.28
+  },
+  {
+   "palabra": "burbuja.",
+   "inicio": 15.36,
+   "fin": 16.36
+  },
+  {
+   "palabra": "Fue",
+   "inicio": 16.4,
+   "fin": 16.48
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.56,
+   "fin": 16.72
+  },
+  {
+   "palabra": "primero",
+   "inicio": 16.84,
+   "fin": 17.2
+  },
+  {
+   "palabra": "hecho",
+   "inicio": 17.28,
+   "fin": 17.44
+  },
+  {
+   "palabra": "por",
+   "inicio": 17.52,
+   "fin": 17.6
+  },
+  {
+   "palabra": "humanos",
+   "inicio": 17.8,
+   "fin": 18.08
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.16,
+   "fin": 18.24
+  },
+  {
+   "palabra": "llegar",
+   "inicio": 18.32,
+   "fin": 18.52
+  },
+  {
+   "palabra": "al",
+   "inicio": 18.56,
+   "fin": 18.64
+  },
+  {
+   "palabra": "espacio",
+   "inicio": 18.8,
+   "fin": 19.2
+  },
+  {
+   "palabra": "entre",
+   "inicio": 19.28,
+   "fin": 19.44
+  },
+  {
+   "palabra": "las",
+   "inicio": 19.52,
+   "fin": 19.6
+  },
+  {
+   "palabra": "estrellas.",
+   "inicio": 19.68,
+   "fin": 20.76
+  },
+  {
+   "palabra": "Ojo:",
+   "inicio": 20.8,
+   "fin": 21.48
+  },
+  {
+   "palabra": "eso",
+   "inicio": 21.52,
+   "fin": 21.76
+  },
+  {
+   "palabra": "no",
+   "inicio": 21.84,
+   "fin": 22
+  },
+  {
+   "palabra": "quiere",
+   "inicio": 22.04,
+   "fin": 22.24
+  },
+  {
+   "palabra": "decir",
+   "inicio": 22.36,
+   "fin": 22.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.68,
+   "fin": 22.72
+  },
+  {
+   "palabra": "haya",
+   "inicio": 22.8,
+   "fin": 22.96
+  },
+  {
+   "palabra": "salido",
+   "inicio": 23.04,
+   "fin": 23.36
+  },
+  {
+   "palabra": "del",
+   "inicio": 23.44,
+   "fin": 23.52
+  },
+  {
+   "palabra": "sistema",
+   "inicio": 23.56,
+   "fin": 23.92
+  },
+  {
+   "palabra": "solar.",
+   "inicio": 24,
+   "fin": 24.92
+  },
+  {
+   "palabra": "Más",
+   "inicio": 24.96,
+   "fin": 25.12
+  },
+  {
+   "palabra": "allá",
+   "inicio": 25.2,
+   "fin": 25.6
+  },
+  {
+   "palabra": "habría",
+   "inicio": 25.68,
+   "fin": 26
+  },
+  {
+   "palabra": "una",
+   "inicio": 26.08,
+   "fin": 26.24
+  },
+  {
+   "palabra": "nube",
+   "inicio": 26.28,
+   "fin": 26.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.64,
+   "fin": 26.72
+  },
+  {
+   "palabra": "cuerpos",
+   "inicio": 26.8,
+   "fin": 27.12
+  },
+  {
+   "palabra": "helados",
+   "inicio": 27.24,
+   "fin": 27.6
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.68,
+   "fin": 27.76
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 27.88,
+   "fin": 28.4
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 28.52,
+   "fin": 28.8
+  },
+  {
+   "palabra": "vio",
+   "inicio": 28.92,
+   "fin": 29.04
+  },
+  {
+   "palabra": "directamente,",
+   "inicio": 29.2,
+   "fin": 30.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.24,
+   "fin": 30.28
+  },
+  {
+   "palabra": "le",
+   "inicio": 30.32,
+   "fin": 30.48
+  },
+  {
+   "palabra": "faltan",
+   "inicio": 30.52,
+   "fin": 30.8
+  },
+  {
+   "palabra": "unos",
+   "inicio": 30.92,
+   "fin": 31.04
+  },
+  {
+   "palabra": "trescientos",
+   "inicio": 31.12,
+   "fin": 31.84
+  },
+  {
+   "palabra": "años",
+   "inicio": 31.92,
+   "fin": 32.16
+  },
+  {
+   "palabra": "para",
+   "inicio": 32.24,
+   "fin": 32.4
+  },
+  {
+   "palabra": "llegar.",
+   "inicio": 32.44,
+   "fin": 33.44
+  }
+ ]
+}

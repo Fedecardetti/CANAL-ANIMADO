@@ -1,0 +1,412 @@
+{
+ "escena": 3,
+ "nombre": "¿Qué tan lejos es un día luz?",
+ "texto": "Empecemos por la distancia. La luz es lo más rápido que existe: en un segundo le da siete vueltas y media a la Tierra. Desde la Luna, tarda poco más de un segundo en llegar. Desde el Sol, unos ocho minutos. Y desde la Voyager 1, tarda un día entero. Eso es un día luz: unos veinticinco mil novecientos millones de kilómetros. El dieciocho de noviembre de dos mil veintiséis, la Voyager fue lo primero que construimos en llegar tan lejos.",
+ "palabras": [
+  {
+   "palabra": "Empecemos",
+   "inicio": 0,
+   "fin": 0.64
+  },
+  {
+   "palabra": "por",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "distancia.",
+   "inicio": 1.12,
+   "fin": 2.16
+  },
+  {
+   "palabra": "La",
+   "inicio": 2.24,
+   "fin": 2.32
+  },
+  {
+   "palabra": "luz",
+   "inicio": 2.36,
+   "fin": 2.72
+  },
+  {
+   "palabra": "es",
+   "inicio": 2.8,
+   "fin": 2.88
+  },
+  {
+   "palabra": "lo",
+   "inicio": 2.96,
+   "fin": 3.12
+  },
+  {
+   "palabra": "más",
+   "inicio": 3.2,
+   "fin": 3.44
+  },
+  {
+   "palabra": "rápido",
+   "inicio": 3.52,
+   "fin": 3.92
+  },
+  {
+   "palabra": "que",
+   "inicio": 4,
+   "fin": 4.08
+  },
+  {
+   "palabra": "existe:",
+   "inicio": 4.2,
+   "fin": 5.173
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.227,
+   "fin": 5.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 5.36,
+   "fin": 5.44
+  },
+  {
+   "palabra": "segundo",
+   "inicio": 5.56,
+   "fin": 5.92
+  },
+  {
+   "palabra": "le",
+   "inicio": 6,
+   "fin": 6.08
+  },
+  {
+   "palabra": "da",
+   "inicio": 6.2,
+   "fin": 6.32
+  },
+  {
+   "palabra": "siete",
+   "inicio": 6.4,
+   "fin": 6.72
+  },
+  {
+   "palabra": "vueltas",
+   "inicio": 6.8,
+   "fin": 7.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.28,
+   "fin": 7.36
+  },
+  {
+   "palabra": "media",
+   "inicio": 7.56,
+   "fin": 7.76
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.787,
+   "fin": 7.813
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.84,
+   "fin": 7.92
+  },
+  {
+   "palabra": "Tierra.",
+   "inicio": 8,
+   "fin": 8.92
+  },
+  {
+   "palabra": "Desde",
+   "inicio": 8.96,
+   "fin": 9.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.28,
+   "fin": 9.36
+  },
+  {
+   "palabra": "Luna,",
+   "inicio": 9.4,
+   "fin": 9.947
+  },
+  {
+   "palabra": "tarda",
+   "inicio": 9.973,
+   "fin": 10.32
+  },
+  {
+   "palabra": "poco",
+   "inicio": 10.36,
+   "fin": 10.64
+  },
+  {
+   "palabra": "más",
+   "inicio": 10.68,
+   "fin": 10.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.88,
+   "fin": 10.96
+  },
+  {
+   "palabra": "un",
+   "inicio": 11.04,
+   "fin": 11.12
+  },
+  {
+   "palabra": "segundo",
+   "inicio": 11.24,
+   "fin": 11.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.68,
+   "fin": 11.76
+  },
+  {
+   "palabra": "llegar.",
+   "inicio": 11.84,
+   "fin": 12.68
+  },
+  {
+   "palabra": "Desde",
+   "inicio": 12.72,
+   "fin": 12.96
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.04,
+   "fin": 13.12
+  },
+  {
+   "palabra": "Sol,",
+   "inicio": 13.36,
+   "fin": 13.68
+  },
+  {
+   "palabra": "unos",
+   "inicio": 13.84,
+   "fin": 14
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 14.08,
+   "fin": 14.32
+  },
+  {
+   "palabra": "minutos.",
+   "inicio": 14.4,
+   "fin": 15.36
+  },
+  {
+   "palabra": "Y",
+   "inicio": 15.4,
+   "fin": 15.44
+  },
+  {
+   "palabra": "desde",
+   "inicio": 15.52,
+   "fin": 15.76
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.84,
+   "fin": 15.92
+  },
+  {
+   "palabra": "Voyager",
+   "inicio": 15.96,
+   "fin": 16.4
+  },
+  {
+   "palabra": "1,",
+   "inicio": 16.64,
+   "fin": 16.92
+  },
+  {
+   "palabra": "tarda",
+   "inicio": 16.96,
+   "fin": 17.36
+  },
+  {
+   "palabra": "un",
+   "inicio": 17.52,
+   "fin": 17.68
+  },
+  {
+   "palabra": "día",
+   "inicio": 17.76,
+   "fin": 18
+  },
+  {
+   "palabra": "entero.",
+   "inicio": 18.08,
+   "fin": 19
+  },
+  {
+   "palabra": "Eso",
+   "inicio": 19.04,
+   "fin": 19.28
+  },
+  {
+   "palabra": "es",
+   "inicio": 19.36,
+   "fin": 19.52
+  },
+  {
+   "palabra": "un",
+   "inicio": 19.6,
+   "fin": 19.68
+  },
+  {
+   "palabra": "día",
+   "inicio": 19.76,
+   "fin": 20
+  },
+  {
+   "palabra": "luz:",
+   "inicio": 20.08,
+   "fin": 20.72
+  },
+  {
+   "palabra": "unos",
+   "inicio": 20.84,
+   "fin": 20.96
+  },
+  {
+   "palabra": "veinticinco",
+   "inicio": 21.04,
+   "fin": 21.68
+  },
+  {
+   "palabra": "mil",
+   "inicio": 21.76,
+   "fin": 21.92
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 22,
+   "fin": 22.64
+  },
+  {
+   "palabra": "millones",
+   "inicio": 22.72,
+   "fin": 23.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.32,
+   "fin": 23.36
+  },
+  {
+   "palabra": "kilómetros.",
+   "inicio": 23.44,
+   "fin": 24.6
+  },
+  {
+   "palabra": "El",
+   "inicio": 24.64,
+   "fin": 24.72
+  },
+  {
+   "palabra": "dieciocho",
+   "inicio": 24.84,
+   "fin": 25.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.28,
+   "fin": 25.32
+  },
+  {
+   "palabra": "noviembre",
+   "inicio": 25.36,
+   "fin": 25.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.92,
+   "fin": 26
+  },
+  {
+   "palabra": "dos",
+   "inicio": 26.08,
+   "fin": 26.16
+  },
+  {
+   "palabra": "mil",
+   "inicio": 26.24,
+   "fin": 26.4
+  },
+  {
+   "palabra": "veintiséis,",
+   "inicio": 26.44,
+   "fin": 27.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.48,
+   "fin": 27.52
+  },
+  {
+   "palabra": "Voyager",
+   "inicio": 27.6,
+   "fin": 28.08
+  },
+  {
+   "palabra": "fue",
+   "inicio": 28.16,
+   "fin": 28.24
+  },
+  {
+   "palabra": "lo",
+   "inicio": 28.32,
+   "fin": 28.4
+  },
+  {
+   "palabra": "primero",
+   "inicio": 28.48,
+   "fin": 28.88
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.96,
+   "fin": 29.04
+  },
+  {
+   "palabra": "construimos",
+   "inicio": 29.16,
+   "fin": 29.76
+  },
+  {
+   "palabra": "en",
+   "inicio": 29.84,
+   "fin": 29.92
+  },
+  {
+   "palabra": "llegar",
+   "inicio": 29.96,
+   "fin": 30.4
+  },
+  {
+   "palabra": "tan",
+   "inicio": 30.52,
+   "fin": 30.64
+  },
+  {
+   "palabra": "lejos.",
+   "inicio": 30.76,
+   "fin": 31.52
+  }
+ ]
+}

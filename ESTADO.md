@@ -14,22 +14,23 @@ El **002 sobre El Niño 2026–27 está en pausa**: el 2026-12-05 el usuario pid
 (ver "Problemas conocidos").
 
 El video **003 "Voyager 1"** (elegido por el usuario el 2026-12-05 en lugar de El Niño) tiene su
-**guion v1 aprobado** (2026-12-05). Falta la narración, que gasta créditos y espera el visto bueno del usuario.
+**guion v1 y narración v1 aprobados** (2026-12-05). Sigue la animación.
 
 ## Próxima tarea
 
 **003 · Voyager 1** (lo más urgente: el día luz fue noticia el 18 de noviembre y la nave está
 fallando ahora):
 
-- ~~El usuario revisa el guion v1~~ → **aprobado el 2026-12-05** (solo lectura). Falta el commit
-  `Aprobado: 003 guion v1` (propuesto al usuario).
+- ~~El usuario revisa el guion v1~~ → **aprobado el 2026-12-05** (solo lectura, commit `7e94991`).
 - **Antes de narrar, revisar el estado de la nave** en el blog de la NASA
   (https://science.nasa.gov/blogs/voyager/). Desde el 14 de noviembre de 2026 manda su señal pero sin
   datos. El guion trae en "Notas" qué cambiar si la NASA recupera los datos o si se pierde el contacto
   (escenas 1, 14, 15 y 17 y el título).
-- Después: narración con `narrar.mjs 003-voyager-1 v1` (**≈ 2.900 créditos**: preguntar antes). Probar
-  primero cómo pronuncia Santiago "Voyager". Luego la animación en `src/episodios/003-voyager-1/v1/`.
-  La sonda y los planetas nuevos conviene hacerlos en `src/comun/espacio/`.
+- **Narración v1 aprobada** (2026-12-05): 17 escenas, 8:22, en `public/003-voyager-1/voz-v1/` y
+  `episodios/003-voyager-1/narracion/` (solo lectura).
+- Después: la animación en `src/episodios/003-voyager-1/v1/` (composiciones `Ep003-…`). La sonda y los
+  planetas nuevos conviene hacerlos en `src/comun/espacio/`. Si la NASA informa algo nuevo antes de
+  publicar, ver "Notas" del guion (cambiar escenas exige guion v2 y volver a narrar esas escenas).
 - **Número de episodio:** es el **003** porque el código del 002 El Niño ya está registrado como
   `Ep002-…` en `src/Root.tsx`. El número es interno: no tiene que coincidir con el orden de publicación.
 - **El Niño en pausa:** guion v1 (borrador, nunca aprobado), narración v1 y animación parcial en
@@ -58,7 +59,8 @@ fallando ahora):
 | Pieza | Ruta | Aprobado | Protección |
 |---|---|---|---|
 | Guion 001 v1 | `episodios/001-si-la-tierra-dejara-de-girar/guion/001-si-la-tierra-dejara-de-girar-guion-v1.md` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
-| Guion 003 v1, "Voyager 1: lo más lejos que llegamos" (17 escenas, 1.289 palabras, ≈ 8:55 de video estimado; gancho 70/100; 24 datos con fuente o cálculo) | `episodios/003-voyager-1/guion/003-voyager-1-guion-v1.md` | 2026-12-05 | Solo lectura · commit pendiente |
+| Guion 003 v1, "Voyager 1: lo más lejos que llegamos" (17 escenas, 1.289 palabras, ≈ 8:55 de video estimado; gancho 70/100; 24 datos con fuente o cálculo) | `episodios/003-voyager-1/guion/003-voyager-1-guion-v1.md` | 2026-12-05 | Solo lectura · commit `7e94991` |
+| Narración 003 v1 (17 escenas, 8:22, voz Santiago; niveles parejos: −17,7 a −18,2 dBFS RMS, picos ≤ −2,2 dBFS) | `public/003-voyager-1/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/003-voyager-1/narracion/003-voyager-1-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `Aprobado: 003 narración v1` |
 | Narración 001 v1 (18 escenas, 7:30, voz Santiago) | `public/001-si-la-tierra-dejara-de-girar/voz-v1/` (`escena-NN.mp3`, `escena-NN.json` con el tiempo de cada palabra, `narracion.json` con las duraciones) · todo junto en `episodios/001-si-la-tierra-dejara-de-girar/narracion/001-si-la-tierra-dejara-de-girar-narracion-v1.mp3` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Personaje Ajo v1 (6 expresiones, 6 poses, movimientos propios) | `src/comun/ajo/Ajo.tsx` · hoja `canal/personaje/ajo-hoja-v1.png` · hoja y demostración en `src/canal/personaje/ajo-v1/` (composiciones `Canal-Personaje-Ajo-Hoja-v1`, `Canal-Personaje-Ajo-Animacion-v1`) | 2026-12-03 | PNG solo lectura · commit `bfa78b7` |
 | Paleta del canal | `src/comun/paleta.ts` (colores también en `CLAUDE.md`) | 2026-12-03 | Commit `bfa78b7` |
@@ -87,7 +89,7 @@ fallando ahora):
 | Cliente de ElevenLabs compartido (lee la clave de `herramientas/.env`) | `herramientas/elevenlabs.mjs` | No |
 | Buscar voces | `herramientas/buscar-voces.mjs` | No |
 | Muestras de voz | `herramientas/muestras-voz.mjs` | Sí |
-| Narración de un guion, una escena por archivo, con tiempos por palabra | `herramientas/narrar.mjs` | Sí |
+| Narración de un guion, una escena por archivo, con tiempos por palabra (`--forzar 5,7` regenera escenas; `--solo 1` narra solo esas, para probar pronunciación) | `herramientas/narrar.mjs` | Sí |
 | Música: muestras cortas o pista completa desde un plan por tramos; no pisa archivos; informa los créditos que gastó | `herramientas/musica.mjs` | Sí (≈ 12,5 créditos por segundo) |
 | Exportar varios fotogramas en JPEG empaquetando una sola vez | `herramientas/revision/fotogramas.mjs` | No |
 | Hoja de contacto con esos fotogramas | `herramientas/revision/hoja.ps1` | No |
@@ -236,6 +238,7 @@ música 750 · música completa del 001 6.089.
 | 2026-12-05 | El Niño queda en pausa: el usuario pidió cambiar de tema por "algo más interesante" | Se propuso una segunda ronda de ideas |
 | 2026-12-05 | Próximo video: Voyager 1 a un día luz (slug `003-voyager-1`) | Elegido por el usuario entre las cuatro ideas de la segunda ronda; era la recomendada. Número 003 porque el 002 ya está ocupado por El Niño en `Root.tsx` |
 | 2026-12-05 | Guion 003 v1 aprobado | Revisado por el usuario |
+| 2026-12-05 | Narración 003 v1 aprobada | Escuchada por el usuario |
 
 ### Técnicas (tomadas durante el trabajo, sin objeción del usuario)
 
@@ -356,3 +359,10 @@ música 750 · música completa del 001 6.089.
   New Horizons, por qué se llama "1").
 - El usuario aprobó el guion v1 del 003 (marcado como aprobado y de solo lectura). Se comprobó, sin
   gastar créditos, que `narrar.mjs` lee bien sus 17 escenas (7.158 caracteres).
+- Commit `7e94991` ("Aprobado: 003 guion v1"). Se agregó a `narrar.mjs` la opción `--solo` y se narró
+  solo el gancho del 003 para probar cómo pronuncia Santiago "Voyager" (151 caracteres, ≈ 60 créditos).
+- Al usuario le sonó bien y se narraron las otras 16 escenas (7.007 caracteres). Narración v1 completa:
+  8:22, palabras alineadas en las 17 escenas, sin cortes ni pausas raras (la más larga, 0,64 s) y niveles
+  parejos. Créditos de la cuenta: **15.644 de 40.000** usados al 2026-12-05 (incluye lo que gastó el otro
+  asistente con El Niño); se renuevan el 2027-01-03.
+- El usuario aprobó la narración v1 del 003 (MP3 y JSON marcados como solo lectura).

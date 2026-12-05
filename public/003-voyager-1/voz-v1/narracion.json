@@ -1,0 +1,110 @@
+{
+ "episodio": "003-voyager-1",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Gancho",
+   "archivo": "escena-01.mp3",
+   "duracion": 10.762449
+  },
+  {
+   "escena": 2,
+   "nombre": "La promesa",
+   "archivo": "escena-02.mp3",
+   "duracion": 19.957551
+  },
+  {
+   "escena": 3,
+   "nombre": "¿Qué tan lejos es un día luz?",
+   "archivo": "escena-03.mp3",
+   "duracion": 31.477551
+  },
+  {
+   "escena": 4,
+   "nombre": "Una oportunidad cada ciento setenta y cinco años",
+   "archivo": "escena-04.mp3",
+   "duracion": 32.287347
+  },
+  {
+   "escena": 5,
+   "nombre": "Dos naves gemelas",
+   "archivo": "escena-05.mp3",
+   "duracion": 29.309388
+  },
+  {
+   "escena": 6,
+   "nombre": "Un volcán en otra luna",
+   "archivo": "escena-06.mp3",
+   "duracion": 32.444082
+  },
+  {
+   "escena": 7,
+   "nombre": "La decisión de Saturno",
+   "archivo": "escena-07.mp3",
+   "duracion": 34.429388
+  },
+  {
+   "escena": 8,
+   "nombre": "El punto azul pálido",
+   "archivo": "escena-08.mp3",
+   "duracion": 34.429388
+  },
+  {
+   "escena": 9,
+   "nombre": "Un mensaje en una botella",
+   "archivo": "escena-09.mp3",
+   "duracion": 34.76898
+  },
+  {
+   "escena": 10,
+   "nombre": "Fuera de la burbuja del Sol",
+   "archivo": "escena-10.mp3",
+   "duracion": 33.410612
+  },
+  {
+   "escena": 11,
+   "nombre": "Una computadora de los setenta",
+   "archivo": "escena-11.mp3",
+   "duracion": 35.866122
+  },
+  {
+   "escena": 12,
+   "nombre": "Una batería que se apaga",
+   "archivo": "escena-12.mp3",
+   "duracion": 39.706122
+  },
+  {
+   "escena": 13,
+   "nombre": "Arreglar una computadora a veinticuatro mil millones de kilómetros",
+   "archivo": "escena-13.mp3",
+   "duracion": 33.880816
+  },
+  {
+   "escena": 14,
+   "nombre": "Lo que está pasando ahora",
+   "archivo": "escena-14.mp3",
+   "duracion": 33.306122
+  },
+  {
+   "escena": 15,
+   "nombre": "¿Podemos perderla?",
+   "archivo": "escena-15.mp3",
+   "duracion": 24.267755
+  },
+  {
+   "escena": 16,
+   "nombre": "Un viaje de cuarenta mil años",
+   "archivo": "escena-16.mp3",
+   "duracion": 27.167347
+  },
+  {
+   "escena": 17,
+   "nombre": "Cierre",
+   "archivo": "escena-17.mp3",
+   "duracion": 14.759184
+  }
+ ]
+}

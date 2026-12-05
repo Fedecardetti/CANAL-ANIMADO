@@ -1,0 +1,412 @@
+{
+ "escena": 14,
+ "nombre": "Lo que está pasando ahora",
+ "texto": "Esa historia importa ahora. En octubre de dos mil veintiséis, la nave estuvo dos días sin dar señales y volvió sola. Y el catorce de noviembre, una antena en Australia volvió a recibir su señal… pero sin datos. Los ingenieros sospechan de la computadora que junta la información de toda la nave. Con un día de ida y otro de vuelta, encontrar el problema puede llevar semanas. Así llegó al día luz, el dieciocho de noviembre: hablándonos, pero sin decirnos nada.",
+ "palabras": [
+  {
+   "palabra": "Esa",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "historia",
+   "inicio": 0.44,
+   "fin": 0.72
+  },
+  {
+   "palabra": "importa",
+   "inicio": 0.8,
+   "fin": 1.36
+  },
+  {
+   "palabra": "ahora.",
+   "inicio": 1.44,
+   "fin": 2.32
+  },
+  {
+   "palabra": "En",
+   "inicio": 2.4,
+   "fin": 2.48
+  },
+  {
+   "palabra": "octubre",
+   "inicio": 2.6,
+   "fin": 2.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.96,
+   "fin": 3.04
+  },
+  {
+   "palabra": "dos",
+   "inicio": 3.12,
+   "fin": 3.2
+  },
+  {
+   "palabra": "mil",
+   "inicio": 3.28,
+   "fin": 3.36
+  },
+  {
+   "palabra": "veintiséis,",
+   "inicio": 3.44,
+   "fin": 4.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.48,
+   "fin": 4.56
+  },
+  {
+   "palabra": "nave",
+   "inicio": 4.64,
+   "fin": 4.88
+  },
+  {
+   "palabra": "estuvo",
+   "inicio": 5,
+   "fin": 5.36
+  },
+  {
+   "palabra": "dos",
+   "inicio": 5.44,
+   "fin": 5.68
+  },
+  {
+   "palabra": "días",
+   "inicio": 5.72,
+   "fin": 6
+  },
+  {
+   "palabra": "sin",
+   "inicio": 6.08,
+   "fin": 6.16
+  },
+  {
+   "palabra": "dar",
+   "inicio": 6.24,
+   "fin": 6.4
+  },
+  {
+   "palabra": "señales",
+   "inicio": 6.48,
+   "fin": 7.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.28,
+   "fin": 7.36
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 7.44,
+   "fin": 7.92
+  },
+  {
+   "palabra": "sola.",
+   "inicio": 8,
+   "fin": 8.92
+  },
+  {
+   "palabra": "Y",
+   "inicio": 8.96,
+   "fin": 9
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.04,
+   "fin": 9.12
+  },
+  {
+   "palabra": "catorce",
+   "inicio": 9.2,
+   "fin": 9.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.68,
+   "fin": 9.72
+  },
+  {
+   "palabra": "noviembre,",
+   "inicio": 9.76,
+   "fin": 10.52
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.56,
+   "fin": 10.72
+  },
+  {
+   "palabra": "antena",
+   "inicio": 10.84,
+   "fin": 11.12
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.2,
+   "fin": 11.28
+  },
+  {
+   "palabra": "Australia",
+   "inicio": 11.36,
+   "fin": 11.92
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 12.04,
+   "fin": 12.347
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.373,
+   "fin": 12.4
+  },
+  {
+   "palabra": "recibir",
+   "inicio": 12.48,
+   "fin": 12.88
+  },
+  {
+   "palabra": "su",
+   "inicio": 12.96,
+   "fin": 13.04
+  },
+  {
+   "palabra": "señal…",
+   "inicio": 13.12,
+   "fin": 14.04
+  },
+  {
+   "palabra": "pero",
+   "inicio": 14.08,
+   "fin": 14.4
+  },
+  {
+   "palabra": "sin",
+   "inicio": 14.48,
+   "fin": 14.72
+  },
+  {
+   "palabra": "datos.",
+   "inicio": 15.28,
+   "fin": 15.88
+  },
+  {
+   "palabra": "Los",
+   "inicio": 15.92,
+   "fin": 16
+  },
+  {
+   "palabra": "ingenieros",
+   "inicio": 16.08,
+   "fin": 16.56
+  },
+  {
+   "palabra": "sospechan",
+   "inicio": 16.6,
+   "fin": 17.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.16,
+   "fin": 17.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.24,
+   "fin": 17.28
+  },
+  {
+   "palabra": "computadora",
+   "inicio": 17.36,
+   "fin": 18
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.08,
+   "fin": 18.16
+  },
+  {
+   "palabra": "junta",
+   "inicio": 18.24,
+   "fin": 18.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.56,
+   "fin": 18.6
+  },
+  {
+   "palabra": "información",
+   "inicio": 18.64,
+   "fin": 19.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.4,
+   "fin": 19.52
+  },
+  {
+   "palabra": "toda",
+   "inicio": 19.56,
+   "fin": 19.84
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.88,
+   "fin": 19.92
+  },
+  {
+   "palabra": "nave.",
+   "inicio": 20,
+   "fin": 20.853
+  },
+  {
+   "palabra": "Con",
+   "inicio": 20.907,
+   "fin": 20.96
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.04,
+   "fin": 21.12
+  },
+  {
+   "palabra": "día",
+   "inicio": 21.2,
+   "fin": 21.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.48,
+   "fin": 21.52
+  },
+  {
+   "palabra": "ida",
+   "inicio": 21.68,
+   "fin": 21.92
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.08,
+   "fin": 22.12
+  },
+  {
+   "palabra": "otro",
+   "inicio": 22.16,
+   "fin": 22.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.44,
+   "fin": 22.48
+  },
+  {
+   "palabra": "vuelta,",
+   "inicio": 22.56,
+   "fin": 23.24
+  },
+  {
+   "palabra": "encontrar",
+   "inicio": 23.28,
+   "fin": 23.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.84,
+   "fin": 23.92
+  },
+  {
+   "palabra": "problema",
+   "inicio": 24,
+   "fin": 24.48
+  },
+  {
+   "palabra": "puede",
+   "inicio": 24.52,
+   "fin": 24.8
+  },
+  {
+   "palabra": "llevar",
+   "inicio": 24.88,
+   "fin": 25.2
+  },
+  {
+   "palabra": "semanas.",
+   "inicio": 25.32,
+   "fin": 26.44
+  },
+  {
+   "palabra": "Así",
+   "inicio": 26.48,
+   "fin": 26.72
+  },
+  {
+   "palabra": "llegó",
+   "inicio": 26.8,
+   "fin": 27.08
+  },
+  {
+   "palabra": "al",
+   "inicio": 27.12,
+   "fin": 27.28
+  },
+  {
+   "palabra": "día",
+   "inicio": 27.4,
+   "fin": 27.52
+  },
+  {
+   "palabra": "luz,",
+   "inicio": 27.6,
+   "fin": 28.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.24,
+   "fin": 28.4
+  },
+  {
+   "palabra": "dieciocho",
+   "inicio": 28.52,
+   "fin": 28.96
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.04,
+   "fin": 29.12
+  },
+  {
+   "palabra": "noviembre:",
+   "inicio": 29.2,
+   "fin": 30.12
+  },
+  {
+   "palabra": "hablándonos,",
+   "inicio": 30.16,
+   "fin": 31.16
+  },
+  {
+   "palabra": "pero",
+   "inicio": 31.2,
+   "fin": 31.44
+  },
+  {
+   "palabra": "sin",
+   "inicio": 31.52,
+   "fin": 31.68
+  },
+  {
+   "palabra": "decirnos",
+   "inicio": 31.8,
+   "fin": 32.32
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 32.36,
+   "fin": 33.36
+  }
+ ]
+}

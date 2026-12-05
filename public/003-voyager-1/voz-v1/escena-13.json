@@ -1,0 +1,452 @@
+{
+ "escena": 13,
+ "nombre": "Arreglar una computadora a veinticuatro mil millones de kilómetros",
+ "texto": "Y cuando algo se rompe, nadie puede ir a arreglarlo. En noviembre de dos mil veintitrés, la Voyager 1 empezó a mandar datos sin sentido. Los ingenieros tardaron meses en descubrir por qué: se había dañado un chip de memoria de una de sus computadoras. Como no podían cambiarlo, reescribieron el programa en pedacitos y los acomodaron en la memoria que sí funcionaba. Cada prueba tardaba casi dos días en ir y volver. En abril de dos mil veinticuatro, la nave volvió a mandar datos que se podían leer.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 0.16,
+   "fin": 0.4
+  },
+  {
+   "palabra": "algo",
+   "inicio": 0.48,
+   "fin": 0.72
+  },
+  {
+   "palabra": "se",
+   "inicio": 0.8,
+   "fin": 0.88
+  },
+  {
+   "palabra": "rompe,",
+   "inicio": 1,
+   "fin": 1.6
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 1.68,
+   "fin": 2.08
+  },
+  {
+   "palabra": "puede",
+   "inicio": 2.12,
+   "fin": 2.4
+  },
+  {
+   "palabra": "ir",
+   "inicio": 2.44,
+   "fin": 2.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.56,
+   "fin": 2.613
+  },
+  {
+   "palabra": "arreglarlo.",
+   "inicio": 2.667,
+   "fin": 4.08
+  },
+  {
+   "palabra": "En",
+   "inicio": 4.12,
+   "fin": 4.16
+  },
+  {
+   "palabra": "noviembre",
+   "inicio": 4.24,
+   "fin": 4.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.72,
+   "fin": 4.8
+  },
+  {
+   "palabra": "dos",
+   "inicio": 4.88,
+   "fin": 4.96
+  },
+  {
+   "palabra": "mil",
+   "inicio": 5.04,
+   "fin": 5.12
+  },
+  {
+   "palabra": "veintitrés,",
+   "inicio": 5.2,
+   "fin": 6.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.16,
+   "fin": 6.24
+  },
+  {
+   "palabra": "Voyager",
+   "inicio": 6.28,
+   "fin": 6.72
+  },
+  {
+   "palabra": "1",
+   "inicio": 6.8,
+   "fin": 7.04
+  },
+  {
+   "palabra": "empezó",
+   "inicio": 7.12,
+   "fin": 7.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 7.56,
+   "fin": 7.6
+  },
+  {
+   "palabra": "mandar",
+   "inicio": 7.72,
+   "fin": 8
+  },
+  {
+   "palabra": "datos",
+   "inicio": 8.2,
+   "fin": 8.4
+  },
+  {
+   "palabra": "sin",
+   "inicio": 8.48,
+   "fin": 8.64
+  },
+  {
+   "palabra": "sentido.",
+   "inicio": 8.8,
+   "fin": 9.68
+  },
+  {
+   "palabra": "Los",
+   "inicio": 9.76,
+   "fin": 9.84
+  },
+  {
+   "palabra": "ingenieros",
+   "inicio": 9.92,
+   "fin": 10.56
+  },
+  {
+   "palabra": "tardaron",
+   "inicio": 10.64,
+   "fin": 11.12
+  },
+  {
+   "palabra": "meses",
+   "inicio": 11.24,
+   "fin": 11.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.56,
+   "fin": 11.6
+  },
+  {
+   "palabra": "descubrir",
+   "inicio": 11.68,
+   "fin": 12.16
+  },
+  {
+   "palabra": "por",
+   "inicio": 12.24,
+   "fin": 12.4
+  },
+  {
+   "palabra": "qué:",
+   "inicio": 12.48,
+   "fin": 13.12
+  },
+  {
+   "palabra": "se",
+   "inicio": 13.2,
+   "fin": 13.28
+  },
+  {
+   "palabra": "había",
+   "inicio": 13.36,
+   "fin": 13.52
+  },
+  {
+   "palabra": "dañado",
+   "inicio": 13.6,
+   "fin": 14
+  },
+  {
+   "palabra": "un",
+   "inicio": 14.08,
+   "fin": 14.16
+  },
+  {
+   "palabra": "chip",
+   "inicio": 14.28,
+   "fin": 14.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.44,
+   "fin": 14.48
+  },
+  {
+   "palabra": "memoria",
+   "inicio": 14.56,
+   "fin": 15.04
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.12,
+   "fin": 15.2
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.32,
+   "fin": 15.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.48,
+   "fin": 15.52
+  },
+  {
+   "palabra": "sus",
+   "inicio": 15.6,
+   "fin": 15.68
+  },
+  {
+   "palabra": "computadoras.",
+   "inicio": 15.76,
+   "fin": 17.04
+  },
+  {
+   "palabra": "Como",
+   "inicio": 17.12,
+   "fin": 17.28
+  },
+  {
+   "palabra": "no",
+   "inicio": 17.36,
+   "fin": 17.52
+  },
+  {
+   "palabra": "podían",
+   "inicio": 17.6,
+   "fin": 17.92
+  },
+  {
+   "palabra": "cambiarlo,",
+   "inicio": 17.96,
+   "fin": 18.84
+  },
+  {
+   "palabra": "reescribieron",
+   "inicio": 18.88,
+   "fin": 19.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.56,
+   "fin": 19.6
+  },
+  {
+   "palabra": "programa",
+   "inicio": 19.68,
+   "fin": 20.08
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.16,
+   "fin": 20.24
+  },
+  {
+   "palabra": "pedacitos",
+   "inicio": 20.32,
+   "fin": 21.12
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.2,
+   "fin": 21.253
+  },
+  {
+   "palabra": "los",
+   "inicio": 21.307,
+   "fin": 21.36
+  },
+  {
+   "palabra": "acomodaron",
+   "inicio": 21.52,
+   "fin": 21.92
+  },
+  {
+   "palabra": "en",
+   "inicio": 22,
+   "fin": 22.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.12,
+   "fin": 22.16
+  },
+  {
+   "palabra": "memoria",
+   "inicio": 22.24,
+   "fin": 22.72
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.84,
+   "fin": 22.96
+  },
+  {
+   "palabra": "sí",
+   "inicio": 23,
+   "fin": 23.12
+  },
+  {
+   "palabra": "funcionaba.",
+   "inicio": 23.2,
+   "fin": 24.347
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 24.373,
+   "fin": 24.64
+  },
+  {
+   "palabra": "prueba",
+   "inicio": 24.68,
+   "fin": 25.04
+  },
+  {
+   "palabra": "tardaba",
+   "inicio": 25.08,
+   "fin": 25.52
+  },
+  {
+   "palabra": "casi",
+   "inicio": 25.56,
+   "fin": 25.92
+  },
+  {
+   "palabra": "dos",
+   "inicio": 26.08,
+   "fin": 26.24
+  },
+  {
+   "palabra": "días",
+   "inicio": 26.28,
+   "fin": 26.64
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.72,
+   "fin": 26.88
+  },
+  {
+   "palabra": "ir",
+   "inicio": 26.96,
+   "fin": 27.12
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.2,
+   "fin": 27.28
+  },
+  {
+   "palabra": "volver.",
+   "inicio": 27.32,
+   "fin": 28.44
+  },
+  {
+   "palabra": "En",
+   "inicio": 28.48,
+   "fin": 28.56
+  },
+  {
+   "palabra": "abril",
+   "inicio": 28.64,
+   "fin": 28.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.96,
+   "fin": 29.04
+  },
+  {
+   "palabra": "dos",
+   "inicio": 29.12,
+   "fin": 29.2
+  },
+  {
+   "palabra": "mil",
+   "inicio": 29.28,
+   "fin": 29.36
+  },
+  {
+   "palabra": "veinticuatro,",
+   "inicio": 29.44,
+   "fin": 30.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.48,
+   "fin": 30.56
+  },
+  {
+   "palabra": "nave",
+   "inicio": 30.64,
+   "fin": 30.88
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 30.96,
+   "fin": 31.307
+  },
+  {
+   "palabra": "a",
+   "inicio": 31.333,
+   "fin": 31.36
+  },
+  {
+   "palabra": "mandar",
+   "inicio": 31.44,
+   "fin": 31.76
+  },
+  {
+   "palabra": "datos",
+   "inicio": 31.84,
+   "fin": 32.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 32.24,
+   "fin": 32.32
+  },
+  {
+   "palabra": "se",
+   "inicio": 32.4,
+   "fin": 32.48
+  },
+  {
+   "palabra": "podían",
+   "inicio": 32.56,
+   "fin": 32.96
+  },
+  {
+   "palabra": "leer.",
+   "inicio": 33.04,
+   "fin": 33.92
+  }
+ ]
+}

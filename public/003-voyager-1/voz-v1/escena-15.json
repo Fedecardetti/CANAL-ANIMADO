@@ -1,0 +1,292 @@
+{
+ "escena": 15,
+ "nombre": "¿Podemos perderla?",
+ "texto": "Entonces, ¿podemos perderla? Tarde o temprano, sí. Aunque arreglen esta falla, el plutonio se sigue agotando. La NASA espera mantener al menos un instrumento funcionando hasta la década de dos mil treinta. Después, la Voyager 1 se va a quedar en silencio. Pero no se va a detener. Va a seguir viajando, sin nadie que la escuche.",
+ "palabras": [
+  {
+   "palabra": "Entonces,",
+   "inicio": 0,
+   "fin": 0.96
+  },
+  {
+   "palabra": "¿podemos",
+   "inicio": 1,
+   "fin": 1.44
+  },
+  {
+   "palabra": "perderla?",
+   "inicio": 1.52,
+   "fin": 2.56
+  },
+  {
+   "palabra": "Tarde",
+   "inicio": 2.6,
+   "fin": 2.88
+  },
+  {
+   "palabra": "o",
+   "inicio": 2.92,
+   "fin": 2.96
+  },
+  {
+   "palabra": "temprano,",
+   "inicio": 3.04,
+   "fin": 3.92
+  },
+  {
+   "palabra": "sí.",
+   "inicio": 4,
+   "fin": 4.84
+  },
+  {
+   "palabra": "Aunque",
+   "inicio": 4.88,
+   "fin": 5.12
+  },
+  {
+   "palabra": "arreglen",
+   "inicio": 5.16,
+   "fin": 5.52
+  },
+  {
+   "palabra": "esta",
+   "inicio": 5.6,
+   "fin": 5.84
+  },
+  {
+   "palabra": "falla,",
+   "inicio": 6,
+   "fin": 6.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.48,
+   "fin": 6.64
+  },
+  {
+   "palabra": "plutonio",
+   "inicio": 6.68,
+   "fin": 7.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.28,
+   "fin": 7.44
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 7.52,
+   "fin": 7.76
+  },
+  {
+   "palabra": "agotando.",
+   "inicio": 7.84,
+   "fin": 8.92
+  },
+  {
+   "palabra": "La",
+   "inicio": 8.96,
+   "fin": 9.04
+  },
+  {
+   "palabra": "NASA",
+   "inicio": 9.2,
+   "fin": 9.36
+  },
+  {
+   "palabra": "espera",
+   "inicio": 9.52,
+   "fin": 9.76
+  },
+  {
+   "palabra": "mantener",
+   "inicio": 9.88,
+   "fin": 10.16
+  },
+  {
+   "palabra": "al",
+   "inicio": 10.24,
+   "fin": 10.32
+  },
+  {
+   "palabra": "menos",
+   "inicio": 10.44,
+   "fin": 10.72
+  },
+  {
+   "palabra": "un",
+   "inicio": 10.8,
+   "fin": 10.88
+  },
+  {
+   "palabra": "instrumento",
+   "inicio": 11.16,
+   "fin": 11.52
+  },
+  {
+   "palabra": "funcionando",
+   "inicio": 11.64,
+   "fin": 12.16
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 12.24,
+   "fin": 12.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.52,
+   "fin": 12.56
+  },
+  {
+   "palabra": "década",
+   "inicio": 12.64,
+   "fin": 13.04
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.08,
+   "fin": 13.12
+  },
+  {
+   "palabra": "dos",
+   "inicio": 13.24,
+   "fin": 13.36
+  },
+  {
+   "palabra": "mil",
+   "inicio": 13.44,
+   "fin": 13.6
+  },
+  {
+   "palabra": "treinta.",
+   "inicio": 13.68,
+   "fin": 14.64
+  },
+  {
+   "palabra": "Después,",
+   "inicio": 14.72,
+   "fin": 15.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.44,
+   "fin": 15.52
+  },
+  {
+   "palabra": "Voyager",
+   "inicio": 15.6,
+   "fin": 16.08
+  },
+  {
+   "palabra": "1",
+   "inicio": 16.16,
+   "fin": 16.48
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.56,
+   "fin": 16.64
+  },
+  {
+   "palabra": "va",
+   "inicio": 16.72,
+   "fin": 16.8
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.84,
+   "fin": 16.88
+  },
+  {
+   "palabra": "quedar",
+   "inicio": 16.96,
+   "fin": 17.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.28,
+   "fin": 17.36
+  },
+  {
+   "palabra": "silencio.",
+   "inicio": 17.44,
+   "fin": 18.667
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 18.693,
+   "fin": 18.96
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.04,
+   "fin": 19.12
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.2,
+   "fin": 19.28
+  },
+  {
+   "palabra": "va",
+   "inicio": 19.36,
+   "fin": 19.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.48,
+   "fin": 19.52
+  },
+  {
+   "palabra": "detener.",
+   "inicio": 19.6,
+   "fin": 20.6
+  },
+  {
+   "palabra": "Va",
+   "inicio": 20.64,
+   "fin": 20.72
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.8,
+   "fin": 20.84
+  },
+  {
+   "palabra": "seguir",
+   "inicio": 20.88,
+   "fin": 21.36
+  },
+  {
+   "palabra": "viajando,",
+   "inicio": 21.48,
+   "fin": 22.28
+  },
+  {
+   "palabra": "sin",
+   "inicio": 22.32,
+   "fin": 22.56
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 22.72,
+   "fin": 22.96
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.04,
+   "fin": 23.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.16,
+   "fin": 23.2
+  },
+  {
+   "palabra": "escuche.",
+   "inicio": 23.32,
+   "fin": 24.32
+  }
+ ]
+}

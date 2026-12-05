@@ -1,0 +1,467 @@
+{
+ "escena": 11,
+ "nombre": "Una computadora de los setenta",
+ "texto": "Lo más llamativo es con qué hace todo esto. Su computadora tiene menos de setenta kilobytes de memoria: una sola foto de tu celular ocupa mucho más. Guarda los datos en una cinta magnética, como la de un casete. Y los manda a ciento sesenta bits por segundo: un mensaje de texto corto tardaría unos ocho segundos en salir. Su transmisor tiene la potencia del foco de un refrigerador. Cuando esa señal llega, es tan débil que hay que escucharla con antenas de setenta metros, en California, en Australia y en España.",
+ "palabras": [
+  {
+   "palabra": "Lo",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "más",
+   "inicio": 0.2,
+   "fin": 0.32
+  },
+  {
+   "palabra": "llamativo",
+   "inicio": 0.4,
+   "fin": 1.04
+  },
+  {
+   "palabra": "es",
+   "inicio": 1.12,
+   "fin": 1.28
+  },
+  {
+   "palabra": "con",
+   "inicio": 1.4,
+   "fin": 1.52
+  },
+  {
+   "palabra": "qué",
+   "inicio": 1.6,
+   "fin": 1.76
+  },
+  {
+   "palabra": "hace",
+   "inicio": 1.84,
+   "fin": 2.16
+  },
+  {
+   "palabra": "todo",
+   "inicio": 2.28,
+   "fin": 2.4
+  },
+  {
+   "palabra": "esto.",
+   "inicio": 2.48,
+   "fin": 3.36
+  },
+  {
+   "palabra": "Su",
+   "inicio": 3.44,
+   "fin": 3.52
+  },
+  {
+   "palabra": "computadora",
+   "inicio": 3.72,
+   "fin": 4.24
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 4.32,
+   "fin": 4.56
+  },
+  {
+   "palabra": "menos",
+   "inicio": 4.64,
+   "fin": 4.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.96,
+   "fin": 5.04
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 5.2,
+   "fin": 5.6
+  },
+  {
+   "palabra": "kilobytes",
+   "inicio": 5.68,
+   "fin": 6.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.28,
+   "fin": 6.32
+  },
+  {
+   "palabra": "memoria:",
+   "inicio": 6.4,
+   "fin": 7.24
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.28,
+   "fin": 7.52
+  },
+  {
+   "palabra": "sola",
+   "inicio": 7.56,
+   "fin": 7.84
+  },
+  {
+   "palabra": "foto",
+   "inicio": 8,
+   "fin": 8.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.2,
+   "fin": 8.24
+  },
+  {
+   "palabra": "tu",
+   "inicio": 8.32,
+   "fin": 8.4
+  },
+  {
+   "palabra": "celular",
+   "inicio": 8.48,
+   "fin": 8.88
+  },
+  {
+   "palabra": "ocupa",
+   "inicio": 8.96,
+   "fin": 9.52
+  },
+  {
+   "palabra": "mucho",
+   "inicio": 9.64,
+   "fin": 9.92
+  },
+  {
+   "palabra": "más.",
+   "inicio": 9.96,
+   "fin": 10.68
+  },
+  {
+   "palabra": "Guarda",
+   "inicio": 10.72,
+   "fin": 11
+  },
+  {
+   "palabra": "los",
+   "inicio": 11.04,
+   "fin": 11.2
+  },
+  {
+   "palabra": "datos",
+   "inicio": 11.36,
+   "fin": 11.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.6,
+   "fin": 11.68
+  },
+  {
+   "palabra": "una",
+   "inicio": 11.8,
+   "fin": 11.92
+  },
+  {
+   "palabra": "cinta",
+   "inicio": 11.96,
+   "fin": 12.24
+  },
+  {
+   "palabra": "magnética,",
+   "inicio": 12.28,
+   "fin": 13.173
+  },
+  {
+   "palabra": "como",
+   "inicio": 13.227,
+   "fin": 13.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.36,
+   "fin": 13.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.48,
+   "fin": 13.52
+  },
+  {
+   "palabra": "un",
+   "inicio": 13.6,
+   "fin": 13.68
+  },
+  {
+   "palabra": "casete.",
+   "inicio": 13.72,
+   "fin": 14.68
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.72,
+   "fin": 14.76
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.8,
+   "fin": 14.96
+  },
+  {
+   "palabra": "manda",
+   "inicio": 15.16,
+   "fin": 15.36
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.44,
+   "fin": 15.52
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 15.6,
+   "fin": 15.92
+  },
+  {
+   "palabra": "sesenta",
+   "inicio": 16,
+   "fin": 16.48
+  },
+  {
+   "palabra": "bits",
+   "inicio": 16.56,
+   "fin": 16.88
+  },
+  {
+   "palabra": "por",
+   "inicio": 16.96,
+   "fin": 17.04
+  },
+  {
+   "palabra": "segundo:",
+   "inicio": 17.12,
+   "fin": 17.96
+  },
+  {
+   "palabra": "un",
+   "inicio": 18,
+   "fin": 18.08
+  },
+  {
+   "palabra": "mensaje",
+   "inicio": 18.32,
+   "fin": 18.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.64,
+   "fin": 18.72
+  },
+  {
+   "palabra": "texto",
+   "inicio": 18.92,
+   "fin": 19.12
+  },
+  {
+   "palabra": "corto",
+   "inicio": 19.2,
+   "fin": 19.6
+  },
+  {
+   "palabra": "tardaría",
+   "inicio": 19.64,
+   "fin": 20.08
+  },
+  {
+   "palabra": "unos",
+   "inicio": 20.16,
+   "fin": 20.48
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 20.56,
+   "fin": 20.72
+  },
+  {
+   "palabra": "segundos",
+   "inicio": 20.8,
+   "fin": 21.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.36,
+   "fin": 21.44
+  },
+  {
+   "palabra": "salir.",
+   "inicio": 21.56,
+   "fin": 22.44
+  },
+  {
+   "palabra": "Su",
+   "inicio": 22.48,
+   "fin": 22.56
+  },
+  {
+   "palabra": "transmisor",
+   "inicio": 22.64,
+   "fin": 23.28
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 23.32,
+   "fin": 23.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.52,
+   "fin": 23.6
+  },
+  {
+   "palabra": "potencia",
+   "inicio": 23.68,
+   "fin": 24.16
+  },
+  {
+   "palabra": "del",
+   "inicio": 24.28,
+   "fin": 24.4
+  },
+  {
+   "palabra": "foco",
+   "inicio": 24.44,
+   "fin": 24.72
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.8,
+   "fin": 24.88
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.96,
+   "fin": 25.04
+  },
+  {
+   "palabra": "refrigerador.",
+   "inicio": 25.16,
+   "fin": 26.28
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 26.32,
+   "fin": 26.56
+  },
+  {
+   "palabra": "esa",
+   "inicio": 26.64,
+   "fin": 26.8
+  },
+  {
+   "palabra": "señal",
+   "inicio": 26.88,
+   "fin": 27.2
+  },
+  {
+   "palabra": "llega,",
+   "inicio": 27.28,
+   "fin": 27.88
+  },
+  {
+   "palabra": "es",
+   "inicio": 27.92,
+   "fin": 28.16
+  },
+  {
+   "palabra": "tan",
+   "inicio": 28.24,
+   "fin": 28.48
+  },
+  {
+   "palabra": "débil",
+   "inicio": 28.56,
+   "fin": 29.04
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.12,
+   "fin": 29.2
+  },
+  {
+   "palabra": "hay",
+   "inicio": 29.28,
+   "fin": 29.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.4,
+   "fin": 29.44
+  },
+  {
+   "palabra": "escucharla",
+   "inicio": 29.56,
+   "fin": 30.08
+  },
+  {
+   "palabra": "con",
+   "inicio": 30.16,
+   "fin": 30.24
+  },
+  {
+   "palabra": "antenas",
+   "inicio": 30.32,
+   "fin": 30.72
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.8,
+   "fin": 30.88
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 30.96,
+   "fin": 31.52
+  },
+  {
+   "palabra": "metros,",
+   "inicio": 31.6,
+   "fin": 32.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.32,
+   "fin": 32.48
+  },
+  {
+   "palabra": "California,",
+   "inicio": 32.92,
+   "fin": 33.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.44,
+   "fin": 33.52
+  },
+  {
+   "palabra": "Australia",
+   "inicio": 33.6,
+   "fin": 34.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.56,
+   "fin": 34.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 34.64,
+   "fin": 34.72
+  },
+  {
+   "palabra": "España.",
+   "inicio": 34.88,
+   "fin": 35.92
+  }
+ ]
+}

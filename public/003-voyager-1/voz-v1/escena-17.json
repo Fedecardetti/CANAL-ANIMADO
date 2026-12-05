@@ -1,0 +1,202 @@
+{
+ "escena": 17,
+ "nombre": "Cierre",
+ "texto": "Cada día, la Voyager 1 se aleja casi un millón y medio de kilómetros más. Y por ahora, sigue mandando su señal. Si tú pudieras agregar algo a ese disco de oro, ¿qué le pondrías? Cuéntanos en los comentarios.",
+ "palabras": [
+  {
+   "palabra": "Cada",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "día,",
+   "inicio": 0.32,
+   "fin": 0.8
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "Voyager",
+   "inicio": 1.04,
+   "fin": 1.52
+  },
+  {
+   "palabra": "1",
+   "inicio": 1.6,
+   "fin": 1.84
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.92,
+   "fin": 2
+  },
+  {
+   "palabra": "aleja",
+   "inicio": 2.12,
+   "fin": 2.4
+  },
+  {
+   "palabra": "casi",
+   "inicio": 2.48,
+   "fin": 2.8
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.88,
+   "fin": 2.96
+  },
+  {
+   "palabra": "millón",
+   "inicio": 3.04,
+   "fin": 3.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.44,
+   "fin": 3.52
+  },
+  {
+   "palabra": "medio",
+   "inicio": 3.6,
+   "fin": 3.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.92,
+   "fin": 4
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 4.08,
+   "fin": 4.56
+  },
+  {
+   "palabra": "más.",
+   "inicio": 4.64,
+   "fin": 5.36
+  },
+  {
+   "palabra": "Y",
+   "inicio": 5.44,
+   "fin": 5.52
+  },
+  {
+   "palabra": "por",
+   "inicio": 5.6,
+   "fin": 5.68
+  },
+  {
+   "palabra": "ahora,",
+   "inicio": 5.76,
+   "fin": 6.4
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 6.52,
+   "fin": 6.72
+  },
+  {
+   "palabra": "mandando",
+   "inicio": 6.8,
+   "fin": 7.36
+  },
+  {
+   "palabra": "su",
+   "inicio": 7.44,
+   "fin": 7.52
+  },
+  {
+   "palabra": "señal.",
+   "inicio": 7.6,
+   "fin": 8.8
+  },
+  {
+   "palabra": "Si",
+   "inicio": 8.88,
+   "fin": 8.96
+  },
+  {
+   "palabra": "tú",
+   "inicio": 9.04,
+   "fin": 9.12
+  },
+  {
+   "palabra": "pudieras",
+   "inicio": 9.2,
+   "fin": 9.6
+  },
+  {
+   "palabra": "agregar",
+   "inicio": 9.68,
+   "fin": 10.08
+  },
+  {
+   "palabra": "algo",
+   "inicio": 10.2,
+   "fin": 10.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.4,
+   "fin": 10.44
+  },
+  {
+   "palabra": "ese",
+   "inicio": 10.48,
+   "fin": 10.64
+  },
+  {
+   "palabra": "disco",
+   "inicio": 10.72,
+   "fin": 11.04
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.08,
+   "fin": 11.12
+  },
+  {
+   "palabra": "oro,",
+   "inicio": 11.2,
+   "fin": 11.84
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 11.867,
+   "fin": 11.92
+  },
+  {
+   "palabra": "le",
+   "inicio": 12,
+   "fin": 12.08
+  },
+  {
+   "palabra": "pondrías?",
+   "inicio": 12.16,
+   "fin": 13.2
+  },
+  {
+   "palabra": "Cuéntanos",
+   "inicio": 13.24,
+   "fin": 13.68
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.72,
+   "fin": 13.76
+  },
+  {
+   "palabra": "los",
+   "inicio": 13.84,
+   "fin": 13.92
+  },
+  {
+   "palabra": "comentarios.",
+   "inicio": 13.96,
+   "fin": 14.8
+  }
+ ]
+}
