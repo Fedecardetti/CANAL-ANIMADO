@@ -1,0 +1,21 @@
+{
+  "_comentario": "Qué sube herramientas/subir.mjs para los Shorts 02 y 03 v2 del 001, aprobados por el usuario el 2026-12-07 (MP4 en solo lectura). Cada título, el texto en pantalla y la primera frase dicen cosas distintas (canal/voz.md). S02: pantalla «…la Tierra dejara de girar?», primera frase «Dos océanos enormes, uno en cada polo». S03: pantalla «La Luna alarga tus días», primera frase «Hace setenta millones de años…». La pregunta del final también va en la descripción; el comentario fijado se pone a mano en Studio.",
+  "piezas": {
+    "short-02": {
+      "tipo": "short",
+      "archivo": "exportado/001-si-la-tierra-dejara-de-girar-short-02-v2.mp4",
+      "titulo": "El mapa del mundo si la Tierra no girara",
+      "descripcion": "En un modelo idealizado de una Tierra sin rotación, el agua se iría hacia los polos y quedaría un solo continente alrededor del ecuador. La ilustración está basada en el análisis de W. Fraczek (Esri): https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning\n\n¿Tu país quedaría en tierra firme o bajo el mar? Cuéntaselo a Ajo en los comentarios: tú preguntas, Ajo investiga.\n\n#Ciencia #Océanos #Shorts #Curiosolote",
+      "subtitulos": "subtitulos/001-si-la-tierra-dejara-de-girar-short-02-v2.srt",
+      "listas": []
+    },
+    "short-03": {
+      "tipo": "short",
+      "archivo": "exportado/001-si-la-tierra-dejara-de-girar-short-03-v2.mp4",
+      "titulo": "Los dinosaurios tenían días más cortos",
+      "descripcion": "Una concha fósil muestra que, hace 70 millones de años, el día duraba unas 23,5 horas y el año tenía 372 días. Las mareas que provoca la Luna frenan poco a poco la rotación de la Tierra. Estudio de de Winter et al. (2020): https://news.agu.org/press-release/ancient-shell-shows-days-were-half-hour-shorter-70-million-years-ago/\n\n¿Qué harías con media hora más de día? Cuéntaselo a Ajo en los comentarios: tú preguntas, Ajo investiga.\n\n#Ciencia #Luna #Shorts #Curiosolote",
+      "subtitulos": "subtitulos/001-si-la-tierra-dejara-de-girar-short-03-v2.srt",
+      "listas": []
+    }
+  }
+}

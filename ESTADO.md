@@ -209,6 +209,8 @@ investiga…" con el enlace de suscripción en el largo y `#Curiosolote` en los 
 | Short 01 | La Tierra gira. ¿Por qué no lo sientes? | https://youtu.be/qeHkFHrVgt8 | https://studio.youtube.com/video/qeHkFHrVgt8/edit |
 | Short 02 | Si la Tierra no girara, el mar se mudaría | https://youtu.be/arN93yDOcMc | https://studio.youtube.com/video/arN93yDOcMc/edit |
 | Short 03 | La Luna frena la Tierra: una concha guarda la prueba | https://youtu.be/zT6HRIag780 | https://studio.youtube.com/video/zT6HRIag780/edit |
+| **Short 02 v2** (subido el 2026-12-07) | El mapa del mundo si la Tierra no girara | https://youtu.be/sW-_rjupp8E | https://studio.youtube.com/video/sW-_rjupp8E/edit |
+| **Short 03 v2** (subido el 2026-12-07) | Los dinosaurios tenían días más cortos | https://youtu.be/Ka8zdBK2Yfc | https://studio.youtube.com/video/Ka8zdBK2Yfc/edit |
 
 - Los cuatro llevan título, descripción, etiquetas, subtítulos en español (listos), Ciencia y tecnología,
   Español (Latinoamérica), "no es para niños" y "contenido alterado o sintético: sí".
@@ -221,10 +223,12 @@ investiga…" con el enlace de suscripción en el largo y `#Curiosolote` en los 
   chica con Ajo solo sobre fondo oscuro (el Short 02 y el 03 arrancan igual, y también a mitad de frase). Se
   sumaron reglas para los Shorts en `canal/voz.md`. El usuario pidió la **v2 de los Shorts 02 y 03** ("Sí, haz
   la v2") y la **aprobó el 2026-12-07** ("Sí, apruébalos"): exportados y en solo lectura (ver la tabla
-  "Aprobado por el usuario"). **Falta para subirlos:** títulos nuevos (que no repitan la primera frase ni el
-  texto en pantalla), descripción y `publicacion/subida-v2.json`; los subtítulos `.srt` ya están. Se suben solo
-  cuando el usuario lo pida. Los 02 y 03 v1 siguen subidos como Privados: cuando salgan los v2 conviene no
-  publicar los v1 (o borrarlos de Studio, lo decide el usuario). **Otras decisiones pendientes:** títulos de los Shorts 004–007 que no
+  "Aprobado por el usuario"). **Subidos como Privados el 2026-12-07** a pedido del usuario ("súbelos al
+  canal"), con títulos nuevos, descripción con la pregunta del final y subtítulos (enlaces en la tabla de arriba;
+  textos en `publicacion/subida-v2.json`, registro en `publicacion/subidas-v2.json`). Le queda al usuario:
+  revisarlos en Studio, publicarlos cuando quiera (el plan los ponía el sábado 19 de diciembre y el sábado 2 de
+  enero) y fijar como comentario la pregunta del final. Los 02 y 03 v1 siguen subidos como Privados: conviene no
+  publicarlos (o borrarlos de Studio, lo decide el usuario). **Otras decisiones pendientes:** títulos de los Shorts 004–007 que no
   repitan su primera frase; comentario fijado con una pregunta.
 - **Le queda al usuario en Studio, antes de publicar:**
   1. Verificar el teléfono (Configuración → Canal → Acceso a funciones) y subir a mano la portada
@@ -257,7 +261,7 @@ Lo que sigue es el historial de cómo se llegó:
 | Pieza | Ruta | Aprobado | Protección |
 |---|---|---|---|
 | **Video 001 v1** "¿Y si la Tierra dejara de girar?": 8:01,1, 1920×1080 a 30 fps, H.264 + AAC (75,9 MB), con portada, descripción con capítulos y fuentes, etiquetas y subtítulos de `publicacion/` · **Shorts 001 v1**: 01 "La Tierra gira. ¿Por qué no lo sientes?" (26,4 s), 02 "Si la Tierra no girara, el mar se mudaría" (45,8 s), 03 "La Luna frena la Tierra: una concha guarda la prueba" (45,7 s), 1080×1920 | `episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-v1.mp4`, `…-short-v1.mp4`, `…-short-02-v1.mp4`, `…-short-03-v1.mp4` · composiciones `Ep001-Video-v1`, `Ep001-Short-v1`, `Ep001-Short02-v1`, `Ep001-Short03-v1` · textos en `publicacion/` (`subida-v1.json`) | 2026-12-07 | Los 4 MP4 en solo lectura (no van a git) · commit `e434b91` · **subidos como Privados el 2026-12-07, sin publicar** (enlaces en `publicacion/subidas-v1.json` y en "Próxima tarea") |
-| **Shorts 001 v2**: 02 "el mar se muda" (41,0 s, 8,8 MB) y 03 "ya está pasando" (48,8 s, 9,9 MB), 1080×1920 a 30 fps, H.264 + AAC estéreo 48 kHz, RMS −18,3 dBFS; verticales a pantalla completa, en bucle, con pregunta al final; voz = tramos de la narración aprobada del 001 | `episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-short-02-v2.mp4` y `…-short-03-v2.mp4` · composiciones `Ep001-Short02-v2`, `Ep001-Short03-v2` (`src/episodios/001-si-la-tierra-dejara-de-girar/v2/`) · subtítulos `subtitulos/…-short-02-v2.srt` y `…-short-03-v2.srt` | 2026-12-07 | Los 2 MP4 en solo lectura (no van a git) · commit `5ecb33b` ("Aprobado: 001 v2") · sin subir; faltan títulos y `subida-v2.json` |
+| **Shorts 001 v2**: 02 "el mar se muda" (41,0 s, 8,8 MB) y 03 "ya está pasando" (48,8 s, 9,9 MB), 1080×1920 a 30 fps, H.264 + AAC estéreo 48 kHz, RMS −18,3 dBFS; verticales a pantalla completa, en bucle, con pregunta al final; voz = tramos de la narración aprobada del 001 | `episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-short-02-v2.mp4` y `…-short-03-v2.mp4` · composiciones `Ep001-Short02-v2`, `Ep001-Short03-v2` (`src/episodios/001-si-la-tierra-dejara-de-girar/v2/`) · subtítulos `subtitulos/…-short-02-v2.srt` y `…-short-03-v2.srt` | 2026-12-07 | Los 2 MP4 en solo lectura (no van a git) · commit `5ecb33b` ("Aprobado: 001 v2") · **subidos como Privados el 2026-12-07, sin publicar** (enlaces en "Próxima tarea" → 001) |
 | Guion 001 v1 | `episodios/001-si-la-tierra-dejara-de-girar/guion/001-si-la-tierra-dejara-de-girar-guion-v1.md` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Guion 003 v1, "Voyager 1: lo más lejos que llegamos" (17 escenas, 1.289 palabras, ≈ 8:55 de video estimado; gancho 70/100; 24 datos con fuente o cálculo) | `episodios/003-voyager-1/guion/003-voyager-1-guion-v1.md` | 2026-12-05 | Solo lectura · commit `7e94991` |
 | Narración 003 v1 (17 escenas, 8:22, voz Santiago; niveles parejos: −17,7 a −18,2 dBFS RMS, picos ≤ −2,2 dBFS) | `public/003-voyager-1/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/003-voyager-1/narracion/003-voyager-1-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `66ba24b` |
@@ -789,3 +793,9 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   hojas de revisión, plan de publicación v1 (borrador), reglas de Shorts en `canal/voz.md` y ESTADO. Quedaron fuera
   `episodios/002-el-nino/revision-v1/mezcla-final.wav` y `mezcla-final-mono.wav` (45 MB de audio de medición que se
   puede regenerar).
+- El usuario pidió subir los Shorts 02 y 03 v2 ("súbelos al canal"). Se escribió
+  `episodios/001-si-la-tierra-dejara-de-girar/publicacion/subida-v2.json` con títulos nuevos que no repiten la
+  primera frase ni el texto en pantalla ("El mapa del mundo si la Tierra no girara", 40 caracteres; "Los dinosaurios
+  tenían días más cortos", 38) y la pregunta del final en la descripción. Simulación correcta; el primer intento
+  falló antes de subir (tiempo de espera al conectar con Google) y el segundo funcionó. Subidos como Privados:
+  https://youtu.be/sW-_rjupp8E y https://youtu.be/Ka8zdBK2Yfc, con subtítulos. Nada se publicó.
