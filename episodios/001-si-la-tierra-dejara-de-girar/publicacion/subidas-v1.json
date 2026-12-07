@@ -1,0 +1,56 @@
+{
+  "video": {
+    "videoId": "mLkC38EyUDE",
+    "enlace": "https://youtu.be/mLkC38EyUDE",
+    "studio": "https://studio.youtube.com/video/mLkC38EyUDE/edit",
+    "subido": "2026-12-07T19:26:31.137Z",
+    "archivo": "episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-v1.mp4",
+    "titulo": "¿Y si la Tierra dejara de girar?",
+    "privacidad": "private",
+    "programado": null,
+    "portada": "falló: 403 forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "subtitulos": "listos",
+    "listas": [
+      "¿Qué pasaría si…?"
+    ]
+  },
+  "short-01": {
+    "videoId": "qeHkFHrVgt8",
+    "enlace": "https://youtu.be/qeHkFHrVgt8",
+    "studio": "https://studio.youtube.com/video/qeHkFHrVgt8/edit",
+    "subido": "2026-12-07T19:26:38.447Z",
+    "archivo": "episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-short-v1.mp4",
+    "titulo": "La Tierra gira. ¿Por qué no lo sientes?",
+    "privacidad": "private",
+    "programado": null,
+    "portada": "no corresponde",
+    "subtitulos": "listos",
+    "listas": []
+  },
+  "short-02": {
+    "videoId": "arN93yDOcMc",
+    "enlace": "https://youtu.be/arN93yDOcMc",
+    "studio": "https://studio.youtube.com/video/arN93yDOcMc/edit",
+    "subido": "2026-12-07T19:26:44.731Z",
+    "archivo": "episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-short-02-v1.mp4",
+    "titulo": "Si la Tierra no girara, el mar se mudaría",
+    "privacidad": "private",
+    "programado": null,
+    "portada": "no corresponde",
+    "subtitulos": "listos",
+    "listas": []
+  },
+  "short-03": {
+    "videoId": "zT6HRIag780",
+    "enlace": "https://youtu.be/zT6HRIag780",
+    "studio": "https://studio.youtube.com/video/zT6HRIag780/edit",
+    "subido": "2026-12-07T19:26:49.960Z",
+    "archivo": "episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-short-03-v1.mp4",
+    "titulo": "La Luna frena la Tierra: una concha guarda la prueba",
+    "privacidad": "private",
+    "programado": null,
+    "portada": "no corresponde",
+    "subtitulos": "listos",
+    "listas": []
+  }
+}

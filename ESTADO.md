@@ -111,9 +111,8 @@ semana, una pregunta nueva" y eligió el lema **"Tú preguntas, Ajo investiga"**
   valores de subida (verificada después de guardar). Lo demás de la v1 sigue igual en el canal. Commit
   `3428d7e` (junto con los borradores de 001 a 007, a pedido del usuario).
 - País de residencia: se le explicó al usuario que va el país donde vive de verdad, sin VPN (sección 7 de la v2).
-- Falta sumar `#Curiosolote` y el enlace de suscripción a las descripciones del 001
-  (`episodios/001-…/publicacion/descripcion-v1.txt`) y del 003 cuando se preparen. `subir.mjs` avisa si falta
-  `#Curiosolote`.
+- ~~Sumar `#Curiosolote` y el enlace de suscripción a las descripciones del 001~~ → hecho el 2026-12-07.
+  Falta en el 003 cuando se prepare. `subir.mjs` avisa si falta `#Curiosolote`.
 - **Subida automática a YouTube (2026-12-07, borrador):** `herramientas/subir.mjs` sube las piezas aprobadas con
   la API oficial (siempre como Privado; publica solo si se le da fecha con `--programar`). Qué subir de cada
   episodio va en `episodios/<slug>/publicacion/subida-v<N>.json` (plantilla `plantillas/subida.json`; el del 001
@@ -124,7 +123,7 @@ semana, una pregunta nueva" y eligió el lema **"Tú preguntas, Ajo investiga"**
   `herramientas/credenciales-youtube/cliente.json` y autorización en `token.json` (los dos fuera de git).
   `node subir.mjs --verificar` responde "Autorización vigente: canal Curiosolote". En modo "Prueba" Google
   vence la autorización a los 7 días (cerca del 2026-12-14): repetir `--autorizar` o publicar la app en
-  Google Auth Platform → Público. Todavía no se subió ningún video (no hay ninguno aprobado).
+  Google Auth Platform → Público. Primera subida real: el 001 (video y tres Shorts) el 2026-12-07, ver abajo.
 
 **003 · Voyager 1** (lo más urgente: el día luz fue noticia el 18 de noviembre y la nave está
 fallando ahora):
@@ -189,9 +188,37 @@ fallando ahora):
 - La idea 1 cambió de "se apagara" a "desapareciera": si el Sol solo se apagara, su masa seguiría ahí y
   la Tierra seguiría en órbita, así que lo de la gravedad no sería cierto.
 
-**001** (pendiente desde el 2026-12-03):
+**001** · **video v1 y sus tres Shorts aprobados el 2026-12-07** (el usuario: "001: video y 3 Shorts", al pedir
+que se empiece a subir). MP4 en solo lectura; se agregó a las descripciones el cierre del canal ("Tú preguntas, Ajo
+investiga…" con el enlace de suscripción en el largo y `#Curiosolote` en los cuatro). Se suben como Privados con
+`herramientas/subir.mjs`; publicarlos lo decide el usuario. Falta el commit `Aprobado: 001 v1`.
 
-1. **El usuario mira el MP4 y decide si lo aprueba**
+**Subidos a Curiosolote como Privados el 2026-12-07** (registro en
+`episodios/001-si-la-tierra-dejara-de-girar/publicacion/subidas-v1.json`). **Nada está publicado todavía.**
+
+| Pieza | Título | Enlace | Studio |
+|---|---|---|---|
+| Video | ¿Y si la Tierra dejara de girar? | https://youtu.be/mLkC38EyUDE | https://studio.youtube.com/video/mLkC38EyUDE/edit |
+| Short 01 | La Tierra gira. ¿Por qué no lo sientes? | https://youtu.be/qeHkFHrVgt8 | https://studio.youtube.com/video/qeHkFHrVgt8/edit |
+| Short 02 | Si la Tierra no girara, el mar se mudaría | https://youtu.be/arN93yDOcMc | https://studio.youtube.com/video/arN93yDOcMc/edit |
+| Short 03 | La Luna frena la Tierra: una concha guarda la prueba | https://youtu.be/zT6HRIag780 | https://studio.youtube.com/video/zT6HRIag780/edit |
+
+- Los cuatro llevan título, descripción, etiquetas, subtítulos en español (listos), Ciencia y tecnología,
+  Español (Latinoamérica), "no es para niños" y "contenido alterado o sintético: sí".
+- El video se agregó a la lista **"¿Qué pasaría si…?"**, que no existía y se creó **privada**.
+- **La portada no se pudo poner:** YouTube respondió 403 porque el canal todavía no tiene el teléfono verificado.
+- **Le queda al usuario en Studio, antes de publicar:**
+  1. Verificar el teléfono (Configuración → Canal → Acceso a funciones) y subir a mano la portada
+     `episodios/001-si-la-tierra-dejara-de-girar/portada/001-si-la-tierra-dejara-de-girar-portada-v1.png` en el
+     video.
+  2. Pantalla final y tarjetas del video (la API no las permite).
+  3. Mirar cada pieza en Studio (los subtítulos y que los Shorts figuren como Shorts).
+  4. Publicar cuando quiera (Contenido → Visibilidad) y hacer pública la lista "¿Qué pasaría si…?".
+  5. Al publicarse, anotar aquí la fecha.
+
+Lo que sigue es el historial de cómo se llegó:
+
+1. ~~**El usuario mira el MP4 y decide si lo aprueba**~~ (aprobado el 2026-12-07)
    (`episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-v1.mp4`,
    ya exportado y verificado).
    Si pide cambios, se editan los borradores y se vuelve a exportar con `--overwrite` (sigue siendo borrador).
@@ -210,6 +237,7 @@ fallando ahora):
 
 | Pieza | Ruta | Aprobado | Protección |
 |---|---|---|---|
+| **Video 001 v1** "¿Y si la Tierra dejara de girar?": 8:01,1, 1920×1080 a 30 fps, H.264 + AAC (75,9 MB), con portada, descripción con capítulos y fuentes, etiquetas y subtítulos de `publicacion/` · **Shorts 001 v1**: 01 "La Tierra gira. ¿Por qué no lo sientes?" (26,4 s), 02 "Si la Tierra no girara, el mar se mudaría" (45,8 s), 03 "La Luna frena la Tierra: una concha guarda la prueba" (45,7 s), 1080×1920 | `episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-v1.mp4`, `…-short-v1.mp4`, `…-short-02-v1.mp4`, `…-short-03-v1.mp4` · composiciones `Ep001-Video-v1`, `Ep001-Short-v1`, `Ep001-Short02-v1`, `Ep001-Short03-v1` · textos en `publicacion/` (`subida-v1.json`) | 2026-12-07 | Los 4 MP4 en solo lectura (no van a git) · **subidos como Privados el 2026-12-07, sin publicar** (enlaces en `publicacion/subidas-v1.json` y en "Próxima tarea") |
 | Guion 001 v1 | `episodios/001-si-la-tierra-dejara-de-girar/guion/001-si-la-tierra-dejara-de-girar-guion-v1.md` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Guion 003 v1, "Voyager 1: lo más lejos que llegamos" (17 escenas, 1.289 palabras, ≈ 8:55 de video estimado; gancho 70/100; 24 datos con fuente o cálculo) | `episodios/003-voyager-1/guion/003-voyager-1-guion-v1.md` | 2026-12-05 | Solo lectura · commit `7e94991` |
 | Narración 003 v1 (17 escenas, 8:22, voz Santiago; niveles parejos: −17,7 a −18,2 dBFS RMS, picos ≤ −2,2 dBFS) | `public/003-voyager-1/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/003-voyager-1/narracion/003-voyager-1-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `66ba24b` |
@@ -227,11 +255,11 @@ fallando ahora):
 
 | Pieza | Ruta | Estado |
 |---|---|---|
-| **Video 001 v1** completo: 18 escenas + pantalla final de 20 s, fundidos de 12 fotogramas, 14.613 fotogramas = 8:07,1 a 30 fps, 1920×1080 | Composición `Ep001-Video-v1` → `src/episodios/001-si-la-tierra-dejara-de-girar/v1/Video.tsx` | Al usuario le gustó; no está aprobado |
+| **Video 001 v1** completo: 18 escenas + pantalla final de 20 s, fundidos de 12 fotogramas, 14.613 fotogramas = 8:07,1 a 30 fps, 1920×1080 | Composición `Ep001-Video-v1` → `src/episodios/001-si-la-tierra-dejara-de-girar/v1/Video.tsx` | **Aprobado el 2026-12-07** (ver tabla de arriba): no se modifica; un cambio va a una v2 |
 | Escenas sueltas del 001 (cada una con su voz y sin música, para revisarlas solas) | `src/episodios/001-si-la-tierra-dejara-de-girar/v1/escenas/E01Gancho.tsx` … `E18Cierre.tsx` y `Final.tsx`; composiciones `Ep001-v1-E01` … `Ep001-v1-E18` y `Ep001-v1-Final` (carpeta `Ep001-v1-escenas` en Studio) | Borrador |
 | Objetos propios del 001 | `src/episodios/001-si-la-tierra-dejara-de-girar/v1/objetos/` (`Vehiculos.tsx`: cabina de avión, auto · `Calle.tsx`: calle, silla, mar, viento · `Naturaleza.tsx`: tornado, huracán, pingüino, trompo, dinosaurio, concha fósil) | Borrador |
 | Música del 001 v1 (8:07, instrumental, 10 tramos que siguen el arco del video) | Pista `public/001-si-la-tierra-dejara-de-girar/musica/musica-v1.mp3` · plan con el que se generó `public/001-si-la-tierra-dejara-de-girar/musica/plan-v1.json` · mezcla en `src/episodios/001-si-la-tierra-dejara-de-girar/v1/Musica.tsx` | Integrada en `Ep001-Video-v1` |
-| Exportación del 001 v1 (84,1 MB, H.264 + AAC estéreo 48 kHz) | `episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-v1.mp4` | Exportada y verificada (2026-12-03); borrador, no aprobada; no está en git |
+| Exportación del 001 v1 (84,1 MB, H.264 + AAC estéreo 48 kHz) | `episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-v1.mp4` | **Aprobada el 2026-12-07** y en solo lectura; dura 8:01,1 y pesa 75,9 MB (la pantalla final se recortó al preparar la publicación); no está en git |
 | Recursos externos y licencias del 001 (narración, tipografías, música) | `episodios/001-si-la-tierra-dejara-de-girar/recursos.md` | Al día |
 | Piezas compartidas del canal | `src/comun/espacio/` (`Tierra.tsx` con giro y proyección esférica, `proyeccion.ts`, `continentes.ts`, `Luna.tsx` con caras, `Sol.tsx`, `Estrellas.tsx`, `MapaPlano.tsx`) · `src/comun/graficos/` (`Texto`, `Barra`, `Velocimetro`, `Ficha`, `Fondo`) · `src/comun/objetos/` (`Hogar.tsx`: sala y taza · `Accesorios.tsx`: gorros de Ajo · `Instrumentos.tsx`: reloj, calendario, termómetro, balanza, celular) · `src/comun/fuentes.ts` (tipografías y `formatearNumero`) | Borrador · lámina de referencia en la composición `Canal-Piezas-v1` (`src/canal/piezas-v1/Piezas.tsx`) |
 | **Video 003 v1** completo: 17 escenas + pantalla final de 20 s (dos videos sugeridos y botón de suscripción), fundidos de 12 fotogramas, 16.120 fotogramas = 8:57 a 30 fps, 1920×1080; sin música ni efectos todavía | Composición `Ep003-Video-v1` → `src/episodios/003-voyager-1/v1/Video.tsx`; registro de todas sus composiciones en `v1/Registro.tsx` | Borrador (2026-12-05); falta la revisión del usuario |
@@ -452,6 +480,7 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
 | 2026-12-05 | La descripción del canal promete "Cada semana, una pregunta nueva" (vale un video largo o un Short) | Elegida por el usuario; los créditos de ElevenLabs alcanzan para unos 4 videos largos con música por mes |
 | 2026-12-05 | Identidad del canal v1 aprobada, con la foto de perfil B (fondo turquesa) | Revisada por el usuario en la lámina de vista previa ("turquesa y apruebo todo"); la B se distingue en los temas claro y oscuro de YouTube y a 24 px |
 | 2026-12-05 | Se saca la promesa "Cada semana, una pregunta nueva" (reemplaza la decisión de arriba); lema nuevo: **"Tú preguntas, Ajo investiga"** | Al usuario no le gustó prometer un video por semana; eligió el lema entre cuatro opciones (era el recomendado). Invita a dejar preguntas en los comentarios |
+| 2026-12-07 | **Video 001 v1 y sus tres Shorts aprobados**; se suben como Privados con `subir.mjs` y se agrega a sus descripciones el cierre del canal ("Tú preguntas, Ajo investiga…" + suscripción) y `#Curiosolote` | El usuario pidió empezar a subir; eligió "001: video y 3 Shorts" y "Sí, agregarlo" |
 
 ### Técnicas (tomadas durante el trabajo, sin objeción del usuario)
 
@@ -691,3 +720,8 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   subida, el 000-prueba-skills v2, `abrir-studio.cmd`, `src/Root.tsx`, `CLAUDE.md` y esta bitácora. Quedaron
   afuera los dos WAV de revisión del 002 (45 MB). La credencial de YouTube no entra en git. Rama `produccion`,
   sin subir a GitHub.
+- El usuario pidió "empieza a subir". Respondió "001: video y 3 Shorts" (aprobación de los cuatro MP4, que
+  quedaron en solo lectura) y "Sí, agregarlo" (cierre del canal con enlace de suscripción en la descripción del
+  video y `#Curiosolote` en los cuatro). `subir.mjs` subió los cuatro como Privados al canal Curiosolote, con
+  subtítulos, y creó la lista privada "¿Qué pasaría si…?" con el video. La portada falló (403: falta verificar el
+  teléfono del canal). Enlaces en "Próxima tarea" → 001. Nada se publicó.
