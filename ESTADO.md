@@ -687,3 +687,7 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   y Claude la movió sin abrirla a `herramientas/credenciales-youtube/cliente.json`. El usuario autorizó
   (`--autorizar`) y el programa confirmó el canal Curiosolote. Se agregó `--verificar`, que lo comprueba sin
   subir nada.
+- A pedido del usuario, commit `7445409` con todo el árbol de trabajo: `subir.mjs` y su guía, plantilla de
+  subida, el 000-prueba-skills v2, `abrir-studio.cmd`, `src/Root.tsx`, `CLAUDE.md` y esta bitácora. Quedaron
+  afuera los dos WAV de revisión del 002 (45 MB). La credencial de YouTube no entra en git. Rama `produccion`,
+  sin subir a GitHub.
