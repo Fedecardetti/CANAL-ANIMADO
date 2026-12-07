@@ -191,7 +191,7 @@ fallando ahora):
 **001** · **video v1 y sus tres Shorts aprobados el 2026-12-07** (el usuario: "001: video y 3 Shorts", al pedir
 que se empiece a subir). MP4 en solo lectura; se agregó a las descripciones el cierre del canal ("Tú preguntas, Ajo
 investiga…" con el enlace de suscripción en el largo y `#Curiosolote` en los cuatro). Se suben como Privados con
-`herramientas/subir.mjs`; publicarlos lo decide el usuario. Falta el commit `Aprobado: 001 v1`.
+`herramientas/subir.mjs`; publicarlos lo decide el usuario. Commit `e434b91` ("Aprobado: 001 v1").
 
 **Subidos a Curiosolote como Privados el 2026-12-07** (registro en
 `episodios/001-si-la-tierra-dejara-de-girar/publicacion/subidas-v1.json`). **Nada está publicado todavía.**
@@ -237,7 +237,7 @@ Lo que sigue es el historial de cómo se llegó:
 
 | Pieza | Ruta | Aprobado | Protección |
 |---|---|---|---|
-| **Video 001 v1** "¿Y si la Tierra dejara de girar?": 8:01,1, 1920×1080 a 30 fps, H.264 + AAC (75,9 MB), con portada, descripción con capítulos y fuentes, etiquetas y subtítulos de `publicacion/` · **Shorts 001 v1**: 01 "La Tierra gira. ¿Por qué no lo sientes?" (26,4 s), 02 "Si la Tierra no girara, el mar se mudaría" (45,8 s), 03 "La Luna frena la Tierra: una concha guarda la prueba" (45,7 s), 1080×1920 | `episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-v1.mp4`, `…-short-v1.mp4`, `…-short-02-v1.mp4`, `…-short-03-v1.mp4` · composiciones `Ep001-Video-v1`, `Ep001-Short-v1`, `Ep001-Short02-v1`, `Ep001-Short03-v1` · textos en `publicacion/` (`subida-v1.json`) | 2026-12-07 | Los 4 MP4 en solo lectura (no van a git) · **subidos como Privados el 2026-12-07, sin publicar** (enlaces en `publicacion/subidas-v1.json` y en "Próxima tarea") |
+| **Video 001 v1** "¿Y si la Tierra dejara de girar?": 8:01,1, 1920×1080 a 30 fps, H.264 + AAC (75,9 MB), con portada, descripción con capítulos y fuentes, etiquetas y subtítulos de `publicacion/` · **Shorts 001 v1**: 01 "La Tierra gira. ¿Por qué no lo sientes?" (26,4 s), 02 "Si la Tierra no girara, el mar se mudaría" (45,8 s), 03 "La Luna frena la Tierra: una concha guarda la prueba" (45,7 s), 1080×1920 | `episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-v1.mp4`, `…-short-v1.mp4`, `…-short-02-v1.mp4`, `…-short-03-v1.mp4` · composiciones `Ep001-Video-v1`, `Ep001-Short-v1`, `Ep001-Short02-v1`, `Ep001-Short03-v1` · textos en `publicacion/` (`subida-v1.json`) | 2026-12-07 | Los 4 MP4 en solo lectura (no van a git) · commit `e434b91` · **subidos como Privados el 2026-12-07, sin publicar** (enlaces en `publicacion/subidas-v1.json` y en "Próxima tarea") |
 | Guion 001 v1 | `episodios/001-si-la-tierra-dejara-de-girar/guion/001-si-la-tierra-dejara-de-girar-guion-v1.md` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Guion 003 v1, "Voyager 1: lo más lejos que llegamos" (17 escenas, 1.289 palabras, ≈ 8:55 de video estimado; gancho 70/100; 24 datos con fuente o cálculo) | `episodios/003-voyager-1/guion/003-voyager-1-guion-v1.md` | 2026-12-05 | Solo lectura · commit `7e94991` |
 | Narración 003 v1 (17 escenas, 8:22, voz Santiago; niveles parejos: −17,7 a −18,2 dBFS RMS, picos ≤ −2,2 dBFS) | `public/003-voyager-1/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/003-voyager-1/narracion/003-voyager-1-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `66ba24b` |
@@ -725,3 +725,6 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   video y `#Curiosolote` en los cuatro). `subir.mjs` subió los cuatro como Privados al canal Curiosolote, con
   subtítulos, y creó la lista privada "¿Qué pasaría si…?" con el video. La portada falló (403: falta verificar el
   teléfono del canal). Enlaces en "Próxima tarea" → 001. Nada se publicó.
+- A pedido del usuario, commit `e434b91` ("Aprobado: 001 v1") con las descripciones del 001, `subida-v1.json`,
+  el registro `subidas-v1.json` y esta bitácora. Quedaron afuera los dos WAV de revisión del 002 (45 MB). Rama
+  `produccion`, sin subir a GitHub.
