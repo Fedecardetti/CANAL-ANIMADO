@@ -55,6 +55,24 @@ le están dando una clase.
 - Arranque: directo al gancho, sin intro del canal. Una sola llamada a la acción al final.
 - Sin malas palabras.
 
+## Shorts: el primer segundo y el cierre
+
+Agregado el 2026-12-07 a partir del primer dato real del canal: en el Short 01 del 001 ("La Tierra gira.
+¿Por qué no lo sientes?") solo el 30,5 % de quienes lo vieron en el feed se quedó a mirarlo. Ese Short
+empezaba con la misma pregunta del título, escrita en pantalla y dicha por la voz, y con la escena
+horizontal en una caja chica en el medio de la pantalla vertical.
+
+- **La primera frase no repite el título.** Arranca con el dato o la escena que sorprende ("Ahora mismo
+  te estás moviendo a más de 1.600 km/h… y ni lo notas"), no con la pregunta que el título ya hizo.
+- **Título, texto en pantalla y primera frase dicen tres cosas distintas** sobre la misma promesa, como
+  el título y la portada de un video largo.
+- **Imagen a pantalla completa desde el primer cuadro**, con algo que se mueva o llame la atención. Nada
+  de una escena horizontal en una caja ni de un primer cuadro casi vacío.
+- **Cierre con una pregunta que invite a comentar**, relacionada con el tema y con el lema "Tú preguntas,
+  Ajo investiga". Es la única llamada a la acción del Short. Si el Short está hecho para repetirse en
+  loop, la pregunta va en el comentario fijado en lugar de la narración, para no romper el empalme.
+- Medirlo: en Studio, "Vistas frente a deslizamientos" de cada Short, comparado con los anteriores.
+
 ## Voz sintética
 
 - Servicio: **ElevenLabs, plan Starter** (contratado 2026-12-03; incluye uso comercial).

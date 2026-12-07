@@ -81,6 +81,13 @@ semana, una pregunta nueva" y eligió el lema **"Tú preguntas, Ajo investiga"**
 
 ## Próxima tarea
 
+**Plan de publicación de 12 semanas (borrador, 2026-12-07):** `canal/plan-publicacion-v1.md`. Calendario del
+7 de diciembre al 28 de febrero: largo los jueves y Shorts martes y sábados a las 14:00 (CDMX); 11 largos (001,
+003 y nuevos 008–016) y unos 23 Shorts; puntos de control con métricas el 15 de enero y el 26 de febrero.
+**Falta que el usuario lo apruebe y elija los temas 008–012** (el guion del 008 tendría que estar aprobado antes
+del 14 de diciembre). Desde el 1 de febrero de 2027 YouTube pide 8.000 horas de reproducción (o 20 millones
+de vistas en Shorts) para cobrar por anuncios.
+
 **Canal de YouTube · Curiosolote** (v1 **aprobada** el 2026-12-05):
 
 - ~~El usuario elige la foto de perfil y aprueba~~ → eligió la **B, turquesa**, y aprobó todo ("turquesa y
@@ -207,6 +214,18 @@ investiga…" con el enlace de suscripción en el largo y `#Curiosolote` en los 
   Español (Latinoamérica), "no es para niños" y "contenido alterado o sintético: sí".
 - El video se agregó a la lista **"¿Qué pasaría si…?"**, que no existía y se creó **privada**.
 - **La portada no se pudo poner:** YouTube respondió 403 porque el canal todavía no tiene el teléfono verificado.
+- **Short 01 publicado por el usuario** (fecha exacta a confirmar). Primer dato, del análisis de Studio que
+  pegó el usuario el 2026-12-07: **30,53 % "vistas frente a deslizamientos"** (casi 7 de cada 10 lo pasaron
+  de largo). Studio recomendó no repetir el título en la primera frase y cerrar con una pregunta para
+  comentar. Además, el primer cuadro muestra el título escrito en grande y la escena horizontal en una caja
+  chica con Ajo solo sobre fondo oscuro (el Short 02 y el 03 arrancan igual, y también a mitad de frase). Se
+  sumaron reglas para los Shorts en `canal/voz.md`. El usuario pidió la **v2 de los Shorts 02 y 03** ("Sí, haz
+  la v2") y la **aprobó el 2026-12-07** ("Sí, apruébalos"): exportados y en solo lectura (ver la tabla
+  "Aprobado por el usuario"). **Falta para subirlos:** títulos nuevos (que no repitan la primera frase ni el
+  texto en pantalla), descripción y `publicacion/subida-v2.json`; los subtítulos `.srt` ya están. Se suben solo
+  cuando el usuario lo pida. Los 02 y 03 v1 siguen subidos como Privados: cuando salgan los v2 conviene no
+  publicar los v1 (o borrarlos de Studio, lo decide el usuario). **Otras decisiones pendientes:** títulos de los Shorts 004–007 que no
+  repitan su primera frase; comentario fijado con una pregunta.
 - **Le queda al usuario en Studio, antes de publicar:**
   1. Verificar el teléfono (Configuración → Canal → Acceso a funciones) y subir a mano la portada
      `episodios/001-si-la-tierra-dejara-de-girar/portada/001-si-la-tierra-dejara-de-girar-portada-v1.png` en el
@@ -238,6 +257,7 @@ Lo que sigue es el historial de cómo se llegó:
 | Pieza | Ruta | Aprobado | Protección |
 |---|---|---|---|
 | **Video 001 v1** "¿Y si la Tierra dejara de girar?": 8:01,1, 1920×1080 a 30 fps, H.264 + AAC (75,9 MB), con portada, descripción con capítulos y fuentes, etiquetas y subtítulos de `publicacion/` · **Shorts 001 v1**: 01 "La Tierra gira. ¿Por qué no lo sientes?" (26,4 s), 02 "Si la Tierra no girara, el mar se mudaría" (45,8 s), 03 "La Luna frena la Tierra: una concha guarda la prueba" (45,7 s), 1080×1920 | `episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-v1.mp4`, `…-short-v1.mp4`, `…-short-02-v1.mp4`, `…-short-03-v1.mp4` · composiciones `Ep001-Video-v1`, `Ep001-Short-v1`, `Ep001-Short02-v1`, `Ep001-Short03-v1` · textos en `publicacion/` (`subida-v1.json`) | 2026-12-07 | Los 4 MP4 en solo lectura (no van a git) · commit `e434b91` · **subidos como Privados el 2026-12-07, sin publicar** (enlaces en `publicacion/subidas-v1.json` y en "Próxima tarea") |
+| **Shorts 001 v2**: 02 "el mar se muda" (41,0 s, 8,8 MB) y 03 "ya está pasando" (48,8 s, 9,9 MB), 1080×1920 a 30 fps, H.264 + AAC estéreo 48 kHz, RMS −18,3 dBFS; verticales a pantalla completa, en bucle, con pregunta al final; voz = tramos de la narración aprobada del 001 | `episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-short-02-v2.mp4` y `…-short-03-v2.mp4` · composiciones `Ep001-Short02-v2`, `Ep001-Short03-v2` (`src/episodios/001-si-la-tierra-dejara-de-girar/v2/`) · subtítulos `subtitulos/…-short-02-v2.srt` y `…-short-03-v2.srt` | 2026-12-07 | Los 2 MP4 en solo lectura (no van a git) · sin subir; faltan títulos y `subida-v2.json` |
 | Guion 001 v1 | `episodios/001-si-la-tierra-dejara-de-girar/guion/001-si-la-tierra-dejara-de-girar-guion-v1.md` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Guion 003 v1, "Voyager 1: lo más lejos que llegamos" (17 escenas, 1.289 palabras, ≈ 8:55 de video estimado; gancho 70/100; 24 datos con fuente o cálculo) | `episodios/003-voyager-1/guion/003-voyager-1-guion-v1.md` | 2026-12-05 | Solo lectura · commit `7e94991` |
 | Narración 003 v1 (17 escenas, 8:22, voz Santiago; niveles parejos: −17,7 a −18,2 dBFS RMS, picos ≤ −2,2 dBFS) | `public/003-voyager-1/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/003-voyager-1/narracion/003-voyager-1-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `66ba24b` |
@@ -273,6 +293,8 @@ Lo que sigue es el historial de cómo se llegó:
 | Verificación de sincronización del 002 | `herramientas/preparar-002.mjs` → `public/002-el-nino/sincronia-v1.json` · `episodios/002-el-nino/recursos.md` | 17 textos idénticos al guion, alineaciones válidas, 66 marcas; lint sin errores; fotogramas de todas las escenas revisados; muestra final de audio: RMS −18,6 / pico −1,3 dBFS |
 | **Shorts 004–007 v1** animados, 1080×1920 a 30 fps: 004 = 1.032 fotogramas (0:34,4) · 005 = 911 (0:30,4) · 006 = 866 (0:28,9) · 007 = 926 (0:30,9); voz aprobada, música = tramo de la pista del 001 (004 desde 303 s, 005 desde 95 s, 006 desde 234 s, 007 desde 372 s) | Composiciones `Ep004-Short-v1` … `Ep007-Short-v1` (carpetas EP004–EP007) → `src/episodios/<slug>/v1/Short.tsx` · hojas en `episodios/<slug>/revision-v1/` | Borrador (2026-12-05); falta la revisión del usuario; no exportados |
 | Piezas comunes de los Shorts "¿Qué pasaría si…?" | `src/comun/shorts/`: `tiempos.ts` (duración y `cue()`: el fotograma en que la voz dice cada palabra), `MarcoShort.tsx` (rótulo de la serie, subtítulos palabra por palabra, voz por escenas, tramo de música), `animar.ts` (aparecer, entrar con rebote, avanzar) | Borrador · no cambian nada de lo anterior |
+| **Shorts 02 y 03 del 001, v2** (2026-12-07), 1080×1920 a 30 fps, verticales a pantalla completa y en bucle (el último cuadro es igual al primero). **02** "el mar se muda": 1.231 fotogramas (0:41,0); arranca con la Tierra de hoy que se convierte en el mundo sin giro y la voz "Dos océanos enormes, uno en cada polo"; después la Tierra que se ensancha (Ajo pizzero), el agua que corre a los polos y el cierre "el océano del sur sería el más grande"; pregunta en pantalla "¿Tu país quedaría en tierra firme o bajo el mar?". **03** "ya está pasando": 1.463 fotogramas (0:48,8); arranca con el paisaje de dinosaurios y "Hace setenta millones de años…", sigue con la concha fósil (372 capas), la Luna que frena la Tierra (+1,7 ms por siglo, +3,8 cm por año) y cierra con "Parece nada, pero se acumula", que empalma con el principio; pregunta "¿Qué harías con media hora más de día?". Voz = tramos de la narración aprobada del 001 (escenas 11, 12, 15 y 16, **sin créditos**); música = pista del 001 desde 150 s y 330 s; audio revisado (voz entre −16 y −23 dB, sin saltos en los empalmes) | Composiciones `Ep001-Short02-v2` y `Ep001-Short03-v2` (carpeta "EP001-Shorts-v2") → `src/episodios/001-si-la-tierra-dejara-de-girar/v2/` (`Short02.tsx`, `Short03.tsx`, `Registro.tsx`) · pieza común nueva `src/comun/shorts/tramos.tsx` (arma un Short con tramos de la voz de un video largo) · hojas de revisión en `episodios/001-si-la-tierra-dejara-de-girar/revision-v2/` · subtítulos `episodios/001-si-la-tierra-dejara-de-girar/subtitulos/…-short-02-v2.srt` y `…-short-03-v2.srt` (con `herramientas/subtitulos-shorts-001-v2.mjs`) | **Aprobado el 2026-12-07** (ver tabla de arriba): no se modifica; un cambio va a una v3. Los v1 no se tocaron |
+| Plan de publicación de 12 semanas (7 dic 2026 – 28 feb 2027): calendario, temas, fechas límite de guion y animación, métricas y puntos de control | `canal/plan-publicacion-v1.md` | Borrador (2026-12-07); falta que el usuario lo apruebe y elija los temas |
 | Perfil de voz del narrador | `canal/voz.md` | Borrador, en uso por los guiones || Prueba técnica 000 (no se publica) | `src/episodios/000-prueba-canal/v1/` · `episodios/000-prueba-canal/exportado/000-prueba-canal-v1.mp4` | Prueba |
 
 ### Herramientas
@@ -287,6 +309,7 @@ Lo que sigue es el historial de cómo se llegó:
 | Exportar varios fotogramas en JPEG empaquetando una sola vez | `herramientas/revision/fotogramas.mjs` | No |
 | Hoja de contacto con esos fotogramas (ancho y alto de cada cuadro opcionales: `… <salida.jpg> 6 270 480` para Shorts verticales) | `herramientas/revision/hoja.ps1` | No |
 | Nivel de audio de un WAV (RMS total, o cada N segundos) | `herramientas/revision/rms.mjs`, `herramientas/revision/perfil.mjs` | No |
+| Subtítulos (.srt) de los Shorts 02 y 03 v2 del 001, leídos de los tramos de su código | `herramientas/subtitulos-shorts-001-v2.mjs` | No |
 
 Los comandos exactos están en la tabla "Comandos" de `CLAUDE.md`.
 
@@ -391,6 +414,12 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   8. **¿Y si pudieras regenerarte como Ajo?** El ajolote regenera patas, médula y partes del corazón;
      tú solo el hígado (y en parte). Refuerza la marca. Hay que dibujar el proceso.
   - Recomendados para empezar: 1, 2 y 4. Usan piezas que ya existen y el 4 empuja al 003.
+- **Temas del plan de 12 semanas** (2026-12-07, a elegir por el usuario; detalle en `canal/plan-publicacion-v1.md`):
+  008 "¿Por qué hace frío si en enero estamos más cerca del Sol?" (estaciones y perihelio del 3 de enero),
+  009 "¿Qué pasaría si la Luna desapareciera?", 010 "¿Por qué Ajo puede regenerar su cuerpo y tú no?",
+  011 terremotos, 012 eclipse anular del 6 de febrero, 014 "¿Qué le pasa a tu cerebro cuando te enamoras?"
+  (San Valentín; exige dibujar el cuerpo humano). Candidatos según los datos: agujero negro, café, dormir,
+  "¿Por qué cada año se pasa más rápido?". Shorts originales nuevos: ideas 4, 5 y 7 de la lista de arriba.
 
 ## Problemas conocidos
 
@@ -696,7 +725,9 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   scripts de Windows en "Restricted"; las sesiones de Claude no lo notan porque corren con Bypass).
   Studio en sí funciona: abre y reproduce los Shorts y el 001. Solución sin cambiar la seguridad de
   Windows: `abrir-studio.cmd` en la raíz (doble clic; usa `npm.cmd` e instala dependencias si faltan) y
-  nota en la tabla "Comandos" de `CLAUDE.md` (`npm.cmd`/`npx.cmd`). La carpeta del colega no lo tiene.
+  nota en la tabla "Comandos" de `CLAUDE.md` (`npm.cmd`/`npx.cmd`).
+- A pedido del usuario se sumó lo mismo a la carpeta del colega: `abrir-studio.cmd`, la fila de `CLAUDE.md` y
+  la guía `LEEME.md` (doble clic, o `npm.cmd` en PowerShell). ZIP rehecho: 281 MB, 1.199 archivos, sin `.env`.
 - El usuario preguntó si se puede automatizar la subida de videos y pidió armar el programa. Se hizo
   `herramientas/subir.mjs` sin dependencias nuevas (API oficial de YouTube; Google sacó el 2026-11-02 el bloqueo
   que dejaba privados los videos subidos desde proyectos no verificados). Sube el video con título,
@@ -726,5 +757,31 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   subtítulos, y creó la lista privada "¿Qué pasaría si…?" con el video. La portada falló (403: falta verificar el
   teléfono del canal). Enlaces en "Próxima tarea" → 001. Nada se publicó.
 - A pedido del usuario, commit `e434b91` ("Aprobado: 001 v1") con las descripciones del 001, `subida-v1.json`,
-  el registro `subidas-v1.json` y esta bitácora. Quedaron afuera los dos WAV de revisión del 002 (45 MB). Rama
-  `produccion`, sin subir a GitHub.
+  el registro `subidas-v1.json` y esta bitácora. Quedaron afuera los dos WAV de revisión del 002 (45 MB).
+- A pedido del usuario ("Sí, súbelos") se subieron a GitHub los 4 commits que faltaban (`7445409..59bf89e`,
+  rama `produccion`, incluido `subir.mjs`; sin credenciales: `herramientas/credenciales-youtube/` está en
+  `.gitignore`). `origin/produccion` quedó igual a la rama local. Esta nota todavía no tiene commit.
+- El usuario preguntó cuánto puede tardar el canal en tener éxito. Estimación dada: 1 a 2 años para monetizar y
+  2 a 3 para un ingreso que importe, si se sostiene el ritmo. Dato nuevo: YouTube anunció el 10 de agosto de 2026
+  que desde el **1 de febrero de 2027** los canales nuevos necesitan **8.000 horas de reproducción en 12 meses o
+  20 millones de vistas de Shorts en 90 días** para el reparto de anuncios (antes 4.000 horas o 10 millones);
+  los requisitos de apoyo de fans no cambian (blog de YouTube). Después pidió el plan: se escribió
+  `canal/plan-publicacion-v1.md` (skill `yt-plan`), en borrador.
+- El usuario pegó el análisis de Studio del Short 01 del 001 (ya publicado): 30,53 % de "vistas frente a
+  deslizamientos"; recomendaciones: no repetir el título en la primera frase y cerrar con una pregunta. Se revisó
+  el primer cuadro de los Shorts del 001 (título repetido en pantalla, escena horizontal en una caja, primer
+  cuadro casi vacío) y la primera frase de los 004–007 (empiezan con "¿Y si…?" seguido del dato; su texto en
+  pantalla ya es el dato: "8:20 sin saberlo", "38 minutos cayendo", "500 toneladas flotando", "Vuelve a
+  crecer"; son verticales a pantalla completa). Se agregó la sección "Shorts: el primer segundo y el cierre" a
+  `canal/voz.md`. No se cambió ningún video.
+- El usuario pidió la v2 de los Shorts 02 y 03 del 001 ("Sí, haz la v2"). Se hicieron como composiciones nuevas
+  (`Ep001-Short02-v2`, `Ep001-Short03-v2`) en `src/episodios/001-si-la-tierra-dejara-de-girar/v2/`: verticales a
+  pantalla completa, arrancan con el dato (no con el título), cierran con una pregunta en pantalla y vuelven al
+  primer cuadro para repetirse en bucle. La voz son tramos de la narración aprobada del 001, reordenados para que
+  la primera frase sea la más llamativa (pieza común nueva `src/comun/shorts/tramos.tsx`); no se gastaron
+  créditos. Se revisaron fotogramas (hojas en `revision-v2/`) y el nivel de audio, y se generaron los `.srt`.
+  Lint sin errores. Los Shorts v1 y sus MP4 no se tocaron. Falta que el usuario los revise en Studio.
+- El usuario aprobó los Shorts 02 y 03 v2 del 001 ("Sí, apruébalos"). Se exportaron a
+  `episodios/001-si-la-tierra-dejara-de-girar/exportado/…-short-02-v2.mp4` (1.231 fotogramas, 8,8 MB) y `…-short-03-v2.mp4`
+  (1.463 fotogramas, 9,9 MB); se verificaron códecs, resolución, cantidad de fotogramas, nivel de audio y que el primer
+  cuadro coincida con el último; quedaron en solo lectura. Falta preparar títulos y `subida-v2.json` antes de subirlos.

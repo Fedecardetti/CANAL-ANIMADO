@@ -9,6 +9,7 @@ import {Episodio006} from './episodios/006-tocar-una-nube/v1/Registro';
 import {Episodio007} from './episodios/007-regenerarte-como-un-ajolote/v1/Registro';
 import {Portada001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Portada';
 import {Short001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Short';
+import {Episodio001ShortsV2} from './episodios/001-si-la-tierra-dejara-de-girar/v2/Registro';
 import {CanalYouTube} from './canal/youtube-v1/Registro';
 import {CanalYouTubeV2} from './canal/youtube-v2/Registro';
 import {AjoAnimacion} from './canal/personaje/ajo-v1/AjoAnimacion';
@@ -80,6 +81,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Ep001-Portada-v1" component={Portada001v1} width={1280} height={720} />
         <Still id="Canal-Piezas-v1" component={Piezas} width={1920} height={1080} />
       </Folder>
+      {/* Ep001 v2 · Shorts 02 y 03 rehechos en vertical (aprobados el 2026-12-07); los v1 de arriba no se tocan */}
+      <Episodio001ShortsV2 />
 
       {/* Ep001 v1 · escenas por separado (cada una con su voz), para revisarlas y editarlas solas */}
       <Folder name="Ep001-v1-escenas">
