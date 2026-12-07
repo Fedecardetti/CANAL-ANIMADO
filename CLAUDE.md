@@ -83,19 +83,22 @@ canal-animado/
 │   ├── personaje/                láminas de diseño del personaje (PNG exportados)
 │   └── youtube/                  identidad del canal en YouTube: foto, banner, marca de agua y textos
 ├── plantillas/guion.md           plantilla para los guiones
+├── plantillas/subida.json        plantilla de lo que se sube a YouTube de cada episodio
 ├── episodios/<NNN-slug>/         ENTREGABLES de cada video
 │   ├── guion/                    <NNN-slug>-guion-v<N>.md
 │   ├── narracion/                <NNN-slug>-narracion-v<N>.mp3 (todas las escenas juntas, para escuchar)
 │   ├── portada/                  <NNN-slug>-portada-v<N>.png
 │   ├── recursos.md               recursos externos y licencias que se suman después del guion
+│   ├── publicacion/              textos para YouTube; subida-v<N>.json (qué subir) y subidas-v<N>.json (registro)
 │   └── exportado/                <NNN-slug>-v<N>.mp4
 ├── src/                          ANIMACIONES EDITABLES (código Remotion)
 │   ├── Root.tsx                  registro de todas las composiciones
 │   ├── comun/                    piezas reutilizables entre videos (personajes, fondos, estilos)
 │   ├── canal/                    código de las piezas del canal (propuestas y diseño del personaje)
 │   └── episodios/<NNN-slug>/v<N>/  código de cada versión de cada video
-├── herramientas/                 programas de producción (generar voz, música y efectos con ElevenLabs);
-│                                 su .env guarda la clave y Remotion no lo lee;
+├── herramientas/                 programas de producción (generar voz, música y efectos con ElevenLabs,
+│                                 y subir a YouTube con subir.mjs); su .env guarda la clave y Remotion no lo lee;
+│                                 credenciales-youtube/ guarda la credencial de YouTube (fuera de git);
 │                                 revision/ tiene herramientas para revisar fotogramas y niveles de audio
 └── public/<NNN-slug>/            audio, imágenes y otros recursos de cada video (usar con staticFile())
     └── voz-v<N>/                 escena-NN.mp3 + escena-NN.json (tiempo de cada palabra) + narracion.json (duraciones)
@@ -139,7 +142,7 @@ Todos se ejecutan en PowerShell desde la carpeta del proyecto (`C:\Users\pablo\c
 | Para… | Comando |
 |---|---|
 | Instalar dependencias (primera vez o si falta `node_modules`) | `npm install` |
-| **Abrir la vista previa** (Remotion Studio en el navegador) | `npm run dev` |
+| **Abrir la vista previa** (Remotion Studio en el navegador) | `npm run dev`, o doble clic en `abrir-studio.cmd`. Si PowerShell dice "la ejecución de scripts está deshabilitada" (lo normal en Windows), usar `npm.cmd run dev`; lo mismo vale para `npx` → `npx.cmd` |
 | Ver qué composiciones hay | `npx remotion compositions` |
 | **Exportar un video** | `npx remotion render Ep001-Video-v1 episodios/001-slug/exportado/001-slug-v1.mp4` |
 | Re-exportar un **borrador** sobre el mismo archivo | agregar `--overwrite` al comando anterior |
@@ -159,6 +162,12 @@ Todos se ejecutan en PowerShell desde la carpeta del proyecto (`C:\Users\pablo\c
 | Generar una muestra de música (**gasta créditos**, ≈ 12,5 por segundo) | `cd herramientas; node musica.mjs muestra canal/pruebas-de-musica/nombre.mp3 30 "descripción"` |
 | Generar la música completa de un episodio (**gasta créditos**) | `cd herramientas; node musica.mjs plan public/001-slug/musica/plan-v1.json public/001-slug/musica/musica-v1.mp3` |
 | Verificar la clave de ElevenLabs | `cd herramientas; npx -y @elevenlabs/cli@latest onboard check --env-path .env` |
+| Autorizar la subida a YouTube (una vez; configuración en `herramientas/subir-youtube.md`) | `cd herramientas; node subir.mjs --autorizar` |
+| Comprobar que la autorización de YouTube siga vigente (no sube nada) | `cd herramientas; node subir.mjs --verificar` |
+| Ver qué piezas de un episodio hay para subir | `cd herramientas; node subir.mjs 001-slug v1` |
+| Revisar una subida sin conectarse | `cd herramientas; node subir.mjs 001-slug v1 video --simular` |
+| **Subir a YouTube** un video aprobado (**como Privado**; solo cuando el usuario lo pide) | `cd herramientas; node subir.mjs 001-slug v1 video` (o `short-01`…) |
+| Subir y programar la publicación (la fecha la da el usuario) | agregar `--programar "2026-12-12 18:00"` |
 
 Notas:
 - La vista previa se recarga sola al guardar cambios en `src/`. Se cierra con `Ctrl+C`
@@ -188,7 +197,10 @@ Notas:
    `Root.tsx`, abrir la vista previa y ajustar con el usuario.
 4. **Portada** → composición `Ep<NNN>-Portada-v1` → exportar con `still` → aprobación.
 5. **Exportar** el video → revisarlo → aprobación (marcar, proteger, commit).
-6. **Publicación** → la hace el usuario; anotar fecha, título final y enlace en `ESTADO.md`.
+6. **Subida** → cuando el usuario lo pide, `herramientas/subir.mjs` sube las piezas aprobadas como Privado
+   (textos en `episodios/<NNN-slug>/publicacion/subida-v<N>.json`). Pantalla final y tarjetas van a mano en Studio.
+7. **Publicación** → la decide el usuario (en Studio, o con la fecha que él pida para `--programar`);
+   anotar fecha, título final y enlace en `ESTADO.md`.
 
 ## Skills instaladas y cómo usarlas en este proyecto
 
@@ -247,6 +259,10 @@ Adaptaciones obligatorias:
     pantalla final de YouTube (10–20 s), nunca con texto de relleno.
   - Cada generación consume créditos pagos: no regenerar audio sin necesidad y preguntar
     antes de generar un video completo.
+- **YouTube (subida):** la credencial y la autorización de `herramientas/subir.mjs` están en
+  `herramientas/credenciales-youtube/` (en `.gitignore`). Nunca leer ni mostrar esos archivos ni pedir su
+  contenido en el chat; los crea el usuario (`herramientas/subir-youtube.md`). El programa solo sube videos en
+  solo lectura (aprobados), siempre como Privado y solo al canal Curiosolote.
 
 ## Código
 

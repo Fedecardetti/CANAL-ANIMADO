@@ -1,0 +1,23 @@
+{
+  "_comentario": "Copiar a episodios/<NNN-slug>/publicacion/subida-v<N>.json y completar. Lo usa herramientas/subir.mjs. Las rutas son relativas a la carpeta del episodio. titulo, descripcion y etiquetas aceptan un texto o {\"archivo\": \"publicacion/…\"}. Las etiquetas también pueden ser una lista. Cada pieza sube como Privado; las listas que no existan se crean privadas.",
+  "piezas": {
+    "video": {
+      "tipo": "video",
+      "archivo": "exportado/NNN-slug-v1.mp4",
+      "titulo": {"archivo": "publicacion/titulo-v1.txt"},
+      "descripcion": {"archivo": "publicacion/descripcion-v1.txt"},
+      "etiquetas": {"archivo": "publicacion/etiquetas-v1.txt"},
+      "portada": "portada/NNN-slug-portada-v1.png",
+      "subtitulos": "subtitulos/NNN-slug-subtitulos-v1.srt",
+      "listas": ["¿Qué pasaría si…?"]
+    },
+    "short-01": {
+      "tipo": "short",
+      "archivo": "exportado/NNN-slug-short-01-v1.mp4",
+      "titulo": "Título del Short",
+      "descripcion": "Una o dos frases sobre el Short. #Ciencia #Curiosolote",
+      "subtitulos": "subtitulos/NNN-slug-short-01-v1.srt",
+      "listas": []
+    }
+  }
+}

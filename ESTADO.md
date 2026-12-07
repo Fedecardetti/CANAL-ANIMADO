@@ -1,9 +1,45 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-05 · Lo leen Claude Code y Codex al empezar cada sesión (ver `AGENTS.md`).
+_Última actualización: 2026-12-07 · Lo leen Claude Code y Codex al empezar cada sesión (ver `AGENTS.md`).
 Las reglas del canal están en `CLAUDE.md`; este archivo solo dice dónde estamos._
 
 ## En una línea
+
+**Corrección del brazo · prueba v2 (2026-12-07):** al usuario le gustó la animación,
+pero señaló que el brazo que toca la esfera se veía raro. Se creó una v2 conservando
+la v1 para comparación: curva suave en lugar de dos segmentos rectos, flexión por
+debajo del hombro, mano con palma y giro de muñeca, y retirada menos brusca.
+El resto de la escena y la música se conservaron. Entregable:
+`episodios/000-prueba-skills/exportado/000-prueba-skills-v2.mp4` (2.640.064 bytes),
+10,000 s de imagen, 1920×1080 a 30 fps, H.264/AAC. Composición
+`Ep000-PruebaSkills-v2`; código en `src/episodios/000-prueba-skills/v2/`.
+Pruebas: lint/TypeScript, autocomprobación de 300 poses (alcance, contacto y
+continuidad de mano), 9 fotogramas clave y 45 consecutivos de contacto/retirada,
+metadatos y decodificación completa correctos. Hoja: `revision-v2-hoja.jpg`.
+Pendiente: revisión del usuario en reproducción; no se hizo escucha ni se cambió
+el Ajo compartido. La v2 sigue en borrador, sin aprobación final.
+
+**Prueba de skills (2026-12-06):** se instalaron `animated-video` y
+`svg-character-animation` en `.agents/skills/`, enlazadas desde `.claude/skills/`,
+y se produjo la prueba solicitada de **10 segundos** con Ajo y una esfera luminosa.
+MP4: `episodios/000-prueba-skills/exportado/000-prueba-skills-v1.mp4` (2.666.088 bytes).
+Composición: `Ep000-PruebaSkills-v1`; código en `src/episodios/000-prueba-skills/v1/`.
+Usa música del 001, sin nuevas generaciones ni gasto de créditos. Ajo es una variante
+experimental local: el componente aprobado no cambió. Sigue en **borrador**.
+
+Validación: ESLint y TypeScript sin errores; autocomprobación de las 300 poses,
+alcance del brazo y contacto antes de encender la esfera; 11 fotogramas clave y
+30 consecutivos de la reacción revisados. Una revisión independiente sin audio
+entendió la acción; se corrigieron el codo, la mirada y la bajada de la esfera.
+FFprobe confirmó H.264 1920×1080, 30 fps, 300 cuadros = 10,000 s y AAC estéreo
+48 kHz (contenedor 10,005 s). Decodificación completa sin errores; audio mono de
+control: RMS −21,3 dBFS y pico −8,7 dBFS. No se hizo reproducción audiovisual
+en tiempo real ni revisión de oído. Recursos y procedencias en
+`episodios/000-prueba-skills/recursos.md`; hoja en `revision-v1-hoja.jpg`.
+
+Próximo paso de esta prueba: el usuario revisa el MP4 y decide si le gusta esta
+actuación para el canal. Idea pendiente, no implementada: trasladar mejoras al Ajo
+compartido o a episodios existentes; requiere una nueva versión del personaje.
 
 **Actualización del hilo de producción de El Niño (2026-12-05):** el usuario pidió
 realizar `002-el-nino-guion-v1.md` y eligió «Solo voz; reutilizar música del canal».
@@ -17,8 +53,8 @@ Las notas de pausa y prioridades de otra sesión que aparecen debajo se conserva
 esta actualización documenta lo producido en este hilo, sin cambiar esas decisiones.
 
 Próximo paso de este hilo: el usuario revisa el MP4, especialmente pronunciación y
-mezcla de oído, y pide cambios o lo aprueba. Como idea, se recomendaron las skills
-externas `animated-video` y `svg-character-animation`; no se instalaron ni probaron.
+mezcla de oído, y pide cambios o lo aprueba. Las skills recomendadas se instalaron
+y se probaron posteriormente en `000-prueba-skills` (ver actualización anterior).
 
 El video **001 "¿Qué pasaría si la Tierra dejara de girar?"** está animado completo (8:07, con
 narración y música) y exportado a MP4. Es un **borrador**: al usuario le gustó, pero todavía no
@@ -76,7 +112,19 @@ semana, una pregunta nueva" y eligió el lema **"Tú preguntas, Ajo investiga"**
   `3428d7e` (junto con los borradores de 001 a 007, a pedido del usuario).
 - País de residencia: se le explicó al usuario que va el país donde vive de verdad, sin VPN (sección 7 de la v2).
 - Falta sumar `#Curiosolote` y el enlace de suscripción a las descripciones del 001
-  (`episodios/001-…/publicacion/descripcion-v1.txt`) y del 003 cuando se preparen.
+  (`episodios/001-…/publicacion/descripcion-v1.txt`) y del 003 cuando se preparen. `subir.mjs` avisa si falta
+  `#Curiosolote`.
+- **Subida automática a YouTube (2026-12-07, borrador):** `herramientas/subir.mjs` sube las piezas aprobadas con
+  la API oficial (siempre como Privado; publica solo si se le da fecha con `--programar`). Qué subir de cada
+  episodio va en `episodios/<slug>/publicacion/subida-v<N>.json` (plantilla `plantillas/subida.json`; el del 001
+  ya está). **Configuración hecha el 2026-12-07** (Claude guió y completó formularios; el usuario aceptó las
+  condiciones de Google Cloud y la política de datos, creó y descargó la credencial y autorizó): proyecto
+  `curiosolote-subidas` de la cuenta del canal, YouTube Data API v3 habilitada, pantalla de consentimiento
+  externa en modo "Prueba" con la cuenta del canal como usuaria de prueba, credencial en
+  `herramientas/credenciales-youtube/cliente.json` y autorización en `token.json` (los dos fuera de git).
+  `node subir.mjs --verificar` responde "Autorización vigente: canal Curiosolote". En modo "Prueba" Google
+  vence la autorización a los 7 días (cerca del 2026-12-14): repetir `--autorizar` o publicar la app en
+  Google Auth Platform → Público. Todavía no se subió ningún video (no hay ninguno aprobado).
 
 **003 · Voyager 1** (lo más urgente: el día luz fue noticia el 18 de noviembre y la nave está
 fallando ahora):
@@ -599,3 +647,43 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   de cuadro para hojas verticales. Música: tramos de la pista del 001; sin efectos (gastarían créditos).
   Se revisaron fotogramas de los cuatro (hojas en `episodios/<slug>/revision-v1/`) y se corrigieron
   textos encimados o cortados y tamaños de Ajo. `npm run lint` pasa sin errores. No se exportó ningún MP4.
+
+### 2026-12-07
+
+- El usuario pidió una carpeta con todo lo necesario para pasársela a un colega con quien trabaja. Se copió
+  el proyecto a `C:UserspabloCuriosolote-para-colegacanal-animado` (fuera del proyecto, para que
+  git, ESLint y TypeScript no lo lean dos veces) con una guía `LEEME.md` al lado: qué mirar sin instalar
+  nada, estado de cada video, cómo abrir Studio y qué no viene. Comprimida en
+  `C:UserspabloCuriosolote-para-colega.zip` (281 MB, 1.198 archivos, igual que la carpeta).
+  No incluye la clave de ElevenLabs (`herramientas/.env`), `node_modules`, `out/` ni el historial de git.
+  Las skills van como carpetas reales en `.claude/skills/` (en el original son enlaces). La copia compila
+  con TypeScript sin errores. Es una foto del 2026-12-07: lo que cambie después no está ahí.
+- A pedido del usuario ("Sí, súbelos") se subieron a GitHub los 7 commits que faltaban (`fae4284..217b01f`,
+  rama `produccion`); `origin/produccion` quedó igual a la rama local. Siguen sin commit (y por eso no están
+  en GitHub, aunque sí en la carpeta del colega) los cambios del 000-prueba-skills v2, `src/Root.tsx` y
+  este `ESTADO.md`.
+- El usuario no podía abrir los videos en Remotion Studio. Causa: en una ventana normal de PowerShell
+  `npm run dev` falla con "la ejecución de scripts está deshabilitada en este sistema" (política de
+  scripts de Windows en "Restricted"; las sesiones de Claude no lo notan porque corren con Bypass).
+  Studio en sí funciona: abre y reproduce los Shorts y el 001. Solución sin cambiar la seguridad de
+  Windows: `abrir-studio.cmd` en la raíz (doble clic; usa `npm.cmd` e instala dependencias si faltan) y
+  nota en la tabla "Comandos" de `CLAUDE.md` (`npm.cmd`/`npx.cmd`). La carpeta del colega no lo tiene.
+- El usuario preguntó si se puede automatizar la subida de videos y pidió armar el programa. Se hizo
+  `herramientas/subir.mjs` sin dependencias nuevas (API oficial de YouTube; Google sacó el 2026-11-02 el bloqueo
+  que dejaba privados los videos subidos desde proyectos no verificados). Sube el video con título,
+  descripción, etiquetas, portada, subtítulos (`es-419`), categoría, "no es para niños", "contenido
+  sintético: sí" y listas; siempre como Privado, solo videos en solo lectura (aprobados), solo al canal
+  Curiosolote, sin repetir subidas, y retoma la subida si se corta la conexión. Guía de configuración en
+  `herramientas/subir-youtube.md`; credenciales en `herramientas/credenciales-youtube/` (en `.gitignore`);
+  plantilla `plantillas/subida.json` y la del 001 (`subida-v1.json`). Probado con `--simular` sobre el 001
+  (lo frena por no estar aprobado) y contra una API falsa local con dos cortes de conexión: el archivo llegó
+  idéntico y todos los datos enviados fueron los esperados. Falta la configuración inicial del usuario y la
+  primera subida real.
+- El usuario pidió que Claude lo guiara en la configuración de Google Cloud para `subir.mjs`. Con la cuenta
+  de Curiosolote: el usuario aceptó las condiciones de Google Cloud (no pidió verificación en dos pasos);
+  Claude creó el proyecto `curiosolote-subidas`, habilitó YouTube Data API v3 y completó la pantalla de
+  consentimiento (externa, en prueba); el usuario aceptó la política de datos; Claude agregó la cuenta del
+  canal como usuaria de prueba y dejó listo el formulario de la credencial; el usuario la creó y la descargó,
+  y Claude la movió sin abrirla a `herramientas/credenciales-youtube/cliente.json`. El usuario autorizó
+  (`--autorizar`) y el programa confirmó el canal Curiosolote. Se agregó `--verificar`, que lo comprueba sin
+  subir nada.

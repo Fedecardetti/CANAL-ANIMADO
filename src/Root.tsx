@@ -1,5 +1,6 @@
 import {Composition, Folder, Still} from 'remotion';
 import {PruebaSkills} from './episodios/000-prueba-skills/v1/Video';
+import {PruebaSkills as PruebaSkillsV2} from './episodios/000-prueba-skills/v2/Video';
 import {Episodio002} from './episodios/002-el-nino/v1/Registro';
 import {Episodio003} from './episodios/003-voyager-1/v1/Registro';
 import {Episodio004} from './episodios/004-si-el-sol-desapareciera/v1/Registro';
@@ -43,6 +44,7 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Composition id="Ep000-PruebaSkills-v1" component={PruebaSkills} durationInFrames={300} fps={30} width={1920} height={1080} />
+      <Composition id="Ep000-PruebaSkills-v2" component={PruebaSkillsV2} durationInFrames={300} fps={30} width={1920} height={1080} />
       <Episodio002 />
       {/* Ep003 v1 · "Voyager 1" (borrador): 17 escenas + pantalla final, 8 min 57 s */}
       <Episodio003 />

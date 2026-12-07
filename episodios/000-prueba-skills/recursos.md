@@ -60,4 +60,40 @@ segmentos de 66 unidades y cinemática inversa para mantener los puntos unidos.
   sus expresiones se ajustan en código; no tienen controles independientes de Studio.
 - `npm.cmd run lint`: sin errores. Revisión React: hooks incondicionales, claves
   estables, sin estado ni bucles de animación externos.
-- Fotogramas y hojas de revisión en `revision-v1/`. Exportación y control final pendientes.
+- Se revisaron 11 fotogramas clave y 30 consecutivos alrededor de la reacción,
+  extraídos del MP4 (aproximadamente 4,17–5,17 s). Sin saltos de piezas ni cortes
+  inesperados. Una revisión independiente sin audio entendió toque, encendido,
+  levitación y recepción. Sus observaciones llevaron a corregir el codo, separar
+  pupilas y fondo del ojo y alejar la bajada de la esfera de la frente.
+- Exportado el 2026-12-06 a `exportado/000-prueba-skills-v1.mp4`: 2.666.088 bytes,
+  H.264 CRF 18, 1920×1080 a 30 fps, 300 cuadros = 10,000 s; AAC estéreo a 48 kHz,
+  duración de contenedor 10,005 s por redondeo del audio. FFprobe confirmó los datos
+  y FFmpeg decodificó ambas pistas completas sin errores.
+- Audio medido sobre una copia mono: RMS −21,3 dBFS, pico −8,7 dBFS.
+- Hoja general `revision-v1-hoja.jpg`; secuencia de movimiento en
+  `revision-v1/movimiento-125-154.jpg`.
+- No se hizo reproducción audiovisual en tiempo real ni escucha. El codo mantiene
+  cierta rigidez angular durante la sorpresa; no impide seguir la acción. El usuario
+  revisa el ritmo y el estilo antes de decidir si aplicarlos a otros videos.
+
+## Corrección v2 · 2026-12-07
+
+El usuario indicó que le gusta la animación, pero encuentra raro el brazo que toca
+la esfera. Se conservó v1 y se creó `src/episodios/000-prueba-skills/v2/`, registrada
+como `Ep000-PruebaSkills-v2`. El brazo de la v2 usa una curva cuadrática continua:
+se eliminan las dos barras rígidas y el codo elevado. La mano tiene palma y muñeca
+orientada por pose; su retirada después del contacto dura 29 cuadros en vez de 20.
+No se alteraron esfera, cámara, fondo, cara, duración ni música.
+
+La autocomprobación recorre 300 poses, valida alcance, valores finitos, control de
+curvatura bajo el hombro, desplazamiento de mano de hasta 14 unidades por cuadro
+y contacto anterior al encendido. `npm.cmd run lint` pasa. Se revisaron 9 cuadros
+clave y 45 consecutivos del MP4 entre 3,8 y 5,3 s; sin discontinuidades visibles.
+Hoja general: `revision-v2-hoja.jpg`; secuencia:
+`revision-v2/movimiento-114-158.jpg`.
+
+Exportado: `exportado/000-prueba-skills-v2.mp4`, 2.640.064 bytes, H.264 CRF 18,
+1920×1080, 30 fps, 300 cuadros = 10,000 s. AAC; duración del contenedor 10,005 s.
+FFprobe verificado y decodificación completa de ambas pistas sin errores. No se
+hizo reproducción audiovisual en tiempo real ni escucha. Sigue en borrador para
+que el usuario confirme la corrección; no se modificó el componente Ajo aprobado.

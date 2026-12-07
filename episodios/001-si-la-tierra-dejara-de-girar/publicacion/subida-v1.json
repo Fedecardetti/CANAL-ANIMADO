@@ -1,0 +1,39 @@
+{
+  "_comentario": "Qué sube herramientas/subir.mjs para el 001 v1 (textos de LEEME-publicacion-v1.txt y shorts-publicacion-v1.txt). Borrador: el video y los Shorts todavía no están aprobados, así que el programa se niega a subirlos.",
+  "piezas": {
+    "video": {
+      "tipo": "video",
+      "archivo": "exportado/001-si-la-tierra-dejara-de-girar-v1.mp4",
+      "titulo": {"archivo": "publicacion/titulo-v1.txt"},
+      "descripcion": {"archivo": "publicacion/descripcion-v1.txt"},
+      "etiquetas": {"archivo": "publicacion/etiquetas-v1.txt"},
+      "portada": "portada/001-si-la-tierra-dejara-de-girar-portada-v1.png",
+      "subtitulos": "subtitulos/001-si-la-tierra-dejara-de-girar-subtitulos-v1.srt",
+      "listas": ["¿Qué pasaría si…?"]
+    },
+    "short-01": {
+      "tipo": "short",
+      "archivo": "exportado/001-si-la-tierra-dejara-de-girar-short-v1.mp4",
+      "titulo": "La Tierra gira. ¿Por qué no lo sientes?",
+      "descripcion": "No sentimos la velocidad constante, sino sus cambios. Un vaso de agua en un avión ayuda a entender por qué no notamos la rotación de la Tierra. Animación original con Ajo. #Ciencia #Tierra #Shorts",
+      "subtitulos": "subtitulos/001-si-la-tierra-dejara-de-girar-short-01-v1.srt",
+      "listas": []
+    },
+    "short-02": {
+      "tipo": "short",
+      "archivo": "exportado/001-si-la-tierra-dejara-de-girar-short-02-v1.mp4",
+      "titulo": "Si la Tierra no girara, el mar se mudaría",
+      "descripcion": "En un modelo idealizado de una Tierra sin rotación, el agua se redistribuiría hacia los polos. La ilustración está basada en el análisis de W. Fraczek (Esri): https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning #Ciencia #Océanos #Shorts",
+      "subtitulos": "subtitulos/001-si-la-tierra-dejara-de-girar-short-02-v1.srt",
+      "listas": []
+    },
+    "short-03": {
+      "tipo": "short",
+      "archivo": "exportado/001-si-la-tierra-dejara-de-girar-short-03-v1.mp4",
+      "titulo": "La Luna frena la Tierra: una concha guarda la prueba",
+      "descripcion": "Las mareas frenan lentamente la rotación de la Tierra. Una concha fósil permite estimar que, hace 70 millones de años, el día duraba unas 23,5 horas. Estudio de de Winter et al. (2020): https://news.agu.org/press-release/ancient-shell-shows-days-were-half-hour-shorter-70-million-years-ago/ #Ciencia #Luna #Shorts",
+      "subtitulos": "subtitulos/001-si-la-tierra-dejara-de-girar-short-03-v1.srt",
+      "listas": []
+    }
+  }
+}
