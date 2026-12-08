@@ -7,7 +7,7 @@ import voz3 from '../../../../public/006-tocar-una-nube/voz-v1/escena-03.json';
 import {Ajo} from '../../../comun/ajo/Ajo';
 import {Texto} from '../../../comun/graficos/Texto';
 import {ap, avance, entra, lineal} from '../../../comun/shorts/animar';
-import {MusicaShort, RotuloSerie, SubtitulosShort, VozShort} from '../../../comun/shorts/MarcoShort';
+import {MusicaShort, PreguntaCierre, RotuloSerie, SubtitulosShort, VozShort} from '../../../comun/shorts/MarcoShort';
 import {armarTiempos} from '../../../comun/shorts/tiempos';
 import '../../../comun/fuentes';
 
@@ -16,7 +16,8 @@ import '../../../comun/fuentes';
 // calle con niebla ("la niebla es una nube a ras del suelo") y vuelve al cielo: la nube en un cubo de
 // 1 km, la lupa de Ajo muestra las gotitas que flotan, se juntan en una gota de lluvia que cae sobre
 // el paraguas de Ajo, y todo vuelve al primer cuadro para que el loop empalme.
-export const T006 = armarTiempos(indice, [voz1, voz2, voz3]);
+// El final dura 96 fotogramas para que entre la pregunta del cierre antes de volver al primer cuadro.
+export const T006 = armarTiempos(indice, [voz1, voz2, voz3], {despues: 96});
 
 const C = {
   tocaras: T006.cue(1, 'tocaras'),
@@ -564,6 +565,7 @@ const Short006Inner: React.FC = () => {
       </Texto>
       <RotuloSerie />
       <SubtitulosShort tiempos={T006} />
+      <PreguntaCierre pregunta="¿Alguna vez caminaste dentro de una nube?" tiempos={T006} />
       <VozShort slug="006-tocar-una-nube" version="v1" tiempos={T006} />
       <MusicaShort src="001-si-la-tierra-dejara-de-girar/musica/musica-v1.mp3" desdeSegundos={234} volumen={0.25} tiempos={T006} />
     </AbsoluteFill>

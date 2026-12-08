@@ -10,7 +10,7 @@ import {Fondo} from '../../../comun/graficos/Fondo';
 import {Texto} from '../../../comun/graficos/Texto';
 import {Velocimetro} from '../../../comun/graficos/Velocimetro';
 import {ap, avance, entra} from '../../../comun/shorts/animar';
-import {MusicaShort, RotuloSerie, SubtitulosShort, VozShort} from '../../../comun/shorts/MarcoShort';
+import {MusicaShort, PreguntaCierre, RotuloSerie, SubtitulosShort, VozShort} from '../../../comun/shorts/MarcoShort';
 import {armarTiempos} from '../../../comun/shorts/tiempos';
 import '../../../comun/fuentes';
 
@@ -18,7 +18,8 @@ import '../../../comun/fuentes';
 // Empieza de cerca, con Ajo al borde del agujero; la cámara se aleja y muestra la Tierra cortada al
 // medio, con sus capas. Ajo cae con un movimiento de vaivén (rápido en el centro, quieto en las
 // puntas), asoma del otro lado, vuelve a caer y termina otra vez en el borde: el loop empalma.
-export const T005 = armarTiempos(indice, [voz1, voz2, voz3]);
+// El final dura 96 fotogramas para que entre la pregunta del cierre antes de volver al primer cuadro.
+export const T005 = armarTiempos(indice, [voz1, voz2, voz3], {despues: 96});
 
 const C = {
   atraviesa: T005.cue(1, 'atraviesa'),
@@ -240,6 +241,7 @@ const Short005Inner: React.FC = () => {
       </Texto>
       <RotuloSerie />
       <SubtitulosShort tiempos={T005} />
+      <PreguntaCierre pregunta="¿A qué país llegarías si cavaras desde tu casa?" tiempos={T005} />
       <VozShort slug="005-tunel-a-traves-de-la-tierra" version="v1" tiempos={T005} />
       <MusicaShort src="001-si-la-tierra-dejara-de-girar/musica/musica-v1.mp3" desdeSegundos={95} volumen={0.17} tiempos={T005} />
     </AbsoluteFill>

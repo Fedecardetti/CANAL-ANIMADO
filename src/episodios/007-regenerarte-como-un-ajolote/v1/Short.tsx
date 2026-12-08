@@ -8,7 +8,7 @@ import {Ajo} from '../../../comun/ajo/Ajo';
 import {MapaPlano, aPlano} from '../../../comun/espacio/MapaPlano';
 import {Texto} from '../../../comun/graficos/Texto';
 import {ap, avance, entra, lineal} from '../../../comun/shorts/animar';
-import {MusicaShort, RotuloSerie, SubtitulosShort, VozShort} from '../../../comun/shorts/MarcoShort';
+import {MusicaShort, PreguntaCierre, RotuloSerie, SubtitulosShort, VozShort} from '../../../comun/shorts/MarcoShort';
 import {armarTiempos} from '../../../comun/shorts/tiempos';
 import '../../../comun/fuentes';
 
@@ -18,7 +18,8 @@ import '../../../comun/fuentes';
 // superficie de Xochimilco: chinampas, ahuejotes y una trajinera al atardecer, con ajolotes silvestres
 // (oscuros) en el agua. Al final vuelve a Ajo de frente, como el primer cuadro, para que el loop empalme.
 // Sin sangre ni cirugía: el hígado solo "se vacía" y se vuelve a llenar.
-export const T007 = armarTiempos(indice, [voz1, voz2, voz3]);
+// El final dura 96 fotogramas para que entre la pregunta del cierre antes de volver al primer cuadro.
+export const T007 = armarTiempos(indice, [voz1, voz2, voz3], {despues: 96});
 
 const C = {
   tu: T007.cue(1, 'Tu'),
@@ -394,6 +395,7 @@ const Short007Inner: React.FC = () => {
       </Texto>
       <RotuloSerie />
       <SubtitulosShort tiempos={T007} />
+      <PreguntaCierre pregunta="¿Qué te gustaría poder regenerar?" tiempos={T007} />
       <VozShort slug="007-regenerarte-como-un-ajolote" version="v1" tiempos={T007} />
       <MusicaShort src="001-si-la-tierra-dejara-de-girar/musica/musica-v1.mp3" desdeSegundos={372} volumen={0.22} tiempos={T007} />
     </AbsoluteFill>

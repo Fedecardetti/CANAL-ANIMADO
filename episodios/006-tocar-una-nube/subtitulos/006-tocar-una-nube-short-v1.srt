@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:02,200
+¿Y si tocaras una nube de quinientas
+
+2
+00:00:02,280 --> 00:00:03,160
+toneladas?
+
+3
+00:00:03,400 --> 00:00:04,640
+Solo te mojarías.
+
+4
+00:00:04,840 --> 00:00:06,200
+¿Y por qué no se cae?
+
+5
+00:00:06,533 --> 00:00:09,493
+La niebla es una nube a ras del suelo.
+
+6
+00:00:09,533 --> 00:00:11,573
+Si alguna vez caminaste en ella, ya
+
+7
+00:00:11,653 --> 00:00:13,013
+tocaste una.
+
+8
+00:00:13,093 --> 00:00:14,933
+Esas quinientas toneladas están
+
+9
+00:00:15,013 --> 00:00:17,813
+repartidas en gotitas tan finas que caen
+
+10
+00:00:17,893 --> 00:00:20,293
+tres milímetros por segundo, y el aire
+
+11
+00:00:20,373 --> 00:00:22,213
+que sube las sostiene.
+
+12
+00:00:22,467 --> 00:00:24,547
+Cuando un millón de ellas se juntan en
+
+13
+00:00:24,667 --> 00:00:27,427
+una gota de lluvia… ahí sí, se
+
+14
+00:00:27,507 --> 00:00:28,307
+cae.

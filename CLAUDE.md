@@ -152,6 +152,7 @@ Todos se ejecutan en PowerShell desde la carpeta del proyecto (`C:\Users\pablo\c
 | Exportar las imágenes del canal de YouTube (foto, banner, marca de agua, lámina) | `npx remotion still Canal-Banner-v1 canal/youtube/banner-v1.png` (igual con `Canal-Perfil-v1`, `Canal-PerfilTurquesa-v1`, `Canal-MarcaDeAgua-v1` y `Canal-YouTube-Vista-v1`; nombres de archivo en `canal/youtube/canal-youtube-v1.md`) |
 | Exportar un solo fotograma para revisar | `npx remotion still Ep001-Video-v1 revision.png --frame=120` |
 | Exportar varios fotogramas de una vez (empaqueta una sola vez) | `node herramientas/revision/fotogramas.mjs <carpeta> Ep001-v1-E07:50,260,400 Ep001-Video-v1:300` |
+| Generar los subtítulos (.srt) de un Short vertical, desde su código | `node herramientas/subtitulos-shorts.mjs src/episodios/<NNN-slug>/v1/Short.tsx episodios/<NNN-slug>/subtitulos/<NNN-slug>-short-v1.srt` |
 | Juntar esos fotogramas en una hoja de contacto | `powershell -NoProfile -ExecutionPolicy Bypass -File herramientas/revision/hoja.ps1 <carpeta> <hoja.jpg>` |
 | Medir el nivel de audio (pasar antes a WAV mono) | `npx remotion ffmpeg -i audio.mp3 -ac 1 -c:a pcm_s16le audio.wav` y luego `node herramientas/revision/perfil.mjs audio.wav 0.5` (cada 0,5 s) o `node herramientas/revision/rms.mjs audio.wav` (total) |
 | Revisar que el código no tenga errores | `npm run lint` |

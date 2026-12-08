@@ -1,0 +1,13 @@
+{
+  "_comentario": "Qué sube herramientas/subir.mjs para el Short 004 v1. Borrador: se sube solo cuando el usuario apruebe el Short y el MP4 esté exportado en solo lectura. El título no repite la primera frase ni el texto en pantalla (canal/voz.md); la pregunta del final también va en la descripción y el comentario fijado se pone a mano en Studio.",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/004-si-el-sol-desapareciera-short-v1.mp4",
+      "titulo": "La luz del Sol que ves tiene 8 minutos",
+      "descripcion": "Si el Sol desapareciera, lo seguirías viendo y la Tierra seguiría girando alrededor de nada durante unos 8 minutos y 20 segundos: lo que tardan en llegar su luz y su gravedad. Es un experimento imaginario: el Sol no puede desaparecer de golpe. Fuentes: Smithsonian, sobre la luz del Sol (https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth), y LIGO, Virgo y Fermi (2017), sobre la velocidad de la gravedad (https://arxiv.org/abs/1710.05834).\n\n¿Qué harías en esos 8 minutos? Cuéntaselo a Ajo en los comentarios: tú preguntas, Ajo investiga.\n\n#Ciencia #Sol #Shorts #Curiosolote",
+      "subtitulos": "subtitulos/004-si-el-sol-desapareciera-short-v1.srt",
+      "listas": []
+    }
+  }
+}

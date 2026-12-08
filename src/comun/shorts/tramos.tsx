@@ -7,7 +7,11 @@ import {armarTiempos, type EscenaVoz, type TiemposShort} from './tiempos';
 // nueva. Cada tramo es un pedazo de una escena (en segundos de su escena-NN.mp3) y dentro del Short
 // cuenta como una "escena": `cue(n, palabra)` y `SubtitulosShort` funcionan igual que en los Shorts
 // originales. Los tramos se pueden poner en otro orden que el del video largo.
-export type Tramo = {readonly voz: EscenaVoz; readonly desde: number; readonly hasta: number};
+// `mayuscula: true` escribe con mayúscula la primera palabra del tramo en los subtítulos (para un tramo que
+// empieza a mitad de frase, como "en Quito…"); la voz no cambia.
+export type Tramo = {readonly voz: EscenaVoz; readonly desde: number; readonly hasta: number; readonly mayuscula?: boolean};
+
+const conMayuscula = (palabra: string) => palabra.replace(/\p{L}/u, (letra) => letra.toUpperCase());
 
 type Opciones = {fps?: number; antes?: number; entre?: number; despues?: number};
 
@@ -33,7 +37,11 @@ export const armarTramos = (tramos: Tramo[], opciones: Opciones = {}): TiemposSh
       escena: i + 1,
       palabras: tramo.voz.palabras
         .filter((p) => p.inicio >= desde && p.inicio < hasta)
-        .map((p) => ({palabra: p.palabra, inicio: p.inicio - desde, fin: Math.min(p.fin, hasta) - desde})),
+        .map((p, j) => ({
+          palabra: tramo.mayuscula && j === 0 ? conMayuscula(p.palabra) : p.palabra,
+          inicio: p.inicio - desde,
+          fin: Math.min(p.fin, hasta) - desde,
+        })),
     };
   });
   return armarTiempos(indice, escenas, opciones);

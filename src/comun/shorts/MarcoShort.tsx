@@ -97,6 +97,29 @@ export const SubtitulosShort: React.FC<{tiempos: TiemposShort; top?: number}> = 
   );
 };
 
+// Cierre: una pregunta para comentar (canal/voz.md, "Shorts: el primer segundo y el cierre"). Va donde estaban
+// los subtítulos, desde que termina la voz hasta justo antes del último cuadro, para que el loop empalme.
+// Necesita un final más largo que el de siempre: armar los tiempos con `despues` de unos 90 fotogramas.
+export const PreguntaCierre: React.FC<{pregunta: string; invitacion?: string; tiempos: TiemposShort; top?: number}> = ({
+  pregunta,
+  invitacion = 'Cuéntaselo a Ajo en los comentarios',
+  tiempos,
+  top = 1270,
+}) => {
+  const frame = useCurrentFrame();
+  const desde = tiempos.fin(tiempos.escenas.length) + 16;
+  const hasta = tiempos.total - 8;
+  const opacidad = interpolate(frame, [desde, desde + 10, hasta - 10, hasta], [0, 1, 1, 0], fijo);
+  return (
+    <Interactive.Div name="Pregunta del cierre" style={{position: 'absolute', left: 60, width: 960, top, opacity: opacidad}}>
+      <div style={{padding: '18px 36px 24px', borderRadius: 36, backgroundColor: 'rgba(11,13,23,0.8)', textAlign: 'center', fontFamily: 'Fredoka', fontWeight: 600, fontSize: 60, lineHeight: 1.1, color: '#fff4d2'}}>
+        {pregunta}
+        <div style={{marginTop: 10, fontFamily: 'Nunito', fontWeight: 800, fontSize: 36, color: '#5fe0d0'}}>{invitacion}</div>
+      </div>
+    </Interactive.Div>
+  );
+};
+
 // La voz de cada escena, en su lugar del Short.
 export const VozShort: React.FC<{slug: string; version: string; tiempos: TiemposShort}> = ({slug, version, tiempos}) => (
   <>

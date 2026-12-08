@@ -1,0 +1,13 @@
+{
+  "_comentario": "Qué sube herramientas/subir.mjs para el Short 007 v1. Borrador: se sube solo cuando el usuario apruebe el Short y el MP4 esté exportado en solo lectura. El título no repite la primera frase ni el texto en pantalla (canal/voz.md); la pregunta del final también va en la descripción y el comentario fijado se pone a mano en Studio.",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/007-regenerarte-como-un-ajolote-short-v1.mp4",
+      "titulo": "Tu cuerpo ya puede regenerar un órgano",
+      "descripcion": "Tu hígado casi puede regenerarse: si donaras dos tercios, en unas 8 semanas volvería casi a su tamaño, aunque con otra forma. El ajolote rehace una pata entera sin cicatriz y partes del corazón y del cerebro, pero está en peligro crítico: en libertad solo vive en Xochimilco, en la Ciudad de México. Fuentes: NewYork-Presbyterian (https://www.nyp.org/transplant/transplant-services/liver-transplant/living-donor-liver-transplant) y Conservation International (https://www.conservation.org/axolotl-facts).\n\n¿Qué te gustaría poder regenerar? Cuéntaselo a Ajo en los comentarios: tú preguntas, Ajo investiga.\n\n#Ciencia #Ajolote #Shorts #Curiosolote",
+      "subtitulos": "subtitulos/007-regenerarte-como-un-ajolote-short-v1.srt",
+      "listas": []
+    }
+  }
+}

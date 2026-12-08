@@ -11,7 +11,7 @@ import {Tierra} from '../../../comun/espacio/Tierra';
 import {Fondo} from '../../../comun/graficos/Fondo';
 import {Texto} from '../../../comun/graficos/Texto';
 import {ap, avance, entra} from '../../../comun/shorts/animar';
-import {MusicaShort, RotuloSerie, SubtitulosShort, VozShort} from '../../../comun/shorts/MarcoShort';
+import {MusicaShort, PreguntaCierre, RotuloSerie, SubtitulosShort, VozShort} from '../../../comun/shorts/MarcoShort';
 import {armarTiempos} from '../../../comun/shorts/tiempos';
 import '../../../comun/fuentes';
 
@@ -19,7 +19,8 @@ import '../../../comun/fuentes';
 // El Sol se esfuma, pero la Tierra sigue girando alrededor de la nada hasta que le llegan, a la vez,
 // la oscuridad y el fin de la gravedad (8 min 20 s, en una cuenta regresiva). Ahí sale derecho,
 // como la piedra de una honda. Al final se "rebobina" todo y el último cuadro empalma con el primero.
-export const T004 = armarTiempos(indice, [voz1, voz2, voz3]);
+// El final dura 96 fotogramas para que entre la pregunta del cierre antes de volver al primer cuadro.
+export const T004 = armarTiempos(indice, [voz1, voz2, voz3], {despues: 96});
 
 const C = {
   desaparece: T004.cue(1, 'desapareciera'),
@@ -255,6 +256,7 @@ const Short004Inner: React.FC = () => {
       </Texto>
       <RotuloSerie />
       <SubtitulosShort tiempos={T004} />
+      <PreguntaCierre pregunta="¿Qué harías en esos 8 minutos?" tiempos={T004} />
       <VozShort slug="004-si-el-sol-desapareciera" version="v1" tiempos={T004} />
       <MusicaShort src="001-si-la-tierra-dejara-de-girar/musica/musica-v1.mp3" desdeSegundos={303} volumen={0.2} tiempos={T004} />
     </AbsoluteFill>
