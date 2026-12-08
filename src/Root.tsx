@@ -8,6 +8,7 @@ import {Episodio005} from './episodios/005-tunel-a-traves-de-la-tierra/v1/Regist
 import {Episodio006} from './episodios/006-tocar-una-nube/v1/Registro';
 import {Episodio007} from './episodios/007-regenerarte-como-un-ajolote/v1/Registro';
 import {Episodio008} from './episodios/008-repartir-todos-los-regalos/v1/Registro';
+import {Episodio008v2} from './episodios/008-repartir-todos-los-regalos/v2/Registro';
 import {Portada001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Portada';
 import {Short001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Short';
 import {Episodio001ShortsV2} from './episodios/001-si-la-tierra-dejara-de-girar/v2/Registro';
@@ -56,8 +57,10 @@ export const RemotionRoot: React.FC = () => {
       <Episodio005 />
       <Episodio006 />
       <Episodio007 />
-      {/* Short navideño 008 (borrador): "¿Y si repartieras tú todos los regalos de Navidad?", Ajo con gorrito */}
+      {/* Short navideño 008: "¿Y si repartieras tú todos los regalos de Navidad?", Ajo con gorrito. v1 aprobada; v2 = la
+          misma con música solo instrumental (borrador) */}
       <Episodio008 />
+      <Episodio008v2 />
       {/* 000 · Prueba del canal (ensayo técnico, no se publica) */}
 
       {/* Canal · propuestas de personaje y paleta (lámina fija) */}

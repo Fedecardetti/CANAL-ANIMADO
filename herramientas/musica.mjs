@@ -5,6 +5,11 @@
 //       Pista corta a partir de una descripción (para elegir estilo).
 //   node musica.mjs plan <plan.json> <salida.mp3>
 //       Pista completa a partir de un plan por secciones (chunks con duration_ms y estilos).
+//       OJO: en un plan, `text` es la LETRA de la sección (cada renglón se canta o se dice) y la API no deja forzar
+//       la música instrumental. Por eso de cada `text` se manda solo el nombre de la sección ("[Intro]"); los renglones
+//       de abajo quedan como notas para nosotros y la música se guía con los estilos. Con `"letra": true` en el plan se
+//       manda el texto completo (solo para una canción con letra). El Short 008 v1 salió con una voz que "decía" las
+//       descripciones por esto. La muestra (`muestra`) sí es instrumental garantizada.
 //
 // Rutas relativas a la carpeta del proyecto. Al terminar muestra la duración del archivo y
 // los créditos que consumió (diferencia del contador de la cuenta antes y después).
@@ -28,6 +33,13 @@ const guardar = async (audio, salida) => {
   await pipeline(flujo, createWriteStream(salida, {flags: 'wx'}));
 };
 
+// Sin letra: solo "[Sección]" y estilos negativos de voz, para que nada se cante ni se diga.
+const SIN_VOZ = ['vocals', 'singing', 'spoken word', 'voice', 'humming', 'choir'];
+const soloSeccion = (texto) => {
+  const primera = texto.split('\n')[0].trim();
+  return /^\[.{1,100}\]$/.test(primera) ? primera : '[Instrumental]';
+};
+
 const duracion = (archivo) =>
   Number(execSync(`npx remotion ffprobe -v error -show_entries format=duration -of csv=p=0 "${archivo}"`, {cwd: raiz, encoding: 'utf8'}).trim());
 
@@ -41,13 +53,14 @@ if (modo === 'muestra' && args.length === 3) {
   const [planArchivo, archivo] = args;
   salida = resolve(raiz, archivo);
   const plan = JSON.parse(readFileSync(resolve(raiz, planArchivo), 'utf8'));
+  const conLetra = plan.letra === true;
   pedido = {
     compositionPlan: {
       chunks: plan.chunks.map((c) => ({
-        text: c.text,
+        text: conLetra ? c.text : soloSeccion(c.text),
         durationMs: c.duration_ms,
         positiveStyles: c.positive_styles,
-        negativeStyles: c.negative_styles,
+        negativeStyles: conLetra ? c.negative_styles : [...new Set([...(c.negative_styles ?? []), ...SIN_VOZ])],
         contextAdherence: c.context_adherence ?? 'high',
       })),
     },
