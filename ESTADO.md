@@ -81,6 +81,12 @@ semana, una pregunta nueva" y eligió el lema **"Tú preguntas, Ajo investiga"**
 
 ## Próxima tarea
 
+**Short navideño 008 · "Entregar todos los regalos de Navidad a 970 km/s" — aprobado el 2026-12-07** (sin efectos de
+sonido), exportado a `episodios/008-repartir-todos-los-regalos/exportado/008-repartir-todos-los-regalos-short-v1.mp4`
+(42,8 s, 15,6 MB) y en solo lectura. **Falta:** el commit `Aprobado: 008 v1` (propuesto) y, cuando el usuario lo pida,
+subirlo como Privado con `cd herramientas; node subir.mjs 008-repartir-todos-los-regalos v1 short` (textos y subtítulos
+listos en `publicacion/subida-v1.json`). Publicación propuesta: miércoles 23 de diciembre (la decide el usuario).
+
 **Plan de publicación de 12 semanas (borrador, 2026-12-07):** `canal/plan-publicacion-v1.md`. Calendario del
 7 de diciembre al 28 de febrero: largo los jueves y Shorts martes y sábados a las 14:00 (CDMX); 11 largos (001,
 003 y nuevos 008–016) y unos 23 Shorts; puntos de control con métricas el 15 de enero y el 26 de febrero.
@@ -287,6 +293,8 @@ Lo que sigue es el historial de cómo se llegó:
 | Narración 003 v1 (17 escenas, 8:22, voz Santiago; niveles parejos: −17,7 a −18,2 dBFS RMS, picos ≤ −2,2 dBFS) | `public/003-voyager-1/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/003-voyager-1/narracion/003-voyager-1-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `66ba24b` |
 | Guiones v1 de los Shorts 004–007 "¿Qué pasaría si…?" de 30 s: Sol que desaparece (73 palabras), túnel que atraviesa la Tierra (73), tocar una nube (73), regenerarte como un ajolote (70) | `episodios/004-si-el-sol-desapareciera/guion/004-si-el-sol-desapareciera-guion-v1.md` · `episodios/005-tunel-a-traves-de-la-tierra/guion/005-tunel-a-traves-de-la-tierra-guion-v1.md` · `episodios/006-tocar-una-nube/guion/006-tocar-una-nube-guion-v1.md` · `episodios/007-regenerarte-como-un-ajolote/guion/007-regenerarte-como-un-ajolote-guion-v1.md` | 2026-12-05 | Solo lectura · commit `b5cb4df` |
 | Narración v1 de los Shorts 004–007 (voz Santiago, tres escenas cada uno): 004 = 32,99 s · 005 = 28,97 s · 006 = 27,48 s · 007 = 29,49 s; niveles parejos (−17,6 a −18,7 dBFS RMS, picos ≤ −2,4 dBFS) | `public/004-si-el-sol-desapareciera/voz-v1/` … `public/007-regenerarte-como-un-ajolote/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/<slug>/narracion/<slug>-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `e6d4377` |
+| Guion 008 v1, Short navideño "¿Y si repartieras tú todos los regalos de Navidad?" (3 escenas, 98 palabras, ≈ 42 s con el cierre; gancho 57/100; título "Entregar todos los regalos de Navidad a 970 km/s", 98/100; 5 fuentes) | `episodios/008-repartir-todos-los-regalos/guion/008-repartir-todos-los-regalos-guion-v1.md` | 2026-12-07 ("Navideña nueva") | Solo lectura · falta commit |
+| **Short 008 v1** navideño "Hoy repartes tú": 42,8 s (15,6 MB), 1080×1920 a 30 fps, 1.284 fotogramas, H.264 + AAC estéreo 48 kHz, RMS −18,3 dBFS, pico −2,7 dBFS; en bucle, con pregunta al final, sin efectos de sonido · con su narración v1 (voz Santiago, 0:38,8) y su música navideña v1 (44 s, original) | `episodios/008-repartir-todos-los-regalos/exportado/008-repartir-todos-los-regalos-short-v1.mp4` · composición `Ep008-Short-v1` (carpeta EP008) → `src/episodios/008-repartir-todos-los-regalos/v1/` · voz `public/008-repartir-todos-los-regalos/voz-v1/` · música `public/008-repartir-todos-los-regalos/musica/musica-v1.mp3` · subtítulos `episodios/008-repartir-todos-los-regalos/subtitulos/008-repartir-todos-los-regalos-short-v1.srt` · textos en `publicacion/subida-v1.json` | 2026-12-07 | MP4 en solo lectura (no va a git) · falta commit · sin subir |
 | Narración 001 v1 (18 escenas, 7:30, voz Santiago) | `public/001-si-la-tierra-dejara-de-girar/voz-v1/` (`escena-NN.mp3`, `escena-NN.json` con el tiempo de cada palabra, `narracion.json` con las duraciones) · todo junto en `episodios/001-si-la-tierra-dejara-de-girar/narracion/001-si-la-tierra-dejara-de-girar-narracion-v1.mp3` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Personaje Ajo v1 (6 expresiones, 6 poses, movimientos propios) | `src/comun/ajo/Ajo.tsx` · hoja `canal/personaje/ajo-hoja-v1.png` · hoja y demostración en `src/canal/personaje/ajo-v1/` (composiciones `Canal-Personaje-Ajo-Hoja-v1`, `Canal-Personaje-Ajo-Animacion-v1`) | 2026-12-03 | PNG solo lectura · commit `bfa78b7` |
 | Paleta del canal | `src/comun/paleta.ts` (colores también en `CLAUDE.md`) | 2026-12-03 | Commit `bfa78b7` |
@@ -320,6 +328,10 @@ Lo que sigue es el historial de cómo se llegó:
 | **Short 01 del 001, v2** (2026-12-07) "no lo sientes", 1080×1920 a 30 fps, 1.465 fotogramas (0:48,8), vertical a pantalla completa y en bucle. Arranca con la Tierra girando, Ajo tomando café encima y la voz "Ahora mismo te mueves a más de mil kilómetros por hora… y nunca lo sentiste" (escena 1); sigue con las velocidades de Quito, Ciudad de México, Buenos Aires y Madrid en barras (escena 4) y con "Si vamos tan rápido, ¿por qué no lo notamos?…" hasta "sin dar un solo frenazo" (escena 3: el avión y el vaso, arranques, curvas y frenazos). Gancho en pantalla "Vas más rápido que un avión", rótulo "SIN QUE LO NOTES", pregunta "¿Desde qué ciudad giras tú?". Voz = tramos de la narración aprobada (**sin créditos**); música desde 20 s; audio −18,1 dBFS | Composición `Ep001-Short01-v2` (carpeta "EP001-Shorts-v2") → `src/episodios/001-si-la-tierra-dejara-de-girar/v2/Short01.tsx` · hoja `revision-v2/short-01-v2-hoja.jpg` · subtítulos `subtitulos/…-short-01-v2.srt` · textos de subida en `publicacion/subida-v2.json` (título propuesto "¿A cuántos km/h gira tu ciudad?") | **Aprobado el 2026-12-07** (ver tabla de arriba): no se modifica; un cambio va a una v3 |
 | **Shorts 02 y 03 del 001, v2** (2026-12-07), 1080×1920 a 30 fps, verticales a pantalla completa y en bucle (el último cuadro es igual al primero). **02** "el mar se muda": 1.231 fotogramas (0:41,0); arranca con la Tierra de hoy que se convierte en el mundo sin giro y la voz "Dos océanos enormes, uno en cada polo"; después la Tierra que se ensancha (Ajo pizzero), el agua que corre a los polos y el cierre "el océano del sur sería el más grande"; pregunta en pantalla "¿Tu país quedaría en tierra firme o bajo el mar?". **03** "ya está pasando": 1.463 fotogramas (0:48,8); arranca con el paisaje de dinosaurios y "Hace setenta millones de años…", sigue con la concha fósil (372 capas), la Luna que frena la Tierra (+1,7 ms por siglo, +3,8 cm por año) y cierra con "Parece nada, pero se acumula", que empalma con el principio; pregunta "¿Qué harías con media hora más de día?". Voz = tramos de la narración aprobada del 001 (escenas 11, 12, 15 y 16, **sin créditos**); música = pista del 001 desde 150 s y 330 s; audio revisado (voz entre −16 y −23 dB, sin saltos en los empalmes) | Composiciones `Ep001-Short02-v2` y `Ep001-Short03-v2` (carpeta "EP001-Shorts-v2") → `src/episodios/001-si-la-tierra-dejara-de-girar/v2/` (`Short02.tsx`, `Short03.tsx`, `Registro.tsx`) · pieza común nueva `src/comun/shorts/tramos.tsx` (arma un Short con tramos de la voz de un video largo) · hojas de revisión en `episodios/001-si-la-tierra-dejara-de-girar/revision-v2/` · subtítulos `episodios/001-si-la-tierra-dejara-de-girar/subtitulos/…-short-02-v2.srt` y `…-short-03-v2.srt` (con `herramientas/subtitulos-shorts.mjs`) | **Aprobado el 2026-12-07** (ver tabla de arriba): no se modifica; un cambio va a una v3. Los v1 no se tocaron |
 | Plan de publicación de 12 semanas (7 dic 2026 – 28 feb 2027): calendario, temas, fechas límite de guion y animación, métricas y puntos de control | `canal/plan-publicacion-v1.md` | Borrador (2026-12-07); falta que el usuario lo apruebe y elija los temas |
+| **Short 008 v1** navideño "Hoy repartes tú", 1080×1920 a 30 fps, 1.284 fotogramas (0:42,8), en bucle (el último cuadro empalma con el primero: el titileo de las guirnaldas y el reloj propio de Ajo en el final están calculados para eso). Ajo con gorrito en el techo, reloj de 33 h y contador de 1.150 millones de casas; la lista de 2.300 millones de niños; la Tierra con la franja de noche entre UTC+14 y UTC−11 (25 h + 8 h = 33 h); cuadrícula de ≈ 9.700 casas por segundo; 100 m entre casas y contador hasta ≈ 970 km/s (≈ 3,5 millones de km/h); carrera con la sonda Parker (192 km/s, récord del 24/12/2024, × 5); Ajo estrella fugaz, el gorrito que sale volando y vuelve a caerle en la cabeza; pregunta "¿Quién trae los regalos en tu casa?". Voz y música propias del 008; audio −18,3 dBFS RMS, picos −2,7 dBFS | Composición `Ep008-Short-v1` (carpeta EP008) → `src/episodios/008-repartir-todos-los-regalos/v1/` (`Short.tsx`, `objetos.tsx`, `Registro.tsx`) · hoja `episodios/008-repartir-todos-los-regalos/revision-v1/hoja-short-v1.jpg` · subtítulos `episodios/008-repartir-todos-los-regalos/subtitulos/008-repartir-todos-los-regalos-short-v1.srt` · textos de subida `episodios/008-repartir-todos-los-regalos/publicacion/subida-v1.json` | **Aprobado el 2026-12-07** (ver tabla de arriba): no se modifica; un cambio va a una v2 |
+| Narración 008 v1 (voz Santiago, `eleven_v4`): escena 1 = 8,83 s · 2 = 13,87 s · 3 = 16,12 s (0:38,8) | `public/008-repartir-todos-los-regalos/voz-v1/` · todo junto en `episodios/008-repartir-todos-los-regalos/narracion/008-repartir-todos-los-regalos-narracion-v1.mp3` | **Aprobada con el Short el 2026-12-07** |
+| Música 008 v1: navideña original de 44 s (celesta, pizzicato y cascabeles, sin melodías conocidas; 4 tramos, uno por escena y el cierre) | `public/008-repartir-todos-los-regalos/musica/musica-v1.mp3` · plan `plan-v1.json` · licencia en `episodios/008-repartir-todos-los-regalos/recursos.md` | **Aprobada con el Short el 2026-12-07** |
+| **Gorro de Navidad de Ajo** (`GorroNavidad`): cono Coral con la punta caída, ribete y pompón Crema; deja las cejas a la vista, respira con Ajo, la punta se balancea sola y `viento` la levanta | `src/comun/objetos/Accesorios.tsx` · lámina `canal/personaje/ajo-navidad-hoja-v1.png` (composición `Canal-Personaje-AjoNavidad-Hoja-v1`) · prueba en movimiento `Canal-Personaje-AjoNavidad-Animacion-v1` → `src/canal/personaje/ajo-navidad-v1/HojaAjoNavidad.tsx` | Borrador · no cambió nada de lo aprobado (fotogramas del Short 02 v2 idénticos). **Lo usa el Short 008 v1 aprobado:** si se cambia, comprobar que el 008 se siga viendo igual o copiar la pieza dentro del episodio |
 | Perfil de voz del narrador | `canal/voz.md` | Borrador, en uso por los guiones || Prueba técnica 000 (no se publica) | `src/episodios/000-prueba-canal/v1/` · `episodios/000-prueba-canal/exportado/000-prueba-canal-v1.mp4` | Prueba |
 
 ### Herramientas
@@ -334,7 +346,7 @@ Lo que sigue es el historial de cómo se llegó:
 | Exportar varios fotogramas en JPEG empaquetando una sola vez | `herramientas/revision/fotogramas.mjs` | No |
 | Hoja de contacto con esos fotogramas (ancho y alto de cada cuadro opcionales: `… <salida.jpg> 6 270 480` para Shorts verticales) | `herramientas/revision/hoja.ps1` | No |
 | Nivel de audio de un WAV (RMS total, o cada N segundos) | `herramientas/revision/rms.mjs`, `herramientas/revision/perfil.mjs` | No |
-| Subtítulos (.srt) de cualquier Short vertical, leídos de su código (`armarTiempos` o `armarTramos`); reemplaza a `subtitulos-shorts-001-v2.mjs` y da los mismos .srt | `herramientas/subtitulos-shorts.mjs` | No |
+| Subtítulos (.srt) de cualquier Short vertical, leídos de su código (`armarTiempos` o `armarTramos`); reemplaza a `subtitulos-shorts-001-v2.mjs`. Desde el 2026-12-07 corta mejor: no deja sola la última palabra de una frase ("tú."), prefiere cortar en una coma y no termina un renglón en "de", "y", "mil"… (los .srt ya subidos de 001 y 004–007 no se regeneraron) | `herramientas/subtitulos-shorts.mjs` | No |
 
 Los comandos exactos están en la tabla "Comandos" de `CLAUDE.md`.
 
@@ -352,10 +364,10 @@ Los comandos exactos están en la tabla "Comandos" de `CLAUDE.md`.
 
 ### Créditos de ElevenLabs (plan Starter, 40.000 por mes, se renueva el 2027-01-03)
 
-Usados: **16.284 de 40.000** (consultado a la API el 2026-12-05, después de narrar los Shorts 004–007;
-quedan **23.716**). Desglose conocido: muestras de voz 424 · narración 001 v1 ≈ 2.530 · dos muestras
+Usados: **17.042 de 40.000** (consultado a la API el 2026-12-07, con la narración y la música del Short 008 ya
+generadas; quedan **22.958**). Antes: 16.284 el 2026-12-05, después de narrar los Shorts 004–007. Desglose conocido: muestras de voz 424 · narración 001 v1 ≈ 2.530 · dos muestras
 de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asistente) · narración 003 v1
-(7.158 caracteres) · narración de los Shorts 004–007 (1.598 caracteres en total).
+(7.158 caracteres) · narración de los Shorts 004–007 (1.598 caracteres en total) · narración del Short 008 · música del Short 008 (550).
 
 ## Ideas y pendientes que NO están implementados
 
@@ -837,3 +849,48 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
 - Commit `a17729a` ("Aprobado: 001 v2 (Short 01) y 004–007 v1") en la rama `produccion`, sin push: Short 01 v2, cambios de
   los 004–007, `PreguntaCierre` y `mayuscula` en `src/comun/shorts/`, `herramientas/subtitulos-shorts.mjs`, los .srt, textos y
   registros de subida, hojas de revisión, CLAUDE.md y ESTADO. Quedaron fuera los WAV de medición del 002.
+
+### 2026-12-07 · Ideas para reels y videos largos
+
+- A pedido del usuario se revisaron el estado, el perfil de voz y el calendario; se consultaron listados públicos de CuriosaMente y What If y fuentes NASA/NOAA. Entregable: canal/ideas-reels-largos-2026-12-07.md.
+- Se propusieron ocho reels y cinco largos, diferenciando señales públicas, hipótesis editoriales y ciencia pendiente de verificar. Prioridad: probar Saturno, océano y miniaturización; largo del océano para diversificar o Saturno por facilidad de producción.
+- Se tuvo en cuenta el 30,53 % de vistas frente a deslizamientos registrado, sin atribuir causalidad a un solo dato. No se accedió a Analytics ni se midió Instagram. No se produjo audio/video, no se modificaron aprobados ni el calendario. Próximo paso: el usuario elige temas para guionizar.
+
+
+### 2026-12-07 · Short navideño 008
+
+- El usuario pidió un "¿Qué pasaría si…?" en versión navideña, usando las skills de animación, con Ajo de gorrito de Navidad.
+  Se leyeron `animated-video` y `svg-character-animation` (las dos instaladas el 2026-12-05; no hay otras nuevas). De la
+  primera se tomó el método: el concepto y las imágenes de cada frase se aprueban antes de animar, cada frase tiene un evento
+  en pantalla que se entiende sin sonido y las cifras en pantalla son las mismas que dice la voz. La lluvia de ideas se hizo en
+  esta misma sesión, sin agentes aparte. De la segunda: la punta del gorro gira alrededor de un pivote fijo en el doblez, se
+  mueve por fotograma y respira con Ajo.
+- Tema: repartir tú un regalo a cada niño del mundo en una noche. Datos verificados el 2026-12-07 (2.300 millones de niños,
+  25 h entre UTC+14 y UTC−11, sonda Parker a 192,22 km/s el 24/12/2024, meteoros de 11 a 72 km/s). Número 008, el siguiente
+  libre: los números provisorios de los largos del plan corren uno cuando se elijan (nota en `canal/plan-publicacion-v1.md`).
+- Entregables: guion v1, `GorroNavidad` y la lámina `canal/personaje/ajo-navidad-hoja-v1.png`. Lint sin errores; tres
+  fotogramas del Short 02 v2 (que usa `Accesorios.tsx`) salen idénticos a los de su revisión. No se generó audio ni se gastaron
+  créditos. Próximo paso: el usuario aprueba el guion y elige la música.
+- El usuario respondió **"Navideña nueva"**: aprobó el guion v1 (marcado y en solo lectura) y eligió música navideña nueva.
+  Se narró con `narrar.mjs` (3 escenas, 0:38,8) y se generó la música con `musica.mjs` desde `plan-v1.json` (44 s, 550
+  créditos; el primer intento lo rechazó la API sin cobrar porque cada renglón del texto admite 200 caracteres). La cuenta
+  lleva 17.042 de 40.000 créditos. Efectos de sonido: no se generaron (quedan para que el usuario decida).
+- Animación `Ep008-Short-v1` en `src/episodios/008-repartir-todos-los-regalos/v1/` con las piezas del 004–007
+  (`armarTiempos`, `cue()`, `MarcoShort`) y dibujos propios en `objetos.tsx` (techo, pueblo, guirnaldas, bolsa, lista,
+  sonda Parker, cuadrícula de casas, franja de noche). Revisión por hojas de contacto: se corrigieron el techo (parecía una
+  ruta), el contador que mostraba cifras sin sentido, el anillo de "1 s" que tapaba el encabezado, el gorro que se separaba
+  en el borde, la lista que tapaba el rótulo y la carrera, que quedaba chica y se pasaba de x = 950. La pregunta del cierre
+  usa espacios que no se cortan para que "en tu casa?" baje junta.
+- Bucle: el primer y el último cuadro diferían (media 1,5 de 255) por el titileo de las guirnaldas y la respiración, el
+  parpadeo y el bamboleo del gorro de Ajo. Ahora el titileo da 37 vueltas justas en todo el Short y Ajo y el gorro usan en el
+  final un reloj desfasado (todos sus ciclos se repiten cada 2.400 cuadros): diferencia media 0,15, solo estrellas sueltas, y
+  el gorro no salta al posarse. Audio: −18,3 dBFS RMS y −2,7 dBFS de pico, como los otros Shorts.
+- `herramientas/subtitulos-shorts.mjs` corta mejor los renglones (ver "Herramientas"); se probó con los ocho Shorts (001 v2, 004–008) y no
+  falla. Se escribieron los subtítulos, `publicacion/subida-v1.json` (título y descripción del guion más las fuentes, como el
+  004–007; `subir.mjs --simular` solo marca que falta el MP4) y `recursos.md` con la licencia de la música. Lint sin errores.
+  No se exportó, no se subió nada y no se hizo commit. Próximo paso: el usuario revisa y aprueba la animación.
+- El usuario **aprobó el Short 008 v1** ("apruebo", a la pregunta de aprobarlo así, sin efectos, para exportarlo). Se exportó
+  `Ep008-Short-v1` a `exportado/008-repartir-todos-los-regalos-short-v1.mp4`: 1080×1920, 30 fps, 1.284 cuadros, 42,816 s,
+  H.264 + AAC estéreo 48 kHz, 15,6 MB; audio del MP4 −18,3 dBFS RMS y −2,7 dBFS de pico; cuatro cuadros sacados del MP4
+  (0, 10, 33 y 42,75 s) coinciden con la revisión. Quedó en solo lectura (`attrib +R`). Narración y música v1 se aprueban
+  con él. No se subió nada. Próximo paso: commit `Aprobado: 008 v1` y la subida cuando el usuario la pida.

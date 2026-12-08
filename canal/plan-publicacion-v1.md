@@ -76,6 +76,8 @@ unos 23 Shorts** para descubrir qué temas y qué portadas le funcionan a Curios
 | | **Vie 26** | **Punto de control 2** | Ver "Qué mirar y cuándo" | | |
 
 Los números 008 a 016 son provisorios: el número se fija cuando eliges el tema.
+**Nota del 2026-12-07:** el 008 quedó para el Short navideño ("¿Y si repartieras tú todos los regalos de Navidad?",
+propuesto para el miércoles 23 de diciembre). Los largos de este plan toman el número siguiente libre cuando los elijas.
 
 ### Candidatos para 013, 015 y 016 (se eligen con los datos)
 

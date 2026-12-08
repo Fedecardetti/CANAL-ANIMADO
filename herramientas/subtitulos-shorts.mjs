@@ -18,6 +18,17 @@ const guardar = (ruta, texto) => {
   writeFileSync(destino, texto);
 };
 
+// Palabras con las que no conviene terminar un subtítulo: el renglón quedaría colgando ("y más de mil" / "cien
+// millones de casas" se lee como dos números distintos).
+const DEBILES = new Set(
+  'y e o u ni que de del a al en con por para sin entre sobre la el lo los las un una unos unas su sus tu tus mi mis como casi más mil'.split(' '),
+);
+const limpia = (palabra) => palabra.toLowerCase().replace(/[¿¡"“”«»()]/g, '');
+
+// Renglones de hasta 40 caracteres y 3,5 s, cortados en cada punto o en cada pausa de más de 0,6 s. Cuando hay que
+// cortar por largo: si la palabra que entra cierra la frase o una coma, se deja entrar (hasta 48 caracteres y 4,5 s) para
+// que no quede sola en el renglón siguiente ("tú."); si no, se corta en la última coma del renglón o, si no hay, antes de
+// las palabras débiles del final.
 const agrupar = (palabras) => {
   const grupos = [];
   let grupo = [];
@@ -28,7 +39,21 @@ const agrupar = (palabras) => {
   };
   for (const p of palabras) {
     const largo = grupo.map((w) => w.palabra).join(' ').length + p.palabra.length + 1;
-    if (grupo.length && (largo > 40 || p.fin - grupo[0].inicio > 3.5 || p.inicio - grupo.at(-1).fin > 0.6)) cerrar();
+    const duracion = grupo.length ? p.fin - grupo[0].inicio : 0;
+    if (grupo.length && p.inicio - grupo.at(-1).fin > 0.6) cerrar();
+    else if (grupo.length && (largo > 40 || duracion > 3.5)) {
+      const entra = /[.!?,;:]$/.test(p.palabra) && largo <= 48 && duracion <= 4.5;
+      if (!entra) {
+        const coma = grupo.findLastIndex((w) => /[,;:]$/.test(w.palabra));
+        let corte = grupo.length;
+        if (coma >= 1) corte = coma + 1;
+        else while (corte > 1 && DEBILES.has(limpia(grupo[corte - 1].palabra))) corte--;
+        const resto = grupo.slice(corte);
+        grupo = grupo.slice(0, corte);
+        cerrar();
+        grupo = resto;
+      }
+    }
     grupo.push(p);
     if (/[.!?]$/.test(p.palabra)) cerrar();
   }
@@ -96,7 +121,7 @@ const subtitular = (rutaCodigo) => {
   subtitulos.forEach((g, i) => {
     assert(g.inicio >= 0 && g.fin > g.inicio && g.fin <= total / o.fps, `Tiempo fuera del Short en el subtítulo ${i + 1}`);
     assert(i === 0 || g.inicio >= subtitulos[i - 1].fin - 0.001, `Subtítulos superpuestos en el ${i + 1}`);
-    assert(g.texto.length <= 40, `Subtítulo demasiado largo: ${g.texto}`);
+    assert(g.texto.length <= 48, `Subtítulo demasiado largo: ${g.texto}`); // 40 + lo que deja entrar `agrupar` para no dejar una palabra sola
   });
   return {srt: subtitulos.map((g, i) => `${i + 1}\n${reloj(g.inicio)} --> ${reloj(g.fin)}\n${g.texto}\n`).join('\n'), total, fps: o.fps, cantidad: subtitulos.length};
 };

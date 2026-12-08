@@ -1,0 +1,112 @@
+{
+ "escena": 1,
+ "nombre": "El reto",
+ "texto": "Tienes treinta y tres horas y más de mil cien millones de casas. ¿Llegas? Esta Navidad, los regalos los repartes tú.",
+ "palabras": [
+  {
+   "palabra": "Tienes",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 0.4,
+   "fin": 0.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "tres",
+   "inicio": 0.88,
+   "fin": 1.04
+  },
+  {
+   "palabra": "horas",
+   "inicio": 1.12,
+   "fin": 1.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.68,
+   "fin": 1.76
+  },
+  {
+   "palabra": "más",
+   "inicio": 1.84,
+   "fin": 2
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "mil",
+   "inicio": 2.32,
+   "fin": 2.48
+  },
+  {
+   "palabra": "cien",
+   "inicio": 2.64,
+   "fin": 2.8
+  },
+  {
+   "palabra": "millones",
+   "inicio": 2.96,
+   "fin": 3.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.48,
+   "fin": 3.52
+  },
+  {
+   "palabra": "casas.",
+   "inicio": 3.6,
+   "fin": 4.08
+  },
+  {
+   "palabra": "¿Llegas?",
+   "inicio": 4.56,
+   "fin": 5.36
+  },
+  {
+   "palabra": "Esta",
+   "inicio": 5.68,
+   "fin": 5.92
+  },
+  {
+   "palabra": "Navidad,",
+   "inicio": 6,
+   "fin": 6.64
+  },
+  {
+   "palabra": "los",
+   "inicio": 6.72,
+   "fin": 6.88
+  },
+  {
+   "palabra": "regalos",
+   "inicio": 7,
+   "fin": 7.44
+  },
+  {
+   "palabra": "los",
+   "inicio": 7.52,
+   "fin": 7.68
+  },
+  {
+   "palabra": "repartes",
+   "inicio": 7.8,
+   "fin": 8.32
+  },
+  {
+   "palabra": "tú.",
+   "inicio": 8.4,
+   "fin": 8.8
+  }
+ ]
+}

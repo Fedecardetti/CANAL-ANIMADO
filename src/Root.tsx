@@ -7,6 +7,7 @@ import {Episodio004} from './episodios/004-si-el-sol-desapareciera/v1/Registro';
 import {Episodio005} from './episodios/005-tunel-a-traves-de-la-tierra/v1/Registro';
 import {Episodio006} from './episodios/006-tocar-una-nube/v1/Registro';
 import {Episodio007} from './episodios/007-regenerarte-como-un-ajolote/v1/Registro';
+import {Episodio008} from './episodios/008-repartir-todos-los-regalos/v1/Registro';
 import {Portada001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Portada';
 import {Short001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Short';
 import {Episodio001ShortsV2} from './episodios/001-si-la-tierra-dejara-de-girar/v2/Registro';
@@ -14,6 +15,7 @@ import {CanalYouTube} from './canal/youtube-v1/Registro';
 import {CanalYouTubeV2} from './canal/youtube-v2/Registro';
 import {AjoAnimacion} from './canal/personaje/ajo-v1/AjoAnimacion';
 import {HojaAjo} from './canal/personaje/ajo-v1/HojaAjo';
+import {AnimacionAjoNavidad, HojaAjoNavidad} from './canal/personaje/ajo-navidad-v1/HojaAjoNavidad';
 import {Piezas} from './canal/piezas-v1/Piezas';
 import {PropuestasPersonaje} from './canal/personaje/propuestas-v1/Propuestas';
 import {Escena01} from './episodios/001-si-la-tierra-dejara-de-girar/v1/escenas/E01Gancho';
@@ -54,6 +56,8 @@ export const RemotionRoot: React.FC = () => {
       <Episodio005 />
       <Episodio006 />
       <Episodio007 />
+      {/* Short navideño 008 (borrador): "¿Y si repartieras tú todos los regalos de Navidad?", Ajo con gorrito */}
+      <Episodio008 />
       {/* 000 · Prueba del canal (ensayo técnico, no se publica) */}
 
       {/* Canal · propuestas de personaje y paleta (lámina fija) */}
@@ -124,6 +128,9 @@ export const RemotionRoot: React.FC = () => {
         width={1920}
         height={1080}
       />
+      {/* Canal · Ajo con el gorro de Navidad (para el Short navideño 008): hoja fija y prueba en movimiento */}
+      <Still id="Canal-Personaje-AjoNavidad-Hoja-v1" component={HojaAjoNavidad} width={1920} height={1080} />
+      <Composition id="Canal-Personaje-AjoNavidad-Animacion-v1" component={AnimacionAjoNavidad} durationInFrames={180} fps={30} width={1920} height={1080} />
     </>
   );
 };

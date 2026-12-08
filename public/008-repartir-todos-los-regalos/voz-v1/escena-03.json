@@ -1,0 +1,212 @@
+{
+ "escena": 3,
+ "nombre": "Estrella fugaz",
+ "texto": "Con cien metros entre casa y casa, irías a casi mil kilómetros por segundo. Cinco veces más rápido que la sonda Parker, la nave más veloz de la historia. El aire te haría brillar como una estrella fugaz… y adiós gorrito.",
+ "palabras": [
+  {
+   "palabra": "Con",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "cien",
+   "inicio": 0.28,
+   "fin": 0.4
+  },
+  {
+   "palabra": "metros",
+   "inicio": 0.48,
+   "fin": 0.88
+  },
+  {
+   "palabra": "entre",
+   "inicio": 1.04,
+   "fin": 1.2
+  },
+  {
+   "palabra": "casa",
+   "inicio": 1.28,
+   "fin": 1.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.6,
+   "fin": 1.68
+  },
+  {
+   "palabra": "casa,",
+   "inicio": 1.76,
+   "fin": 2.373
+  },
+  {
+   "palabra": "irías",
+   "inicio": 2.427,
+   "fin": 2.72
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.76,
+   "fin": 2.8
+  },
+  {
+   "palabra": "casi",
+   "inicio": 2.88,
+   "fin": 3.28
+  },
+  {
+   "palabra": "mil",
+   "inicio": 3.4,
+   "fin": 3.52
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 3.6,
+   "fin": 4.24
+  },
+  {
+   "palabra": "por",
+   "inicio": 4.32,
+   "fin": 4.4
+  },
+  {
+   "palabra": "segundo.",
+   "inicio": 4.52,
+   "fin": 5.48
+  },
+  {
+   "palabra": "Cinco",
+   "inicio": 5.52,
+   "fin": 5.84
+  },
+  {
+   "palabra": "veces",
+   "inicio": 5.92,
+   "fin": 6.32
+  },
+  {
+   "palabra": "más",
+   "inicio": 6.4,
+   "fin": 6.64
+  },
+  {
+   "palabra": "rápido",
+   "inicio": 6.72,
+   "fin": 7.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.16,
+   "fin": 7.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.28,
+   "fin": 7.36
+  },
+  {
+   "palabra": "sonda",
+   "inicio": 7.44,
+   "fin": 7.76
+  },
+  {
+   "palabra": "Parker,",
+   "inicio": 7.84,
+   "fin": 8.52
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.56,
+   "fin": 8.64
+  },
+  {
+   "palabra": "nave",
+   "inicio": 8.72,
+   "fin": 9.12
+  },
+  {
+   "palabra": "más",
+   "inicio": 9.16,
+   "fin": 9.36
+  },
+  {
+   "palabra": "veloz",
+   "inicio": 9.48,
+   "fin": 9.76
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.8,
+   "fin": 9.84
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.88,
+   "fin": 9.92
+  },
+  {
+   "palabra": "historia.",
+   "inicio": 10.12,
+   "fin": 11.08
+  },
+  {
+   "palabra": "El",
+   "inicio": 11.12,
+   "fin": 11.2
+  },
+  {
+   "palabra": "aire",
+   "inicio": 11.28,
+   "fin": 11.52
+  },
+  {
+   "palabra": "te",
+   "inicio": 11.6,
+   "fin": 11.64
+  },
+  {
+   "palabra": "haría",
+   "inicio": 11.68,
+   "fin": 11.92
+  },
+  {
+   "palabra": "brillar",
+   "inicio": 12,
+   "fin": 12.48
+  },
+  {
+   "palabra": "como",
+   "inicio": 12.6,
+   "fin": 12.72
+  },
+  {
+   "palabra": "una",
+   "inicio": 12.8,
+   "fin": 12.88
+  },
+  {
+   "palabra": "estrella",
+   "inicio": 12.96,
+   "fin": 13.52
+  },
+  {
+   "palabra": "fugaz…",
+   "inicio": 13.56,
+   "fin": 14.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.56,
+   "fin": 14.64
+  },
+  {
+   "palabra": "adiós",
+   "inicio": 14.72,
+   "fin": 15.12
+  },
+  {
+   "palabra": "gorrito.",
+   "inicio": 15.2,
+   "fin": 16.16
+  }
+ ]
+}

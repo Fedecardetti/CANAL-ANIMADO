@@ -1,0 +1,100 @@
+{
+  "descripcion": "Música del Short 008 v1 (navideña, original, sin melodías conocidas; elegida por el usuario el 2026-12-07: \"Navideña nueva\"). Una sección por escena; los tiempos siguen a Ep008-Short-v1 (30 fps): escena 1 de 0,2 a 9,0 s, escena 2 de 9,3 a 23,2 s, escena 3 de 23,4 a 39,6 s y la pregunta del cierre hasta 42,8 s. Total 44 s.",
+  "chunks": [
+    {
+      "text": "[Intro: escena 1, el reto]\nA playful, curious Christmas opening: a short original celesta and glockenspiel motif.\nLight pizzicato strings, soft sleigh bells and a gentle ticking pulse like a clock.\nWarm and inviting, with room for a narrator.",
+      "duration_ms": 9300,
+      "positive_styles": [
+        "instrumental",
+        "playful Christmas",
+        "original melody",
+        "celesta",
+        "glockenspiel",
+        "pizzicato strings",
+        "soft sleigh bells",
+        "light ticking percussion",
+        "warm",
+        "112 BPM"
+      ],
+      "negative_styles": [
+        "vocals",
+        "choir",
+        "Jingle Bells",
+        "well-known Christmas carols",
+        "heavy drums",
+        "loud lead melody",
+        "distorted"
+      ],
+      "context_adherence": "high"
+    },
+    {
+      "text": "[Build: escena 2, la cuenta]\nThe same motif gains momentum, like numbers adding up fast.\nBusier pizzicato, more insistent sleigh bells, a tighter pulse.\nStill understated so the narrator stays clear.",
+      "duration_ms": 14200,
+      "positive_styles": [
+        "instrumental",
+        "playful Christmas",
+        "building momentum",
+        "busy pizzicato strings",
+        "sleigh bells",
+        "celesta",
+        "steady pulse",
+        "112 BPM"
+      ],
+      "negative_styles": [
+        "vocals",
+        "choir",
+        "Jingle Bells",
+        "well-known Christmas carols",
+        "heavy drums",
+        "big drop",
+        "loud lead melody"
+      ],
+      "context_adherence": "high"
+    },
+    {
+      "text": "[Rise: escena 3, la velocidad y la estrella fugaz]\nEnergy rises: fast string ostinato, bright bells and a long rising swell, like flying across the night sky.\nIt builds to a sparkling peak near the end, then stops on a light, playful note.",
+      "duration_ms": 16000,
+      "positive_styles": [
+        "instrumental",
+        "festive",
+        "rising strings ostinato",
+        "bright bells",
+        "shimmering swell",
+        "sparkling peak",
+        "playful",
+        "112 BPM"
+      ],
+      "negative_styles": [
+        "vocals",
+        "choir",
+        "Jingle Bells",
+        "well-known Christmas carols",
+        "heavy drums",
+        "dubstep drop",
+        "aggressive",
+        "distorted"
+      ],
+      "context_adherence": "high"
+    },
+    {
+      "text": "[Outro: la pregunta del cierre]\nBack to the gentle celesta motif from the beginning, soft and warm.\nIt settles down so it can loop back to the start.",
+      "duration_ms": 4500,
+      "positive_styles": [
+        "instrumental",
+        "gentle Christmas",
+        "celesta",
+        "soft pizzicato",
+        "warm",
+        "calm ending"
+      ],
+      "negative_styles": [
+        "vocals",
+        "choir",
+        "Jingle Bells",
+        "heavy drums",
+        "loud"
+      ],
+      "context_adherence": "high"
+    }
+  ]
+}

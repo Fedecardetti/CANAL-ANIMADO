@@ -1,0 +1,187 @@
+{
+ "escena": 2,
+ "nombre": "La cuenta",
+ "texto": "Un regalo por niño: unos dos mil trescientos millones de niños, dos por casa. La noche avanza huso por huso y te da unas treinta y tres horas. Te tocan casi diez mil casas por segundo.",
+ "palabras": [
+  {
+   "palabra": "Un",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "regalo",
+   "inicio": 0.28,
+   "fin": 0.64
+  },
+  {
+   "palabra": "por",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "niño:",
+   "inicio": 0.88,
+   "fin": 1.68
+  },
+  {
+   "palabra": "unos",
+   "inicio": 1.84,
+   "fin": 2
+  },
+  {
+   "palabra": "dos",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "mil",
+   "inicio": 2.32,
+   "fin": 2.4
+  },
+  {
+   "palabra": "trescientos",
+   "inicio": 2.56,
+   "fin": 3.12
+  },
+  {
+   "palabra": "millones",
+   "inicio": 3.2,
+   "fin": 3.76
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.8,
+   "fin": 3.84
+  },
+  {
+   "palabra": "niños,",
+   "inicio": 3.92,
+   "fin": 4.72
+  },
+  {
+   "palabra": "dos",
+   "inicio": 4.8,
+   "fin": 4.96
+  },
+  {
+   "palabra": "por",
+   "inicio": 5.04,
+   "fin": 5.2
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 5.24,
+   "fin": 6.16
+  },
+  {
+   "palabra": "La",
+   "inicio": 6.2,
+   "fin": 6.24
+  },
+  {
+   "palabra": "noche",
+   "inicio": 6.32,
+   "fin": 6.56
+  },
+  {
+   "palabra": "avanza",
+   "inicio": 6.64,
+   "fin": 7.12
+  },
+  {
+   "palabra": "huso",
+   "inicio": 7.2,
+   "fin": 7.6
+  },
+  {
+   "palabra": "por",
+   "inicio": 7.68,
+   "fin": 7.76
+  },
+  {
+   "palabra": "huso",
+   "inicio": 7.84,
+   "fin": 8.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.4,
+   "fin": 8.48
+  },
+  {
+   "palabra": "te",
+   "inicio": 8.52,
+   "fin": 8.56
+  },
+  {
+   "palabra": "da",
+   "inicio": 8.64,
+   "fin": 8.72
+  },
+  {
+   "palabra": "unas",
+   "inicio": 8.8,
+   "fin": 9.04
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 9.12,
+   "fin": 9.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.52,
+   "fin": 9.6
+  },
+  {
+   "palabra": "tres",
+   "inicio": 9.72,
+   "fin": 9.84
+  },
+  {
+   "palabra": "horas.",
+   "inicio": 9.92,
+   "fin": 10.68
+  },
+  {
+   "palabra": "Te",
+   "inicio": 10.72,
+   "fin": 10.8
+  },
+  {
+   "palabra": "tocan",
+   "inicio": 10.88,
+   "fin": 11.2
+  },
+  {
+   "palabra": "casi",
+   "inicio": 11.24,
+   "fin": 11.52
+  },
+  {
+   "palabra": "diez",
+   "inicio": 11.6,
+   "fin": 11.88
+  },
+  {
+   "palabra": "mil",
+   "inicio": 11.92,
+   "fin": 12.16
+  },
+  {
+   "palabra": "casas",
+   "inicio": 12.32,
+   "fin": 12.56
+  },
+  {
+   "palabra": "por",
+   "inicio": 12.64,
+   "fin": 12.72
+  },
+  {
+   "palabra": "segundo.",
+   "inicio": 12.8,
+   "fin": 13.92
+  }
+ ]
+}

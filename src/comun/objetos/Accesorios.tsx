@@ -1,5 +1,5 @@
 import type React from 'react';
-import {Interactive} from 'remotion';
+import {Interactive, useCurrentFrame, useVideoConfig} from 'remotion';
 
 // Accesorios para Ajo. Se dibujan en el mismo lienzo que Ajo (360 × 520): para ponérselos,
 // usar exactamente el mismo `style` (left, top, scale, transformOrigin) que la instancia de Ajo.
@@ -39,6 +39,66 @@ const GorroChefInner: React.FC<AccesorioProps> = ({color, voltear, style}) => (
     <rect x={112} y={170} width={136} height={6} fill="rgba(0,0,0,0.08)" />
   </Lienzo>
 );
+
+// Gorro de Navidad: cono rojo con la punta caída hacia la nuca (a la derecha del dibujo), ribete y pompón crema.
+// Se apoya arriba de la cabeza sin tapar las cejas, así todas las expresiones se leen.
+// Con `animado` (igual que Ajo) respira con él y la punta se balancea sola; `viento` (en grados) levanta
+// la punta hacia atrás, para cuando Ajo corre o vuela. La punta gira alrededor de PIVOTE_PUNTA, que queda
+// en el doblez del cono, así nunca se despega del gorro.
+type GorroNavidadProps = AccesorioProps & {
+  readonly animado: boolean;
+  readonly viento: number;
+};
+
+const PIVOTE_PUNTA = {x: 236, y: 52};
+
+const girar = (x: number, y: number, grados: number) => {
+  const a = (grados * Math.PI) / 180;
+  const dx = x - PIVOTE_PUNTA.x;
+  const dy = y - PIVOTE_PUNTA.y;
+  return `${(PIVOTE_PUNTA.x + dx * Math.cos(a) - dy * Math.sin(a)).toFixed(2)} ${(PIVOTE_PUNTA.y + dx * Math.sin(a) + dy * Math.cos(a)).toFixed(2)}`;
+};
+
+const GorroNavidadInner: React.FC<GorroNavidadProps> = ({color, voltear, animado, viento, style}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const t = animado ? frame / fps : 0;
+  // La misma respiración que Ajo (src/comun/ajo/Ajo.tsx), para que el gorro no flote sobre la cabeza.
+  const respiracion = 1 + 0.012 * Math.sin(2 * Math.PI * 0.4 * t);
+  // Positivo = la punta baja; el viento la levanta.
+  const angulo = 4 * Math.sin(2 * Math.PI * 0.5 * t + 0.6) - viento;
+  const p = (x: number, y: number) => girar(x, y, angulo);
+  const cono = [
+    'M 102 150',
+    'C 108 92, 150 44, 212 34',
+    `C ${p(262, 28)}, ${p(296, 58)}, ${p(304, 88)}`,
+    `L ${p(290, 96)}`,
+    `C ${p(282, 74)}, ${p(262, 62)}, 240 70`,
+    'C 248 96, 256 122, 258 150',
+    'Q 180 92 102 150 Z',
+  ].join(' ');
+  const [pomponX, pomponY] = p(298, 94).split(' ').map(Number);
+
+  return (
+    <Lienzo voltear={voltear} style={style}>
+      <g transform={`translate(180 500) scale(1 ${respiracion}) translate(-180 -500)`}>
+        <path d={cono} fill={color} />
+        {/* Sombra del lado de la nuca y brillo del frente, para darle volumen */}
+        <path d="M 236 82 Q 250 112 252 146" stroke="rgba(0,0,0,0.14)" strokeWidth={10} strokeLinecap="round" fill="none" />
+        <path d="M 124 128 Q 138 80 184 52" stroke="rgba(255,255,255,0.2)" strokeWidth={7} strokeLinecap="round" fill="none" />
+        {/* Ribete */}
+        <path d="M 92 180 Q 180 116 268 180 Q 286 166 270 150 Q 180 86 90 150 Q 74 166 92 180 Z" fill="#fff4d2" />
+        <path d="M 100 174 Q 180 120 260 174" stroke="rgba(0,0,0,0.08)" strokeWidth={6} strokeLinecap="round" fill="none" />
+        <circle cx={140} cy={128} r={4} fill="rgba(0,0,0,0.06)" />
+        <circle cx={196} cy={118} r={3} fill="rgba(0,0,0,0.06)" />
+        <circle cx={236} cy={136} r={4} fill="rgba(0,0,0,0.06)" />
+        {/* Pompón */}
+        <circle cx={pomponX} cy={pomponY} r={21} fill="#fff4d2" />
+        <circle cx={pomponX - 7} cy={pomponY - 7} r={7} fill="#ffffff" opacity={0.6} />
+      </g>
+    </Lienzo>
+  );
+};
 
 // Auriculares grandes, sobre la cabeza (vincha arriba y una almohadilla a cada lado).
 const AuricularesInner: React.FC<AccesorioProps> = ({color, voltear, style}) => (
@@ -81,6 +141,16 @@ export const GorroChef = Interactive.create({
   Component: GorroChefInner,
   layout: 'none',
   schema: schemaAccesorio('#fff9ee'),
+});
+
+export const GorroNavidad = Interactive.create({
+  Component: GorroNavidadInner,
+  layout: 'none',
+  schema: {
+    ...schemaAccesorio('#e63946'),
+    animado: {type: 'boolean', default: true, description: 'Respira con Ajo y la punta se balancea (igual que Ajo)'},
+    viento: {type: 'number', hiddenFromList: false, default: 0, min: -20, max: 70, step: 1, description: 'Viento: cuánto se levanta la punta (grados)'},
+  },
 });
 
 export const Auriculares = Interactive.create({
