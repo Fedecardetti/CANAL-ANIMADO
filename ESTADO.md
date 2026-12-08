@@ -85,9 +85,10 @@ semana, una pregunta nueva" y eligió el lema **"Tú preguntas, Ajo investiga"**
 exportada (commit `fc88f7b`), pero al usuario no le gustó la música: se oía "como una persona que habla" (ver "Problemas
 conocidos"). **La v2 se aprobó el 2026-12-08** ("me gusta"): igual a la v1 cuadro por cuadro, con música nueva solo
 instrumental; exportada a `episodios/008-repartir-todos-los-regalos/exportado/008-repartir-todos-los-regalos-short-v2.mp4`
-y en solo lectura. **Falta:** el commit `Aprobado: 008 v2` (propuesto) y, cuando el usuario lo pida, subir **la v2** como
-Privado (`cd herramientas; node subir.mjs 008-repartir-todos-los-regalos v2 short`; textos en `publicacion/subida-v2.json`).
-La v1 no se sube. Publicación propuesta: miércoles 23 de diciembre (la decide el usuario).
+y en solo lectura; commit `3ef937c`. **Subida como Privado el 2026-12-08** a pedido del usuario ("apruebo y subelo"):
+https://youtu.be/tPNa7GGM_7E, con subtítulos (Studio: https://studio.youtube.com/video/tPNa7GGM_7E/edit). La v1 no se
+subió. **Le queda al usuario:** revisarla en Studio, publicarla cuando quiera (propuesta: miércoles 23 de diciembre) y
+fijar como comentario la pregunta del final ("¿Quién trae los regalos en tu casa?").
 
 **Plan de publicación de 12 semanas (borrador, 2026-12-07):** `canal/plan-publicacion-v1.md`. Calendario del
 7 de diciembre al 28 de febrero: largo los jueves y Shorts martes y sábados a las 14:00 (CDMX); 11 largos (001,
@@ -265,6 +266,18 @@ niños" y contenido sintético marcado (textos en `episodios/<slug>/publicacion/
 Le queda al usuario: revisarlos en Studio, publicarlos cuando quiera (las fechas están en `canal/plan-publicacion-v1.md`) y,
 al publicar cada uno, fijar como comentario la pregunta del final.
 
+**Short navideño 008 v2**: aprobado por el usuario el 2026-12-08 ("me gusta") y **subido como Privado el 2026-12-08**
+("apruebo y subelo"), con los mismos ajustes que los 004–007 (textos en
+`episodios/008-repartir-todos-los-regalos/publicacion/subida-v2.json`, registro en `subidas-v2.json`). La v1 (música con
+voz) no se subió. **Nada está publicado.**
+
+| Short | Título | Enlace | Studio |
+|---|---|---|---|
+| 008 Navidad (v2) | Entregar todos los regalos de Navidad a 970 km/s | https://youtu.be/tPNa7GGM_7E | https://studio.youtube.com/video/tPNa7GGM_7E/edit |
+
+Le queda al usuario: revisarlo en Studio, publicarlo cuando quiera (propuesta: miércoles 23 de diciembre) y fijar como
+comentario la pregunta del final ("¿Quién trae los regalos en tu casa?").
+
 Lo que sigue es el historial de cómo se llegó:
 
 1. ~~**El usuario mira el MP4 y decide si lo aprueba**~~ (aprobado el 2026-12-07)
@@ -296,8 +309,8 @@ Lo que sigue es el historial de cómo se llegó:
 | Guiones v1 de los Shorts 004–007 "¿Qué pasaría si…?" de 30 s: Sol que desaparece (73 palabras), túnel que atraviesa la Tierra (73), tocar una nube (73), regenerarte como un ajolote (70) | `episodios/004-si-el-sol-desapareciera/guion/004-si-el-sol-desapareciera-guion-v1.md` · `episodios/005-tunel-a-traves-de-la-tierra/guion/005-tunel-a-traves-de-la-tierra-guion-v1.md` · `episodios/006-tocar-una-nube/guion/006-tocar-una-nube-guion-v1.md` · `episodios/007-regenerarte-como-un-ajolote/guion/007-regenerarte-como-un-ajolote-guion-v1.md` | 2026-12-05 | Solo lectura · commit `b5cb4df` |
 | Narración v1 de los Shorts 004–007 (voz Santiago, tres escenas cada uno): 004 = 32,99 s · 005 = 28,97 s · 006 = 27,48 s · 007 = 29,49 s; niveles parejos (−17,6 a −18,7 dBFS RMS, picos ≤ −2,4 dBFS) | `public/004-si-el-sol-desapareciera/voz-v1/` … `public/007-regenerarte-como-un-ajolote/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/<slug>/narracion/<slug>-narracion-v1.mp3` | 2026-12-05 | Solo lectura · commit `e6d4377` |
 | Guion 008 v1, Short navideño "¿Y si repartieras tú todos los regalos de Navidad?" (3 escenas, 98 palabras, ≈ 42 s con el cierre; gancho 57/100; título "Entregar todos los regalos de Navidad a 970 km/s", 98/100; 5 fuentes) | `episodios/008-repartir-todos-los-regalos/guion/008-repartir-todos-los-regalos-guion-v1.md` | 2026-12-07 ("Navideña nueva") | Solo lectura · commit `fc88f7b` |
-| **Short 008 v1** navideño "Hoy repartes tú": 42,8 s (15,6 MB), 1080×1920 a 30 fps, 1.284 fotogramas, H.264 + AAC estéreo 48 kHz, RMS −18,3 dBFS, pico −2,7 dBFS; en bucle, con pregunta al final, sin efectos de sonido · con su narración v1 (voz Santiago, 0:38,8) y su música navideña v1 (44 s, original) | `episodios/008-repartir-todos-los-regalos/exportado/008-repartir-todos-los-regalos-short-v1.mp4` · composición `Ep008-Short-v1` (carpeta EP008) → `src/episodios/008-repartir-todos-los-regalos/v1/` · voz `public/008-repartir-todos-los-regalos/voz-v1/` · música `public/008-repartir-todos-los-regalos/musica/musica-v1.mp3` · subtítulos `episodios/008-repartir-todos-los-regalos/subtitulos/008-repartir-todos-los-regalos-short-v1.srt` · textos en `publicacion/subida-v1.json` | 2026-12-07 | MP4 en solo lectura (no va a git) · commit `fc88f7b` ("Aprobado: 008 v1") · sin subir: su música trae una voz y la reemplaza la v2 (borrador) |
-| **Short 008 v2** navideño "Hoy repartes tú": la v1 con música v2 solo instrumental (44 s, original); 42,8 s (15,6 MB), 1080×1920 a 30 fps, 1.284 fotogramas, H.264 + AAC estéreo 48 kHz, RMS −18,3 dBFS, pico −2,4 dBFS; en bucle, sin efectos de sonido. **Es la que se sube** | `episodios/008-repartir-todos-los-regalos/exportado/008-repartir-todos-los-regalos-short-v2.mp4` · composición `Ep008-Short-v2` (carpeta EP008-v2) → `src/episodios/008-repartir-todos-los-regalos/v2/` · música `public/008-repartir-todos-los-regalos/musica/musica-v2.mp3` · subtítulos `…/subtitulos/008-repartir-todos-los-regalos-short-v2.srt` · textos en `publicacion/subida-v2.json` | 2026-12-08 ("me gusta") | MP4 en solo lectura (no va a git) · falta commit · sin subir |
+| **Short 008 v1** navideño "Hoy repartes tú": 42,8 s (15,6 MB), 1080×1920 a 30 fps, 1.284 fotogramas, H.264 + AAC estéreo 48 kHz, RMS −18,3 dBFS, pico −2,7 dBFS; en bucle, con pregunta al final, sin efectos de sonido · con su narración v1 (voz Santiago, 0:38,8) y su música navideña v1 (44 s, original) | `episodios/008-repartir-todos-los-regalos/exportado/008-repartir-todos-los-regalos-short-v1.mp4` · composición `Ep008-Short-v1` (carpeta EP008) → `src/episodios/008-repartir-todos-los-regalos/v1/` · voz `public/008-repartir-todos-los-regalos/voz-v1/` · música `public/008-repartir-todos-los-regalos/musica/musica-v1.mp3` · subtítulos `episodios/008-repartir-todos-los-regalos/subtitulos/008-repartir-todos-los-regalos-short-v1.srt` · textos en `publicacion/subida-v1.json` | 2026-12-07 | MP4 en solo lectura (no va a git) · commit `fc88f7b` ("Aprobado: 008 v1") · sin subir: su música trae una voz y la reemplaza la v2 (aprobada y subida) |
+| **Short 008 v2** navideño "Hoy repartes tú": la v1 con música v2 solo instrumental (44 s, original); 42,8 s (15,6 MB), 1080×1920 a 30 fps, 1.284 fotogramas, H.264 + AAC estéreo 48 kHz, RMS −18,3 dBFS, pico −2,4 dBFS; en bucle, sin efectos de sonido. **Es la que se sube** | `episodios/008-repartir-todos-los-regalos/exportado/008-repartir-todos-los-regalos-short-v2.mp4` · composición `Ep008-Short-v2` (carpeta EP008-v2) → `src/episodios/008-repartir-todos-los-regalos/v2/` · música `public/008-repartir-todos-los-regalos/musica/musica-v2.mp3` · subtítulos `…/subtitulos/008-repartir-todos-los-regalos-short-v2.srt` · textos en `publicacion/subida-v2.json` | 2026-12-08 ("me gusta") | MP4 en solo lectura (no va a git) · commit `3ef937c` ("Aprobado: 008 v2") · **subido como Privado el 2026-12-08**: https://youtu.be/tPNa7GGM_7E |
 | Narración 001 v1 (18 escenas, 7:30, voz Santiago) | `public/001-si-la-tierra-dejara-de-girar/voz-v1/` (`escena-NN.mp3`, `escena-NN.json` con el tiempo de cada palabra, `narracion.json` con las duraciones) · todo junto en `episodios/001-si-la-tierra-dejara-de-girar/narracion/001-si-la-tierra-dejara-de-girar-narracion-v1.mp3` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Personaje Ajo v1 (6 expresiones, 6 poses, movimientos propios) | `src/comun/ajo/Ajo.tsx` · hoja `canal/personaje/ajo-hoja-v1.png` · hoja y demostración en `src/canal/personaje/ajo-v1/` (composiciones `Canal-Personaje-Ajo-Hoja-v1`, `Canal-Personaje-Ajo-Animacion-v1`) | 2026-12-03 | PNG solo lectura · commit `bfa78b7` |
 | Paleta del canal | `src/comun/paleta.ts` (colores también en `CLAUDE.md`) | 2026-12-03 | Commit `bfa78b7` |
@@ -470,7 +483,7 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   campo. Arreglado en la herramienta (solo manda "[Sección]" y suma estilos negativos de voz; el modo `muestra` sí es
   instrumental garantizado). **La música del 001 (`public/001-si-la-tierra-dejara-de-girar/musica/musica-v1.mp3`) se
   generó igual**: la usan el video 001 v1, sus Shorts y los Shorts 004–007, todos aprobados y subidos como Privados. Falta
-  que el usuario la escuche y decida. El 008 v1 queda aprobado; su música se reemplazó en la v2 (borrador, 2026-12-08).
+  que el usuario la escuche y decida. El 008 v1 queda aprobado; su música se reemplazó en la v2 (aprobada y subida como Privado, 2026-12-08).
 - **Esta bitácora no registra parte del trabajo del 001.** Al 2026-12-05 hay carpetas y archivos sin
   commit que este archivo no menciona: `episodios/001-…/portada/`, `publicacion/`,
   `revision-publicacion-v1/`, `subtitulos/`, `public/001-…/efectos/`, `shorts-v1/`, `subtitulos-v1/`,
@@ -927,3 +940,6 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   H.264 + AAC estéreo 48 kHz, 15,6 MB; audio −18,3 dBFS RMS y −2,4 dBFS de pico, distinto del de la v1 (se comprobó); cuatro
   cuadros del MP4 (0, 21, 38 y 42,75 s) bien. Quedó en solo lectura. No se subió nada. Próximo paso: commit
   `Aprobado: 008 v2` y la subida de la v2 cuando el usuario la pida.
+- El usuario respondió "apruebo y subelo": se hizo el commit `3ef937c` ("Aprobado: 008 v2"; local, sin push; fuera los WAV
+  de revisión del 002 y `canal/ideas-reels-largos-2026-12-07.md`) y se subió la v2 como Privado con `herramientas/subir.mjs`:
+  https://youtu.be/tPNa7GGM_7E, con subtítulos (registro en `publicacion/subidas-v2.json`). Nada se publicó.
