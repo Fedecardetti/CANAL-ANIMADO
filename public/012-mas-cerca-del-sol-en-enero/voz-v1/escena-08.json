@@ -1,0 +1,482 @@
+{
+ "escena": 8,
+ "nombre": "Solsticios y equinoccios",
+ "texto": "Esos días extremos tienen nombre. Alrededor del veintiuno de diciembre llega el solsticio: el día más largo del año en el sur y el más corto en el norte. En junio pasa al revés. Y a mitad de camino, en marzo y en septiembre, están los equinoccios: los dos momentos del año en que ninguna mitad del planeta está inclinada hacia el Sol, y el día y la noche duran casi lo mismo en toda la Tierra. Por eso, el mismo día que en el sur empieza el verano, en el norte empieza el invierno.",
+ "palabras": [
+  {
+   "palabra": "Esos",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "días",
+   "inicio": 0.4,
+   "fin": 0.64
+  },
+  {
+   "palabra": "extremos",
+   "inicio": 0.72,
+   "fin": 1.36
+  },
+  {
+   "palabra": "tienen",
+   "inicio": 1.4,
+   "fin": 1.68
+  },
+  {
+   "palabra": "nombre.",
+   "inicio": 1.76,
+   "fin": 2.773
+  },
+  {
+   "palabra": "Alrededor",
+   "inicio": 2.827,
+   "fin": 3.28
+  },
+  {
+   "palabra": "del",
+   "inicio": 3.36,
+   "fin": 3.44
+  },
+  {
+   "palabra": "veintiuno",
+   "inicio": 3.52,
+   "fin": 4
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.08,
+   "fin": 4.16
+  },
+  {
+   "palabra": "diciembre",
+   "inicio": 4.2,
+   "fin": 4.8
+  },
+  {
+   "palabra": "llega",
+   "inicio": 4.84,
+   "fin": 5.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.12,
+   "fin": 5.2
+  },
+  {
+   "palabra": "solsticio:",
+   "inicio": 5.28,
+   "fin": 6.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.48,
+   "fin": 6.64
+  },
+  {
+   "palabra": "día",
+   "inicio": 6.8,
+   "fin": 6.96
+  },
+  {
+   "palabra": "más",
+   "inicio": 7,
+   "fin": 7.2
+  },
+  {
+   "palabra": "largo",
+   "inicio": 7.28,
+   "fin": 7.6
+  },
+  {
+   "palabra": "del",
+   "inicio": 7.68,
+   "fin": 7.76
+  },
+  {
+   "palabra": "año",
+   "inicio": 7.84,
+   "fin": 8
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.04,
+   "fin": 8.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.16,
+   "fin": 8.24
+  },
+  {
+   "palabra": "sur",
+   "inicio": 8.32,
+   "fin": 8.72
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.8,
+   "fin": 8.84
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.88,
+   "fin": 9.04
+  },
+  {
+   "palabra": "más",
+   "inicio": 9.08,
+   "fin": 9.28
+  },
+  {
+   "palabra": "corto",
+   "inicio": 9.36,
+   "fin": 9.68
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.72,
+   "fin": 9.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.84,
+   "fin": 9.92
+  },
+  {
+   "palabra": "norte.",
+   "inicio": 10,
+   "fin": 10.84
+  },
+  {
+   "palabra": "En",
+   "inicio": 10.88,
+   "fin": 10.96
+  },
+  {
+   "palabra": "junio",
+   "inicio": 11.04,
+   "fin": 11.52
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 11.6,
+   "fin": 11.84
+  },
+  {
+   "palabra": "al",
+   "inicio": 11.88,
+   "fin": 11.92
+  },
+  {
+   "palabra": "revés.",
+   "inicio": 12,
+   "fin": 13
+  },
+  {
+   "palabra": "Y",
+   "inicio": 13.04,
+   "fin": 13.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.12,
+   "fin": 13.2
+  },
+  {
+   "palabra": "mitad",
+   "inicio": 13.32,
+   "fin": 13.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.56,
+   "fin": 13.6
+  },
+  {
+   "palabra": "camino,",
+   "inicio": 13.68,
+   "fin": 14.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.48,
+   "fin": 14.56
+  },
+  {
+   "palabra": "marzo",
+   "inicio": 14.64,
+   "fin": 14.96
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.04,
+   "fin": 15.08
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.12,
+   "fin": 15.2
+  },
+  {
+   "palabra": "septiembre,",
+   "inicio": 15.28,
+   "fin": 16.04
+  },
+  {
+   "palabra": "están",
+   "inicio": 16.08,
+   "fin": 16.4
+  },
+  {
+   "palabra": "los",
+   "inicio": 16.48,
+   "fin": 16.56
+  },
+  {
+   "palabra": "equinoccios:",
+   "inicio": 16.64,
+   "fin": 17.88
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.92,
+   "fin": 18.08
+  },
+  {
+   "palabra": "dos",
+   "inicio": 18.16,
+   "fin": 18.32
+  },
+  {
+   "palabra": "momentos",
+   "inicio": 18.4,
+   "fin": 18.88
+  },
+  {
+   "palabra": "del",
+   "inicio": 18.96,
+   "fin": 19.04
+  },
+  {
+   "palabra": "año",
+   "inicio": 19.12,
+   "fin": 19.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.36,
+   "fin": 19.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.52,
+   "fin": 19.6
+  },
+  {
+   "palabra": "ninguna",
+   "inicio": 19.76,
+   "fin": 20.08
+  },
+  {
+   "palabra": "mitad",
+   "inicio": 20.16,
+   "fin": 20.48
+  },
+  {
+   "palabra": "del",
+   "inicio": 20.56,
+   "fin": 20.64
+  },
+  {
+   "palabra": "planeta",
+   "inicio": 20.76,
+   "fin": 21.2
+  },
+  {
+   "palabra": "está",
+   "inicio": 21.28,
+   "fin": 21.56
+  },
+  {
+   "palabra": "inclinada",
+   "inicio": 21.6,
+   "fin": 22.16
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 22.24,
+   "fin": 22.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.48,
+   "fin": 22.56
+  },
+  {
+   "palabra": "Sol,",
+   "inicio": 22.84,
+   "fin": 23.16
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.2,
+   "fin": 23.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.28,
+   "fin": 23.44
+  },
+  {
+   "palabra": "día",
+   "inicio": 23.56,
+   "fin": 23.68
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.72,
+   "fin": 23.76
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.8,
+   "fin": 23.84
+  },
+  {
+   "palabra": "noche",
+   "inicio": 23.92,
+   "fin": 24.32
+  },
+  {
+   "palabra": "duran",
+   "inicio": 24.36,
+   "fin": 24.72
+  },
+  {
+   "palabra": "casi",
+   "inicio": 24.76,
+   "fin": 25.04
+  },
+  {
+   "palabra": "lo",
+   "inicio": 25.12,
+   "fin": 25.2
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 25.24,
+   "fin": 25.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.64,
+   "fin": 25.76
+  },
+  {
+   "palabra": "toda",
+   "inicio": 25.8,
+   "fin": 26
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.08,
+   "fin": 26.16
+  },
+  {
+   "palabra": "Tierra.",
+   "inicio": 26.24,
+   "fin": 27.08
+  },
+  {
+   "palabra": "Por",
+   "inicio": 27.12,
+   "fin": 27.2
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 27.28,
+   "fin": 27.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.84,
+   "fin": 28
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 28.04,
+   "fin": 28.32
+  },
+  {
+   "palabra": "día",
+   "inicio": 28.4,
+   "fin": 28.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.68,
+   "fin": 28.72
+  },
+  {
+   "palabra": "en",
+   "inicio": 28.8,
+   "fin": 28.88
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.96,
+   "fin": 29.04
+  },
+  {
+   "palabra": "sur",
+   "inicio": 29.12,
+   "fin": 29.28
+  },
+  {
+   "palabra": "empieza",
+   "inicio": 29.4,
+   "fin": 29.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.8,
+   "fin": 29.84
+  },
+  {
+   "palabra": "verano,",
+   "inicio": 29.92,
+   "fin": 30.68
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.72,
+   "fin": 30.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.88,
+   "fin": 30.96
+  },
+  {
+   "palabra": "norte",
+   "inicio": 31,
+   "fin": 31.44
+  },
+  {
+   "palabra": "empieza",
+   "inicio": 31.6,
+   "fin": 32
+  },
+  {
+   "palabra": "el",
+   "inicio": 32.04,
+   "fin": 32.08
+  },
+  {
+   "palabra": "invierno.",
+   "inicio": 32.16,
+   "fin": 33.36
+  }
+ ]
+}

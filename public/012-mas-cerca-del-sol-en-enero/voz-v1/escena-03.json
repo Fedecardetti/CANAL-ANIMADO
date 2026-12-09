@@ -1,0 +1,342 @@
+{
+ "escena": 3,
+ "nombre": "Una órbita casi redonda",
+ "texto": "Empecemos por la distancia. La órbita de la Tierra no es un círculo perfecto: es apenas ovalada. El dos de enero pasamos a ciento cuarenta y siete millones de kilómetros del Sol. El cinco de julio, a ciento cincuenta y dos. Cinco millones de kilómetros parecen muchísimo, pero son apenas un tres por ciento. Si dibujaras la órbita en una hoja, no podrías distinguirla de un círculo.",
+ "palabras": [
+  {
+   "palabra": "Empecemos",
+   "inicio": 0,
+   "fin": 0.64
+  },
+  {
+   "palabra": "por",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "distancia.",
+   "inicio": 1.12,
+   "fin": 2.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 2.32,
+   "fin": 2.4
+  },
+  {
+   "palabra": "órbita",
+   "inicio": 2.48,
+   "fin": 2.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.84,
+   "fin": 2.88
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.96,
+   "fin": 3.04
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 3.12,
+   "fin": 3.52
+  },
+  {
+   "palabra": "no",
+   "inicio": 3.6,
+   "fin": 3.76
+  },
+  {
+   "palabra": "es",
+   "inicio": 3.84,
+   "fin": 3.92
+  },
+  {
+   "palabra": "un",
+   "inicio": 4,
+   "fin": 4.16
+  },
+  {
+   "palabra": "círculo",
+   "inicio": 4.24,
+   "fin": 4.56
+  },
+  {
+   "palabra": "perfecto:",
+   "inicio": 4.64,
+   "fin": 5.56
+  },
+  {
+   "palabra": "es",
+   "inicio": 5.6,
+   "fin": 5.76
+  },
+  {
+   "palabra": "apenas",
+   "inicio": 5.84,
+   "fin": 6.32
+  },
+  {
+   "palabra": "ovalada.",
+   "inicio": 6.4,
+   "fin": 7.48
+  },
+  {
+   "palabra": "El",
+   "inicio": 7.52,
+   "fin": 7.68
+  },
+  {
+   "palabra": "dos",
+   "inicio": 7.76,
+   "fin": 7.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.92,
+   "fin": 8
+  },
+  {
+   "palabra": "enero",
+   "inicio": 8.16,
+   "fin": 8.48
+  },
+  {
+   "palabra": "pasamos",
+   "inicio": 8.6,
+   "fin": 8.96
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.04,
+   "fin": 9.12
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 9.16,
+   "fin": 9.44
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 9.52,
+   "fin": 9.88
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.92,
+   "fin": 10
+  },
+  {
+   "palabra": "siete",
+   "inicio": 10.04,
+   "fin": 10.24
+  },
+  {
+   "palabra": "millones",
+   "inicio": 10.4,
+   "fin": 10.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.96,
+   "fin": 11.04
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 11.12,
+   "fin": 11.6
+  },
+  {
+   "palabra": "del",
+   "inicio": 11.72,
+   "fin": 11.84
+  },
+  {
+   "palabra": "Sol.",
+   "inicio": 12.16,
+   "fin": 12.52
+  },
+  {
+   "palabra": "El",
+   "inicio": 12.56,
+   "fin": 12.72
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 12.8,
+   "fin": 13.04
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.12,
+   "fin": 13.2
+  },
+  {
+   "palabra": "julio,",
+   "inicio": 13.24,
+   "fin": 13.813
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.867,
+   "fin": 13.92
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 14,
+   "fin": 14.32
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 14.36,
+   "fin": 14.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.84,
+   "fin": 14.88
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 15.28,
+   "fin": 15.76
+  },
+  {
+   "palabra": "Cinco",
+   "inicio": 15.84,
+   "fin": 16.16
+  },
+  {
+   "palabra": "millones",
+   "inicio": 16.24,
+   "fin": 16.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.72,
+   "fin": 16.8
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 16.92,
+   "fin": 17.52
+  },
+  {
+   "palabra": "parecen",
+   "inicio": 17.64,
+   "fin": 18
+  },
+  {
+   "palabra": "muchísimo,",
+   "inicio": 18.16,
+   "fin": 19.08
+  },
+  {
+   "palabra": "pero",
+   "inicio": 19.12,
+   "fin": 19.32
+  },
+  {
+   "palabra": "son",
+   "inicio": 19.36,
+   "fin": 19.44
+  },
+  {
+   "palabra": "apenas",
+   "inicio": 19.52,
+   "fin": 20
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.08,
+   "fin": 20.24
+  },
+  {
+   "palabra": "tres",
+   "inicio": 20.36,
+   "fin": 20.48
+  },
+  {
+   "palabra": "por",
+   "inicio": 20.56,
+   "fin": 20.72
+  },
+  {
+   "palabra": "ciento.",
+   "inicio": 20.8,
+   "fin": 21.64
+  },
+  {
+   "palabra": "Si",
+   "inicio": 21.68,
+   "fin": 21.76
+  },
+  {
+   "palabra": "dibujaras",
+   "inicio": 21.8,
+   "fin": 22.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.4,
+   "fin": 22.48
+  },
+  {
+   "palabra": "órbita",
+   "inicio": 22.56,
+   "fin": 22.88
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.92,
+   "fin": 22.96
+  },
+  {
+   "palabra": "una",
+   "inicio": 23.04,
+   "fin": 23.2
+  },
+  {
+   "palabra": "hoja,",
+   "inicio": 23.28,
+   "fin": 23.84
+  },
+  {
+   "palabra": "no",
+   "inicio": 23.92,
+   "fin": 24.08
+  },
+  {
+   "palabra": "podrías",
+   "inicio": 24.2,
+   "fin": 24.56
+  },
+  {
+   "palabra": "distinguirla",
+   "inicio": 24.6,
+   "fin": 25.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.36,
+   "fin": 25.44
+  },
+  {
+   "palabra": "un",
+   "inicio": 25.52,
+   "fin": 25.6
+  },
+  {
+   "palabra": "círculo.",
+   "inicio": 25.68,
+   "fin": 26.64
+  }
+ ]
+}

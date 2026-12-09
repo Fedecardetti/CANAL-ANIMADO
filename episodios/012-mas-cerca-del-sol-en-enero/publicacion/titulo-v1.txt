@@ -1,0 +1,37 @@
+EPISODIO 012 — TÍTULO Y PORTADA v1
+Estado: aprobado el 2026-12-09 («Sí, apruebo»). Nada publicado.
+
+TÍTULO ELEGIDO
+2 de enero: más cerca del Sol… ¿y hace frío?
+
+PORTADA
+../portada/012-mas-cerca-del-sol-en-enero-portada-v1.png (1280×720, PNG, 665 KB)
+Composición Ep012-Portada-v1 → src/episodios/012-mas-cerca-del-sol-en-enero/v1/Portada.tsx
+La Tierra torcida, con su eje y la «N» a la vista: la mitad norte nevada (blanco y celeste) y la mitad sur en
+verano (ámbar), con América de frente. El Sol grande, cortado arriba a la izquierda. Ajo, con su lupa y guiñando un
+ojo, contesta en un globo Crema: «¿DISTANCIA?» en Noche y «NO» en Coral, grande. Abajo a la derecha queda vacío,
+donde YouTube pone la duración. Se probó achicada a 246×138 y 168×94: «¿DISTANCIA? NO», las dos mitades de la
+Tierra y Ajo se siguen leyendo.
+
+TÍTULO Y PORTADA COMO CONJUNTO
+El título plantea la contradicción (más cerca del Sol y frío) y la portada adelanta media respuesta: no es la
+distancia. Lo que sí decide (la inclinación) se ve en la imagen sin decirlo. No repiten palabras; la portada
+tiene dos.
+
+Se revisaron diez títulos con .claude/skills/yt-package/title.py (ver titulos-candidatos-v1.txt).
+Los tres mejores:
+1. 2 de enero: más cerca del Sol… ¿y hace frío? — 44 caracteres, 98/100 (100/100 junto con la portada). Elegido:
+   tiene fecha y una pregunta abierta. En el celular se corta en «¿y hace…», pero «más cerca del Sol» se ve.
+   Habla desde el norte (enero frío), donde vive la mayoría del público hispanohablante; para el sur la pregunta
+   también funciona, porque el video contesta desde los dos lados.
+2. La distancia al Sol no decide el verano — 39 caracteres, 90/100. Entra entero en el celular, pero sin fecha ni
+   número y regala la respuesta.
+3. Navidad con calor o con nieve: ¿de qué depende? — 47 caracteres, 80/100. Neutro entre hemisferios y de
+   temporada, pero sin fecha ni número y se corta en el celular.
+Se descartó «El 2 de enero estás más cerca del Sol que nunca» (94/100): «que nunca» es falso, el perihelio se repite
+todos los años.
+Los puntajes son comprobaciones mecánicas de una herramienta en inglés (no reconoce «enero» como fecha); no
+predicen visitas.
+
+ANTES DE PUBLICAR
+Publicarlo antes del 2 de enero de 2027 (perihelio), idealmente cerca del solsticio del 21 de diciembre.

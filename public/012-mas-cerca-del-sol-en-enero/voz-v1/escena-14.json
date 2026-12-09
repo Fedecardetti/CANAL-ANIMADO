@@ -1,0 +1,342 @@
+{
+ "escena": 14,
+ "nombre": "¿Y si la Tierra estuviera derecha?",
+ "texto": "¿Y si la Tierra estuviera derecha, sin inclinación? Entonces casi no habría estaciones. Cada lugar recibiría la luz con el mismo ángulo todo el año, y los días durarían unas doce horas en todo el planeta. Lo único que cambiaría sería ese siete por ciento de la distancia. Sin solsticios, sin Navidad con calor ni con nieve: en cada ciudad, casi el mismo clima todo el año.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "si",
+   "inicio": 0.16,
+   "fin": 0.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.28,
+   "fin": 0.32
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 0.4,
+   "fin": 0.64
+  },
+  {
+   "palabra": "estuviera",
+   "inicio": 0.72,
+   "fin": 1.2
+  },
+  {
+   "palabra": "derecha,",
+   "inicio": 1.32,
+   "fin": 2
+  },
+  {
+   "palabra": "sin",
+   "inicio": 2.08,
+   "fin": 2.24
+  },
+  {
+   "palabra": "inclinación?",
+   "inicio": 2.32,
+   "fin": 2.96
+  },
+  {
+   "palabra": "Entonces",
+   "inicio": 3.44,
+   "fin": 4
+  },
+  {
+   "palabra": "casi",
+   "inicio": 4.08,
+   "fin": 4.4
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.48,
+   "fin": 4.64
+  },
+  {
+   "palabra": "habría",
+   "inicio": 4.72,
+   "fin": 5.04
+  },
+  {
+   "palabra": "estaciones.",
+   "inicio": 5.12,
+   "fin": 5.76
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 6.16,
+   "fin": 6.4
+  },
+  {
+   "palabra": "lugar",
+   "inicio": 6.44,
+   "fin": 6.8
+  },
+  {
+   "palabra": "recibiría",
+   "inicio": 6.88,
+   "fin": 7.52
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.56,
+   "fin": 7.6
+  },
+  {
+   "palabra": "luz",
+   "inicio": 7.68,
+   "fin": 7.92
+  },
+  {
+   "palabra": "con",
+   "inicio": 8,
+   "fin": 8.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.16,
+   "fin": 8.24
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 8.32,
+   "fin": 8.64
+  },
+  {
+   "palabra": "ángulo",
+   "inicio": 8.72,
+   "fin": 9.04
+  },
+  {
+   "palabra": "todo",
+   "inicio": 9.2,
+   "fin": 9.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.6,
+   "fin": 9.68
+  },
+  {
+   "palabra": "año,",
+   "inicio": 9.76,
+   "fin": 10.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.4,
+   "fin": 10.48
+  },
+  {
+   "palabra": "los",
+   "inicio": 10.56,
+   "fin": 10.64
+  },
+  {
+   "palabra": "días",
+   "inicio": 10.72,
+   "fin": 11.04
+  },
+  {
+   "palabra": "durarían",
+   "inicio": 11.12,
+   "fin": 11.52
+  },
+  {
+   "palabra": "unas",
+   "inicio": 11.68,
+   "fin": 11.84
+  },
+  {
+   "palabra": "doce",
+   "inicio": 11.92,
+   "fin": 12.16
+  },
+  {
+   "palabra": "horas",
+   "inicio": 12.24,
+   "fin": 12.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.56,
+   "fin": 12.72
+  },
+  {
+   "palabra": "todo",
+   "inicio": 12.8,
+   "fin": 12.96
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.04,
+   "fin": 13.12
+  },
+  {
+   "palabra": "planeta.",
+   "inicio": 13.24,
+   "fin": 13.68
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 14.16,
+   "fin": 14.32
+  },
+  {
+   "palabra": "único",
+   "inicio": 14.4,
+   "fin": 14.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.72,
+   "fin": 14.8
+  },
+  {
+   "palabra": "cambiaría",
+   "inicio": 14.84,
+   "fin": 15.36
+  },
+  {
+   "palabra": "sería",
+   "inicio": 15.44,
+   "fin": 15.76
+  },
+  {
+   "palabra": "ese",
+   "inicio": 15.88,
+   "fin": 16
+  },
+  {
+   "palabra": "siete",
+   "inicio": 16.16,
+   "fin": 16.4
+  },
+  {
+   "palabra": "por",
+   "inicio": 16.56,
+   "fin": 16.72
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 16.8,
+   "fin": 17.04
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.12,
+   "fin": 17.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.24,
+   "fin": 17.28
+  },
+  {
+   "palabra": "distancia.",
+   "inicio": 17.36,
+   "fin": 18.2
+  },
+  {
+   "palabra": "Sin",
+   "inicio": 18.48,
+   "fin": 18.64
+  },
+  {
+   "palabra": "solsticios,",
+   "inicio": 18.72,
+   "fin": 19.76
+  },
+  {
+   "palabra": "sin",
+   "inicio": 19.84,
+   "fin": 20
+  },
+  {
+   "palabra": "Navidad",
+   "inicio": 20.12,
+   "fin": 20.48
+  },
+  {
+   "palabra": "con",
+   "inicio": 20.56,
+   "fin": 20.64
+  },
+  {
+   "palabra": "calor",
+   "inicio": 20.72,
+   "fin": 21.12
+  },
+  {
+   "palabra": "ni",
+   "inicio": 21.2,
+   "fin": 21.28
+  },
+  {
+   "palabra": "con",
+   "inicio": 21.36,
+   "fin": 21.44
+  },
+  {
+   "palabra": "nieve:",
+   "inicio": 21.52,
+   "fin": 22.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.32,
+   "fin": 22.48
+  },
+  {
+   "palabra": "cada",
+   "inicio": 22.56,
+   "fin": 22.72
+  },
+  {
+   "palabra": "ciudad,",
+   "inicio": 22.88,
+   "fin": 23.44
+  },
+  {
+   "palabra": "casi",
+   "inicio": 23.48,
+   "fin": 23.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.84,
+   "fin": 23.92
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 24,
+   "fin": 24.32
+  },
+  {
+   "palabra": "clima",
+   "inicio": 24.4,
+   "fin": 24.72
+  },
+  {
+   "palabra": "todo",
+   "inicio": 24.88,
+   "fin": 25.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.2,
+   "fin": 25.28
+  },
+  {
+   "palabra": "año.",
+   "inicio": 25.36,
+   "fin": 25.76
+  }
+ ]
+}

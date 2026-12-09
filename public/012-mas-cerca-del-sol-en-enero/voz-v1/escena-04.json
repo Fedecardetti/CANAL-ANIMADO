@@ -1,0 +1,352 @@
+{
+ "escena": 4,
+ "nombre": "La prueba",
+ "texto": "Y aquí está la prueba de que la distancia no es la respuesta. Si las estaciones dependieran de qué tan cerca está el Sol, toda la Tierra tendría verano al mismo tiempo: en enero. Pero en enero, Argentina, Chile y Uruguay están en verano, y México, España y Estados Unidos, en invierno. El mismo planeta, a la misma distancia, con dos estaciones opuestas. Algo más tiene que estar pasando.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 0.16,
+   "fin": 0.36
+  },
+  {
+   "palabra": "está",
+   "inicio": 0.4,
+   "fin": 0.68
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "prueba",
+   "inicio": 0.88,
+   "fin": 1.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.28,
+   "fin": 1.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.4,
+   "fin": 1.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.48,
+   "fin": 1.52
+  },
+  {
+   "palabra": "distancia",
+   "inicio": 1.6,
+   "fin": 2.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 2.32,
+   "fin": 2.48
+  },
+  {
+   "palabra": "es",
+   "inicio": 2.56,
+   "fin": 2.72
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.76,
+   "fin": 2.8
+  },
+  {
+   "palabra": "respuesta.",
+   "inicio": 2.88,
+   "fin": 4.04
+  },
+  {
+   "palabra": "Si",
+   "inicio": 4.08,
+   "fin": 4.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 4.24,
+   "fin": 4.32
+  },
+  {
+   "palabra": "estaciones",
+   "inicio": 4.4,
+   "fin": 4.88
+  },
+  {
+   "palabra": "dependieran",
+   "inicio": 5.08,
+   "fin": 5.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.6,
+   "fin": 5.68
+  },
+  {
+   "palabra": "qué",
+   "inicio": 5.76,
+   "fin": 5.92
+  },
+  {
+   "palabra": "tan",
+   "inicio": 6.04,
+   "fin": 6.16
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 6.28,
+   "fin": 6.48
+  },
+  {
+   "palabra": "está",
+   "inicio": 6.56,
+   "fin": 6.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.8,
+   "fin": 6.88
+  },
+  {
+   "palabra": "Sol,",
+   "inicio": 6.96,
+   "fin": 7.547
+  },
+  {
+   "palabra": "toda",
+   "inicio": 7.573,
+   "fin": 7.76
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.84,
+   "fin": 7.92
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 8,
+   "fin": 8.32
+  },
+  {
+   "palabra": "tendría",
+   "inicio": 8.36,
+   "fin": 8.72
+  },
+  {
+   "palabra": "verano",
+   "inicio": 8.8,
+   "fin": 9.12
+  },
+  {
+   "palabra": "al",
+   "inicio": 9.2,
+   "fin": 9.28
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 9.32,
+   "fin": 9.68
+  },
+  {
+   "palabra": "tiempo:",
+   "inicio": 9.72,
+   "fin": 10.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.48,
+   "fin": 10.56
+  },
+  {
+   "palabra": "enero.",
+   "inicio": 10.64,
+   "fin": 11.48
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 11.52,
+   "fin": 11.84
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.92,
+   "fin": 12
+  },
+  {
+   "palabra": "enero,",
+   "inicio": 12.16,
+   "fin": 12.6
+  },
+  {
+   "palabra": "Argentina,",
+   "inicio": 12.64,
+   "fin": 13.56
+  },
+  {
+   "palabra": "Chile",
+   "inicio": 13.6,
+   "fin": 14
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.08,
+   "fin": 14.12
+  },
+  {
+   "palabra": "Uruguay",
+   "inicio": 14.16,
+   "fin": 14.8
+  },
+  {
+   "palabra": "están",
+   "inicio": 14.88,
+   "fin": 15.12
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.2,
+   "fin": 15.28
+  },
+  {
+   "palabra": "verano,",
+   "inicio": 15.36,
+   "fin": 16.04
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.08,
+   "fin": 16.16
+  },
+  {
+   "palabra": "México,",
+   "inicio": 16.24,
+   "fin": 16.84
+  },
+  {
+   "palabra": "España",
+   "inicio": 16.88,
+   "fin": 17.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.467,
+   "fin": 17.493
+  },
+  {
+   "palabra": "Estados",
+   "inicio": 17.52,
+   "fin": 17.92
+  },
+  {
+   "palabra": "Unidos,",
+   "inicio": 18,
+   "fin": 18.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.64,
+   "fin": 18.72
+  },
+  {
+   "palabra": "invierno.",
+   "inicio": 18.8,
+   "fin": 19.88
+  },
+  {
+   "palabra": "El",
+   "inicio": 19.92,
+   "fin": 20.08
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 20.12,
+   "fin": 20.48
+  },
+  {
+   "palabra": "planeta,",
+   "inicio": 20.6,
+   "fin": 21.24
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.28,
+   "fin": 21.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.36,
+   "fin": 21.52
+  },
+  {
+   "palabra": "misma",
+   "inicio": 21.64,
+   "fin": 21.92
+  },
+  {
+   "palabra": "distancia,",
+   "inicio": 22.08,
+   "fin": 22.88
+  },
+  {
+   "palabra": "con",
+   "inicio": 22.96,
+   "fin": 23.04
+  },
+  {
+   "palabra": "dos",
+   "inicio": 23.12,
+   "fin": 23.2
+  },
+  {
+   "palabra": "estaciones",
+   "inicio": 23.28,
+   "fin": 23.84
+  },
+  {
+   "palabra": "opuestas.",
+   "inicio": 24,
+   "fin": 25
+  },
+  {
+   "palabra": "Algo",
+   "inicio": 25.04,
+   "fin": 25.36
+  },
+  {
+   "palabra": "más",
+   "inicio": 25.4,
+   "fin": 25.68
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 25.72,
+   "fin": 25.92
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.96,
+   "fin": 26
+  },
+  {
+   "palabra": "estar",
+   "inicio": 26.08,
+   "fin": 26.32
+  },
+  {
+   "palabra": "pasando.",
+   "inicio": 26.4,
+   "fin": 27.44
+  }
+ ]
+}

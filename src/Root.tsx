@@ -12,6 +12,7 @@ import {Episodio008v2} from './episodios/008-repartir-todos-los-regalos/v2/Regis
 import {Episodio009} from './episodios/009-aterrizar-en-saturno/v1/Registro';
 import {Episodio010} from './episodios/010-bajar-al-fondo-del-oceano/v1/Registro';
 import {Episodio011} from './episodios/011-medir-un-centimetro/v1/Registro';
+import {Episodio012} from './episodios/012-mas-cerca-del-sol-en-enero/v1/Registro';
 import {Portada001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Portada';
 import {Short001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Short';
 import {Episodio001ShortsV2} from './episodios/001-si-la-tierra-dejara-de-girar/v2/Registro';
@@ -68,6 +69,8 @@ export const RemotionRoot: React.FC = () => {
       <Episodio009 />
       <Episodio010 />
       <Episodio011 />
+      {/* Ep012 v1 · "2 de enero: más cerca del Sol… ¿y hace frío?" (borrador): 16 escenas + pantalla final */}
+      <Episodio012 />
       {/* 000 · Prueba del canal (ensayo técnico, no se publica) */}
 
       {/* Canal · propuestas de personaje y paleta (lámina fija) */}

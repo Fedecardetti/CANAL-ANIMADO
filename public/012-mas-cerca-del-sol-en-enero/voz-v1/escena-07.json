@@ -1,0 +1,422 @@
+{
+ "escena": 7,
+ "nombre": "Días largos, días cortos",
+ "texto": "Y se suma un segundo efecto: la duración del día. Cuando tu mitad del planeta está inclinada hacia el Sol, el Sol sale antes y se pone después. En Buenos Aires, el día más largo del año dura casi catorce horas y media. El más corto, menos de diez. Más horas calentando y menos horas de noche para enfriarse. Y cuanto más lejos del ecuador, más extremo: en Ushuaia, en diciembre, hay luz más de diecisiete horas. En junio, poco más de siete.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "se",
+   "inicio": 0.16,
+   "fin": 0.24
+  },
+  {
+   "palabra": "suma",
+   "inicio": 0.32,
+   "fin": 0.56
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.64,
+   "fin": 0.72
+  },
+  {
+   "palabra": "segundo",
+   "inicio": 0.84,
+   "fin": 1.2
+  },
+  {
+   "palabra": "efecto:",
+   "inicio": 1.32,
+   "fin": 2.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.16,
+   "fin": 2.24
+  },
+  {
+   "palabra": "duración",
+   "inicio": 2.32,
+   "fin": 2.88
+  },
+  {
+   "palabra": "del",
+   "inicio": 2.96,
+   "fin": 3.12
+  },
+  {
+   "palabra": "día.",
+   "inicio": 3.56,
+   "fin": 4.027
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 4.053,
+   "fin": 4.24
+  },
+  {
+   "palabra": "tu",
+   "inicio": 4.32,
+   "fin": 4.4
+  },
+  {
+   "palabra": "mitad",
+   "inicio": 4.52,
+   "fin": 4.72
+  },
+  {
+   "palabra": "del",
+   "inicio": 4.8,
+   "fin": 4.88
+  },
+  {
+   "palabra": "planeta",
+   "inicio": 4.96,
+   "fin": 5.36
+  },
+  {
+   "palabra": "está",
+   "inicio": 5.48,
+   "fin": 5.64
+  },
+  {
+   "palabra": "inclinada",
+   "inicio": 5.68,
+   "fin": 6.24
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 6.32,
+   "fin": 6.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.56,
+   "fin": 6.64
+  },
+  {
+   "palabra": "Sol,",
+   "inicio": 6.92,
+   "fin": 7.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.28,
+   "fin": 7.44
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 7.6,
+   "fin": 7.76
+  },
+  {
+   "palabra": "sale",
+   "inicio": 7.92,
+   "fin": 8.08
+  },
+  {
+   "palabra": "antes",
+   "inicio": 8.16,
+   "fin": 8.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.68,
+   "fin": 8.72
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.8,
+   "fin": 8.96
+  },
+  {
+   "palabra": "pone",
+   "inicio": 9.08,
+   "fin": 9.2
+  },
+  {
+   "palabra": "después.",
+   "inicio": 9.32,
+   "fin": 10.36
+  },
+  {
+   "palabra": "En",
+   "inicio": 10.4,
+   "fin": 10.48
+  },
+  {
+   "palabra": "Buenos",
+   "inicio": 10.52,
+   "fin": 10.8
+  },
+  {
+   "palabra": "Aires,",
+   "inicio": 10.88,
+   "fin": 11.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.44,
+   "fin": 11.52
+  },
+  {
+   "palabra": "día",
+   "inicio": 11.6,
+   "fin": 11.84
+  },
+  {
+   "palabra": "más",
+   "inicio": 11.88,
+   "fin": 12.16
+  },
+  {
+   "palabra": "largo",
+   "inicio": 12.2,
+   "fin": 12.48
+  },
+  {
+   "palabra": "del",
+   "inicio": 12.56,
+   "fin": 12.64
+  },
+  {
+   "palabra": "año",
+   "inicio": 12.72,
+   "fin": 12.96
+  },
+  {
+   "palabra": "dura",
+   "inicio": 13,
+   "fin": 13.28
+  },
+  {
+   "palabra": "casi",
+   "inicio": 13.32,
+   "fin": 13.6
+  },
+  {
+   "palabra": "catorce",
+   "inicio": 13.68,
+   "fin": 14.32
+  },
+  {
+   "palabra": "horas",
+   "inicio": 14.4,
+   "fin": 14.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.68,
+   "fin": 14.72
+  },
+  {
+   "palabra": "media.",
+   "inicio": 15.12,
+   "fin": 15.56
+  },
+  {
+   "palabra": "El",
+   "inicio": 15.6,
+   "fin": 15.68
+  },
+  {
+   "palabra": "más",
+   "inicio": 15.76,
+   "fin": 15.92
+  },
+  {
+   "palabra": "corto,",
+   "inicio": 16,
+   "fin": 16.68
+  },
+  {
+   "palabra": "menos",
+   "inicio": 16.72,
+   "fin": 16.96
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.04,
+   "fin": 17.12
+  },
+  {
+   "palabra": "diez.",
+   "inicio": 17.24,
+   "fin": 18.12
+  },
+  {
+   "palabra": "Más",
+   "inicio": 18.16,
+   "fin": 18.4
+  },
+  {
+   "palabra": "horas",
+   "inicio": 18.48,
+   "fin": 18.64
+  },
+  {
+   "palabra": "calentando",
+   "inicio": 18.72,
+   "fin": 19.6
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.68,
+   "fin": 19.76
+  },
+  {
+   "palabra": "menos",
+   "inicio": 19.88,
+   "fin": 20.16
+  },
+  {
+   "palabra": "horas",
+   "inicio": 20.24,
+   "fin": 20.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.48,
+   "fin": 20.56
+  },
+  {
+   "palabra": "noche",
+   "inicio": 20.64,
+   "fin": 20.88
+  },
+  {
+   "palabra": "para",
+   "inicio": 20.96,
+   "fin": 21.04
+  },
+  {
+   "palabra": "enfriarse.",
+   "inicio": 21.12,
+   "fin": 22.373
+  },
+  {
+   "palabra": "Y",
+   "inicio": 22.427,
+   "fin": 22.48
+  },
+  {
+   "palabra": "cuanto",
+   "inicio": 22.52,
+   "fin": 22.88
+  },
+  {
+   "palabra": "más",
+   "inicio": 22.92,
+   "fin": 23.12
+  },
+  {
+   "palabra": "lejos",
+   "inicio": 23.2,
+   "fin": 23.52
+  },
+  {
+   "palabra": "del",
+   "inicio": 23.56,
+   "fin": 23.6
+  },
+  {
+   "palabra": "ecuador,",
+   "inicio": 23.68,
+   "fin": 24.36
+  },
+  {
+   "palabra": "más",
+   "inicio": 24.4,
+   "fin": 24.64
+  },
+  {
+   "palabra": "extremo:",
+   "inicio": 24.76,
+   "fin": 25.64
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.68,
+   "fin": 25.76
+  },
+  {
+   "palabra": "Ushuaia,",
+   "inicio": 25.84,
+   "fin": 26.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.56,
+   "fin": 26.64
+  },
+  {
+   "palabra": "diciembre,",
+   "inicio": 26.68,
+   "fin": 27.48
+  },
+  {
+   "palabra": "hay",
+   "inicio": 27.52,
+   "fin": 27.6
+  },
+  {
+   "palabra": "luz",
+   "inicio": 27.68,
+   "fin": 27.92
+  },
+  {
+   "palabra": "más",
+   "inicio": 28,
+   "fin": 28.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.24,
+   "fin": 28.32
+  },
+  {
+   "palabra": "diecisiete",
+   "inicio": 28.4,
+   "fin": 29.2
+  },
+  {
+   "palabra": "horas.",
+   "inicio": 29.28,
+   "fin": 30.04
+  },
+  {
+   "palabra": "En",
+   "inicio": 30.08,
+   "fin": 30.24
+  },
+  {
+   "palabra": "junio,",
+   "inicio": 30.32,
+   "fin": 30.92
+  },
+  {
+   "palabra": "poco",
+   "inicio": 30.96,
+   "fin": 31.2
+  },
+  {
+   "palabra": "más",
+   "inicio": 31.28,
+   "fin": 31.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.52,
+   "fin": 31.6
+  },
+  {
+   "palabra": "siete.",
+   "inicio": 31.68,
+   "fin": 32.64
+  }
+ ]
+}

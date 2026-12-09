@@ -1,0 +1,172 @@
+{
+ "escena": 1,
+ "nombre": "Gancho",
+ "texto": "Nunca vas a sentir el día en que la Tierra pasa más cerca del Sol. Es el dos de enero. Y ese día, medio planeta va a estar en pleno invierno. ¿Por qué?",
+ "palabras": [
+  {
+   "palabra": "Nunca",
+   "inicio": 0,
+   "fin": 0.4
+  },
+  {
+   "palabra": "vas",
+   "inicio": 0.48,
+   "fin": 0.56
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.6,
+   "fin": 0.64
+  },
+  {
+   "palabra": "sentir",
+   "inicio": 0.76,
+   "fin": 1.04
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.08,
+   "fin": 1.12
+  },
+  {
+   "palabra": "día",
+   "inicio": 1.2,
+   "fin": 1.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.48,
+   "fin": 1.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.6,
+   "fin": 1.68
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.72,
+   "fin": 1.76
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 1.84,
+   "fin": 2.16
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 2.24,
+   "fin": 2.48
+  },
+  {
+   "palabra": "más",
+   "inicio": 2.64,
+   "fin": 2.88
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 3,
+   "fin": 3.2
+  },
+  {
+   "palabra": "del",
+   "inicio": 3.28,
+   "fin": 3.36
+  },
+  {
+   "palabra": "Sol.",
+   "inicio": 3.52,
+   "fin": 4
+  },
+  {
+   "palabra": "Es",
+   "inicio": 4.24,
+   "fin": 4.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.48,
+   "fin": 4.56
+  },
+  {
+   "palabra": "dos",
+   "inicio": 4.72,
+   "fin": 4.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.96,
+   "fin": 5.04
+  },
+  {
+   "palabra": "enero.",
+   "inicio": 5.12,
+   "fin": 5.52
+  },
+  {
+   "palabra": "Y",
+   "inicio": 6,
+   "fin": 6.08
+  },
+  {
+   "palabra": "ese",
+   "inicio": 6.16,
+   "fin": 6.32
+  },
+  {
+   "palabra": "día,",
+   "inicio": 6.4,
+   "fin": 6.96
+  },
+  {
+   "palabra": "medio",
+   "inicio": 7.12,
+   "fin": 7.36
+  },
+  {
+   "palabra": "planeta",
+   "inicio": 7.44,
+   "fin": 7.92
+  },
+  {
+   "palabra": "va",
+   "inicio": 8,
+   "fin": 8.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.107,
+   "fin": 8.133
+  },
+  {
+   "palabra": "estar",
+   "inicio": 8.16,
+   "fin": 8.4
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.48,
+   "fin": 8.64
+  },
+  {
+   "palabra": "pleno",
+   "inicio": 8.72,
+   "fin": 9.04
+  },
+  {
+   "palabra": "invierno.",
+   "inicio": 9.12,
+   "fin": 9.84
+  },
+  {
+   "palabra": "¿Por",
+   "inicio": 10.08,
+   "fin": 10.24
+  },
+  {
+   "palabra": "qué?",
+   "inicio": 10.32,
+   "fin": 10.72
+  }
+ ]
+}

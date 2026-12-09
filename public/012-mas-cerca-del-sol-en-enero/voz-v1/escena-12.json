@@ -1,0 +1,482 @@
+{
+ "escena": 12,
+ "nombre": "¿La distancia no hace nada?",
+ "texto": "Entonces, ¿la distancia no hace nada? Algo hace. La luz del Sol se debilita con el cuadrado de la distancia, así que en enero nos llega cerca de un siete por ciento más de luz que en julio. Y hay otro detalle: cuando está más cerca del Sol, la Tierra va más rápido, casi un kilómetro por segundo más. Por eso pasa menos tiempo en esa parte de la órbita. Resultado: en el sur, el verano dura casi cinco días menos que el invierno. Un verano con un poco más de luz… pero más corto.",
+ "palabras": [
+  {
+   "palabra": "Entonces,",
+   "inicio": 0,
+   "fin": 0.88
+  },
+  {
+   "palabra": "¿la",
+   "inicio": 0.96,
+   "fin": 1.04
+  },
+  {
+   "palabra": "distancia",
+   "inicio": 1.12,
+   "fin": 1.68
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.76,
+   "fin": 1.84
+  },
+  {
+   "palabra": "hace",
+   "inicio": 1.92,
+   "fin": 2.16
+  },
+  {
+   "palabra": "nada?",
+   "inicio": 2.2,
+   "fin": 3.04
+  },
+  {
+   "palabra": "Algo",
+   "inicio": 3.12,
+   "fin": 3.36
+  },
+  {
+   "palabra": "hace.",
+   "inicio": 3.44,
+   "fin": 4.24
+  },
+  {
+   "palabra": "La",
+   "inicio": 4.32,
+   "fin": 4.4
+  },
+  {
+   "palabra": "luz",
+   "inicio": 4.44,
+   "fin": 4.56
+  },
+  {
+   "palabra": "del",
+   "inicio": 4.64,
+   "fin": 4.8
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 4.92,
+   "fin": 5.04
+  },
+  {
+   "palabra": "se",
+   "inicio": 5.12,
+   "fin": 5.2
+  },
+  {
+   "palabra": "debilita",
+   "inicio": 5.28,
+   "fin": 5.76
+  },
+  {
+   "palabra": "con",
+   "inicio": 5.84,
+   "fin": 5.92
+  },
+  {
+   "palabra": "el",
+   "inicio": 6,
+   "fin": 6.08
+  },
+  {
+   "palabra": "cuadrado",
+   "inicio": 6.16,
+   "fin": 6.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.68,
+   "fin": 6.72
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.76,
+   "fin": 6.8
+  },
+  {
+   "palabra": "distancia,",
+   "inicio": 6.88,
+   "fin": 7.76
+  },
+  {
+   "palabra": "así",
+   "inicio": 7.84,
+   "fin": 8.08
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.16,
+   "fin": 8.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.28,
+   "fin": 8.32
+  },
+  {
+   "palabra": "enero",
+   "inicio": 8.4,
+   "fin": 8.88
+  },
+  {
+   "palabra": "nos",
+   "inicio": 8.96,
+   "fin": 9.04
+  },
+  {
+   "palabra": "llega",
+   "inicio": 9.12,
+   "fin": 9.36
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 9.44,
+   "fin": 9.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.76,
+   "fin": 9.84
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.92,
+   "fin": 10
+  },
+  {
+   "palabra": "siete",
+   "inicio": 10.08,
+   "fin": 10.32
+  },
+  {
+   "palabra": "por",
+   "inicio": 10.4,
+   "fin": 10.56
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 10.64,
+   "fin": 10.88
+  },
+  {
+   "palabra": "más",
+   "inicio": 11.04,
+   "fin": 11.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.32,
+   "fin": 11.36
+  },
+  {
+   "palabra": "luz",
+   "inicio": 11.44,
+   "fin": 11.68
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.76,
+   "fin": 11.84
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.92,
+   "fin": 12
+  },
+  {
+   "palabra": "julio.",
+   "inicio": 12.08,
+   "fin": 13.08
+  },
+  {
+   "palabra": "Y",
+   "inicio": 13.12,
+   "fin": 13.16
+  },
+  {
+   "palabra": "hay",
+   "inicio": 13.2,
+   "fin": 13.36
+  },
+  {
+   "palabra": "otro",
+   "inicio": 13.44,
+   "fin": 13.6
+  },
+  {
+   "palabra": "detalle:",
+   "inicio": 13.68,
+   "fin": 14.6
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 14.64,
+   "fin": 14.88
+  },
+  {
+   "palabra": "está",
+   "inicio": 14.96,
+   "fin": 15.2
+  },
+  {
+   "palabra": "más",
+   "inicio": 15.24,
+   "fin": 15.44
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 15.52,
+   "fin": 15.76
+  },
+  {
+   "palabra": "del",
+   "inicio": 15.84,
+   "fin": 15.92
+  },
+  {
+   "palabra": "Sol,",
+   "inicio": 16,
+   "fin": 16.533
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.587,
+   "fin": 16.64
+  },
+  {
+   "palabra": "Tierra",
+   "inicio": 16.72,
+   "fin": 17.04
+  },
+  {
+   "palabra": "va",
+   "inicio": 17.12,
+   "fin": 17.28
+  },
+  {
+   "palabra": "más",
+   "inicio": 17.36,
+   "fin": 17.6
+  },
+  {
+   "palabra": "rápido,",
+   "inicio": 17.68,
+   "fin": 18.44
+  },
+  {
+   "palabra": "casi",
+   "inicio": 18.48,
+   "fin": 18.8
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.88,
+   "fin": 18.96
+  },
+  {
+   "palabra": "kilómetro",
+   "inicio": 19.08,
+   "fin": 19.52
+  },
+  {
+   "palabra": "por",
+   "inicio": 19.6,
+   "fin": 19.68
+  },
+  {
+   "palabra": "segundo",
+   "inicio": 19.76,
+   "fin": 20.24
+  },
+  {
+   "palabra": "más.",
+   "inicio": 20.28,
+   "fin": 21.067
+  },
+  {
+   "palabra": "Por",
+   "inicio": 21.093,
+   "fin": 21.12
+  },
+  {
+   "palabra": "eso",
+   "inicio": 21.2,
+   "fin": 21.52
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 21.56,
+   "fin": 21.84
+  },
+  {
+   "palabra": "menos",
+   "inicio": 21.92,
+   "fin": 22.24
+  },
+  {
+   "palabra": "tiempo",
+   "inicio": 22.28,
+   "fin": 22.56
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.64,
+   "fin": 22.72
+  },
+  {
+   "palabra": "esa",
+   "inicio": 22.88,
+   "fin": 23.04
+  },
+  {
+   "palabra": "parte",
+   "inicio": 23.16,
+   "fin": 23.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.4,
+   "fin": 23.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.52,
+   "fin": 23.6
+  },
+  {
+   "palabra": "órbita.",
+   "inicio": 23.68,
+   "fin": 24.6
+  },
+  {
+   "palabra": "Resultado:",
+   "inicio": 24.64,
+   "fin": 25.707
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.733,
+   "fin": 25.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.84,
+   "fin": 25.92
+  },
+  {
+   "palabra": "sur,",
+   "inicio": 26,
+   "fin": 26.427
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.453,
+   "fin": 26.48
+  },
+  {
+   "palabra": "verano",
+   "inicio": 26.56,
+   "fin": 26.88
+  },
+  {
+   "palabra": "dura",
+   "inicio": 26.92,
+   "fin": 27.2
+  },
+  {
+   "palabra": "casi",
+   "inicio": 27.24,
+   "fin": 27.52
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 27.6,
+   "fin": 28
+  },
+  {
+   "palabra": "días",
+   "inicio": 28.04,
+   "fin": 28.32
+  },
+  {
+   "palabra": "menos",
+   "inicio": 28.4,
+   "fin": 28.72
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.8,
+   "fin": 28.88
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.92,
+   "fin": 28.96
+  },
+  {
+   "palabra": "invierno.",
+   "inicio": 29.04,
+   "fin": 30.08
+  },
+  {
+   "palabra": "Un",
+   "inicio": 30.16,
+   "fin": 30.24
+  },
+  {
+   "palabra": "verano",
+   "inicio": 30.32,
+   "fin": 30.64
+  },
+  {
+   "palabra": "con",
+   "inicio": 30.72,
+   "fin": 30.8
+  },
+  {
+   "palabra": "un",
+   "inicio": 30.88,
+   "fin": 31.04
+  },
+  {
+   "palabra": "poco",
+   "inicio": 31.08,
+   "fin": 31.36
+  },
+  {
+   "palabra": "más",
+   "inicio": 31.4,
+   "fin": 31.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.64,
+   "fin": 31.68
+  },
+  {
+   "palabra": "luz…",
+   "inicio": 31.76,
+   "fin": 32.44
+  },
+  {
+   "palabra": "pero",
+   "inicio": 32.48,
+   "fin": 32.8
+  },
+  {
+   "palabra": "más",
+   "inicio": 32.84,
+   "fin": 33.04
+  },
+  {
+   "palabra": "corto.",
+   "inicio": 33.12,
+   "fin": 34.08
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "escena": 13,
+ "nombre": "Un planeta acostado",
+ "texto": "Para ver cuánto manda la inclinación, mira a Urano. Su eje está inclinado casi noventa y ocho grados: el planeta gira prácticamente acostado. Una vuelta al Sol le lleva ochenta y cuatro años. Y durante casi un cuarto de ese tiempo, el Sol le da de frente a uno de sus polos, mientras la otra mitad del planeta pasa un invierno oscuro de veintiún años. Imagina esperar veintiún años para volver a ver el Sol.",
+ "palabras": [
+  {
+   "palabra": "Para",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "ver",
+   "inicio": 0.24,
+   "fin": 0.48
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 0.56,
+   "fin": 0.88
+  },
+  {
+   "palabra": "manda",
+   "inicio": 0.96,
+   "fin": 1.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.24,
+   "fin": 1.28
+  },
+  {
+   "palabra": "inclinación,",
+   "inicio": 1.36,
+   "fin": 2.32
+  },
+  {
+   "palabra": "mira",
+   "inicio": 2.4,
+   "fin": 2.72
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.8,
+   "fin": 2.88
+  },
+  {
+   "palabra": "Urano.",
+   "inicio": 2.96,
+   "fin": 3.88
+  },
+  {
+   "palabra": "Su",
+   "inicio": 3.92,
+   "fin": 4.08
+  },
+  {
+   "palabra": "eje",
+   "inicio": 4.16,
+   "fin": 4.4
+  },
+  {
+   "palabra": "está",
+   "inicio": 4.48,
+   "fin": 4.64
+  },
+  {
+   "palabra": "inclinado",
+   "inicio": 4.72,
+   "fin": 5.28
+  },
+  {
+   "palabra": "casi",
+   "inicio": 5.32,
+   "fin": 5.6
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 5.68,
+   "fin": 6.08
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.12,
+   "fin": 6.16
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 6.24,
+   "fin": 6.4
+  },
+  {
+   "palabra": "grados:",
+   "inicio": 6.48,
+   "fin": 7.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.52,
+   "fin": 7.6
+  },
+  {
+   "palabra": "planeta",
+   "inicio": 7.72,
+   "fin": 8.08
+  },
+  {
+   "palabra": "gira",
+   "inicio": 8.12,
+   "fin": 8.4
+  },
+  {
+   "palabra": "prácticamente",
+   "inicio": 8.48,
+   "fin": 9.2
+  },
+  {
+   "palabra": "acostado.",
+   "inicio": 9.28,
+   "fin": 10.52
+  },
+  {
+   "palabra": "Una",
+   "inicio": 10.56,
+   "fin": 10.8
+  },
+  {
+   "palabra": "vuelta",
+   "inicio": 10.84,
+   "fin": 11.12
+  },
+  {
+   "palabra": "al",
+   "inicio": 11.2,
+   "fin": 11.36
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 11.52,
+   "fin": 11.68
+  },
+  {
+   "palabra": "le",
+   "inicio": 11.76,
+   "fin": 11.84
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 11.92,
+   "fin": 12.2
+  },
+  {
+   "palabra": "ochenta",
+   "inicio": 12.24,
+   "fin": 12.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.72,
+   "fin": 12.8
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 12.88,
+   "fin": 13.2
+  },
+  {
+   "palabra": "años.",
+   "inicio": 13.28,
+   "fin": 14.28
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.32,
+   "fin": 14.36
+  },
+  {
+   "palabra": "durante",
+   "inicio": 14.4,
+   "fin": 14.8
+  },
+  {
+   "palabra": "casi",
+   "inicio": 14.84,
+   "fin": 15.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 15.2,
+   "fin": 15.28
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 15.36,
+   "fin": 15.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.76,
+   "fin": 15.84
+  },
+  {
+   "palabra": "ese",
+   "inicio": 15.96,
+   "fin": 16.08
+  },
+  {
+   "palabra": "tiempo,",
+   "inicio": 16.16,
+   "fin": 16.84
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.88,
+   "fin": 17.04
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 17.16,
+   "fin": 17.28
+  },
+  {
+   "palabra": "le",
+   "inicio": 17.32,
+   "fin": 17.36
+  },
+  {
+   "palabra": "da",
+   "inicio": 17.44,
+   "fin": 17.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.6,
+   "fin": 17.68
+  },
+  {
+   "palabra": "frente",
+   "inicio": 17.76,
+   "fin": 18.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.16,
+   "fin": 18.2
+  },
+  {
+   "palabra": "uno",
+   "inicio": 18.24,
+   "fin": 18.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.48,
+   "fin": 18.56
+  },
+  {
+   "palabra": "sus",
+   "inicio": 18.64,
+   "fin": 18.72
+  },
+  {
+   "palabra": "polos,",
+   "inicio": 18.8,
+   "fin": 19.547
+  },
+  {
+   "palabra": "mientras",
+   "inicio": 19.573,
+   "fin": 19.92
+  },
+  {
+   "palabra": "la",
+   "inicio": 20,
+   "fin": 20.08
+  },
+  {
+   "palabra": "otra",
+   "inicio": 20.16,
+   "fin": 20.32
+  },
+  {
+   "palabra": "mitad",
+   "inicio": 20.4,
+   "fin": 20.72
+  },
+  {
+   "palabra": "del",
+   "inicio": 20.8,
+   "fin": 20.88
+  },
+  {
+   "palabra": "planeta",
+   "inicio": 21,
+   "fin": 21.52
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 21.56,
+   "fin": 21.76
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.84,
+   "fin": 21.92
+  },
+  {
+   "palabra": "invierno",
+   "inicio": 22,
+   "fin": 22.4
+  },
+  {
+   "palabra": "oscuro",
+   "inicio": 22.56,
+   "fin": 22.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.96,
+   "fin": 23.04
+  },
+  {
+   "palabra": "veintiún",
+   "inicio": 23.12,
+   "fin": 23.76
+  },
+  {
+   "palabra": "años.",
+   "inicio": 23.84,
+   "fin": 24.84
+  },
+  {
+   "palabra": "Imagina",
+   "inicio": 24.88,
+   "fin": 25.36
+  },
+  {
+   "palabra": "esperar",
+   "inicio": 25.52,
+   "fin": 25.84
+  },
+  {
+   "palabra": "veintiún",
+   "inicio": 25.88,
+   "fin": 26.48
+  },
+  {
+   "palabra": "años",
+   "inicio": 26.56,
+   "fin": 26.88
+  },
+  {
+   "palabra": "para",
+   "inicio": 27,
+   "fin": 27.12
+  },
+  {
+   "palabra": "volver",
+   "inicio": 27.16,
+   "fin": 27.52
+  },
+  {
+   "palabra": "a",
+   "inicio": 27.56,
+   "fin": 27.6
+  },
+  {
+   "palabra": "ver",
+   "inicio": 27.68,
+   "fin": 27.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.84,
+   "fin": 28
+  },
+  {
+   "palabra": "Sol.",
+   "inicio": 28.44,
+   "fin": 28.96
+  }
+ ]
+}

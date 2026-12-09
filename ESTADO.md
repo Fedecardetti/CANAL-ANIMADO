@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-07 · Lo leen Claude Code y Codex al empezar cada sesión (ver `AGENTS.md`).
+_Última actualización: 2026-12-09 · Lo leen Claude Code, Codex y otros asistentes al empezar cada sesión (ver `AGENTS.md`).
 Las reglas del canal están en `CLAUDE.md`; este archivo solo dice dónde estamos._
 
 ## En una línea
@@ -81,12 +81,43 @@ semana, una pregunta nueva" y eligió el lema **"Tú preguntas, Ajo investiga"**
 
 ## Próxima tarea
 
+**Videos largos 012 (estaciones) y 002 v2 (El Niño): guiones aprobados el 2026-12-09** ("aprobados ambos"), en solo
+lectura. Siguen, preguntando antes porque gastan créditos:
+
+- **012 · "2 de enero: más cerca del Sol… ¿y hace frío?"** (`episodios/012-mas-cerca-del-sol-en-enero/guion/…-guion-v1.md`):
+  **narración v1 generada el 2026-12-09** ("Sí, narrar el 012"): **6:50**, en `public/012-mas-cerca-del-sol-en-enero/voz-v1/`
+  y junta en `episodios/012-mas-cerca-del-sol-en-enero/narracion/012-mas-cerca-del-sol-en-enero-narracion-v1.mp3`.
+  **Aprobada el 2026-12-09** ("Sí, la apruebo"), en solo lectura. **Animación v1 hecha el 2026-12-09** (borrador):
+  `Ep012-Video-v1` en `src/episodios/012-mas-cerca-del-sol-en-enero/v1/`, 16 escenas + pantalla final, **13.312
+  fotogramas = 7:24**, con la música del 001 reutilizada (decisión del usuario el 2026-12-09, "Reutilizar una"; sin
+  gastar créditos; detalle en `episodios/012-mas-cerca-del-sol-en-enero/recursos.md`); revisada con fotogramas de todas
+  las escenas y midiendo el audio, sin MP4 exportado. **Título y portada v1 hechos el 2026-12-09** (borrador):
+  "2 de enero: más cerca del Sol… ¿y hace frío?" + portada "¿DISTANCIA? NO"
+  (`episodios/012-mas-cerca-del-sol-en-enero/portada/…-portada-v1.png`, textos en `publicacion/titulo-v1.txt`),
+  **aprobados el 2026-12-09** ("Sí, apruebo") y en solo lectura. **Sigue: que el usuario mire el video en Studio** y
+  pida cambios o lo apruebe; después exportar. Conviene publicarlo cerca del solsticio (21-dic) y antes del perihelio (2-ene).
+  **El usuario decidió dejarlo por debajo de 8 minutos** el 2026-12-09 ("Dejarlo en 7:26"): sin guion v2 ni pausas
+  largas para llegar a 8:00 (no lleva anuncios en el medio).
+- **002 v2 · El Niño** (`episodios/002-el-nino/guion/002-el-nino-guion-v2.md`): antes de narrar, leer la discusión de la
+  NOAA del **10-dic** y el último comunicado del ENFEN; si cambia alguna cifra del texto aprobado, va a un guion v3.
+  Después: copiar la voz de las 9 escenas que no cambian desde `voz-v1/` (renumeradas) y narrar solo las 7 nuevas
+  (E1, E2, E8, E10, E12, E14, E15; 3.327 caracteres); copiar `src/episodios/002-el-nino/v1/` a `v2/` y registrar
+  `Ep002-Video-v2`.
+- **Créditos:** quedan **18.615** hasta el 2027-01-03. La narración del 012 costó 2.325 (≈ 0,4 por carácter); las 7
+  escenas nuevas de El Niño costarían ≈ 1.330. No alcanzan para música nueva de 8 minutos en los dos videos (≈ 6.000 cada una):
+  la v1 de El Niño usó la música del 001.
+
 **Shorts 009–011 "¿Qué pasaría si…?" (pedidos el 2026-12-08: "ideas de shorts, hazlas").** **Aprobados el
 2026-12-08** ("Apruebo los tres"), exportados y en solo lectura: `episodios/<NNN-slug>/exportado/<NNN-slug>-short-v1.mp4`
 para **009** ¿Y si aterrizaras en Saturno? (0:51,8), **010** ¿Y si bajaras al fondo del océano? (0:43,3) y **011** ¿Y si
 midieras 1 centímetro? (0:48,6). Subtítulos en `subtitulos/` y textos de subida en `publicacion/subida-v1.json`;
 `node subir.mjs <NNN-slug> v1` dice "listo para subir" en los tres. Commit `3a3c162` ("Aprobado: 009 v1, 010 v1 y 011 v1").
-**Falta:** subirlos como Privado, solo cuando el usuario lo pida, y guardar una copia de los MP4 fuera de git. Sin efectos de sonido (los guiones los
+**Subidos como Privado el 2026-12-08** a pedido del usuario ("sube los otros videos"), con subtítulos y las descripciones
+cortas: 009 https://youtu.be/GL60nz5jXT8 · 010 https://youtu.be/Cu30PF5C2zE · 011 https://youtu.be/UoIQTktSoyI (registro en
+`publicacion/subidas-v1.json`). **El usuario los programó en Studio** (visto con la API el 2026-12-08, hora de la PC):
+009 el miércoles 9 de diciembre a las 19:00, junto con el 006 y el 007, y 010 y 011 el jueves 10 a las 19:00. El usuario
+decidió dejarlos así ("Déjalos así"). **Le queda al usuario:** ya públicos, publicar y fijar la pregunta (`node subir.mjs <NNN-slug> v1 short --comentar`, a pedido). **Falta:**
+guardar una copia de los MP4 fuera de git. Sin efectos de sonido (los guiones los
 sugieren; gastan créditos y se preguntan antes). Las ideas salieron de `canal/ideas-reels-largos-2026-12-07.md` (1, 3 y 4).
 
 **Short navideño 008 · "Entregar todos los regalos de Navidad a 970 km/s".** La v1 quedó aprobada el 2026-12-07 y
@@ -148,6 +179,8 @@ de vistas en Shorts) para cobrar por anuncios.
   `node subir.mjs --verificar` responde "Autorización vigente: canal Curiosolote". En modo "Prueba" Google
   vence la autorización a los 7 días (cerca del 2026-12-14): repetir `--autorizar` o publicar la app en
   Google Auth Platform → Público. Primera subida real: el 001 (video y tres Shorts) el 2026-12-07, ver abajo.
+  Desde el 2026-12-08 también cambia videos ya subidos: `--actualizar` (textos), `--visibilidad no-listado|privado`
+  y `--comentar` (comentario del canal; fijarlo sigue siendo a mano). Con `--simular` muestra el antes y el después.
 
 **003 · Voyager 1** (lo más urgente: el día luz fue noticia el 18 de noviembre y la nave está
 fallando ahora):
@@ -173,7 +206,7 @@ fallando ahora):
   y volver a narrar esas escenas). La escena 14 (`E14Ahora.tsx`) es la que cuenta la falla actual.
 - **Número de episodio:** es el **003** porque el código del 002 El Niño ya está registrado como
   `Ep002-…` en `src/Root.tsx`. El número es interno: no tiene que coincidir con el orden de publicación.
-- **El Niño en pausa:** guion v1 (borrador, nunca aprobado), narración v1 y animación parcial en
+- **El Niño:** retomado con el guion v2, **aprobado el 2026-12-09** (ver arriba). La v1 sigue: guion v1 (borrador, nunca aprobado), narración v1 y animación en
   `episodios/002-el-nino/`, `public/002-el-nino/` y `src/episodios/002-el-nino/v1/`. No borrar nada sin
   que el usuario lo diga. Si se retoma: actualizar cifras con la NOAA del 10 de diciembre y el ENFEN.
 
@@ -233,7 +266,11 @@ investiga…" con el enlace de suscripción en el largo y `#Curiosolote` en los 
 - Los cuatro llevan título, descripción, etiquetas, subtítulos en español (listos), Ciencia y tecnología,
   Español (Latinoamérica), "no es para niños" y "contenido alterado o sintético: sí".
 - El video se agregó a la lista **"¿Qué pasaría si…?"**, que no existía y se creó **privada**.
-- **La portada no se pudo poner:** YouTube respondió 403 porque el canal todavía no tiene el teléfono verificado.
+- **La portada ya está puesta (2026-12-09):** el 2026-12-07 YouTube había respondido 403 porque faltaba verificar el
+  teléfono. El 2026-12-09 el usuario ya había verificado el teléfono y publicado el video 001 (`https://youtu.be/mLkC38EyUDE`,
+  **Público**); a pedido del usuario se sumó `--portada` a `herramientas/subir.mjs` y se subió
+  `episodios/001-si-la-tierra-dejara-de-girar/portada/001-si-la-tierra-dejara-de-girar-portada-v1.png` (684 KB) por API
+  (`publicacion/subidas-v1.json` actualizado con `"portada": "lista"`).
 - **Short 01 publicado por el usuario** (fecha exacta a confirmar). Primer dato, del análisis de Studio que
   pegó el usuario el 2026-12-07: **30,53 % "vistas frente a deslizamientos"** (casi 7 de cada 10 lo pasaron
   de largo). Studio recomendó no repetir el título en la primera frase y cerrar con una pregunta para
@@ -250,10 +287,13 @@ investiga…" con el enlace de suscripción en el largo y `#Curiosolote` en los 
   mismo con los otros reels"): el **Short 01 v2** (`Ep001-Short01-v2`) fue aprobado y **subido como Privado el 2026-12-07**
   (enlace en la tabla de arriba). El 01 v1 ya está publicado: el usuario decide si el v2 sale además o en su lugar. **Otras decisiones pendientes:** títulos de los Shorts 004–007 que no
   repitan su primera frase; comentario fijado con una pregunta.
+- **Short 01 v2 publicado por el usuario el 2026-12-08 a las 19:00**. El v1 también tiene vistas. Con menos de 3
+  horas: 814 vistas, **55,43 % se quedaron a mirarlo** (el v1, 26,20 % en sus primeras 2 horas), 24 s de duración
+  media (49,94 % de 49 s), 12 Me gusta, 2 suscriptores y 0 comentarios. Detalle en el historial "2026-12-08 ·
+  Primeras métricas de los Shorts". Pendiente del usuario: fijar el comentario con la pregunta y decidir si el v1
+  sigue público.
 - **Le queda al usuario en Studio, antes de publicar:**
-  1. Verificar el teléfono (Configuración → Canal → Acceso a funciones) y subir a mano la portada
-     `episodios/001-si-la-tierra-dejara-de-girar/portada/001-si-la-tierra-dejara-de-girar-portada-v1.png` en el
-     video.
+  1. ~~Verificar el teléfono y subir la portada~~ → hecho el 2026-12-09 (el video 001 ya está **Público** y con su portada v1 puesta por API).
   2. Pantalla final y tarjetas del video (la API no las permite).
   3. Mirar cada pieza en Studio (los subtítulos y que los Shorts figuren como Shorts).
   4. Publicar cuando quiera (Contenido → Visibilidad) y hacer pública la lista "¿Qué pasaría si…?".
@@ -262,7 +302,9 @@ investiga…" con el enlace de suscripción en el largo y `#Curiosolote` en los 
 **Shorts 004–007 "¿Qué pasaría si…?"**: aprobados por el usuario el 2026-12-07 ("Apruebo los cinco") y **subidos como
 Privados el 2026-12-07** con título, descripción con fuentes y pregunta, subtítulos, Ciencia y tecnología, "no es para
 niños" y contenido sintético marcado (textos en `episodios/<slug>/publicacion/subida-v1.json`, registro en
-`subidas-v1.json`). **Nada está publicado.**
+`subidas-v1.json`). **El 004 y el 005 ya están publicados**: el usuario los publicó y tienen vistas en el análisis de Studio
+del 2026-12-08 (ver el historial "Primeras métricas de los Shorts"). **El 006 y el 007 están programados** para el
+2026-12-09 a las 19:00 (lo programó el usuario; se vio con la API el 2026-12-08).
 
 | Short | Título | Enlace | Studio |
 |---|---|---|---|
@@ -283,6 +325,7 @@ voz) no se subió. **Nada está publicado.**
 |---|---|---|---|
 | 008 Navidad (v2) | Entregar todos los regalos de Navidad a 970 km/s | https://youtu.be/tPNa7GGM_7E | https://studio.youtube.com/video/tPNa7GGM_7E/edit |
 
+**Programado por el usuario para el 2026-12-23 a las 17:00** (se vio con la API el 2026-12-08).
 Le queda al usuario: revisarlo en Studio, publicarlo cuando quiera (propuesta: miércoles 23 de diciembre) y fijar como
 comentario la pregunta del final ("¿Quién trae los regalos en tu casa?").
 
@@ -322,11 +365,15 @@ Lo que sigue es el historial de cómo se llegó:
 | Guion 009 v1, Short "¿Y si aterrizaras en Saturno?" (4 escenas, 115 palabras, ≈ 50 s con el cierre; gancho 58/100; título 98/100; fuentes NASA, NSSDC y la hipótesis de Delitsky y Baines de 2013). Ajo baja en una nave chica y no encuentra suelo; cierra con la lluvia de diamantes, presentada como hipótesis, y la pregunta "¿Crees que en Saturno llueven diamantes?" | `episodios/009-aterrizar-en-saturno/guion/009-aterrizar-en-saturno-guion-v1.md` | 2026-12-08 ("Sí, apruebo") | Solo lectura · commit `3a3c162` |
 | Guion 010 v1, Short "¿Y si bajaras al fondo del océano?" (3 escenas, 105 palabras, ≈ 46 s; gancho 56/100; título 98/100; fuentes NOAA, medición del Everest 2020, Trieste, anfípodos del Challenger Deep). Ajo baja en un ascensor-esfera | `episodios/010-bajar-al-fondo-del-oceano/guion/010-bajar-al-fondo-del-oceano-guion-v1.md` | 2026-12-08 ("Sí, apruebo") | Solo lectura · commit `3a3c162` |
 | Guion 011 v1, Short "¿Y si midieras 1 centímetro?" (4 escenas, 108 palabras, ≈ 47 s; gancho 72/100; título 100/100; fuente principal: Haldane, *On Being the Right Size*, 1926). Experimento imaginario: caer no duele, el agua atrapa y da hambre | `episodios/011-medir-un-centimetro/guion/011-medir-un-centimetro-guion-v1.md` | 2026-12-08 ("Sí, apruebo") | Solo lectura · commit `3a3c162` |
+| Guion 002 v2, "El Niño más fuerte desde 1950: así cambia tu clima" (16 escenas, 1.318 palabras, ≈ 9:10 de video estimado; gancho 73/100; 9 escenas con el mismo texto que la v1, 7 nuevas; datos de la OMM del 3-dic y la NOAA) | `episodios/002-el-nino/guion/002-el-nino-guion-v2.md` | 2026-12-09 ("aprobados ambos") | Solo lectura · sin commit todavía |
+| Guion 012 v1, "2 de enero: más cerca del Sol… ¿y hace frío?" (16 escenas, 1.097 palabras, ≈ 7:40 de video estimado; gancho 66/100; título 98/100; fuentes NASA, NSSDC, USNO, timeanddate, EarthSky, SMN y AEMET, más cálculos propios) | `episodios/012-mas-cerca-del-sol-en-enero/guion/012-mas-cerca-del-sol-en-enero-guion-v1.md` | 2026-12-09 ("aprobados ambos") | Solo lectura · sin commit todavía |
+| Narración 012 v1, voz Santiago, 16 escenas, 6:50 (≈ 160 palabras por minuto); RMS −18,0 dBFS, pico −2,2 dBFS | `public/012-mas-cerca-del-sol-en-enero/voz-v1/` (`escena-NN.mp3`, `escena-NN.json`, `narracion.json`) · todo junto en `episodios/012-mas-cerca-del-sol-en-enero/narracion/012-mas-cerca-del-sol-en-enero-narracion-v1.mp3` | 2026-12-09 ("Sí, la apruebo") | Solo lectura · sin commit todavía |
+| Título y portada 012 v1: "2 de enero: más cerca del Sol… ¿y hace frío?" (44 caracteres, 98/100 en `title.py`; 100/100 con la portada) + portada 1280×720 con la Tierra torcida (norte nevado, sur en verano), el Sol y Ajo con lupa que dice "¿DISTANCIA? NO" (665 KB, se lee a 168×94) | `episodios/012-mas-cerca-del-sol-en-enero/portada/012-mas-cerca-del-sol-en-enero-portada-v1.png` · `src/episodios/012-mas-cerca-del-sol-en-enero/v1/Portada.tsx` (composición `Ep012-Portada-v1`) · `episodios/012-mas-cerca-del-sol-en-enero/publicacion/titulo-v1.txt` y `titulos-candidatos-v1.txt` | 2026-12-09 ("Sí, apruebo") | Solo lectura (`attrib +R` en el PNG y en `titulo-v1.txt`) · sin commit todavía. `Portada.tsx` usa `TierraEje` de `v1/objetos/`, que sigue en borrador con el video: si se cambia, comprobar que la portada se siga viendo igual |
 | Narración v1 de los Shorts 009–011 (voz de `canal/voz.md`, `eleven_v4`): 009 = 4 escenas, 47,5 s; 010 = 3 escenas, 39,3 s; 011 = 4 escenas, 44,3 s; nivel parejo (−18,0 a −18,2 dBFS) | `public/<NNN-slug>/voz-v1/` (escenas, tiempos por palabra y `narracion.json`) · juntas para escuchar en `episodios/<NNN-slug>/narracion/` | 2026-12-08 (con los Shorts: "Apruebo los tres") | Commit `3a3c162` |
 | Música única de los Shorts v1 (60 s, original, solo instrumental; la usan los Shorts desde el 009) | `public/comun/musica/musica-shorts-v1.mp3` (pedido en `pedido-shorts-v1.json`) | 2026-12-08 ("Sí, apruebo") | Commit `3a3c162` |
-| **Short 009 v1** "¿Y si aterrizaras en Saturno?", 1080×1920, 1.554 fotogramas (0:51,8). Ajo en su nave sobre las nubes: balanza de las 95 Tierras, radar "SUELO: NO HAY", hidrógeno y helio, bajada con viento de 1.800 km/h, presión y calor, corte del planeta con sus capas, la nave que se aplasta y se derrite, el peso ≈ 91 %, Saturno y la Tierra a escala (× 9), "gravedad: sí · suelo: no", sello **HIPÓTESIS**, lluvia de diamantes con rayos y hollín, y el paraguas. Gancho "SIN SUELO"; pregunta "¿Crees que en Saturno llueven diamantes?" · exportado: 51,8 s (20,6 MB), H.264 + AAC, RMS −18,2 dBFS, pico −2,7 dBFS; en bucle, sin efectos de sonido | `episodios/009-aterrizar-en-saturno/exportado/009-aterrizar-en-saturno-short-v1.mp4` · Composición `Ep009-Short-v1` → `src/episodios/009-aterrizar-en-saturno/v1/` (`Short.tsx`, `objetos.tsx`, `Registro.tsx`) · subtítulos `subtitulos/009-aterrizar-en-saturno-short-v1.srt` · textos en `publicacion/subida-v1.json` | 2026-12-08 ("Apruebo los tres") | MP4 en solo lectura (no va a git) · commit `3a3c162` ("Aprobado: 009 v1, 010 v1 y 011 v1") · sin subir |
-| **Short 010 v1** "¿Y si bajaras al fondo del océano?", 1080×1920, 1.300 fotogramas (0:43,3). Ajo en una cabina-esfera colgada de un cable: tablero "PISO −10.935", regla de profundidad (200 m, 1.000 m, 10.935 m) y lectura en metros, agua de Turquesa a negro, brillitos, "toc toc", corte de la fosa con el Everest (8.849 m) y 2 km de agua encima, manómetro (+1 atmósfera cada 10 m, × 1.000), el vaso de espuma que se encoge, "> 1 t por cm²" con un auto sobre la uña, "13 cm de acero", el fondo con anfípodos y el rebobinado final. Pregunta "¿Hasta qué profundidad bajarías tú?" · exportado: 43,3 s (16,8 MB), H.264 + AAC, RMS −18,4 dBFS, pico −3,3 dBFS; en bucle, sin efectos de sonido | `episodios/010-bajar-al-fondo-del-oceano/exportado/010-bajar-al-fondo-del-oceano-short-v1.mp4` · Composición `Ep010-Short-v1` → `src/episodios/010-bajar-al-fondo-del-oceano/v1/` · subtítulos `subtitulos/010-bajar-al-fondo-del-oceano-short-v1.srt` · textos en `publicacion/subida-v1.json` | 2026-12-08 ("Apruebo los tres") | MP4 en solo lectura (no va a git) · commit `3a3c162` ("Aprobado: 009 v1, 010 v1 y 011 v1") · sin subir |
-| **Short 011 v1** "¿Y si midieras 1 centímetro?", 1080×1920, 1.458 fotogramas (0:48,6). Ajo de 1 cm en una hoja, con regla y una gota más grande que él: recuadro de la caída suave, barras "peso ÷ 4,9 millones" y "superficie ÷ 29.000", caída despacio junto a un edificio, la "piel" de la gota (tensión superficial), la mano pegada, balanza "tú ≈ 14 mg · agua pegada ≈ 30 mg", la mosca, el frío, el ratón y su 15 %, la persona de 70 kg y sus 10 kg por día, y la miga que Ajo se come. Gancho "TAMAÑO HORMIGA"; pregunta "¿Qué harías primero si midieras un centímetro?" · exportado: 48,6 s (12,1 MB), H.264 + AAC, RMS −18,5 dBFS, pico −2,6 dBFS; en bucle, sin efectos de sonido | `episodios/011-medir-un-centimetro/exportado/011-medir-un-centimetro-short-v1.mp4` · Composición `Ep011-Short-v1` → `src/episodios/011-medir-un-centimetro/v1/` · subtítulos `subtitulos/011-medir-un-centimetro-short-v1.srt` · textos en `publicacion/subida-v1.json` | 2026-12-08 ("Apruebo los tres") | MP4 en solo lectura (no va a git) · commit `3a3c162` ("Aprobado: 009 v1, 010 v1 y 011 v1") · sin subir |
+| **Short 009 v1** "¿Y si aterrizaras en Saturno?", 1080×1920, 1.554 fotogramas (0:51,8). Ajo en su nave sobre las nubes: balanza de las 95 Tierras, radar "SUELO: NO HAY", hidrógeno y helio, bajada con viento de 1.800 km/h, presión y calor, corte del planeta con sus capas, la nave que se aplasta y se derrite, el peso ≈ 91 %, Saturno y la Tierra a escala (× 9), "gravedad: sí · suelo: no", sello **HIPÓTESIS**, lluvia de diamantes con rayos y hollín, y el paraguas. Gancho "SIN SUELO"; pregunta "¿Crees que en Saturno llueven diamantes?" · exportado: 51,8 s (20,6 MB), H.264 + AAC, RMS −18,2 dBFS, pico −2,7 dBFS; en bucle, sin efectos de sonido | `episodios/009-aterrizar-en-saturno/exportado/009-aterrizar-en-saturno-short-v1.mp4` · Composición `Ep009-Short-v1` → `src/episodios/009-aterrizar-en-saturno/v1/` (`Short.tsx`, `objetos.tsx`, `Registro.tsx`) · subtítulos `subtitulos/009-aterrizar-en-saturno-short-v1.srt` · textos en `publicacion/subida-v1.json` | 2026-12-08 ("Apruebo los tres") | MP4 en solo lectura (no va a git) · commit `3a3c162` ("Aprobado: 009 v1, 010 v1 y 011 v1") · **subido como Privado el 2026-12-08, sin publicar** (https://youtu.be/GL60nz5jXT8) |
+| **Short 010 v1** "¿Y si bajaras al fondo del océano?", 1080×1920, 1.300 fotogramas (0:43,3). Ajo en una cabina-esfera colgada de un cable: tablero "PISO −10.935", regla de profundidad (200 m, 1.000 m, 10.935 m) y lectura en metros, agua de Turquesa a negro, brillitos, "toc toc", corte de la fosa con el Everest (8.849 m) y 2 km de agua encima, manómetro (+1 atmósfera cada 10 m, × 1.000), el vaso de espuma que se encoge, "> 1 t por cm²" con un auto sobre la uña, "13 cm de acero", el fondo con anfípodos y el rebobinado final. Pregunta "¿Hasta qué profundidad bajarías tú?" · exportado: 43,3 s (16,8 MB), H.264 + AAC, RMS −18,4 dBFS, pico −3,3 dBFS; en bucle, sin efectos de sonido | `episodios/010-bajar-al-fondo-del-oceano/exportado/010-bajar-al-fondo-del-oceano-short-v1.mp4` · Composición `Ep010-Short-v1` → `src/episodios/010-bajar-al-fondo-del-oceano/v1/` · subtítulos `subtitulos/010-bajar-al-fondo-del-oceano-short-v1.srt` · textos en `publicacion/subida-v1.json` | 2026-12-08 ("Apruebo los tres") | MP4 en solo lectura (no va a git) · commit `3a3c162` ("Aprobado: 009 v1, 010 v1 y 011 v1") · **subido como Privado el 2026-12-08, sin publicar** (https://youtu.be/Cu30PF5C2zE) |
+| **Short 011 v1** "¿Y si midieras 1 centímetro?", 1080×1920, 1.458 fotogramas (0:48,6). Ajo de 1 cm en una hoja, con regla y una gota más grande que él: recuadro de la caída suave, barras "peso ÷ 4,9 millones" y "superficie ÷ 29.000", caída despacio junto a un edificio, la "piel" de la gota (tensión superficial), la mano pegada, balanza "tú ≈ 14 mg · agua pegada ≈ 30 mg", la mosca, el frío, el ratón y su 15 %, la persona de 70 kg y sus 10 kg por día, y la miga que Ajo se come. Gancho "TAMAÑO HORMIGA"; pregunta "¿Qué harías primero si midieras un centímetro?" · exportado: 48,6 s (12,1 MB), H.264 + AAC, RMS −18,5 dBFS, pico −2,6 dBFS; en bucle, sin efectos de sonido | `episodios/011-medir-un-centimetro/exportado/011-medir-un-centimetro-short-v1.mp4` · Composición `Ep011-Short-v1` → `src/episodios/011-medir-un-centimetro/v1/` · subtítulos `subtitulos/011-medir-un-centimetro-short-v1.srt` · textos en `publicacion/subida-v1.json` | 2026-12-08 ("Apruebo los tres") | MP4 en solo lectura (no va a git) · commit `3a3c162` ("Aprobado: 009 v1, 010 v1 y 011 v1") · **subido como Privado el 2026-12-08, sin publicar** (https://youtu.be/UoIQTktSoyI) |
 | Narración 001 v1 (18 escenas, 7:30, voz Santiago) | `public/001-si-la-tierra-dejara-de-girar/voz-v1/` (`escena-NN.mp3`, `escena-NN.json` con el tiempo de cada palabra, `narracion.json` con las duraciones) · todo junto en `episodios/001-si-la-tierra-dejara-de-girar/narracion/001-si-la-tierra-dejara-de-girar-narracion-v1.mp3` | 2026-12-03 | Solo lectura · commit `3ba0af0` |
 | Personaje Ajo v1 (6 expresiones, 6 poses, movimientos propios) | `src/comun/ajo/Ajo.tsx` · hoja `canal/personaje/ajo-hoja-v1.png` · hoja y demostración en `src/canal/personaje/ajo-v1/` (composiciones `Canal-Personaje-Ajo-Hoja-v1`, `Canal-Personaje-Ajo-Animacion-v1`) | 2026-12-03 | PNG solo lectura · commit `bfa78b7` |
 | Paleta del canal | `src/comun/paleta.ts` (colores también en `CLAUDE.md`) | 2026-12-03 | Commit `bfa78b7` |
@@ -351,7 +398,7 @@ Lo que sigue es el historial de cómo se llegó:
 | Título y portada 003 v1: "¿Podemos perder la Voyager 1?" (29 caracteres, 100/100 en `title.py`) + portada 1280×720 con "¿HOLA?" (592 KB, se lee a 168×94) | `episodios/003-voyager-1/portada/003-voyager-1-portada-v1.png` · `src/episodios/003-voyager-1/v1/Portada.tsx` (composición `Ep003-Portada-v1`) · `episodios/003-voyager-1/publicacion/titulo-v1.txt` y `titulos-candidatos-v1.txt` | Borrador (2026-12-05) |
 | Objetos y ayudas propios del 003 | `src/episodios/003-voyager-1/v1/objetos/Objetos.tsx` (disco de oro y su tapa, cohete, antena de 70 m, cinta, generador de plutonio, refrigerador, botella, íconos) · `v1/animar.ts` (aparecer, entrar con rebote, avanzar, punto de una curva) | Borrador |
 | Piezas compartidas nuevas (2026-12-05) | `src/comun/espacio/Voyager.tsx` (la sonda, con señal, disco y cámara) · `src/comun/espacio/Planeta.tsx` (Júpiter, Saturno con anillos, Titán, etc.) · `Auriculares` y `Radio` en `src/comun/objetos/Accesorios.tsx` | Borrador · no cambian nada de lo que ya usaba el 001 |
-| **Guion 002 v1**, "El Niño más fuerte desde 1950" (17 escenas, 1.347 palabras, ≈ 9:20 de video estimado; gancho 72/100; 22 datos con fuente) | `episodios/002-el-nino/guion/002-el-nino-guion-v1.md` | Borrador (2026-12-05); **en pausa** porque el usuario pidió otro tema |
+| **Guion 002 v1**, "El Niño más fuerte desde 1950" (17 escenas, 1.347 palabras, ≈ 9:20 de video estimado; gancho 72/100; 22 datos con fuente) | `episodios/002-el-nino/guion/002-el-nino-guion-v1.md` | Borrador (2026-12-05), nunca aprobado; lo reemplaza el **guion v2, aprobado el 2026-12-09** |
 | **Animación 002 v1 completa**, 17 escenas + pantalla final, 16.600 fotogramas = 9:13,33, 1920×1080 a 30 fps | `src/episodios/002-el-nino/v1/` · `Ep002-Video-v1` y composiciones sueltas `Ep002-v1-E01`…`E17`; MP4 en `episodios/002-el-nino/exportado/002-el-nino-v1.mp4` | Borrador exportado y verificado; sin aprobación final |
 | **Narración 002 v1**, Santiago, 17 escenas, 8:32,68 | `public/002-el-nino/voz-v1/` · `episodios/002-el-nino/narracion/002-el-nino-narracion-v1.mp3` | Generación autorizada en este hilo; revisión auditiva pendiente. No generar música: se reutilizó la del 001 por elección del usuario |
 | Verificación de sincronización del 002 | `herramientas/preparar-002.mjs` → `public/002-el-nino/sincronia-v1.json` · `episodios/002-el-nino/recursos.md` | 17 textos idénticos al guion, alineaciones válidas, 66 marcas; lint sin errores; fotogramas de todas las escenas revisados; muestra final de audio: RMS −18,6 / pico −1,3 dBFS |
@@ -365,7 +412,10 @@ Lo que sigue es el historial de cómo se llegó:
 | Música 008 v1: navideña original de 44 s (celesta, pizzicato y cascabeles, sin melodías conocidas; 4 tramos, uno por escena y el cierre) | `public/008-repartir-todos-los-regalos/musica/musica-v1.mp3` · plan `plan-v1.json` · licencia en `episodios/008-repartir-todos-los-regalos/recursos.md` | **Aprobada con el Short el 2026-12-07** |
 | **Short 008 v2** (2026-12-08): la v1 aprobada con otra música; imagen idéntica (cuadros 0 y 990 iguales byte a byte), misma voz y subtítulos. Música v2 navideña original de 44 s, **solo instrumental** (modo `muestra`, con instrumental garantizado; celesta, glockenspiel, pizzicato y cascabeles), a volumen 0,26 porque tiene 2,3 dB menos de nivel propio que la v1; mezcla −18,3 dBFS RMS, pico −2,4 dBFS, igual que la v1 | Composición `Ep008-Short-v2` (carpeta EP008-v2) → `src/episodios/008-repartir-todos-los-regalos/v2/` · música `public/008-repartir-todos-los-regalos/musica/musica-v2.mp3` (pedido en `pedido-v2.json`) · subtítulos `episodios/008-repartir-todos-los-regalos/subtitulos/008-repartir-todos-los-regalos-short-v2.srt` · textos `publicacion/subida-v2.json` · licencia en `recursos.md` | **Aprobado el 2026-12-08** (ver tabla de arriba): no se modifica; un cambio va a una v3 |
 | **Gorro de Navidad de Ajo** (`GorroNavidad`): cono Coral con la punta caída, ribete y pompón Crema; deja las cejas a la vista, respira con Ajo, la punta se balancea sola y `viento` la levanta | `src/comun/objetos/Accesorios.tsx` · lámina `canal/personaje/ajo-navidad-hoja-v1.png` (composición `Canal-Personaje-AjoNavidad-Hoja-v1`) · prueba en movimiento `Canal-Personaje-AjoNavidad-Animacion-v1` → `src/canal/personaje/ajo-navidad-v1/HojaAjoNavidad.tsx` | Borrador · no cambió nada de lo aprobado (fotogramas del Short 02 v2 idénticos). **Lo usa el Short 008 v1 aprobado:** si se cambia, comprobar que el 008 se siga viendo igual o copiar la pieza dentro del episodio |
-| Perfil de voz del narrador | `canal/voz.md` | Borrador, en uso por los guiones || Prueba técnica 000 (no se publica) | `src/episodios/000-prueba-canal/v1/` · `episodios/000-prueba-canal/exportado/000-prueba-canal-v1.mp4` | Prueba |
+| **Animación 012 v1 completa**, 16 escenas + pantalla final de 20 s, fundidos de 12 fotogramas, 13.312 fotogramas = 7:23,7 a 30 fps, 1920×1080; con la narración aprobada y la música del 001 reutilizada en cuatro tramos (`v1/Musica.tsx`; mezcla RMS −18,2 dBFS, pico −2,1 dBFS); sin efectos | Composición `Ep012-Video-v1` → `src/episodios/012-mas-cerca-del-sol-en-enero/v1/Video.tsx`; registro en `v1/Registro.tsx`; escenas sueltas `Ep012-v1-E01` … `Ep012-v1-E16` y `Ep012-v1-Final` (carpeta `Ep012-v1-escenas`) | Borrador (2026-12-09); falta la revisión del usuario en Studio; no se exportó el MP4 |
+| Objetos y ayudas propios del 012 | `src/episodios/012-mas-cerca-del-sol-en-enero/v1/objetos/Objetos.tsx` (Tierra con eje, lado de noche y hemisferios de invierno y de verano; reloj de 24 h con la duración del día; altura del Sol al mediodía; linterna; olla; anteojos de sol, bufanda, gorro de dormir, paraguas, sombrilla, despertador; íconos de sol y copo) · `v1/orbita.ts` (punto de una órbita en perspectiva y hacia dónde queda el Sol) · `v1/tiempos.ts` (duración de cada escena y fotograma en que se dice cada palabra) · `v1/animar.ts` | Borrador · no cambian nada de `src/comun/` |
+| Perfil de voz del narrador | `canal/voz.md` | Borrador, en uso por los guiones |
+| Prueba técnica 000 (no se publica) | `src/episodios/000-prueba-canal/v1/` · `episodios/000-prueba-canal/exportado/000-prueba-canal-v1.mp4` | Prueba |
 
 ### Herramientas
 
@@ -397,13 +447,27 @@ Los comandos exactos están en la tabla "Comandos" de `CLAUDE.md`.
 
 ### Créditos de ElevenLabs (plan Starter, 40.000 por mes, se renueva el 2027-01-03)
 
-Usados: **19.060 de 40.000** (consultado a la cuenta el 2026-12-08, después de narrar los Shorts 009–011; quedan
-**20.940**). Antes: 18.342 el 2026-12-08 (después de la música única de los Shorts), 17.592 el 2026-12-08 (después de la música v2 del 008), 17.042 el 2026-12-07 y 16.284 el 2026-12-05. Desglose conocido: muestras de voz 424 · narración 001 v1 ≈ 2.530 · dos muestras
+Usados: **21.385 de 40.000** (consultado a la cuenta el 2026-12-09, después de narrar el 012; quedan **18.615**).
+Antes: 19.060 el 2026-12-08 (después de narrar los Shorts 009–011), 18.342 el 2026-12-08 (después de la música única de los Shorts), 17.592 el 2026-12-08 (después de la música v2 del 008), 17.042 el 2026-12-07 y 16.284 el 2026-12-05. Desglose conocido: muestras de voz 424 · narración 001 v1 ≈ 2.530 · dos muestras
 de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asistente) · narración 003 v1
-(7.158 caracteres) · narración de los Shorts 004–007 (1.598 caracteres en total) · narración del Short 008 · música v1 del Short 008 (550) · música v2 del Short 008 (550) · música única de los Shorts (750) · narración de los Shorts 009–011 (718).
+(7.158 caracteres) · narración de los Shorts 004–007 (1.598 caracteres en total) · narración del Short 008 · música v1 del Short 008 (550) · música v2 del Short 008 (550) · música única de los Shorts (750) · narración de los Shorts 009–011 (718) · narración 012 v1 (5.814 caracteres, 2.325 créditos).
 
 ## Ideas y pendientes que NO están implementados
 
+- **Análisis del canal y del nicho (2026-12-08)** en `canal/analisis-canal-2026-12-08.md`. La corrección más importante:
+  publicar el largo 001 (la pestaña Videos está vacía; falta verificar el teléfono para la portada). En el nicho rinden
+  los temas reales con consecuencia para quien mira (tu cuerpo, algo que te puede pasar, una noticia, un superlativo);
+  los "¿qué pasaría si…?" sueltos rinden poco. Ideas para el próximo largo, en orden: **1. ¿Por qué hace frío si en
+  enero estamos más cerca del Sol?** (perihelio el 2 de enero; recomendada), 2. ¿Y si tuvieras una cucharada de
+  estrella de neutrones?, 3. ¿Por qué nadie puede predecir un terremoto?, 4. ¿Qué le hace el café a tu cerebro?
+  Falta que el usuario elija.
+- **Idea de Short salida del primer comentario del canal** (2026-12-08, en el Short 005 del túnel: si la velocidad podía
+  seguir subiendo "hasta tener el efecto de un acelerador de partículas"): **"¿Y si viajaras casi a la velocidad de la
+  luz?"**. Con un empujón constante nunca llegarías al 100 % (los protones del CERN llegan al 99,9999991 %), y cerca de la
+  luz los átomos sueltos del espacio serían radiación (Edelstein, 2012). No se le prometió el video. La respuesta
+  aprobada por el usuario (≈ 60 palabras) la publica él: gravedad hacia el centro "como un columpio", empujón constante
+  sin llegar a la luz, "lo que lastima es frenar de golpe". Ojo: el Short 005 dice "unos 8 km/s" en el centro; con la
+  densidad real de la Tierra el máximo se acerca a 10 km/s (cuenta propia; Klotz dice "más de 8 km/s").
 - **Portada** `Ep001-Portada-v1`: no existe la composición.
 - **Título final, descripción y capítulos.** En el guion hay un borrador de descripción y títulos
   posibles; faltan la versión final con las fuentes y los capítulos con tiempos del video exportado.
@@ -588,6 +652,12 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
 | 2026-12-05 | Se saca la promesa "Cada semana, una pregunta nueva" (reemplaza la decisión de arriba); lema nuevo: **"Tú preguntas, Ajo investiga"** | Al usuario no le gustó prometer un video por semana; eligió el lema entre cuatro opciones (era el recomendado). Invita a dejar preguntas en los comentarios |
 | 2026-12-07 | **Video 001 v1 y sus tres Shorts aprobados**; se suben como Privados con `subir.mjs` y se agrega a sus descripciones el cierre del canal ("Tú preguntas, Ajo investiga…" + suscripción) y `#Curiosolote` | El usuario pidió empezar a subir; eligió "001: video y 3 Shorts" y "Sí, agregarlo" |
 | 2026-12-08 | **Una sola música instrumental para todos los Shorts** (desde el 009), generada en modo `muestra`; y en el Short de Saturno, la lluvia de diamantes **como hipótesis** | Pedido del usuario al revisar los guiones 009–011 ("quiero que generes una sola instrumental y usarla para todos los shorts, y en el de saturno agregar la lluvia de diamantes como hipotesis"). Los Shorts ya aprobados no cambian |
+| 2026-12-08 | Próximo video largo: idea 1 del análisis, "¿Por qué hace frío si en enero estamos más cerca del Sol?" (012), y rehacer El Niño (002 v2) | Pedido del usuario ("rehace el tema del niño y despues escribe el tema 1"); el usuario vive en Argentina: los guiones miran desde los dos hemisferios, en español neutro |
+| 2026-12-09 | Guiones 002 v2 y 012 v1 aprobados | Revisados por el usuario ("aprobados ambos") |
+| 2026-12-09 | El 012 queda en ≈ 7:26, por debajo de 8 minutos: no se suman escenas (Marte, Sol de medianoche) ni pausas largas | Decisión del usuario ("Dejarlo en 7:26"); el canal todavía no cobra anuncios |
+| 2026-12-09 | Narración 012 v1 aprobada; se empieza la animación | Escuchada por el usuario ("Sí, la apruebo") |
+| 2026-12-09 | Título y portada 012 v1 aprobados: "2 de enero: más cerca del Sol… ¿y hace frío?" + "¿DISTANCIA? NO" | Revisados por el usuario ("Sí, apruebo") |
+| 2026-12-09 | El 012 reutiliza la música del 001 ("electrónica curiosa") en lugar de generar una nueva | Decisión del usuario ("Reutilizar una"); una nueva costaba ≈ 5.550 créditos de los 18.615 que quedan |
 
 ### Técnicas (tomadas durante el trabajo, sin objeción del usuario)
 
@@ -1007,3 +1077,166 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   completos). No se subió nada.
 - Commit `3a3c162` "Aprobado: 009 v1, 010 v1 y 011 v1" (pedido por el usuario: "Sí, hazlo"); no incluye los WAV del 002
   ni `canal/ideas-reels-largos-2026-12-07.md`. No se hizo push.
+
+### 2026-12-08 · Primeras métricas de los Shorts
+
+- El usuario pegó el análisis de Studio del **Short 01 v2 del 001** ("¿A cuántos km/h gira tu ciudad?",
+  https://youtu.be/h8neCGvlgmk, publicado el 2026-12-08 a las 19:00). Datos con menos de 3 horas: 814 vistas (96,1 % desde
+  el feed de Shorts y 2,7 % desde la búsqueda), 388 vistas interesadas, **55,43 % se quedaron a mirarlo**, duración media
+  24 s (49,94 % de 49 s), 12 Me gusta, 2 suscriptores y 0 comentarios. La curva de retención todavía no estaba procesada.
+- Primeras 2 horas de cada Short publicado:
+
+  | Short | Vistas (2 h) | Se quedaron a mirarlo | Otros datos |
+  |---|---|---|---|
+  | 001 Short 01 v2 · ¿A cuántos km/h gira tu ciudad? (49 s) | 534 | 54,32 % | — |
+  | 005 · Caerías para siempre en este túnel (33 s) | 610 | 46,53 % | 71,30 % del video visto en promedio |
+  | 004 · La luz del Sol que ves tiene 8 minutos (37 s) | 561 | 54,67 % | — |
+  | 001 Short 01 v1 · La Tierra gira. ¿Por qué no lo sientes? (26 s) | 524 | 26,20 % | — |
+
+- **Lectura:**
+  - El 01 v1 y el 01 v2 cuentan lo mismo con la misma voz, y el v2 retuvo el doble (26,2 % → 54,3 %). Cambiaron el
+    primer cuadro (vertical a pantalla completa y en movimiento), la primera frase (el dato, no la pregunta del título) y
+    el título. Es la primera prueba de que las reglas de Shorts de `canal/voz.md` funcionan; se anotó ahí.
+  - El 01 v2 se mira en promedio unos 24 s, igual que el 005: en 49 s es la mitad y en 33 s, el 71 %. Hipótesis a
+    revisar cuando Studio procese la curva: ¿la caída está alrededor de 0:20–0:24? Ahí termina la lista de ciudades y
+    empieza la explicación del avión ("Si vamos tan rápido, ¿por qué no lo notamos?"). Si se confirma, los próximos
+    guiones de Shorts apuntan a 30–40 s. Los 009–011 (aprobados, de 43 a 52 s) no se tocan y sirven para comprobarlo.
+  - 0 comentarios, aunque el Short cierra con "¿Desde qué ciudad giras tú?" en pantalla y en la descripción. Falta el
+    comentario fijado: lo publica y lo fija el usuario en Studio (la API de YouTube no permite fijar comentarios).
+    Texto propuesto: "¿Desde qué ciudad giras tú? Escríbela y Ajo te calcula a cuántos km/h vas". Para contestar:
+    velocidad ≈ 1.670 × cos(latitud) km/h (con eso salen las cuatro ciudades del Short).
+  - Datos de menos de 3 horas y de pocas vistas: sirven para comparar entre Shorts, no para sacar conclusiones firmes.
+- Pendiente del usuario: decidir si el 01 v1 sigue público. Es el mismo contenido que el v2: compiten en el feed y
+  suman contenido repetido para la revisión de monetización. Se puede pasar a Privado o No listado en Studio.
+- No se cambió ningún video, no se publicó nada y no se hizo commit.
+
+### 2026-12-08 · Descripciones cortas de los Shorts y cambios sobre videos subidos
+
+- El usuario preguntó si alguna API puede hacer lo que quedaba a mano (comentario fijado, visibilidad del 01 v1) y dijo
+  que las descripciones de los Shorts son muy largas y les faltan hashtags. Se le explicó qué permite la API de YouTube y
+  qué no (fijar comentarios, pantalla final y tarjetas no). Respondió "Sí, hazlo".
+- `herramientas/subir.mjs` suma tres órdenes para videos ya subidos: `--actualizar` (título, descripción y etiquetas del
+  manifiesto; manda el "snippet" completo y conserva idiomas, categoría y, si la pieza no trae "etiquetas", las que ya
+  tiene), `--visibilidad no-listado|privado` (nunca Público; conserva los demás ajustes; avisa que pasar a Privado
+  cancela una programación) y `--comentar` (publica el campo nuevo "comentario" de la pieza; no deja en videos Privados ni
+  dos veces sin `--repetir`). Antes de tocar nada lee el video y comprueba que sea de Curiosolote; con `--simular` muestra
+  el antes y el después. El registro `subidas-v<N>.json` anota los cambios. También avisa si un Short tiene enlaces en la
+  descripción y si los hashtags no siguen la regla del canal. Probado contra una API falsa local (15 casos: cambios,
+  rechazos y registro) y con `--simular` contra YouTube (solo lectura). Guía, plantilla y `CLAUDE.md` al día.
+- Descripciones cortas en los `subida-v<N>.json` de los Shorts 001 S01 v1, 001 S01–S03 v2, 004–007, 008 v2 y 009–011:
+  el dato en una o dos frases, la pregunta del final, la fuente nombrada sin enlace (en los Shorts los enlaces no se pueden
+  tocar; los enlaces siguen en los guiones) y 5 hashtags según la regla aprobada de `canal/youtube/canal-youtube-v2.md`
+  (sin tildes, `#Ciencia` primero, `#QuePasariaSi` o `#DatosCuriosos`, dos del tema, `#Curiosolote` al final; sin
+  `#Shorts`). Pasaron de 209–1.062 a 186–336 caracteres. Cada pieza tiene un "comentario" con la pregunta para
+  `--comentar`. No se tocaron los 001 S02 y S03 v1 (privados y reemplazados por la v2) ni el 008 v1 (no subido).
+- Lo que vio la simulación en YouTube (2026-12-08): 001 S01 v1, 001 S01 v2, 004 y 005 son públicos; 006 y 007 están
+  programados para el 2026-12-09 a las 19:00 y el 008 v2 para el 2026-12-23 a las 17:00. **YouTube no encuentra los
+  Shorts 02 y 03 v2 del 001** (`sW-_rjupp8E` y `Ka8zdBK2Yfc`): quizás se borraron en Studio; falta que el usuario lo
+  confirme.
+- No se cambió nada en YouTube todavía: aplicar los textos, cambiar la visibilidad del 01 v1 y publicar comentarios
+  espera el sí del usuario. No se hizo commit.
+
+### 2026-12-08 · Subida de los Shorts 009–011 (Privado)
+
+- El usuario pidió "sube los otros videos". Se simularon las tres subidas y después se subieron con `subir.mjs` como
+  **Privado**, con subtítulos (es-419) y las descripciones cortas nuevas: 009 https://youtu.be/GL60nz5jXT8 · 010
+  https://youtu.be/Cu30PF5C2zE · 011 https://youtu.be/UoIQTktSoyI. Registro en `publicacion/subidas-v1.json` de cada uno.
+- No se publicó ni se programó nada. El comentario con la pregunta (campo "comentario") se puede publicar con `--comentar`
+  cuando cada Short deje de ser Privado; fijarlo es a mano en Studio. No se hizo commit.
+
+### 2026-12-08 · Programar videos ya subidos
+
+- El usuario preguntó si se podían subir ya programados. Como ya estaban subidos, `subir.mjs` ahora acepta `--programar`
+  sobre una pieza que figura en `subidas-v<N>.json`: si el video es Privado, le pone la fecha (o se la cambia) sin
+  volver a subirlo; con `--simular` muestra el antes y el después. Rechaza videos Públicos o No listados, fechas
+  inválidas o a menos de 15 minutos, y combinarlo con `--visibilidad` o `--comentar`. El registro anota cada cambio en
+  "programaciones". Guía (`herramientas/subir-youtube.md`) y `CLAUDE.md` al día. Probado con los casos de error y con
+  `--simular` contra YouTube (solo lectura).
+- La simulación mostró que el usuario ya los había programado en Studio: 006, 007 y 009 el 2026-12-09 a las 19:00;
+  010 y 011 el 2026-12-10 a las 19:00; 008 v2 el 2026-12-23 a las 17:00 (hora de la PC). No se cambió nada en
+  YouTube. No se hizo commit.
+- Se le propuso separarlos (uno por día del 9 al 13); respondió "Déjalos así". Quedan como los programó.
+
+### 2026-12-08 · Análisis del canal y del nicho
+
+- El usuario pidió analizar el canal, ver qué funcionó y las tendencias, y dar ideas para el próximo largo. Skills
+  `yt-audit` y `yt-viral`. No se pudo instalar yt-dlp (lo bloqueó el modo automático); se leyeron las páginas públicas
+  de YouTube con un programa temporal, sin sesión.
+- Canal: 10 suscriptores y 6 Shorts públicos, de 698 a 1.208 vistas (primer lote de prueba: no sirve para elegir temas).
+  **Públicos: 001 S01 v1, S02 v1 y S03 v1, S01 v2, 004 y 005**; los S02 y S03 v2 no aparecen. Ningún largo público.
+- Nicho: 225 videos de 8 canales, ordenados por veces su mediana. Detalle, ideas y fuentes en
+  `canal/analisis-canal-2026-12-08.md`. No se eligió tema ni se cambió el plan. No se hizo commit.
+
+### 2026-12-08 · Guion v2 de El Niño y guion v1 del 012 (estaciones)
+
+- El usuario pidió "rehace el tema del niño y despues escribe el tema 1" y avisó que vive en Argentina (anotado en la
+  memoria del asistente: no dar por hechas las estaciones del norte; el canal sigue en español neutro).
+- **`episodios/002-el-nino/guion/002-el-nino-guion-v2.md`** (borrador): gancho nuevo (73/100), récord con datos de la OMM
+  del 3-dic (≈ +3,8 °C en enero, pronóstico) y la aclaración de que la NOAA todavía no lo confirma (≈ 60 %), recorrido
+  "si vives en…" que termina en el sur, y el origen del nombre al final, cerca de Navidad. 16 escenas, 1.318 palabras
+  (≈ 9:10 de video); 9 escenas tienen el mismo texto que la v1 (se reutiliza su voz y su animación) y 7 se narran de
+  nuevo (614 palabras, gasta créditos). Antes de narrar: discusión de la NOAA del 10-dic y comunicado nuevo del ENFEN.
+- **`episodios/012-mas-cerca-del-sol-en-enero/guion/012-mas-cerca-del-sol-en-enero-guion-v1.md`** (borrador): "2 de enero:
+  más cerca del Sol… ¿y hace frío?" (perihelio el 2 de enero a las 23:32, hora de Argentina). 16 escenas, 1.097
+  palabras: ≈ 7:20 de narración y ≈ 7:40 de video, **menos de 8 minutos**. Para pasar los 8 se propone sumar una
+  escena de Marte (eje de 25,19° y año de 686,98 días, NASA NSSDC: cada estación dura casi el doble) y el Sol de
+  medianoche en la Antártida (cálculo propio: al sur de ≈ 66,6° el 21 de diciembre el Sol no se pone).
+- Ninguno está aprobado. No se generó audio ni se hizo commit.
+
+### 2026-12-09 · Guiones 002 v2 y 012 v1 aprobados
+
+- El usuario aprobó los dos ("aprobados ambos"). Se marcaron como aprobados en el propio guion y en las tablas, y se
+  protegieron como solo lectura (`attrib +R`). En el 012 se corrigió antes la nota de duración de la cabecera (decía
+  1.213 palabras y 8:35; son 1.097 y ≈ 7:40); el texto narrado no cambió.
+- El usuario pidió narrar el 012 ("Sí, narrar el 012"; el commit no se hizo). `node narrar.mjs
+  012-mas-cerca-del-sol-en-enero v1`: 16 escenas, 5.814 caracteres, **2.325 créditos** (de 19.060 a 21.385 usados),
+  **6:50** en total, más corto que lo estimado (Santiago leyó a ≈ 160 palabras por minuto). Nivel parejo: RMS −18,0
+  dBFS, pico −2,2 dBFS. No se pudo comprobar la pronunciación sin escucharla (no hay Whisper local instalado).
+- Con 6:50 de voz, el video quedaría en ≈ 7:26. Se propuso un guion v2 con Marte y el Sol de medianoche para pasar los
+  8 minutos; el usuario decidió dejarlo así ("Dejarlo en 7:26").
+- El usuario aprobó la narración ("Sí, la apruebo"): marcada como aprobada y en solo lectura (`attrib +R` en `voz-v1/` y
+  en el MP3 de `narracion/`). Se empieza la animación v1.
+
+### 2026-12-09 · Animación 012 v1 (borrador)
+
+- `src/episodios/012-mas-cerca-del-sol-en-enero/v1/`: 16 escenas + pantalla final (copiada del 003), registradas en
+  `Root.tsx` con `Registro.tsx`. Duración: 13.312 fotogramas = **7:24** (cada escena dura su voz + 12 fotogramas antes y
+  24 después; fundidos de 12). Cada animación sigue a la palabra que se dice, con los tiempos de `escena-NN.json`.
+- Recorrido: el 2 de enero con la Tierra en el punto más cercano y los dos hemisferios (invierno y verano) · Buenos Aires
+  (29 °C) y Madrid (10 °C) en diciembre · la órbita real, casi un círculo (3 %) · el mapa de enero · el eje de 23,4° ·
+  la linterna (al mediodía, en Buenos Aires, cada metro cuadrado recibe ≈ 1,85 veces más luz en diciembre que en junio) · la duración del día (Buenos Aires y
+  Ushuaia) · solsticios y equinoccios · Buenos Aires contra Madrid el 21 de diciembre · el retraso del calor (máxima
+  media de Buenos Aires, SMN 1991–2020: dic 29,0, ene 30,1, feb 28,9 °C) · el ecuador (Quito) · lo que sí hace la
+  distancia (+7 % de luz, ≈ 1 km/s más rápido, verano del sur ≈ 5 días más corto) · Urano · la Tierra derecha · el 2 de
+  enero otra vez · cierre con Ajo navideño, mitad verano y mitad invierno.
+- Revisión: `npm run lint` sin errores; fotogramas de las 16 escenas en hojas de contacto. Se corrigieron textos que se
+  cortaban o se pisaban, un Ajo en el borde y los hemisferios de invierno y verano (antes una capa semitransparente que
+  sobre el océano quedaba gris; ahora cada mitad se pinta de nuevo, nevada o ámbar).
+- No se exportó el MP4 ni se hizo commit (no se pidió).
+- Música: el usuario eligió reutilizar una existente ("Reutilizar una"). Va la del 001 (la que también usa el 002 v1),
+  en cuatro tramos que saltan su parte de urgencia y de tensión, con fundidos cruzados de 4 s (`v1/Musica.tsx`). Se
+  exportó solo el audio a una carpeta temporal para medirlo: RMS −18,2 dBFS, pico −2,1 dBFS. En la primera prueba la
+  música se apagaba 6 s antes del final; se corrió el tramo 3 para que el cierre de la pista termine con el video y se
+  subió el volumen de la pantalla final. Licencia anotada en `episodios/012-mas-cerca-del-sol-en-enero/recursos.md`.
+- Título y portada (pedido del usuario: "Sí, la portada"), con la skill `yt-package`: diez títulos revisados con
+  `title.py`; queda el título 1 del guion, "2 de enero: más cerca del Sol… ¿y hace frío?" (98/100). Se descartó "…que
+  nunca" porque el perihelio se repite cada año. Portada `Ep012-Portada-v1` con el texto del guion, "¿DISTANCIA? NO",
+  pero con un solo Ajo (con lupa, guiñando) en lugar de dos: a tamaño de feed se lee mejor. Exportada a
+  `episodios/012-mas-cerca-del-sol-en-enero/portada/012-mas-cerca-del-sol-en-enero-portada-v1.png` (665 KB) y probada a
+  246×138 y 168×94.
+- El usuario aprobó el título y la portada ("Sí, apruebo"): marcados en `publicacion/titulo-v1.txt` y en las tablas, y
+  protegidos como solo lectura (`attrib +R` en el PNG y en `titulo-v1.txt`). El video 012 v1 sigue en borrador.
+
+### 2026-12-09 · Portada del video 001 subida a YouTube (`--portada` en `subir.mjs`)
+
+- El usuario pidió subir la portada al video 001 en YouTube (`https://youtu.be/mLkC38EyUDE`).
+- Se agregó la opción `--portada` a `herramientas/subir.mjs` para subir o reemplazar la portada de un video largo ya
+  subido (con soporte para `--simular`, validación del archivo y rechazo en Shorts). Documentación actualizada en
+  `herramientas/subir-youtube.md` y `CLAUDE.md`.
+- Pruebas: `--portada --simular` sobre `001-si-la-tierra-dejara-de-girar v1 video` (detectó que el video ya figuraba
+  **Público** en YouTube) y sobre `short-01` (rechazó correctamente por ser Short).
+- Subida real: `node subir.mjs 001-si-la-tierra-dejara-de-girar v1 video --portada` subió
+  `episodios/001-si-la-tierra-dejara-de-girar/portada/001-si-la-tierra-dejara-de-girar-portada-v1.png` (684 KB) sin
+  errores (la verificación de teléfono del canal ya estaba activa). Registro actualizado en
+  `episodios/001-si-la-tierra-dejara-de-girar/publicacion/subidas-v1.json` (`"privacidad": "public"`,
+  `"portada": "lista"`). No se hizo commit.

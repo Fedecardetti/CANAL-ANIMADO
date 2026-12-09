@@ -1,0 +1,292 @@
+{
+ "escena": 2,
+ "nombre": "La respuesta de siempre",
+ "texto": "Mucha gente piensa que el verano llega porque nos acercamos al Sol. Suena lógico. Pero en diciembre, en Buenos Aires, la máxima promedio ronda los veintinueve grados. Y en Madrid, los diez. Hoy vas a ver qué decide de verdad si en tu ciudad hace calor o frío. Y te adelanto algo: la respuesta está torcida. Literalmente.",
+ "palabras": [
+  {
+   "palabra": "Mucha",
+   "inicio": 0,
+   "fin": 0.28
+  },
+  {
+   "palabra": "gente",
+   "inicio": 0.32,
+   "fin": 0.64
+  },
+  {
+   "palabra": "piensa",
+   "inicio": 0.72,
+   "fin": 1.04
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.12,
+   "fin": 1.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.24,
+   "fin": 1.28
+  },
+  {
+   "palabra": "verano",
+   "inicio": 1.36,
+   "fin": 1.76
+  },
+  {
+   "palabra": "llega",
+   "inicio": 1.84,
+   "fin": 2.16
+  },
+  {
+   "palabra": "porque",
+   "inicio": 2.28,
+   "fin": 2.48
+  },
+  {
+   "palabra": "nos",
+   "inicio": 2.56,
+   "fin": 2.64
+  },
+  {
+   "palabra": "acercamos",
+   "inicio": 2.72,
+   "fin": 3.28
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.36,
+   "fin": 3.44
+  },
+  {
+   "palabra": "Sol.",
+   "inicio": 3.8,
+   "fin": 4.2
+  },
+  {
+   "palabra": "Suena",
+   "inicio": 4.24,
+   "fin": 4.48
+  },
+  {
+   "palabra": "lógico.",
+   "inicio": 4.56,
+   "fin": 5.627
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 5.653,
+   "fin": 5.76
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.84,
+   "fin": 5.92
+  },
+  {
+   "palabra": "diciembre,",
+   "inicio": 5.96,
+   "fin": 6.68
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.72,
+   "fin": 6.8
+  },
+  {
+   "palabra": "Buenos",
+   "inicio": 6.84,
+   "fin": 7.12
+  },
+  {
+   "palabra": "Aires,",
+   "inicio": 7.2,
+   "fin": 7.8
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.84,
+   "fin": 7.92
+  },
+  {
+   "palabra": "máxima",
+   "inicio": 8,
+   "fin": 8.4
+  },
+  {
+   "palabra": "promedio",
+   "inicio": 8.52,
+   "fin": 8.88
+  },
+  {
+   "palabra": "ronda",
+   "inicio": 8.96,
+   "fin": 9.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 9.28,
+   "fin": 9.44
+  },
+  {
+   "palabra": "veintinueve",
+   "inicio": 9.48,
+   "fin": 10.16
+  },
+  {
+   "palabra": "grados.",
+   "inicio": 10.24,
+   "fin": 11.08
+  },
+  {
+   "palabra": "Y",
+   "inicio": 11.12,
+   "fin": 11.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.2,
+   "fin": 11.28
+  },
+  {
+   "palabra": "Madrid,",
+   "inicio": 11.36,
+   "fin": 12
+  },
+  {
+   "palabra": "los",
+   "inicio": 12.12,
+   "fin": 12.24
+  },
+  {
+   "palabra": "diez.",
+   "inicio": 12.32,
+   "fin": 13.32
+  },
+  {
+   "palabra": "Hoy",
+   "inicio": 13.36,
+   "fin": 13.6
+  },
+  {
+   "palabra": "vas",
+   "inicio": 13.68,
+   "fin": 13.76
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.84,
+   "fin": 13.88
+  },
+  {
+   "palabra": "ver",
+   "inicio": 13.92,
+   "fin": 14.16
+  },
+  {
+   "palabra": "qué",
+   "inicio": 14.24,
+   "fin": 14.32
+  },
+  {
+   "palabra": "decide",
+   "inicio": 14.4,
+   "fin": 14.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.84,
+   "fin": 14.88
+  },
+  {
+   "palabra": "verdad",
+   "inicio": 14.96,
+   "fin": 15.36
+  },
+  {
+   "palabra": "si",
+   "inicio": 15.44,
+   "fin": 15.52
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.6,
+   "fin": 15.68
+  },
+  {
+   "palabra": "tu",
+   "inicio": 15.72,
+   "fin": 15.76
+  },
+  {
+   "palabra": "ciudad",
+   "inicio": 15.84,
+   "fin": 16.24
+  },
+  {
+   "palabra": "hace",
+   "inicio": 16.32,
+   "fin": 16.56
+  },
+  {
+   "palabra": "calor",
+   "inicio": 16.64,
+   "fin": 17.12
+  },
+  {
+   "palabra": "o",
+   "inicio": 17.2,
+   "fin": 17.28
+  },
+  {
+   "palabra": "frío.",
+   "inicio": 17.36,
+   "fin": 18.12
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.16,
+   "fin": 18.32
+  },
+  {
+   "palabra": "te",
+   "inicio": 18.36,
+   "fin": 18.4
+  },
+  {
+   "palabra": "adelanto",
+   "inicio": 18.52,
+   "fin": 18.88
+  },
+  {
+   "palabra": "algo:",
+   "inicio": 18.96,
+   "fin": 19.72
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.76,
+   "fin": 19.84
+  },
+  {
+   "palabra": "respuesta",
+   "inicio": 20.16,
+   "fin": 20.48
+  },
+  {
+   "palabra": "está",
+   "inicio": 20.56,
+   "fin": 20.88
+  },
+  {
+   "palabra": "torcida.",
+   "inicio": 20.96,
+   "fin": 21.96
+  },
+  {
+   "palabra": "Literalmente.",
+   "inicio": 22,
+   "fin": 23.6
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "episodio": "012-mas-cerca-del-sol-en-enero",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Gancho",
+   "archivo": "escena-01.mp3",
+   "duracion": 10.762449
+  },
+  {
+   "escena": 2,
+   "nombre": "La respuesta de siempre",
+   "archivo": "escena-02.mp3",
+   "duracion": 23.562449
+  },
+  {
+   "escena": 3,
+   "nombre": "Una órbita casi redonda",
+   "archivo": "escena-03.mp3",
+   "duracion": 26.592653
+  },
+  {
+   "escena": 4,
+   "nombre": "La prueba",
+   "archivo": "escena-04.mp3",
+   "duracion": 27.402449
+  },
+  {
+   "escena": 5,
+   "nombre": "La Tierra está torcida",
+   "archivo": "escena-05.mp3",
+   "duracion": 28.995918
+  },
+  {
+   "escena": 6,
+   "nombre": "La linterna",
+   "archivo": "escena-06.mp3",
+   "duracion": 34.272653
+  },
+  {
+   "escena": 7,
+   "nombre": "Días largos, días cortos",
+   "archivo": "escena-07.mp3",
+   "duracion": 32.600816
+  },
+  {
+   "escena": 8,
+   "nombre": "Solsticios y equinoccios",
+   "archivo": "escena-08.mp3",
+   "duracion": 33.306122
+  },
+  {
+   "escena": 9,
+   "nombre": "Lo que decide de verdad",
+   "archivo": "escena-09.mp3",
+   "duracion": 24.346122
+  },
+  {
+   "escena": 10,
+   "nombre": "El día más largo no es el más caluroso",
+   "archivo": "escena-10.mp3",
+   "duracion": 26.044082
+  },
+  {
+   "escena": 11,
+   "nombre": "¿Y si vives cerca del ecuador?",
+   "archivo": "escena-11.mp3",
+   "duracion": 23.719184
+  },
+  {
+   "escena": 12,
+   "nombre": "¿La distancia no hace nada?",
+   "archivo": "escena-12.mp3",
+   "duracion": 34.037551
+  },
+  {
+   "escena": 13,
+   "nombre": "Un planeta acostado",
+   "archivo": "escena-13.mp3",
+   "duracion": 28.917551
+  },
+  {
+   "escena": 14,
+   "nombre": "¿Y si la Tierra estuviera derecha?",
+   "archivo": "escena-14.mp3",
+   "duracion": 25.80898
+  },
+  {
+   "escena": 15,
+   "nombre": "El 2 de enero",
+   "archivo": "escena-15.mp3",
+   "duracion": 20.924082
+  },
+  {
+   "escena": 16,
+   "nombre": "Cierre",
+   "archivo": "escena-16.mp3",
+   "duracion": 8.75102
+  }
+ ]
+}

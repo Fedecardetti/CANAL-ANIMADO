@@ -1,0 +1,112 @@
+{
+ "escena": 16,
+ "nombre": "Cierre",
+ "texto": "¿Y tú, cómo pasas la Navidad: con calor o con frío? Cuéntaselo a Ajo en los comentarios. Tú preguntas, Ajo investiga.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "tú,",
+   "inicio": 0.16,
+   "fin": 0.64
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 0.72,
+   "fin": 0.96
+  },
+  {
+   "palabra": "pasas",
+   "inicio": 1.04,
+   "fin": 1.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.32,
+   "fin": 1.36
+  },
+  {
+   "palabra": "Navidad:",
+   "inicio": 1.44,
+   "fin": 2.24
+  },
+  {
+   "palabra": "con",
+   "inicio": 2.32,
+   "fin": 2.4
+  },
+  {
+   "palabra": "calor",
+   "inicio": 2.48,
+   "fin": 2.8
+  },
+  {
+   "palabra": "o",
+   "inicio": 3.04,
+   "fin": 3.12
+  },
+  {
+   "palabra": "con",
+   "inicio": 3.2,
+   "fin": 3.36
+  },
+  {
+   "palabra": "frío?",
+   "inicio": 3.44,
+   "fin": 4.16
+  },
+  {
+   "palabra": "Cuéntaselo",
+   "inicio": 4.2,
+   "fin": 4.72
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.76,
+   "fin": 4.8
+  },
+  {
+   "palabra": "Ajo",
+   "inicio": 4.88,
+   "fin": 5.04
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.08,
+   "fin": 5.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 5.2,
+   "fin": 5.28
+  },
+  {
+   "palabra": "comentarios.",
+   "inicio": 5.36,
+   "fin": 6.4
+  },
+  {
+   "palabra": "Tú",
+   "inicio": 6.44,
+   "fin": 6.56
+  },
+  {
+   "palabra": "preguntas,",
+   "inicio": 6.64,
+   "fin": 7.52
+  },
+  {
+   "palabra": "Ajo",
+   "inicio": 7.6,
+   "fin": 7.84
+  },
+  {
+   "palabra": "investiga.",
+   "inicio": 7.92,
+   "fin": 8.8
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "escena": 9,
+ "nombre": "Lo que decide de verdad",
+ "texto": "Así que el verano no es estar más cerca del Sol. Es recibir su luz más derecha, durante más horas. Y el invierno es lo contrario: luz de costado, en días cortos. Por eso, mientras en Buenos Aires el Sol de diciembre cae casi vertical, en Madrid, en la misma fecha, apenas sube veintiséis grados, y el día dura poco más de nueve horas.",
+ "palabras": [
+  {
+   "palabra": "Así",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.32,
+   "fin": 0.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.44,
+   "fin": 0.48
+  },
+  {
+   "palabra": "verano",
+   "inicio": 0.56,
+   "fin": 1.04
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.12,
+   "fin": 1.28
+  },
+  {
+   "palabra": "es",
+   "inicio": 1.36,
+   "fin": 1.52
+  },
+  {
+   "palabra": "estar",
+   "inicio": 1.6,
+   "fin": 1.92
+  },
+  {
+   "palabra": "más",
+   "inicio": 2,
+   "fin": 2.16
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 2.28,
+   "fin": 2.48
+  },
+  {
+   "palabra": "del",
+   "inicio": 2.56,
+   "fin": 2.72
+  },
+  {
+   "palabra": "Sol.",
+   "inicio": 2.8,
+   "fin": 3.48
+  },
+  {
+   "palabra": "Es",
+   "inicio": 3.52,
+   "fin": 3.76
+  },
+  {
+   "palabra": "recibir",
+   "inicio": 3.84,
+   "fin": 4.24
+  },
+  {
+   "palabra": "su",
+   "inicio": 4.32,
+   "fin": 4.4
+  },
+  {
+   "palabra": "luz",
+   "inicio": 4.48,
+   "fin": 4.8
+  },
+  {
+   "palabra": "más",
+   "inicio": 4.84,
+   "fin": 5.04
+  },
+  {
+   "palabra": "derecha,",
+   "inicio": 5.2,
+   "fin": 5.8
+  },
+  {
+   "palabra": "durante",
+   "inicio": 5.84,
+   "fin": 6.24
+  },
+  {
+   "palabra": "más",
+   "inicio": 6.32,
+   "fin": 6.56
+  },
+  {
+   "palabra": "horas.",
+   "inicio": 6.64,
+   "fin": 7.4
+  },
+  {
+   "palabra": "Y",
+   "inicio": 7.44,
+   "fin": 7.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.52,
+   "fin": 7.6
+  },
+  {
+   "palabra": "invierno",
+   "inicio": 7.68,
+   "fin": 8.24
+  },
+  {
+   "palabra": "es",
+   "inicio": 8.32,
+   "fin": 8.4
+  },
+  {
+   "palabra": "lo",
+   "inicio": 8.48,
+   "fin": 8.56
+  },
+  {
+   "palabra": "contrario:",
+   "inicio": 8.72,
+   "fin": 9.48
+  },
+  {
+   "palabra": "luz",
+   "inicio": 9.52,
+   "fin": 9.76
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.8,
+   "fin": 9.84
+  },
+  {
+   "palabra": "costado,",
+   "inicio": 9.92,
+   "fin": 10.68
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.72,
+   "fin": 10.88
+  },
+  {
+   "palabra": "días",
+   "inicio": 10.92,
+   "fin": 11.28
+  },
+  {
+   "palabra": "cortos.",
+   "inicio": 11.32,
+   "fin": 12.373
+  },
+  {
+   "palabra": "Por",
+   "inicio": 12.427,
+   "fin": 12.48
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 12.56,
+   "fin": 13.067
+  },
+  {
+   "palabra": "mientras",
+   "inicio": 13.093,
+   "fin": 13.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.48,
+   "fin": 13.52
+  },
+  {
+   "palabra": "Buenos",
+   "inicio": 13.56,
+   "fin": 13.84
+  },
+  {
+   "palabra": "Aires",
+   "inicio": 13.92,
+   "fin": 14.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.32,
+   "fin": 14.4
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 14.48,
+   "fin": 14.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.68,
+   "fin": 14.72
+  },
+  {
+   "palabra": "diciembre",
+   "inicio": 14.8,
+   "fin": 15.36
+  },
+  {
+   "palabra": "cae",
+   "inicio": 15.52,
+   "fin": 15.68
+  },
+  {
+   "palabra": "casi",
+   "inicio": 15.72,
+   "fin": 16
+  },
+  {
+   "palabra": "vertical,",
+   "inicio": 16.48,
+   "fin": 17
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.04,
+   "fin": 17.12
+  },
+  {
+   "palabra": "Madrid,",
+   "inicio": 17.2,
+   "fin": 17.787
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.813,
+   "fin": 17.84
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.92,
+   "fin": 18
+  },
+  {
+   "palabra": "misma",
+   "inicio": 18.08,
+   "fin": 18.4
+  },
+  {
+   "palabra": "fecha,",
+   "inicio": 18.48,
+   "fin": 19.12
+  },
+  {
+   "palabra": "apenas",
+   "inicio": 19.2,
+   "fin": 19.6
+  },
+  {
+   "palabra": "sube",
+   "inicio": 19.72,
+   "fin": 19.88
+  },
+  {
+   "palabra": "veintiséis",
+   "inicio": 19.92,
+   "fin": 20.56
+  },
+  {
+   "palabra": "grados,",
+   "inicio": 20.64,
+   "fin": 21.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.44,
+   "fin": 21.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.52,
+   "fin": 21.6
+  },
+  {
+   "palabra": "día",
+   "inicio": 21.68,
+   "fin": 21.92
+  },
+  {
+   "palabra": "dura",
+   "inicio": 21.96,
+   "fin": 22.24
+  },
+  {
+   "palabra": "poco",
+   "inicio": 22.28,
+   "fin": 22.56
+  },
+  {
+   "palabra": "más",
+   "inicio": 22.6,
+   "fin": 22.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.88,
+   "fin": 22.96
+  },
+  {
+   "palabra": "nueve",
+   "inicio": 23,
+   "fin": 23.28
+  },
+  {
+   "palabra": "horas.",
+   "inicio": 23.36,
+   "fin": 24.4
+  }
+ ]
+}

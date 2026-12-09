@@ -1,0 +1,362 @@
+{
+ "escena": 11,
+ "nombre": "¿Y si vives cerca del ecuador?",
+ "texto": "¿Y si vives cerca del ecuador, en Quito, en Bogotá o en Guayaquil? Ahí la inclinación casi no cambia nada. El Sol del mediodía siempre sube alto, y el día dura unas doce horas todo el año. Por eso, cerca del ecuador no hay un verano y un invierno como en el sur o en el norte: las estaciones se distinguen más por el tiempo que se repite, como las lluvias.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "si",
+   "inicio": 0.16,
+   "fin": 0.24
+  },
+  {
+   "palabra": "vives",
+   "inicio": 0.32,
+   "fin": 0.64
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 0.76,
+   "fin": 0.96
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.04,
+   "fin": 1.12
+  },
+  {
+   "palabra": "ecuador,",
+   "inicio": 1.2,
+   "fin": 1.84
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.92,
+   "fin": 2
+  },
+  {
+   "palabra": "Quito,",
+   "inicio": 2.08,
+   "fin": 2.72
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.76,
+   "fin": 2.8
+  },
+  {
+   "palabra": "Bogotá",
+   "inicio": 2.88,
+   "fin": 3.44
+  },
+  {
+   "palabra": "o",
+   "inicio": 3.52,
+   "fin": 3.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.64,
+   "fin": 3.68
+  },
+  {
+   "palabra": "Guayaquil?",
+   "inicio": 3.76,
+   "fin": 4.64
+  },
+  {
+   "palabra": "Ahí",
+   "inicio": 4.96,
+   "fin": 5.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.2,
+   "fin": 5.28
+  },
+  {
+   "palabra": "inclinación",
+   "inicio": 5.36,
+   "fin": 5.92
+  },
+  {
+   "palabra": "casi",
+   "inicio": 6,
+   "fin": 6.32
+  },
+  {
+   "palabra": "no",
+   "inicio": 6.4,
+   "fin": 6.48
+  },
+  {
+   "palabra": "cambia",
+   "inicio": 6.64,
+   "fin": 6.96
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 7.04,
+   "fin": 7.36
+  },
+  {
+   "palabra": "El",
+   "inicio": 7.84,
+   "fin": 8
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 8.08,
+   "fin": 8.24
+  },
+  {
+   "palabra": "del",
+   "inicio": 8.32,
+   "fin": 8.4
+  },
+  {
+   "palabra": "mediodía",
+   "inicio": 8.48,
+   "fin": 9.04
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 9.12,
+   "fin": 9.52
+  },
+  {
+   "palabra": "sube",
+   "inicio": 9.6,
+   "fin": 9.84
+  },
+  {
+   "palabra": "alto,",
+   "inicio": 9.92,
+   "fin": 10.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.64,
+   "fin": 10.68
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.72,
+   "fin": 10.8
+  },
+  {
+   "palabra": "día",
+   "inicio": 10.88,
+   "fin": 11.04
+  },
+  {
+   "palabra": "dura",
+   "inicio": 11.12,
+   "fin": 11.28
+  },
+  {
+   "palabra": "unas",
+   "inicio": 11.36,
+   "fin": 11.6
+  },
+  {
+   "palabra": "doce",
+   "inicio": 11.68,
+   "fin": 11.92
+  },
+  {
+   "palabra": "horas",
+   "inicio": 12,
+   "fin": 12.32
+  },
+  {
+   "palabra": "todo",
+   "inicio": 12.4,
+   "fin": 12.72
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.76,
+   "fin": 12.8
+  },
+  {
+   "palabra": "año.",
+   "inicio": 12.88,
+   "fin": 13.2
+  },
+  {
+   "palabra": "Por",
+   "inicio": 13.76,
+   "fin": 13.84
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 13.92,
+   "fin": 14.4
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 14.48,
+   "fin": 14.72
+  },
+  {
+   "palabra": "del",
+   "inicio": 14.8,
+   "fin": 14.88
+  },
+  {
+   "palabra": "ecuador",
+   "inicio": 14.96,
+   "fin": 15.36
+  },
+  {
+   "palabra": "no",
+   "inicio": 15.52,
+   "fin": 15.68
+  },
+  {
+   "palabra": "hay",
+   "inicio": 15.76,
+   "fin": 15.84
+  },
+  {
+   "palabra": "un",
+   "inicio": 15.92,
+   "fin": 16
+  },
+  {
+   "palabra": "verano",
+   "inicio": 16.08,
+   "fin": 16.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.48,
+   "fin": 16.56
+  },
+  {
+   "palabra": "un",
+   "inicio": 16.6,
+   "fin": 16.64
+  },
+  {
+   "palabra": "invierno",
+   "inicio": 16.72,
+   "fin": 17.2
+  },
+  {
+   "palabra": "como",
+   "inicio": 17.28,
+   "fin": 17.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.48,
+   "fin": 17.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.6,
+   "fin": 17.68
+  },
+  {
+   "palabra": "sur",
+   "inicio": 17.76,
+   "fin": 18
+  },
+  {
+   "palabra": "o",
+   "inicio": 18.08,
+   "fin": 18.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.2,
+   "fin": 18.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.32,
+   "fin": 18.4
+  },
+  {
+   "palabra": "norte:",
+   "inicio": 18.48,
+   "fin": 19.28
+  },
+  {
+   "palabra": "las",
+   "inicio": 19.36,
+   "fin": 19.44
+  },
+  {
+   "palabra": "estaciones",
+   "inicio": 19.52,
+   "fin": 20
+  },
+  {
+   "palabra": "se",
+   "inicio": 20.04,
+   "fin": 20.08
+  },
+  {
+   "palabra": "distinguen",
+   "inicio": 20.16,
+   "fin": 20.64
+  },
+  {
+   "palabra": "más",
+   "inicio": 20.72,
+   "fin": 20.88
+  },
+  {
+   "palabra": "por",
+   "inicio": 20.96,
+   "fin": 21.04
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.12,
+   "fin": 21.2
+  },
+  {
+   "palabra": "tiempo",
+   "inicio": 21.28,
+   "fin": 21.6
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.68,
+   "fin": 21.76
+  },
+  {
+   "palabra": "se",
+   "inicio": 21.8,
+   "fin": 21.84
+  },
+  {
+   "palabra": "repite,",
+   "inicio": 21.92,
+   "fin": 22.64
+  },
+  {
+   "palabra": "como",
+   "inicio": 22.76,
+   "fin": 22.88
+  },
+  {
+   "palabra": "las",
+   "inicio": 22.96,
+   "fin": 23.04
+  },
+  {
+   "palabra": "lluvias.",
+   "inicio": 23.12,
+   "fin": 23.68
+  }
+ ]
+}
