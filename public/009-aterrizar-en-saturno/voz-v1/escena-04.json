@@ -1,0 +1,142 @@
+{
+ "escena": 4,
+ "nombre": "¿Lluvia de diamantes?",
+ "texto": "Y algo que todavía se discute: algunos científicos creen que, muy adentro, llueven diamantes. Los rayos de sus tormentas dejarían hollín, y la presión lo volvería diamante.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "algo",
+   "inicio": 0.16,
+   "fin": 0.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.48,
+   "fin": 0.64
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 0.76,
+   "fin": 1.2
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.28,
+   "fin": 1.36
+  },
+  {
+   "palabra": "discute:",
+   "inicio": 1.48,
+   "fin": 2.4
+  },
+  {
+   "palabra": "algunos",
+   "inicio": 2.48,
+   "fin": 2.8
+  },
+  {
+   "palabra": "científicos",
+   "inicio": 2.96,
+   "fin": 3.52
+  },
+  {
+   "palabra": "creen",
+   "inicio": 3.6,
+   "fin": 3.84
+  },
+  {
+   "palabra": "que,",
+   "inicio": 3.92,
+   "fin": 4.36
+  },
+  {
+   "palabra": "muy",
+   "inicio": 4.4,
+   "fin": 4.56
+  },
+  {
+   "palabra": "adentro,",
+   "inicio": 4.64,
+   "fin": 5.4
+  },
+  {
+   "palabra": "llueven",
+   "inicio": 5.44,
+   "fin": 5.84
+  },
+  {
+   "palabra": "diamantes.",
+   "inicio": 5.88,
+   "fin": 7.2
+  },
+  {
+   "palabra": "Los",
+   "inicio": 7.28,
+   "fin": 7.36
+  },
+  {
+   "palabra": "rayos",
+   "inicio": 7.48,
+   "fin": 7.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.72,
+   "fin": 7.76
+  },
+  {
+   "palabra": "sus",
+   "inicio": 7.84,
+   "fin": 8
+  },
+  {
+   "palabra": "tormentas",
+   "inicio": 8.08,
+   "fin": 8.56
+  },
+  {
+   "palabra": "dejarían",
+   "inicio": 8.64,
+   "fin": 9.12
+  },
+  {
+   "palabra": "hollín,",
+   "inicio": 9.16,
+   "fin": 9.88
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.92,
+   "fin": 9.96
+  },
+  {
+   "palabra": "la",
+   "inicio": 10,
+   "fin": 10.08
+  },
+  {
+   "palabra": "presión",
+   "inicio": 10.16,
+   "fin": 10.64
+  },
+  {
+   "palabra": "lo",
+   "inicio": 10.72,
+   "fin": 10.8
+  },
+  {
+   "palabra": "volvería",
+   "inicio": 10.88,
+   "fin": 11.36
+  },
+  {
+   "palabra": "diamante.",
+   "inicio": 11.44,
+   "fin": 12.48
+  }
+ ]
+}

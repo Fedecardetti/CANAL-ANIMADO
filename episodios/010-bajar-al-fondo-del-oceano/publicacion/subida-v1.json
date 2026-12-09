@@ -1,0 +1,13 @@
+{
+  "_comentario": "Qué sube herramientas/subir.mjs para el Short 010 (¿Y si bajaras al fondo del océano?), aprobado el 2026-12-08. Título y descripción del borrador \"Para YouTube\" del guion aprobado (con las fuentes en enlaces completos). Se sube solo cuando el usuario lo pide, siempre como Privado; la pregunta del final también va en la descripción y el comentario fijado se pone a mano en Studio: \"¿Hasta qué profundidad bajarías tú?\".",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/010-bajar-al-fondo-del-oceano-short-v1.mp4",
+      "titulo": "¿Y si bajaras al fondo del océano?",
+      "descripcion": "El punto más hondo del océano, el Challenger Deep, está a unos 10.935 metros: ahí cabría el Everest y todavía le quedarían dos kilómetros de agua encima. La luz del Sol casi se acaba a los 200 metros, y la presión sube una atmósfera cada 10 metros: al fondo es más de mil veces la del aire, más de una tonelada sobre cada centímetro cuadrado. Por eso las personas bajan dentro de una esfera de metal grueso. Y aun así, allá abajo viven unos crustáceos parecidos a camarones. Animación original con Ajo.\n\n¿Hasta qué profundidad bajarías tú? Cuéntaselo a Ajo en los comentarios: tú preguntas, Ajo investiga.\n\nFuentes: NOAA (https://oceanservice.noaa.gov/facts/oceandepth.html y https://oceanservice.noaa.gov/facts/pressure.html) · NOAA Ocean Exploration · medición del Everest de China y Nepal (2020).\n\n#Océano #Ciencia #Shorts #Curiosolote",
+      "subtitulos": "subtitulos/010-bajar-al-fondo-del-oceano-short-v1.srt",
+      "listas": []
+    }
+  }
+}

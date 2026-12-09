@@ -1,0 +1,87 @@
+1
+00:00:00,200 --> 00:00:02,120
+Debajo de tu nave hay un planeta
+
+2
+00:00:02,200 --> 00:00:05,000
+con la masa de noventa y cinco Tierras…
+
+3
+00:00:05,080 --> 00:00:07,000
+y ni un metro donde aterrizar.
+
+4
+00:00:07,560 --> 00:00:08,200
+¿Por qué?
+
+5
+00:00:08,533 --> 00:00:11,733
+Saturno es casi todo hidrógeno y helio.
+
+6
+00:00:11,813 --> 00:00:13,453
+No tiene superficie:
+
+7
+00:00:13,493 --> 00:00:15,533
+bajo las nubes hay más gas,
+
+8
+00:00:15,573 --> 00:00:17,773
+cada vez más espeso y caliente,
+
+9
+00:00:17,813 --> 00:00:19,533
+hasta volverse líquido.
+
+10
+00:00:19,573 --> 00:00:21,213
+Una nave se aplastaría,
+
+11
+00:00:21,253 --> 00:00:23,893
+se derretiría y se evaporaría.
+
+12
+00:00:24,133 --> 00:00:25,253
+Lo raro:
+
+13
+00:00:25,333 --> 00:00:27,013
+arriba de las nubes pesarías
+
+14
+00:00:27,093 --> 00:00:29,066
+casi lo mismo que en la Tierra,
+
+15
+00:00:29,120 --> 00:00:32,253
+porque su centro queda nueve veces más lejos.
+
+16
+00:00:32,293 --> 00:00:34,493
+Lo que le falta no es gravedad.
+
+17
+00:00:34,533 --> 00:00:35,893
+Es suelo.
+
+18
+00:00:36,133 --> 00:00:38,533
+Y algo que todavía se discute:
+
+19
+00:00:38,613 --> 00:00:41,533
+algunos científicos creen que, muy adentro,
+
+20
+00:00:41,573 --> 00:00:43,333
+llueven diamantes.
+
+21
+00:00:43,413 --> 00:00:46,013
+Los rayos de sus tormentas dejarían hollín,
+
+22
+00:00:46,053 --> 00:00:48,613
+y la presión lo volvería diamante.

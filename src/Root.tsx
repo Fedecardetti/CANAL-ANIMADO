@@ -9,6 +9,9 @@ import {Episodio006} from './episodios/006-tocar-una-nube/v1/Registro';
 import {Episodio007} from './episodios/007-regenerarte-como-un-ajolote/v1/Registro';
 import {Episodio008} from './episodios/008-repartir-todos-los-regalos/v1/Registro';
 import {Episodio008v2} from './episodios/008-repartir-todos-los-regalos/v2/Registro';
+import {Episodio009} from './episodios/009-aterrizar-en-saturno/v1/Registro';
+import {Episodio010} from './episodios/010-bajar-al-fondo-del-oceano/v1/Registro';
+import {Episodio011} from './episodios/011-medir-un-centimetro/v1/Registro';
 import {Portada001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Portada';
 import {Short001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Short';
 import {Episodio001ShortsV2} from './episodios/001-si-la-tierra-dejara-de-girar/v2/Registro';
@@ -61,6 +64,10 @@ export const RemotionRoot: React.FC = () => {
           misma con música solo instrumental (borrador) */}
       <Episodio008 />
       <Episodio008v2 />
+      {/* Shorts "¿Qué pasaría si…?" 009 Saturno, 010 fondo del océano y 011 un centímetro (v1 aprobados el 2026-12-08) */}
+      <Episodio009 />
+      <Episodio010 />
+      <Episodio011 />
       {/* 000 · Prueba del canal (ensayo técnico, no se publica) */}
 
       {/* Canal · propuestas de personaje y paleta (lámina fija) */}

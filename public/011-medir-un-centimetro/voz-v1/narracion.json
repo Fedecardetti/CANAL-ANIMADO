@@ -1,0 +1,32 @@
+{
+ "episodio": "011-medir-un-centimetro",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "El peligro no es caer",
+   "archivo": "escena-01.mp3",
+   "duracion": 8.202449
+  },
+  {
+   "escena": 2,
+   "nombre": "Caer despacio",
+   "archivo": "escena-02.mp3",
+   "duracion": 10.684082
+  },
+  {
+   "escena": 3,
+   "nombre": "La gota",
+   "archivo": "escena-03.mp3",
+   "duracion": 13.792653
+  },
+  {
+   "escena": 4,
+   "nombre": "Hambre",
+   "archivo": "escena-04.mp3",
+   "duracion": 11.650612
+  }
+ ]
+}

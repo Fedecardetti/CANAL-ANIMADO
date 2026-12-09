@@ -1,0 +1,167 @@
+{
+ "escena": 4,
+ "nombre": "Hambre",
+ "texto": "Y tendrías hambre todo el tiempo: los cuerpos chicos pierden calor muy rápido. Un ratón come cada día el quince por ciento de lo que pesa: como si tú comieras diez kilos.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.04
+  },
+  {
+   "palabra": "tendrías",
+   "inicio": 0.08,
+   "fin": 0.64
+  },
+  {
+   "palabra": "hambre",
+   "inicio": 0.68,
+   "fin": 1.04
+  },
+  {
+   "palabra": "todo",
+   "inicio": 1.12,
+   "fin": 1.36
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.44,
+   "fin": 1.52
+  },
+  {
+   "palabra": "tiempo:",
+   "inicio": 1.6,
+   "fin": 2.36
+  },
+  {
+   "palabra": "los",
+   "inicio": 2.4,
+   "fin": 2.56
+  },
+  {
+   "palabra": "cuerpos",
+   "inicio": 2.6,
+   "fin": 2.96
+  },
+  {
+   "palabra": "chicos",
+   "inicio": 3,
+   "fin": 3.44
+  },
+  {
+   "palabra": "pierden",
+   "inicio": 3.48,
+   "fin": 3.84
+  },
+  {
+   "palabra": "calor",
+   "inicio": 3.96,
+   "fin": 4.24
+  },
+  {
+   "palabra": "muy",
+   "inicio": 4.32,
+   "fin": 4.56
+  },
+  {
+   "palabra": "rápido.",
+   "inicio": 4.68,
+   "fin": 5.573
+  },
+  {
+   "palabra": "Un",
+   "inicio": 5.627,
+   "fin": 5.68
+  },
+  {
+   "palabra": "ratón",
+   "inicio": 5.8,
+   "fin": 6.08
+  },
+  {
+   "palabra": "come",
+   "inicio": 6.16,
+   "fin": 6.4
+  },
+  {
+   "palabra": "cada",
+   "inicio": 6.48,
+   "fin": 6.72
+  },
+  {
+   "palabra": "día",
+   "inicio": 6.8,
+   "fin": 7.04
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.12,
+   "fin": 7.2
+  },
+  {
+   "palabra": "quince",
+   "inicio": 7.28,
+   "fin": 7.6
+  },
+  {
+   "palabra": "por",
+   "inicio": 7.68,
+   "fin": 7.84
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 7.88,
+   "fin": 8.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.2,
+   "fin": 8.24
+  },
+  {
+   "palabra": "lo",
+   "inicio": 8.32,
+   "fin": 8.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.48,
+   "fin": 8.56
+  },
+  {
+   "palabra": "pesa:",
+   "inicio": 8.68,
+   "fin": 9.32
+  },
+  {
+   "palabra": "como",
+   "inicio": 9.36,
+   "fin": 9.6
+  },
+  {
+   "palabra": "si",
+   "inicio": 9.68,
+   "fin": 9.76
+  },
+  {
+   "palabra": "tú",
+   "inicio": 9.8,
+   "fin": 9.92
+  },
+  {
+   "palabra": "comieras",
+   "inicio": 10,
+   "fin": 10.48
+  },
+  {
+   "palabra": "diez",
+   "inicio": 10.6,
+   "fin": 10.76
+  },
+  {
+   "palabra": "kilos.",
+   "inicio": 10.8,
+   "fin": 11.68
+  }
+ ]
+}

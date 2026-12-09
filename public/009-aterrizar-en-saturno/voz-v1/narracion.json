@@ -1,0 +1,32 @@
+{
+ "episodio": "009-aterrizar-en-saturno",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Sin suelo",
+   "archivo": "escena-01.mp3",
+   "duracion": 8.045714
+  },
+  {
+   "escena": 2,
+   "nombre": "Todo es gas",
+   "archivo": "escena-02.mp3",
+   "duracion": 15.307755
+  },
+  {
+   "escena": 3,
+   "nombre": "Lo raro",
+   "archivo": "escena-03.mp3",
+   "duracion": 11.72898
+  },
+  {
+   "escena": 4,
+   "nombre": "¿Lluvia de diamantes?",
+   "archivo": "escena-04.mp3",
+   "duracion": 12.434286
+  }
+ ]
+}

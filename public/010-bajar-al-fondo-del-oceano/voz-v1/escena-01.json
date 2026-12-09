@@ -1,0 +1,107 @@
+{
+ "escena": 1,
+ "nombre": "El ascensor",
+ "texto": "Te subes a un ascensor que baja once kilómetros. ¿Por qué nadie llega al fondo sin una esfera de metal?",
+ "palabras": [
+  {
+   "palabra": "Te",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "subes",
+   "inicio": 0.24,
+   "fin": 0.48
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.52,
+   "fin": 0.56
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.64,
+   "fin": 0.72
+  },
+  {
+   "palabra": "ascensor",
+   "inicio": 0.8,
+   "fin": 1.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "baja",
+   "inicio": 1.48,
+   "fin": 1.84
+  },
+  {
+   "palabra": "once",
+   "inicio": 1.92,
+   "fin": 2.24
+  },
+  {
+   "palabra": "kilómetros.",
+   "inicio": 2.32,
+   "fin": 3.44
+  },
+  {
+   "palabra": "¿Por",
+   "inicio": 3.493,
+   "fin": 3.6
+  },
+  {
+   "palabra": "qué",
+   "inicio": 3.68,
+   "fin": 3.76
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 3.84,
+   "fin": 4.16
+  },
+  {
+   "palabra": "llega",
+   "inicio": 4.24,
+   "fin": 4.48
+  },
+  {
+   "palabra": "al",
+   "inicio": 4.56,
+   "fin": 4.64
+  },
+  {
+   "palabra": "fondo",
+   "inicio": 4.68,
+   "fin": 4.96
+  },
+  {
+   "palabra": "sin",
+   "inicio": 5.04,
+   "fin": 5.2
+  },
+  {
+   "palabra": "una",
+   "inicio": 5.28,
+   "fin": 5.36
+  },
+  {
+   "palabra": "esfera",
+   "inicio": 5.44,
+   "fin": 5.76
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.84,
+   "fin": 5.88
+  },
+  {
+   "palabra": "metal?",
+   "inicio": 5.92,
+   "fin": 6.56
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "escena": 1,
+ "nombre": "El peligro no es caer",
+ "texto": "A este tamaño, podrías caerte de un edificio sin lastimarte. Pero esta gota de agua podría atraparte. ¿Por qué?",
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "este",
+   "inicio": 0.28,
+   "fin": 0.4
+  },
+  {
+   "palabra": "tamaño,",
+   "inicio": 0.48,
+   "fin": 1.12
+  },
+  {
+   "palabra": "podrías",
+   "inicio": 1.2,
+   "fin": 1.52
+  },
+  {
+   "palabra": "caerte",
+   "inicio": 1.6,
+   "fin": 1.92
+  },
+  {
+   "palabra": "de",
+   "inicio": 2,
+   "fin": 2.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.12,
+   "fin": 2.16
+  },
+  {
+   "palabra": "edificio",
+   "inicio": 2.24,
+   "fin": 2.8
+  },
+  {
+   "palabra": "sin",
+   "inicio": 2.92,
+   "fin": 3.04
+  },
+  {
+   "palabra": "lastimarte.",
+   "inicio": 3.16,
+   "fin": 4.04
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 4.32,
+   "fin": 4.64
+  },
+  {
+   "palabra": "esta",
+   "inicio": 4.8,
+   "fin": 4.96
+  },
+  {
+   "palabra": "gota",
+   "inicio": 5.04,
+   "fin": 5.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.36,
+   "fin": 5.44
+  },
+  {
+   "palabra": "agua",
+   "inicio": 5.52,
+   "fin": 5.84
+  },
+  {
+   "palabra": "podría",
+   "inicio": 5.96,
+   "fin": 6.32
+  },
+  {
+   "palabra": "atraparte.",
+   "inicio": 6.4,
+   "fin": 7.04
+  },
+  {
+   "palabra": "¿Por",
+   "inicio": 7.52,
+   "fin": 7.68
+  },
+  {
+   "palabra": "qué?",
+   "inicio": 7.8,
+   "fin": 8.16
+  }
+ ]
+}

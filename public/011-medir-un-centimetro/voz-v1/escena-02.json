@@ -1,0 +1,132 @@
+{
+ "escena": 2,
+ "nombre": "Caer despacio",
+ "texto": "Al encogerte, tu peso baja mucho más rápido que tu superficie. El aire te frena tanto que caerías despacio, como un insecto, y seguirías caminando.",
+ "palabras": [
+  {
+   "palabra": "Al",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "encogerte,",
+   "inicio": 0.24,
+   "fin": 1.04
+  },
+  {
+   "palabra": "tu",
+   "inicio": 1.12,
+   "fin": 1.2
+  },
+  {
+   "palabra": "peso",
+   "inicio": 1.28,
+   "fin": 1.52
+  },
+  {
+   "palabra": "baja",
+   "inicio": 1.6,
+   "fin": 1.92
+  },
+  {
+   "palabra": "mucho",
+   "inicio": 2,
+   "fin": 2.32
+  },
+  {
+   "palabra": "más",
+   "inicio": 2.36,
+   "fin": 2.56
+  },
+  {
+   "palabra": "rápido",
+   "inicio": 2.64,
+   "fin": 3.04
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.12,
+   "fin": 3.2
+  },
+  {
+   "palabra": "tu",
+   "inicio": 3.24,
+   "fin": 3.28
+  },
+  {
+   "palabra": "superficie.",
+   "inicio": 3.44,
+   "fin": 4.52
+  },
+  {
+   "palabra": "El",
+   "inicio": 4.56,
+   "fin": 4.64
+  },
+  {
+   "palabra": "aire",
+   "inicio": 4.72,
+   "fin": 4.96
+  },
+  {
+   "palabra": "te",
+   "inicio": 5.04,
+   "fin": 5.12
+  },
+  {
+   "palabra": "frena",
+   "inicio": 5.16,
+   "fin": 5.52
+  },
+  {
+   "palabra": "tanto",
+   "inicio": 5.56,
+   "fin": 6
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.08,
+   "fin": 6.16
+  },
+  {
+   "palabra": "caerías",
+   "inicio": 6.2,
+   "fin": 6.64
+  },
+  {
+   "palabra": "despacio,",
+   "inicio": 6.76,
+   "fin": 7.48
+  },
+  {
+   "palabra": "como",
+   "inicio": 7.52,
+   "fin": 7.68
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.76,
+   "fin": 7.84
+  },
+  {
+   "palabra": "insecto,",
+   "inicio": 7.92,
+   "fin": 8.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.8,
+   "fin": 8.88
+  },
+  {
+   "palabra": "seguirías",
+   "inicio": 8.96,
+   "fin": 9.52
+  },
+  {
+   "palabra": "caminando.",
+   "inicio": 9.627,
+   "fin": 10.72
+  }
+ ]
+}

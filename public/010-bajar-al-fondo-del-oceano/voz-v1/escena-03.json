@@ -1,0 +1,262 @@
+{
+ "escena": 3,
+ "nombre": "La presión",
+ "texto": "Cada diez metros, el agua suma tanta presión como todo el aire que tienes encima. Al fondo, son más de mil veces eso: más de una tonelada sobre cada centímetro cuadrado, como un auto parado sobre tu uña. Por eso, la esfera de metal. Y aun así, allá abajo hay vida.",
+ "palabras": [
+  {
+   "palabra": "Cada",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "diez",
+   "inicio": 0.32,
+   "fin": 0.56
+  },
+  {
+   "palabra": "metros,",
+   "inicio": 0.64,
+   "fin": 1.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "agua",
+   "inicio": 1.56,
+   "fin": 1.68
+  },
+  {
+   "palabra": "suma",
+   "inicio": 1.76,
+   "fin": 2
+  },
+  {
+   "palabra": "tanta",
+   "inicio": 2.16,
+   "fin": 2.4
+  },
+  {
+   "palabra": "presión",
+   "inicio": 2.48,
+   "fin": 2.96
+  },
+  {
+   "palabra": "como",
+   "inicio": 3.08,
+   "fin": 3.2
+  },
+  {
+   "palabra": "todo",
+   "inicio": 3.36,
+   "fin": 3.6
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.68,
+   "fin": 3.76
+  },
+  {
+   "palabra": "aire",
+   "inicio": 3.84,
+   "fin": 4
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.08,
+   "fin": 4.24
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 4.347,
+   "fin": 4.56
+  },
+  {
+   "palabra": "encima.",
+   "inicio": 4.68,
+   "fin": 5.6
+  },
+  {
+   "palabra": "Al",
+   "inicio": 5.68,
+   "fin": 5.76
+  },
+  {
+   "palabra": "fondo,",
+   "inicio": 5.84,
+   "fin": 6.32
+  },
+  {
+   "palabra": "son",
+   "inicio": 6.4,
+   "fin": 6.56
+  },
+  {
+   "palabra": "más",
+   "inicio": 6.64,
+   "fin": 6.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.88,
+   "fin": 6.96
+  },
+  {
+   "palabra": "mil",
+   "inicio": 7.12,
+   "fin": 7.36
+  },
+  {
+   "palabra": "veces",
+   "inicio": 7.44,
+   "fin": 7.84
+  },
+  {
+   "palabra": "eso:",
+   "inicio": 7.92,
+   "fin": 8.64
+  },
+  {
+   "palabra": "más",
+   "inicio": 8.68,
+   "fin": 8.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.92,
+   "fin": 8.96
+  },
+  {
+   "palabra": "una",
+   "inicio": 9.04,
+   "fin": 9.2
+  },
+  {
+   "palabra": "tonelada",
+   "inicio": 9.28,
+   "fin": 9.84
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 9.92,
+   "fin": 10.24
+  },
+  {
+   "palabra": "cada",
+   "inicio": 10.32,
+   "fin": 10.56
+  },
+  {
+   "palabra": "centímetro",
+   "inicio": 10.64,
+   "fin": 11.2
+  },
+  {
+   "palabra": "cuadrado,",
+   "inicio": 11.28,
+   "fin": 12
+  },
+  {
+   "palabra": "como",
+   "inicio": 12.08,
+   "fin": 12.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.32,
+   "fin": 12.4
+  },
+  {
+   "palabra": "auto",
+   "inicio": 12.48,
+   "fin": 12.72
+  },
+  {
+   "palabra": "parado",
+   "inicio": 12.8,
+   "fin": 13.2
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 13.28,
+   "fin": 13.52
+  },
+  {
+   "palabra": "tu",
+   "inicio": 13.6,
+   "fin": 13.68
+  },
+  {
+   "palabra": "uña.",
+   "inicio": 13.76,
+   "fin": 14.08
+  },
+  {
+   "palabra": "Por",
+   "inicio": 14.48,
+   "fin": 14.64
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 14.72,
+   "fin": 15.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.16,
+   "fin": 15.2
+  },
+  {
+   "palabra": "esfera",
+   "inicio": 15.28,
+   "fin": 15.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.72,
+   "fin": 15.76
+  },
+  {
+   "palabra": "metal.",
+   "inicio": 15.84,
+   "fin": 16.24
+  },
+  {
+   "palabra": "Y",
+   "inicio": 16.72,
+   "fin": 16.8
+  },
+  {
+   "palabra": "aun",
+   "inicio": 16.88,
+   "fin": 17.04
+  },
+  {
+   "palabra": "así,",
+   "inicio": 17.12,
+   "fin": 17.76
+  },
+  {
+   "palabra": "allá",
+   "inicio": 17.88,
+   "fin": 18.08
+  },
+  {
+   "palabra": "abajo",
+   "inicio": 18.16,
+   "fin": 18.64
+  },
+  {
+   "palabra": "hay",
+   "inicio": 18.8,
+   "fin": 18.96
+  },
+  {
+   "palabra": "vida.",
+   "inicio": 19.04,
+   "fin": 19.68
+  }
+ ]
+}

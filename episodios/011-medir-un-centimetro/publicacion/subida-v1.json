@@ -1,0 +1,13 @@
+{
+  "_comentario": "Qué sube herramientas/subir.mjs para el Short 011 (¿Y si midieras 1 centímetro?), aprobado el 2026-12-08. Título y descripción del borrador \"Para YouTube\" del guion aprobado (con las fuentes en enlaces completos). Se sube solo cuando el usuario lo pide, siempre como Privado; la pregunta del final también va en la descripción y el comentario fijado se pone a mano en Studio: \"¿Qué harías primero si midieras un centímetro?\".",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/011-medir-un-centimetro-short-v1.mp4",
+      "titulo": "¿Y si midieras 1 centímetro?",
+      "descripcion": "Si midieras un centímetro, caerte de un edificio no te haría nada: al encogerte, tu peso baja mucho más rápido que tu superficie, y el aire te frenaría como a un insecto. El peligro sería el agua: por la tensión superficial, si te mojaras cargarías más agua de lo que pesas. Y tendrías hambre todo el tiempo, porque los cuerpos chicos pierden calor muy rápido: un ratón come cada día el 15 % de lo que pesa. Un experimento imaginario con Ajo, basado en el ensayo \"On Being the Right Size\" de J. B. S. Haldane (1926).\n\n¿Qué harías primero si midieras un centímetro? Cuéntaselo a Ajo en los comentarios: tú preguntas, Ajo investiga.\n\n#Ciencia #Curiosidades #Shorts #Curiosolote",
+      "subtitulos": "subtitulos/011-medir-un-centimetro-short-v1.srt",
+      "listas": []
+    }
+  }
+}

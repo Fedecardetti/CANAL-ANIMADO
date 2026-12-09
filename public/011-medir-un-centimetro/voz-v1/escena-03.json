@@ -1,0 +1,167 @@
+{
+ "escena": 3,
+ "nombre": "La gota",
+ "texto": "El problema es el agua. Su superficie tira como una piel elástica: la tensión superficial. Si te mojaras, cargarías más agua de lo que pesas, y podrías quedar atrapado, como una mosca.",
+ "palabras": [
+  {
+   "palabra": "El",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "problema",
+   "inicio": 0.24,
+   "fin": 0.8
+  },
+  {
+   "palabra": "es",
+   "inicio": 0.88,
+   "fin": 1.04
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.12,
+   "fin": 1.2
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 1.28,
+   "fin": 2
+  },
+  {
+   "palabra": "Su",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "superficie",
+   "inicio": 2.32,
+   "fin": 2.88
+  },
+  {
+   "palabra": "tira",
+   "inicio": 2.92,
+   "fin": 3.2
+  },
+  {
+   "palabra": "como",
+   "inicio": 3.32,
+   "fin": 3.44
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.52,
+   "fin": 3.76
+  },
+  {
+   "palabra": "piel",
+   "inicio": 3.88,
+   "fin": 4
+  },
+  {
+   "palabra": "elástica:",
+   "inicio": 4.08,
+   "fin": 5.04
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.12,
+   "fin": 5.2
+  },
+  {
+   "palabra": "tensión",
+   "inicio": 5.28,
+   "fin": 5.76
+  },
+  {
+   "palabra": "superficial.",
+   "inicio": 5.84,
+   "fin": 7.16
+  },
+  {
+   "palabra": "Si",
+   "inicio": 7.2,
+   "fin": 7.28
+  },
+  {
+   "palabra": "te",
+   "inicio": 7.36,
+   "fin": 7.44
+  },
+  {
+   "palabra": "mojaras,",
+   "inicio": 7.52,
+   "fin": 8.187
+  },
+  {
+   "palabra": "cargarías",
+   "inicio": 8.213,
+   "fin": 8.8
+  },
+  {
+   "palabra": "más",
+   "inicio": 8.88,
+   "fin": 9.12
+  },
+  {
+   "palabra": "agua",
+   "inicio": 9.2,
+   "fin": 9.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.48,
+   "fin": 9.52
+  },
+  {
+   "palabra": "lo",
+   "inicio": 9.56,
+   "fin": 9.6
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.68,
+   "fin": 9.76
+  },
+  {
+   "palabra": "pesas,",
+   "inicio": 9.84,
+   "fin": 10.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.48,
+   "fin": 10.56
+  },
+  {
+   "palabra": "podrías",
+   "inicio": 10.64,
+   "fin": 11.04
+  },
+  {
+   "palabra": "quedar",
+   "inicio": 11.12,
+   "fin": 11.36
+  },
+  {
+   "palabra": "atrapado,",
+   "inicio": 11.44,
+   "fin": 12.2
+  },
+  {
+   "palabra": "como",
+   "inicio": 12.24,
+   "fin": 12.48
+  },
+  {
+   "palabra": "una",
+   "inicio": 12.56,
+   "fin": 12.72
+  },
+  {
+   "palabra": "mosca.",
+   "inicio": 12.84,
+   "fin": 13.84
+  }
+ ]
+}

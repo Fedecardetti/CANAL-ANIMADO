@@ -1,0 +1,177 @@
+{
+ "escena": 2,
+ "nombre": "Todo es gas",
+ "texto": "Saturno es casi todo hidrógeno y helio. No tiene superficie: bajo las nubes hay más gas, cada vez más espeso y caliente, hasta volverse líquido. Una nave se aplastaría, se derretiría y se evaporaría.",
+ "palabras": [
+  {
+   "palabra": "Saturno",
+   "inicio": 0,
+   "fin": 0.6
+  },
+  {
+   "palabra": "es",
+   "inicio": 0.64,
+   "fin": 0.8
+  },
+  {
+   "palabra": "casi",
+   "inicio": 0.84,
+   "fin": 1.2
+  },
+  {
+   "palabra": "todo",
+   "inicio": 1.32,
+   "fin": 1.44
+  },
+  {
+   "palabra": "hidrógeno",
+   "inicio": 1.52,
+   "fin": 2.16
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.24,
+   "fin": 2.32
+  },
+  {
+   "palabra": "helio.",
+   "inicio": 2.4,
+   "fin": 3.2
+  },
+  {
+   "palabra": "No",
+   "inicio": 3.28,
+   "fin": 3.44
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 3.52,
+   "fin": 3.76
+  },
+  {
+   "palabra": "superficie:",
+   "inicio": 3.92,
+   "fin": 4.92
+  },
+  {
+   "palabra": "bajo",
+   "inicio": 4.96,
+   "fin": 5.12
+  },
+  {
+   "palabra": "las",
+   "inicio": 5.2,
+   "fin": 5.36
+  },
+  {
+   "palabra": "nubes",
+   "inicio": 5.4,
+   "fin": 5.76
+  },
+  {
+   "palabra": "hay",
+   "inicio": 5.84,
+   "fin": 6.08
+  },
+  {
+   "palabra": "más",
+   "inicio": 6.12,
+   "fin": 6.32
+  },
+  {
+   "palabra": "gas,",
+   "inicio": 6.4,
+   "fin": 7
+  },
+  {
+   "palabra": "cada",
+   "inicio": 7.04,
+   "fin": 7.2
+  },
+  {
+   "palabra": "vez",
+   "inicio": 7.28,
+   "fin": 7.52
+  },
+  {
+   "palabra": "más",
+   "inicio": 7.6,
+   "fin": 7.76
+  },
+  {
+   "palabra": "espeso",
+   "inicio": 7.84,
+   "fin": 8.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.4,
+   "fin": 8.48
+  },
+  {
+   "palabra": "caliente,",
+   "inicio": 8.56,
+   "fin": 9.24
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 9.28,
+   "fin": 9.52
+  },
+  {
+   "palabra": "volverse",
+   "inicio": 9.64,
+   "fin": 10.08
+  },
+  {
+   "palabra": "líquido.",
+   "inicio": 10.16,
+   "fin": 11
+  },
+  {
+   "palabra": "Una",
+   "inicio": 11.04,
+   "fin": 11.2
+  },
+  {
+   "palabra": "nave",
+   "inicio": 11.24,
+   "fin": 11.52
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.56,
+   "fin": 11.6
+  },
+  {
+   "palabra": "aplastaría,",
+   "inicio": 11.68,
+   "fin": 12.68
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.72,
+   "fin": 12.8
+  },
+  {
+   "palabra": "derretiría",
+   "inicio": 12.88,
+   "fin": 13.76
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.84,
+   "fin": 13.92
+  },
+  {
+   "palabra": "se",
+   "inicio": 14,
+   "fin": 14.08
+  },
+  {
+   "palabra": "evaporaría.",
+   "inicio": 14.16,
+   "fin": 15.36
+  }
+ ]
+}

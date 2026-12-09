@@ -1,0 +1,75 @@
+1
+00:00:00,200 --> 00:00:01,320
+A este tamaño,
+
+2
+00:00:01,400 --> 00:00:04,240
+podrías caerte de un edificio sin lastimarte.
+
+3
+00:00:04,520 --> 00:00:07,240
+Pero esta gota de agua podría atraparte.
+
+4
+00:00:07,720 --> 00:00:08,360
+¿Por qué?
+
+5
+00:00:08,700 --> 00:00:09,740
+Al encogerte,
+
+6
+00:00:09,820 --> 00:00:13,220
+tu peso baja mucho más rápido que tu superficie.
+
+7
+00:00:13,260 --> 00:00:16,180
+El aire te frena tanto que caerías despacio,
+
+8
+00:00:16,220 --> 00:00:19,420
+como un insecto, y seguirías caminando.
+
+9
+00:00:19,667 --> 00:00:21,667
+El problema es el agua.
+
+10
+00:00:21,747 --> 00:00:24,707
+Su superficie tira como una piel elástica:
+
+11
+00:00:24,787 --> 00:00:26,827
+la tensión superficial.
+
+12
+00:00:26,867 --> 00:00:27,854
+Si te mojaras,
+
+13
+00:00:27,880 --> 00:00:30,107
+cargarías más agua de lo que pesas,
+
+14
+00:00:30,147 --> 00:00:33,507
+y podrías quedar atrapado, como una mosca.
+
+15
+00:00:33,733 --> 00:00:36,093
+Y tendrías hambre todo el tiempo:
+
+16
+00:00:36,133 --> 00:00:39,306
+los cuerpos chicos pierden calor muy rápido.
+
+17
+00:00:39,360 --> 00:00:41,333
+Un ratón come cada día el quince
+
+18
+00:00:41,413 --> 00:00:43,053
+por ciento de lo que pesa:
+
+19
+00:00:43,093 --> 00:00:45,413
+como si tú comieras diez kilos.

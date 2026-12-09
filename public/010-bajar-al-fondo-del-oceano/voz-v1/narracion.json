@@ -1,0 +1,26 @@
+{
+ "episodio": "010-bajar-al-fondo-del-oceano",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "El ascensor",
+   "archivo": "escena-01.mp3",
+   "duracion": 6.60898
+  },
+  {
+   "escena": 2,
+   "nombre": "Se apaga el Sol",
+   "archivo": "escena-02.mp3",
+   "duracion": 13.087347
+  },
+  {
+   "escena": 3,
+   "nombre": "La presión",
+   "archivo": "escena-03.mp3",
+   "duracion": 19.644082
+  }
+ ]
+}

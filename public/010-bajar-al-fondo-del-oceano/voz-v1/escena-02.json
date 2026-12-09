@@ -1,0 +1,177 @@
+{
+ "escena": 2,
+ "nombre": "Se apaga el Sol",
+ "texto": "A los doscientos metros, la luz del Sol casi se acaba. A los mil, es noche cerrada. Y aún te falta tanto que ahí abajo cabría el Everest, con dos kilómetros de agua encima.",
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 0.16,
+   "fin": 0.24
+  },
+  {
+   "palabra": "doscientos",
+   "inicio": 0.36,
+   "fin": 0.8
+  },
+  {
+   "palabra": "metros,",
+   "inicio": 0.88,
+   "fin": 1.52
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.6,
+   "fin": 1.68
+  },
+  {
+   "palabra": "luz",
+   "inicio": 1.72,
+   "fin": 1.84
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.92,
+   "fin": 2.08
+  },
+  {
+   "palabra": "Sol",
+   "inicio": 2.24,
+   "fin": 2.4
+  },
+  {
+   "palabra": "casi",
+   "inicio": 2.48,
+   "fin": 2.8
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.84,
+   "fin": 2.88
+  },
+  {
+   "palabra": "acaba.",
+   "inicio": 2.96,
+   "fin": 3.96
+  },
+  {
+   "palabra": "A",
+   "inicio": 4,
+   "fin": 4.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 4.2,
+   "fin": 4.32
+  },
+  {
+   "palabra": "mil,",
+   "inicio": 4.6,
+   "fin": 4.92
+  },
+  {
+   "palabra": "es",
+   "inicio": 4.96,
+   "fin": 5.2
+  },
+  {
+   "palabra": "noche",
+   "inicio": 5.32,
+   "fin": 5.6
+  },
+  {
+   "palabra": "cerrada.",
+   "inicio": 5.76,
+   "fin": 6.68
+  },
+  {
+   "palabra": "Y",
+   "inicio": 6.72,
+   "fin": 6.76
+  },
+  {
+   "palabra": "aún",
+   "inicio": 6.8,
+   "fin": 7.04
+  },
+  {
+   "palabra": "te",
+   "inicio": 7.12,
+   "fin": 7.2
+  },
+  {
+   "palabra": "falta",
+   "inicio": 7.24,
+   "fin": 7.68
+  },
+  {
+   "palabra": "tanto",
+   "inicio": 7.72,
+   "fin": 8.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.2,
+   "fin": 8.24
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 8.32,
+   "fin": 8.48
+  },
+  {
+   "palabra": "abajo",
+   "inicio": 8.56,
+   "fin": 8.96
+  },
+  {
+   "palabra": "cabría",
+   "inicio": 9.04,
+   "fin": 9.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.52,
+   "fin": 9.6
+  },
+  {
+   "palabra": "Everest,",
+   "inicio": 9.68,
+   "fin": 10.36
+  },
+  {
+   "palabra": "con",
+   "inicio": 10.4,
+   "fin": 10.64
+  },
+  {
+   "palabra": "dos",
+   "inicio": 10.76,
+   "fin": 10.88
+  },
+  {
+   "palabra": "kilómetros",
+   "inicio": 11,
+   "fin": 11.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.6,
+   "fin": 11.68
+  },
+  {
+   "palabra": "agua",
+   "inicio": 11.76,
+   "fin": 11.92
+  },
+  {
+   "palabra": "encima.",
+   "inicio": 12,
+   "fin": 13.12
+  }
+ ]
+}
