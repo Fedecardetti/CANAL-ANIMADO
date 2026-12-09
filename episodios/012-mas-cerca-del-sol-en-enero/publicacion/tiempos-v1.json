@@ -1,0 +1,104 @@
+{
+  "fps": 30,
+  "totalFotogramas": 13312,
+  "inicios": [
+    0,
+    347,
+    1078,
+    1900,
+    2747,
+    3641,
+    4694,
+    5697,
+    6721,
+    7476,
+    8282,
+    9018,
+    10064,
+    10956,
+    11755,
+    12407,
+    12712
+  ],
+  "duraciones": [
+    359,
+    743,
+    834,
+    859,
+    906,
+    1065,
+    1015,
+    1036,
+    767,
+    818,
+    748,
+    1058,
+    904,
+    811,
+    664,
+    317,
+    600
+  ],
+  "capitulos": [
+    {
+      "segundos": 0,
+      "nombre": "Más cerca del Sol en enero… ¿y hace frío?"
+    },
+    {
+      "segundos": 35,
+      "nombre": "Una órbita casi redonda"
+    },
+    {
+      "segundos": 63,
+      "nombre": "La prueba: dos estaciones a la vez"
+    },
+    {
+      "segundos": 91,
+      "nombre": "La Tierra está torcida"
+    },
+    {
+      "segundos": 121,
+      "nombre": "La linterna: luz derecha o de costado"
+    },
+    {
+      "segundos": 156,
+      "nombre": "Días largos, días cortos"
+    },
+    {
+      "segundos": 189,
+      "nombre": "Solsticios y equinoccios"
+    },
+    {
+      "segundos": 224,
+      "nombre": "Lo que decide de verdad"
+    },
+    {
+      "segundos": 249,
+      "nombre": "El día más largo no es el más caluroso"
+    },
+    {
+      "segundos": 276,
+      "nombre": "¿Y si vives cerca del ecuador?"
+    },
+    {
+      "segundos": 300,
+      "nombre": "¿La distancia no hace nada?"
+    },
+    {
+      "segundos": 335,
+      "nombre": "Urano, un planeta acostado"
+    },
+    {
+      "segundos": 365,
+      "nombre": "¿Y si la Tierra estuviera derecha?"
+    },
+    {
+      "segundos": 391,
+      "nombre": "El 2 de enero"
+    },
+    {
+      "segundos": 413,
+      "nombre": "¿Navidad con calor o con frío?"
+    }
+  ]
+}

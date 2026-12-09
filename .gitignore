@@ -14,3 +14,6 @@ episodios/**/exportado/*.webm
 
 # Credencial de Google Cloud y autorización de YouTube (herramientas/subir.mjs): nunca a git
 herramientas/credenciales-youtube/
+
+# Credencial y autorización de TikTok (herramientas/subir-tiktok.mjs): nunca a git
+herramientas/credenciales-tiktok/

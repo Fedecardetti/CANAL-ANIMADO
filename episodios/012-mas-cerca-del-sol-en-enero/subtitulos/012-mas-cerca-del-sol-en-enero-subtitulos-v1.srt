@@ -1,0 +1,763 @@
+1
+00:00:00,400 --> 00:00:01,840
+Nunca vas a sentir el día
+
+2
+00:00:01,880 --> 00:00:04,400
+en que la Tierra pasa más cerca del Sol.
+
+3
+00:00:04,640 --> 00:00:05,920
+Es el dos de enero.
+
+4
+00:00:06,400 --> 00:00:07,360
+Y ese día,
+
+5
+00:00:07,520 --> 00:00:10,240
+medio planeta va a estar en pleno invierno.
+
+6
+00:00:10,480 --> 00:00:11,120
+¿Por qué?
+
+7
+00:00:11,967 --> 00:00:14,127
+Mucha gente piensa que el verano llega
+
+8
+00:00:14,247 --> 00:00:16,167
+porque nos acercamos al Sol.
+
+9
+00:00:16,207 --> 00:00:17,594
+Suena lógico.
+
+10
+00:00:17,620 --> 00:00:19,767
+Pero en diciembre, en Buenos Aires,
+
+11
+00:00:19,807 --> 00:00:23,047
+la máxima promedio ronda los veintinueve grados.
+
+12
+00:00:23,087 --> 00:00:25,287
+Y en Madrid, los diez.
+
+13
+00:00:25,327 --> 00:00:27,487
+Hoy vas a ver qué decide de verdad si
+
+14
+00:00:27,567 --> 00:00:30,087
+en tu ciudad hace calor o frío.
+
+15
+00:00:30,127 --> 00:00:33,927
+Y te adelanto algo: la respuesta está torcida.
+
+16
+00:00:33,967 --> 00:00:35,567
+Literalmente.
+
+17
+00:00:36,333 --> 00:00:38,573
+Empecemos por la distancia.
+
+18
+00:00:38,653 --> 00:00:40,893
+La órbita de la Tierra no es un círculo
+
+19
+00:00:40,973 --> 00:00:43,813
+perfecto: es apenas ovalada.
+
+20
+00:00:43,853 --> 00:00:45,773
+El dos de enero pasamos a ciento
+
+21
+00:00:45,853 --> 00:00:47,933
+cuarenta y siete millones de kilómetros
+
+22
+00:00:48,053 --> 00:00:48,853
+del Sol.
+
+23
+00:00:48,893 --> 00:00:52,093
+El cinco de julio, a ciento cincuenta y dos.
+
+24
+00:00:52,173 --> 00:00:55,413
+Cinco millones de kilómetros parecen muchísimo,
+
+25
+00:00:55,453 --> 00:00:57,973
+pero son apenas un tres por ciento.
+
+26
+00:00:58,013 --> 00:01:00,173
+Si dibujaras la órbita en una hoja,
+
+27
+00:01:00,253 --> 00:01:02,973
+no podrías distinguirla de un círculo.
+
+28
+00:01:03,733 --> 00:01:04,933
+Y aquí está la prueba
+
+29
+00:01:05,013 --> 00:01:07,773
+de que la distancia no es la respuesta.
+
+30
+00:01:07,813 --> 00:01:09,893
+Si las estaciones dependieran de qué tan
+
+31
+00:01:10,013 --> 00:01:11,280
+cerca está el Sol,
+
+32
+00:01:11,306 --> 00:01:14,173
+toda la Tierra tendría verano al mismo tiempo:
+
+33
+00:01:14,213 --> 00:01:15,213
+en enero.
+
+34
+00:01:15,253 --> 00:01:17,293
+Pero en enero, Argentina,
+
+35
+00:01:17,333 --> 00:01:20,573
+Chile y Uruguay están en verano, y México,
+
+36
+00:01:20,613 --> 00:01:23,613
+España y Estados Unidos, en invierno.
+
+37
+00:01:23,653 --> 00:01:26,613
+El mismo planeta, a la misma distancia,
+
+38
+00:01:26,693 --> 00:01:28,733
+con dos estaciones opuestas.
+
+39
+00:01:28,773 --> 00:01:31,173
+Algo más tiene que estar pasando.
+
+40
+00:01:31,967 --> 00:01:34,647
+Ese algo es una inclinación.
+
+41
+00:01:34,687 --> 00:01:36,087
+El eje de la Tierra,
+
+42
+00:01:36,127 --> 00:01:38,727
+la línea imaginaria alrededor de la que gira,
+
+43
+00:01:38,767 --> 00:01:40,167
+no está derecho:
+
+44
+00:01:40,207 --> 00:01:43,514
+está inclinado unos veintitrés grados y medio.
+
+45
+00:01:43,540 --> 00:01:45,647
+Y apunta siempre hacia el mismo lado
+
+46
+00:01:45,727 --> 00:01:48,887
+del espacio, mientras damos la vuelta al Sol.
+
+47
+00:01:48,927 --> 00:01:51,367
+Entonces, en una parte de la órbita,
+
+48
+00:01:51,407 --> 00:01:53,487
+el hemisferio sur queda inclinado hacia
+
+49
+00:01:53,567 --> 00:01:54,500
+el Sol.
+
+50
+00:01:54,554 --> 00:01:56,007
+Y seis meses después,
+
+51
+00:01:56,047 --> 00:01:57,687
+del otro lado de la órbita,
+
+52
+00:01:57,727 --> 00:01:59,807
+el que queda inclinado hacia el Sol es
+
+53
+00:01:59,887 --> 00:02:01,007
+el norte.
+
+54
+00:02:01,767 --> 00:02:03,767
+¿Y por qué importa estar inclinado hacia
+
+55
+00:02:03,847 --> 00:02:04,887
+el Sol?
+
+56
+00:02:04,967 --> 00:02:06,967
+Haz la prueba con una linterna.
+
+57
+00:02:07,047 --> 00:02:08,967
+Si apuntas derecho a la pared,
+
+58
+00:02:09,047 --> 00:02:12,047
+la luz forma un círculo chico y brillante.
+
+59
+00:02:12,087 --> 00:02:13,247
+Si la inclinas,
+
+60
+00:02:13,287 --> 00:02:15,367
+la misma luz se estira en un óvalo
+
+61
+00:02:15,407 --> 00:02:17,967
+más grande… y más débil.
+
+62
+00:02:18,007 --> 00:02:19,980
+Con el Sol pasa lo mismo.
+
+63
+00:02:20,034 --> 00:02:21,967
+En diciembre, en Buenos Aires,
+
+64
+00:02:22,007 --> 00:02:24,967
+el Sol del mediodía sube casi hasta arriba:
+
+65
+00:02:25,047 --> 00:02:26,847
+setenta y nueve grados.
+
+66
+00:02:26,887 --> 00:02:29,647
+En junio, apenas treinta y dos.
+
+67
+00:02:29,687 --> 00:02:32,407
+Así, cada metro cuadrado de suelo recibe
+
+68
+00:02:32,487 --> 00:02:34,727
+en diciembre casi el doble de energía
+
+69
+00:02:34,807 --> 00:02:36,087
+que en junio.
+
+70
+00:02:36,867 --> 00:02:38,987
+Y se suma un segundo efecto:
+
+71
+00:02:39,027 --> 00:02:40,894
+la duración del día.
+
+72
+00:02:40,920 --> 00:02:42,507
+Cuando tu mitad del planeta está
+
+73
+00:02:42,547 --> 00:02:44,107
+inclinada hacia el Sol,
+
+74
+00:02:44,147 --> 00:02:47,227
+el Sol sale antes y se pone después.
+
+75
+00:02:47,267 --> 00:02:48,267
+En Buenos Aires,
+
+76
+00:02:48,307 --> 00:02:50,147
+el día más largo del año dura
+
+77
+00:02:50,187 --> 00:02:52,427
+casi catorce horas y media.
+
+78
+00:02:52,467 --> 00:02:54,987
+El más corto, menos de diez.
+
+79
+00:02:55,027 --> 00:02:57,267
+Más horas calentando y menos horas
+
+80
+00:02:57,347 --> 00:02:59,240
+de noche para enfriarse.
+
+81
+00:02:59,294 --> 00:03:02,507
+Y cuanto más lejos del ecuador, más extremo:
+
+82
+00:03:02,547 --> 00:03:04,347
+en Ushuaia, en diciembre,
+
+83
+00:03:04,387 --> 00:03:06,907
+hay luz más de diecisiete horas.
+
+84
+00:03:06,947 --> 00:03:09,507
+En junio, poco más de siete.
+
+85
+00:03:10,300 --> 00:03:13,073
+Esos días extremos tienen nombre.
+
+86
+00:03:13,127 --> 00:03:15,100
+Alrededor del veintiuno de diciembre
+
+87
+00:03:15,140 --> 00:03:16,740
+llega el solsticio:
+
+88
+00:03:16,780 --> 00:03:19,020
+el día más largo del año en el sur
+
+89
+00:03:19,100 --> 00:03:21,140
+y el más corto en el norte.
+
+90
+00:03:21,180 --> 00:03:23,300
+En junio pasa al revés.
+
+91
+00:03:23,340 --> 00:03:26,340
+Y a mitad de camino, en marzo y en septiembre,
+
+92
+00:03:26,380 --> 00:03:28,180
+están los equinoccios:
+
+93
+00:03:28,220 --> 00:03:30,380
+los dos momentos del año en que ninguna
+
+94
+00:03:30,460 --> 00:03:32,700
+mitad del planeta está inclinada hacia
+
+95
+00:03:32,780 --> 00:03:33,460
+el Sol,
+
+96
+00:03:33,500 --> 00:03:35,820
+y el día y la noche duran casi lo mismo
+
+97
+00:03:35,940 --> 00:03:37,380
+en toda la Tierra.
+
+98
+00:03:37,420 --> 00:03:38,100
+Por eso,
+
+99
+00:03:38,140 --> 00:03:40,980
+el mismo día que en el sur empieza el verano,
+
+100
+00:03:41,020 --> 00:03:43,660
+en el norte empieza el invierno.
+
+101
+00:03:44,433 --> 00:03:46,913
+Así que el verano no es estar más cerca
+
+102
+00:03:46,993 --> 00:03:47,913
+del Sol.
+
+103
+00:03:47,953 --> 00:03:50,233
+Es recibir su luz más derecha,
+
+104
+00:03:50,273 --> 00:03:51,833
+durante más horas.
+
+105
+00:03:51,873 --> 00:03:55,113
+Y el invierno es lo contrario: luz de costado,
+
+106
+00:03:55,153 --> 00:03:56,806
+en días cortos.
+
+107
+00:03:56,860 --> 00:03:57,500
+Por eso,
+
+108
+00:03:57,526 --> 00:03:59,073
+mientras en Buenos Aires el Sol
+
+109
+00:03:59,113 --> 00:04:02,220
+de diciembre cae casi vertical, en Madrid,
+
+110
+00:04:02,246 --> 00:04:03,553
+en la misma fecha,
+
+111
+00:04:03,633 --> 00:04:05,833
+apenas sube veintiséis grados,
+
+112
+00:04:05,873 --> 00:04:08,833
+y el día dura poco más de nueve horas.
+
+113
+00:04:09,600 --> 00:04:11,040
+Un detalle más:
+
+114
+00:04:11,120 --> 00:04:14,400
+el día más largo no es el más caluroso.
+
+115
+00:04:14,480 --> 00:04:15,520
+En Buenos Aires,
+
+116
+00:04:15,600 --> 00:04:18,907
+enero es todavía más caluroso que diciembre.
+
+117
+00:04:18,933 --> 00:04:21,240
+Pasa como con una olla en el fuego:
+
+118
+00:04:21,280 --> 00:04:23,080
+el agua no hierve en el momento
+
+119
+00:04:23,120 --> 00:04:26,440
+en que subes la llama, sino un rato después.
+
+120
+00:04:26,480 --> 00:04:28,440
+El suelo y, sobre todo,
+
+121
+00:04:28,480 --> 00:04:31,493
+el mar tardan semanas en calentarse,
+
+122
+00:04:31,547 --> 00:04:33,920
+y siguen juntando calor mientras reciben
+
+123
+00:04:34,000 --> 00:04:35,680
+más del que pierden.
+
+124
+00:04:36,467 --> 00:04:39,187
+¿Y si vives cerca del ecuador, en Quito,
+
+125
+00:04:39,227 --> 00:04:41,107
+en Bogotá o en Guayaquil?
+
+126
+00:04:41,427 --> 00:04:43,827
+Ahí la inclinación casi no cambia nada.
+
+127
+00:04:44,307 --> 00:04:47,027
+El Sol del mediodía siempre sube alto,
+
+128
+00:04:47,107 --> 00:04:49,667
+y el día dura unas doce horas todo el año.
+
+129
+00:04:50,227 --> 00:04:50,867
+Por eso,
+
+130
+00:04:50,947 --> 00:04:52,867
+cerca del ecuador no hay un verano
+
+131
+00:04:52,947 --> 00:04:55,747
+y un invierno como en el sur o en el norte:
+
+132
+00:04:55,827 --> 00:04:57,107
+las estaciones se distinguen
+
+133
+00:04:57,187 --> 00:04:59,107
+más por el tiempo que se repite,
+
+134
+00:04:59,227 --> 00:05:00,147
+como las lluvias.
+
+135
+00:05:01,000 --> 00:05:04,040
+Entonces, ¿la distancia no hace nada?
+
+136
+00:05:04,120 --> 00:05:05,240
+Algo hace.
+
+137
+00:05:05,320 --> 00:05:06,760
+La luz del Sol se debilita
+
+138
+00:05:06,840 --> 00:05:08,760
+con el cuadrado de la distancia,
+
+139
+00:05:08,840 --> 00:05:10,680
+así que en enero nos llega cerca
+
+140
+00:05:10,760 --> 00:05:14,080
+de un siete por ciento más de luz que en julio.
+
+141
+00:05:14,120 --> 00:05:15,600
+Y hay otro detalle:
+
+142
+00:05:15,640 --> 00:05:17,533
+cuando está más cerca del Sol,
+
+143
+00:05:17,587 --> 00:05:19,440
+la Tierra va más rápido,
+
+144
+00:05:19,480 --> 00:05:22,067
+casi un kilómetro por segundo más.
+
+145
+00:05:22,093 --> 00:05:24,360
+Por eso pasa menos tiempo en esa parte
+
+146
+00:05:24,400 --> 00:05:25,600
+de la órbita.
+
+147
+00:05:25,640 --> 00:05:27,427
+Resultado: en el sur,
+
+148
+00:05:27,453 --> 00:05:29,720
+el verano dura casi cinco días menos
+
+149
+00:05:29,800 --> 00:05:31,080
+que el invierno.
+
+150
+00:05:31,160 --> 00:05:33,800
+Un verano con un poco más de luz… pero
+
+151
+00:05:33,840 --> 00:05:35,080
+más corto.
+
+152
+00:05:35,867 --> 00:05:38,187
+Para ver cuánto manda la inclinación,
+
+153
+00:05:38,267 --> 00:05:39,747
+mira a Urano.
+
+154
+00:05:39,787 --> 00:05:41,947
+Su eje está inclinado casi noventa
+
+155
+00:05:41,987 --> 00:05:43,347
+y ocho grados:
+
+156
+00:05:43,387 --> 00:05:46,387
+el planeta gira prácticamente acostado.
+
+157
+00:05:46,427 --> 00:05:48,507
+Una vuelta al Sol le lleva ochenta
+
+158
+00:05:48,587 --> 00:05:50,147
+y cuatro años.
+
+159
+00:05:50,187 --> 00:05:52,707
+Y durante casi un cuarto de ese tiempo,
+
+160
+00:05:52,747 --> 00:05:55,414
+el Sol le da de frente a uno de sus polos,
+
+161
+00:05:55,440 --> 00:05:57,627
+mientras la otra mitad del planeta pasa
+
+162
+00:05:57,707 --> 00:06:00,707
+un invierno oscuro de veintiún años.
+
+163
+00:06:00,747 --> 00:06:02,747
+Imagina esperar veintiún años
+
+164
+00:06:02,867 --> 00:06:04,827
+para volver a ver el Sol.
+
+165
+00:06:05,600 --> 00:06:07,600
+¿Y si la Tierra estuviera derecha,
+
+166
+00:06:07,680 --> 00:06:08,560
+sin inclinación?
+
+167
+00:06:09,040 --> 00:06:11,360
+Entonces casi no habría estaciones.
+
+168
+00:06:11,760 --> 00:06:14,240
+Cada lugar recibiría la luz con el mismo
+
+169
+00:06:14,320 --> 00:06:15,920
+ángulo todo el año,
+
+170
+00:06:16,000 --> 00:06:18,080
+y los días durarían unas doce horas
+
+171
+00:06:18,160 --> 00:06:19,280
+en todo el planeta.
+
+172
+00:06:19,760 --> 00:06:22,000
+Lo único que cambiaría sería ese siete
+
+173
+00:06:22,160 --> 00:06:23,800
+por ciento de la distancia.
+
+174
+00:06:24,080 --> 00:06:25,360
+Sin solsticios,
+
+175
+00:06:25,440 --> 00:06:27,840
+sin Navidad con calor ni con nieve:
+
+176
+00:06:27,920 --> 00:06:29,040
+en cada ciudad,
+
+177
+00:06:29,080 --> 00:06:31,360
+casi el mismo clima todo el año.
+
+178
+00:06:32,233 --> 00:06:33,753
+Así que el dos de enero,
+
+179
+00:06:33,793 --> 00:06:35,753
+cuando la Tierra pase a ciento cuarenta
+
+180
+00:06:35,806 --> 00:06:38,273
+y siete millones de kilómetros del Sol,
+
+181
+00:06:38,313 --> 00:06:39,913
+alguien en Buenos Aires va a estar
+
+182
+00:06:40,033 --> 00:06:42,513
+buscando la sombra, y alguien en Madrid,
+
+183
+00:06:42,553 --> 00:06:43,713
+una bufanda.
+
+184
+00:06:43,753 --> 00:06:46,353
+Y ninguno de los dos lo va a notar.
+
+185
+00:06:46,393 --> 00:06:49,513
+El calor y el frío no los decide la distancia.
+
+186
+00:06:49,593 --> 00:06:51,913
+Los decide hacia dónde apunta tu mitad
+
+187
+00:06:51,993 --> 00:06:53,193
+del planeta.
+
+188
+00:06:53,967 --> 00:06:56,207
+¿Y tú, cómo pasas la Navidad:
+
+189
+00:06:56,287 --> 00:06:58,127
+con calor o con frío?
+
+190
+00:06:58,167 --> 00:07:00,367
+Cuéntaselo a Ajo en los comentarios.
+
+191
+00:07:00,407 --> 00:07:02,767
+Tú preguntas, Ajo investiga.

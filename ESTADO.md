@@ -99,10 +99,16 @@ lectura. Siguen, preguntando antes porque gastan créditos:
   "2 de enero: más cerca del Sol… ¿y hace frío?" + portada "¿DISTANCIA? NO"
   (`episodios/012-mas-cerca-del-sol-en-enero/portada/…-portada-v1.png`, textos en `publicacion/titulo-v1.txt`),
   **aprobados el 2026-12-09** ("Sí, apruebo") y en solo lectura. Commit `ace8b93` (guiones, narración, título,
-  portada y código). **Sigue, cuando el usuario lo pida:** descripción con fuentes y capítulos (`yt-seo`,
-  `yt-chapters`), subtítulos y `publicacion/subida-v1.json`; Shorts del 012 (el guion propone la linterna para el
-  solsticio); subirlo como Privado con `subir.mjs`. Conviene publicarlo cerca del solsticio (21-dic) y antes del
-  perihelio (2-ene).
+  portada y código). **Subido el 2026-12-09 como Privado y programado** (pedido del usuario: "subelo con portada, y en
+  privado, programado para el 11 de diciembre"): **se publica solo el viernes 11 de diciembre de 2026 a las 17:00**
+  (hora de Argentina; 14:00 en México, 21:00 en España; la hora sale del plan de publicación). Enlace
+  https://youtu.be/qQMz4Ygngpo · Studio https://studio.youtube.com/video/qQMz4Ygngpo/edit · con portada, subtítulos
+  (es-419), descripción con 15 capítulos y fuentes, 15 etiquetas; sin lista de reproducción. Registro en
+  `episodios/012-mas-cerca-del-sol-en-enero/publicacion/subidas-v1.json`. **Le queda al usuario en Studio, antes del
+  11-dic:** la pantalla final (los últimos 20 s: dos videos sugeridos y el botón de suscripción) y, si quiere, tarjetas.
+  Para cambiar la fecha: `node subir.mjs 012-mas-cerca-del-sol-en-enero v1 video --programar "AAAA-MM-DD HH:MM"`.
+  Cuando sea público: `--comentar` publica el comentario del canal (solo si el usuario lo pide). Después: Shorts del
+  012 (el guion propone la linterna para el solsticio).
   **El usuario decidió dejarlo por debajo de 8 minutos** el 2026-12-09 ("Dejarlo en 7:26"): sin guion v2 ni pausas
   largas para llegar a 8:00 (no lleva anuncios en el medio).
 - **002 v2 · El Niño** (`episodios/002-el-nino/guion/002-el-nino-guion-v2.md`): antes de narrar, leer la discusión de la
@@ -665,6 +671,7 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
 | 2026-12-09 | El 012 queda en ≈ 7:26, por debajo de 8 minutos: no se suman escenas (Marte, Sol de medianoche) ni pausas largas | Decisión del usuario ("Dejarlo en 7:26"); el canal todavía no cobra anuncios |
 | 2026-12-09 | Narración 012 v1 aprobada; se empieza la animación | Escuchada por el usuario ("Sí, la apruebo") |
 | 2026-12-09 | Video 012 v1 aprobado (7:24, música del 001) | Revisado por el usuario ("Sí, lo apruebo") |
+| 2026-12-09 | El 012 se publica el viernes 11-dic a las 17:00 (hora de Argentina), programado desde la subida | Fecha pedida por el usuario; la hora es la del plan de publicación (17:00 en Argentina, 14:00 en México) |
 | 2026-12-09 | Título y portada 012 v1 aprobados: "2 de enero: más cerca del Sol… ¿y hace frío?" + "¿DISTANCIA? NO" | Revisados por el usuario ("Sí, apruebo") |
 | 2026-12-09 | El 012 reutiliza la música del 001 ("electrónica curiosa") en lugar de generar una nueva | Decisión del usuario ("Reutilizar una"); una nueva costaba ≈ 5.550 créditos de los 18.615 que quedan |
 
@@ -1250,6 +1257,30 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   auditoría de TikTok solo publica en privado (cuentas privadas, hasta 5 usuarios por día); también puede mandar el
   video como borrador a la app. Creator Rewards pide videos de 1 minuto o más (los Shorts duran 30–50 s) y no se
   confirmó que Argentina sea elegible. Se recomendó subirlos a mano por ahora; no se decidió nada.
+
+### 2026-12-09 · 012 v1 subido y programado para el 11 de diciembre
+
+- Pedido del usuario: "haz la descripción y los subtítulos del 012 subelo con portada, y en privado, programado para el
+  11 de diciembre".
+- `herramientas/preparar-publicacion-012.mjs` (nuevo, no gasta créditos): calcula los tiempos igual que `Video.tsx`
+  (comprueba los 13.312 fotogramas del MP4), genera los subtítulos
+  `episodios/012-mas-cerca-del-sol-en-enero/subtitulos/012-mas-cerca-del-sol-en-enero-subtitulos-v1.srt` (191 renglones,
+  con el mismo corte que los Shorts), `publicacion/capitulos-v1.txt` (15 capítulos, todos de 10 s o más) y
+  `publicacion/tiempos-v1.json`.
+- Con la skill `yt-seo`: `publicacion/descripcion-v1.txt` (3.883 caracteres; las dos primeras líneas dicen "perihelio",
+  "más cerca del Sol", "frío", "estaciones" e "inclinación del eje"; capítulos; fuentes del guion con enlace, se
+  comprobó que respondan las que parecían dudosas; aclara qué datos son cálculos propios; hashtags #Ciencia
+  #Astronomia #Estaciones #Curiosolote) y `publicacion/etiquetas-v1.txt` (15). `publicacion/subida-v1.json` lleva el
+  título escrito (porque `titulo-v1.txt` tiene también las notas) y el comentario del canal para `--comentar`.
+- Simulación y subida con `node subir.mjs 012-mas-cerca-del-sol-en-enero v1 video --programar "2026-12-11 17:00"`:
+  https://youtu.be/qQMz4Ygngpo, Privado, con portada y subtítulos listos; YouTube confirma la publicación programada
+  para el 11-dic a las 17:00 (20:00 UTC). La hora no la dio el usuario: es la del plan de publicación (17:00 de
+  Argentina). Nada se publicó todavía.
+- Commit en `produccion`, sin push (pedido del usuario: "Haz commit de los cambios del árbol de trabajo"): la publicación
+  del 012 y los cambios que estaban pendientes (`subir.mjs` con `--actualizar`, `--portada`, `--visibilidad` y
+  `--comentar`, y su documentación; descripciones cortas y comentarios de los Shorts; registros de subida del 009–011;
+  `canal/voz.md`, el plan y el análisis del 2026-12-08; `.gitignore`). Quedaron afuera, como en los commits anteriores,
+  los WAV de revisión del 002, `canal/ideas-reels-largos-2026-12-07.md` y `GEMINI.md`.
 
 ### 2026-12-09 · Portada del video 001 subida a YouTube (`--portada` en `subir.mjs`)
 

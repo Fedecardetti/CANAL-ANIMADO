@@ -168,7 +168,12 @@ Todos se ejecutan en PowerShell desde la carpeta del proyecto (`C:\Users\pablo\c
 | Ver qué piezas de un episodio hay para subir | `cd herramientas; node subir.mjs 001-slug v1` |
 | Revisar una subida sin conectarse | `cd herramientas; node subir.mjs 001-slug v1 video --simular` |
 | **Subir a YouTube** un video aprobado (**como Privado**; solo cuando el usuario lo pide) | `cd herramientas; node subir.mjs 001-slug v1 video` (o `short-01`…) |
-| Subir y programar la publicación (la fecha la da el usuario) | agregar `--programar "2026-12-12 18:00"` |
+| Subir y programar la publicación (la fecha la da el usuario) | agregar `--programar "2026-12-12 18:00"`; si la pieza ya está subida y Privada, la programa (o le cambia la fecha) sin volver a subirla |
+| Ver el antes y el después de un cambio en un video ya subido (no cambia nada) | agregar `--simular` a cualquiera de las cuatro de abajo |
+| Cambiar título, descripción y etiquetas de un video **ya subido** (los toma de `subida-v<N>.json`; solo cuando el usuario lo pide) | `cd herramientas; node subir.mjs 001-slug v2 short-01 --actualizar` |
+| Subir o cambiar la portada de un video largo **ya subido** (la toma de `subida-v<N>.json`; solo cuando el usuario lo pide) | `cd herramientas; node subir.mjs 001-slug v1 video --portada` |
+| Pasar un video subido a No listado o Privado (nunca a Público; solo cuando el usuario lo pide) | `cd herramientas; node subir.mjs 001-slug v1 short-01 --visibilidad no-listado` |
+| Publicar desde el canal el `comentario` de la pieza (**es público**; solo cuando el usuario lo pide; fijarlo es a mano en Studio) | `cd herramientas; node subir.mjs 001-slug v2 short-01 --comentar` |
 
 Notas:
 - La vista previa se recarga sola al guardar cambios en `src/`. Se cierra con `Ctrl+C`
@@ -263,7 +268,14 @@ Adaptaciones obligatorias:
 - **YouTube (subida):** la credencial y la autorización de `herramientas/subir.mjs` están en
   `herramientas/credenciales-youtube/` (en `.gitignore`). Nunca leer ni mostrar esos archivos ni pedir su
   contenido en el chat; los crea el usuario (`herramientas/subir-youtube.md`). El programa solo sube videos en
-  solo lectura (aprobados), siempre como Privado y solo al canal Curiosolote.
+  solo lectura (aprobados), siempre como Privado y solo al canal Curiosolote. Sobre un video ya subido puede
+  cambiar los textos, subir/reemplazar la portada (videos largos), pasarlo a No listado o Privado y publicar el comentario del canal, siempre a pedido del
+  usuario y después de mostrarle la simulación; nunca lo hace público. Ojo: `--visibilidad privado` cancela una
+  publicación programada.
+- **Descripción de los Shorts:** corta. El dato en una o dos frases, la pregunta del final, la fuente nombrada sin
+  enlace (en los Shorts los enlaces no se pueden tocar; los enlaces completos quedan en el guion) y los hashtags
+  de la regla del canal: de 3 a 5, sin tildes, `#Ciencia` primero y `#Curiosolote` al final (sección 5 de
+  `canal/youtube/canal-youtube-v2.md`). Ejemplo en `plantillas/subida.json`.
 
 ## Código
 

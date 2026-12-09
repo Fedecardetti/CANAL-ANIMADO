@@ -10,13 +10,24 @@
 //   node subir.mjs <NNN-slug> <vN> <pieza> --programar "2026-12-12 18:00"   # sube y programa (hora de esta PC)
 //   node subir.mjs <NNN-slug> <vN> <pieza> --repetir             # sube otra vez algo que ya figura subido
 //
+// Con un video YA SUBIDO (lo busca en el registro). Con --simular muestra el antes y el después sin cambiar nada:
+//   node subir.mjs <NNN-slug> <vN> <pieza> --actualizar          # le pone el título, la descripción y las etiquetas del manifiesto
+//   node subir.mjs <NNN-slug> <vN> <pieza> --portada             # sube o reemplaza la portada del manifiesto (solo videos largos)
+//   node subir.mjs <NNN-slug> <vN> <pieza> --visibilidad no-listado   # o "privado"; publicar lo hace el usuario en Studio
+//   node subir.mjs <NNN-slug> <vN> <pieza> --comentar            # publica el "comentario" del manifiesto desde el canal
+//                                                                #   (fijarlo es a mano en Studio: la API no lo permite)
+//   node subir.mjs <NNN-slug> <vN> <pieza> --programar "2026-12-12 18:00"   # si ya está subido y Privado, lo programa
+//                                                                #   (o le cambia la fecha) sin volver a subirlo
+//
 // Lee:      episodios/<slug>/publicacion/subida-<vN>.json    qué subir y con qué textos (plantilla: plantillas/subida.json)
 //           herramientas/credenciales-youtube/cliente.json    credencial de Google Cloud (la crea el usuario)
 // Escribe:  herramientas/credenciales-youtube/token.json      autorización guardada
-//           episodios/<slug>/publicacion/subidas-<vN>.json   registro: ID y enlace de cada pieza subida
+//           episodios/<slug>/publicacion/subidas-<vN>.json   registro: ID y enlace de cada pieza subida y sus cambios
 //
 // La carpeta credenciales-youtube/ no entra en git y nadie la lee ni la muestra (ver herramientas/subir-youtube.md).
 // Solo sube videos aprobados: el .mp4 tiene que estar en solo lectura (attrib +R), como se hace al aprobar.
+// Nunca hace público un video en el momento: --visibilidad solo acepta "privado" y "no-listado", y --programar deja
+// el video Privado hasta la fecha que da el usuario.
 import {createHash, randomBytes} from 'node:crypto';
 import {existsSync, mkdirSync, readFileSync, statSync, writeFileSync} from 'node:fs';
 import {open} from 'node:fs/promises';
@@ -49,14 +60,27 @@ const posicionales = [];
 const opciones = {};
 const args = process.argv.slice(2);
 for (let i = 0; i < args.length; i++) {
-  if (args[i] === '--programar') opciones.programar = args[++i];
+  if (args[i] === '--programar' || args[i] === '--visibilidad') opciones[args[i].slice(2)] = args[++i];
   else if (args[i].startsWith('--')) opciones[args[i].slice(2)] = true;
   else posicionales.push(args[i]);
 }
 for (const k of Object.keys(opciones)) {
-  if (!['autorizar', 'verificar', 'simular', 'programar', 'repetir'].includes(k)) salir(`Opción desconocida: --${k}`);
+  if (!['autorizar', 'verificar', 'simular', 'programar', 'repetir', 'actualizar', 'visibilidad', 'comentar', 'portada'].includes(k)) salir(`Opción desconocida: --${k}`);
 }
 if (opciones.programar === undefined && 'programar' in opciones) salir('Falta la fecha: --programar "AAAA-MM-DD HH:MM"');
+const VISIBILIDADES = {privado: 'private', 'no-listado': 'unlisted'};
+if ('visibilidad' in opciones && !(opciones.visibilidad in VISIBILIDADES)) {
+  salir(
+    /^p[uú]blic/i.test(opciones.visibilidad ?? '')
+      ? 'Este programa no publica videos: eso lo decide el usuario en Studio (o con --programar).'
+      : 'Uso: --visibilidad privado | --visibilidad no-listado',
+  );
+}
+const sobreSubido = Boolean(opciones.actualizar || opciones.visibilidad || opciones.comentar || opciones.portada);
+if (opciones.programar && (opciones.visibilidad || opciones.comentar)) {
+  salir('--programar no se combina con --visibilidad ni con --comentar (un video programado sigue Privado hasta la fecha).');
+}
+if (opciones.programar && opciones.actualizar && opciones.repetir) salir('--repetir es para subir otra vez; no se combina con --actualizar.');
 
 // ============================================================================================
 // Autorización (OAuth de Google para aplicaciones de escritorio, con PKCE y redirección local)
@@ -378,10 +402,11 @@ async function agregarALista(videoId, titulo) {
 // ============================================================================================
 // Lectura y revisión de lo que se va a subir
 // ============================================================================================
-const CAMPOS = ['tipo', 'archivo', 'titulo', 'descripcion', 'etiquetas', 'portada', 'subtitulos', 'listas'];
+const CAMPOS = ['tipo', 'archivo', 'titulo', 'descripcion', 'etiquetas', 'portada', 'subtitulos', 'listas', 'comentario'];
 
 function prepararPieza(epDir, def) {
   const errores = [];
+  const erroresVideo = []; // problemas del .mp4: impiden subir, pero no cambiar los textos de un video ya subido
   const avisos = [];
   const ruta = (p) => join(epDir, p);
   const texto = (valor, campo) => {
@@ -405,14 +430,14 @@ function prepararPieza(epDir, def) {
   const archivo = def.archivo ? ruta(def.archivo) : null;
   let tamano = 0;
   let aprobado = false;
-  if (!archivo) errores.push('Falta "archivo" (el .mp4 exportado).');
-  else if (!existsSync(archivo)) errores.push(`No existe el video: ${rel(archivo)}`);
+  if (!archivo) erroresVideo.push('Falta "archivo" (el .mp4 exportado).');
+  else if (!existsSync(archivo)) erroresVideo.push(`No existe el video: ${rel(archivo)}`);
   else {
     const s = statSync(archivo);
     tamano = s.size;
-    if (!tamano) errores.push(`El video está vacío: ${rel(archivo)}`);
+    if (!tamano) erroresVideo.push(`El video está vacío: ${rel(archivo)}`);
     aprobado = (s.mode & 0o222) === 0; // solo lectura = aprobado y protegido (CLAUDE.md, "Versiones y aprobación")
-    if (!aprobado) errores.push(`El video no está aprobado: ${rel(archivo)} no está en solo lectura. Al aprobarlo se protege con attrib +R.`);
+    if (!aprobado) erroresVideo.push(`El video no está aprobado: ${rel(archivo)} no está en solo lectura. Al aprobarlo se protege con attrib +R.`);
     if (extname(archivo).toLowerCase() !== '.mp4') avisos.push('El video no es .mp4.');
   }
 
@@ -427,6 +452,20 @@ function prepararPieza(epDir, def) {
     if (/[<>]/.test(valor)) errores.push(`${campo} tiene "<" o ">", que YouTube no acepta.`);
   }
   if (!/#Curiosolote\b/.test(descripcion)) avisos.push('La descripción no tiene #Curiosolote (regla de hashtags de canal/youtube/canal-youtube-v2.md).');
+  // Hashtags: YouTube muestra junto al título hasta 3 de los de la descripción; con demasiados los ignora todos.
+  // Regla del canal (canal/youtube/canal-youtube-v2.md, sección 5): 3 a 5, sin tildes y siempre escritos igual.
+  const hashtags = descripcion.match(/#[\p{L}\p{N}_]+/gu) ?? [];
+  if (hashtags.length > 15) errores.push(`La descripción tiene ${hashtags.length} hashtags: con demasiados YouTube los ignora todos.`);
+  else if (hashtags.length > 5) avisos.push(`La descripción tiene ${hashtags.length} hashtags; la regla del canal es de 3 a 5.`);
+  const conTilde = hashtags.filter((t) => /[áéíóúü]/i.test(t));
+  if (conTilde.length) avisos.push(`Hashtags con tilde (la regla del canal es sin tildes): ${conTilde.join(' ')}`);
+  if (def.tipo === 'short' && /https?:\/\//.test(descripcion)) {
+    avisos.push('La descripción de un Short tiene enlaces: YouTube no deja hacer clic en ellos (nombrar la fuente alcanza).');
+  }
+
+  // Comentario que el canal publica con --comentar (después se fija a mano en Studio)
+  const comentario = texto(def.comentario, 'comentario').trim();
+  if ([...comentario].length > 10000) errores.push(`El comentario tiene ${[...comentario].length} caracteres (máximo 10.000).`);
 
   // Etiquetas: YouTube cuenta las comas y las comillas que agrega a las etiquetas con espacios (máximo 500)
   let etiquetas = def.etiquetas === undefined ? [] : Array.isArray(def.etiquetas) ? def.etiquetas : texto(def.etiquetas, 'etiquetas').split(',');
@@ -436,14 +475,15 @@ function prepararPieza(epDir, def) {
 
   // Portada: PNG o JPG de menos de 2 MB, idealmente 1280 × 720
   let portada = null;
+  const erroresPortada = [];
   if (def.portada) {
     portada = ruta(def.portada);
-    if (!existsSync(portada)) errores.push(`No existe la portada: ${rel(portada)}`);
+    if (!existsSync(portada)) erroresPortada.push(`No existe la portada: ${rel(portada)}`);
     else {
       const b = readFileSync(portada);
       const ext = extname(portada).toLowerCase();
-      if (!['.png', '.jpg', '.jpeg'].includes(ext)) errores.push('La portada tiene que ser PNG o JPG.');
-      if (b.length > 2 * 1024 * 1024) errores.push(`La portada pesa ${mb(b.length)} MB (máximo 2 MB).`);
+      if (!['.png', '.jpg', '.jpeg'].includes(ext)) erroresPortada.push('La portada tiene que ser PNG o JPG.');
+      if (b.length > 2 * 1024 * 1024) erroresPortada.push(`La portada pesa ${mb(b.length)} MB (máximo 2 MB).`);
       if (ext === '.png' && b.toString('latin1', 1, 4) === 'PNG') {
         const ancho = b.readUInt32BE(16);
         const alto = b.readUInt32BE(20);
@@ -473,7 +513,11 @@ function prepararPieza(epDir, def) {
     portada: def.tipo === 'short' ? null : portada,
     subtitulos,
     listas,
+    comentario,
+    tieneEtiquetas: def.etiquetas !== undefined,
     errores,
+    erroresPortada,
+    erroresVideo,
     avisos,
   };
 }
@@ -486,6 +530,238 @@ function leerFecha(texto) {
   if (fecha.getFullYear() !== a || fecha.getMonth() !== mes - 1 || fecha.getDate() !== d) salir(`Esa fecha no existe: "${texto}".`);
   if (fecha.getTime() < Date.now() + 15 * 60 * 1000) salir('La fecha de publicación tiene que ser al menos 15 minutos en el futuro.');
   return fecha;
+}
+
+// ============================================================================================
+// Cambios sobre un video ya subido: textos, visibilidad y comentario del canal
+// (usa variables del programa principal: slug, version, pieza, p, registro…; se llama después de definirlas)
+// ============================================================================================
+const NOMBRE_PRIVACIDAD = {private: 'Privado', unlisted: 'No listado', public: 'Público'};
+const nombrePrivacidad = (s) => NOMBRE_PRIVACIDAD[s] ?? s;
+const recuadro = (texto) => console.log(texto.split('\n').map((l) => `      │ ${l}`).join('\n'));
+
+async function cambiarSubido() {
+  const r = registro[pieza];
+  if (!r?.videoId) salir(`"${pieza}" todavía no se subió (no figura en ${rel(registroPath)}). Primero hay que subirlo.`);
+  const simular = Boolean(opciones.simular);
+  const fechaProgramar = opciones.programar ? leerFecha(opciones.programar) : null; // revisa la fecha antes de conectarse
+  console.log(`\n${simular ? 'SIMULACIÓN (lee el video en YouTube pero no cambia nada)' : 'CAMBIOS'} · ${slug} ${version} · ${pieza} · ${r.enlace}\n`);
+
+  // Se revisa todo antes de tocar nada. Los problemas del .mp4 no importan aquí: el video ya está subido.
+  const errores = [];
+  if (opciones.actualizar) {
+    errores.push(...p.errores);
+    for (const a of p.avisos) console.log(`  Aviso: ${a}`);
+  }
+  if (opciones.portada) {
+    if (p.tipo === 'short') errores.push('Los Shorts no usan portada personalizada desde la API.');
+    else if (!p.portada) errores.push(`Falta "portada" en la pieza "${pieza}" de ${rel(manifiestoPath)}.`);
+    else errores.push(...p.erroresPortada);
+  }
+  if (opciones.comentar) {
+    if (!p.comentario) errores.push(`Falta "comentario" en la pieza "${pieza}" de ${rel(manifiestoPath)}.`);
+    if (r.comentario && !opciones.repetir) {
+      errores.push(`El canal ya comentó este video el ${r.comentario.fecha.slice(0, 10)}: "${corto(r.comentario.texto, 60)}". Para publicar otro: --repetir`);
+    }
+  }
+
+  // El video tiene que existir y ser del canal (si no, no se cambia nada)
+  const d = await api('GET', `${API}/videos?part=snippet,status&id=${encodeURIComponent(r.videoId)}`);
+  const v = d.items?.[0];
+  if (!v) salir(`YouTube no encuentra el video ${r.videoId} (¿se borró en Studio?). No se cambió nada.`);
+  if (v.snippet?.channelId !== CANAL_ID) salir(`El video ${r.videoId} no es del canal Curiosolote. No se cambió nada.`);
+  const actual = v.snippet;
+  const estado = v.status ?? {};
+  linea('En YouTube', `"${actual.title}" · ${nombrePrivacidad(estado.privacyStatus)}${estado.publishAt ? ` · programado para el ${new Date(estado.publishAt).toLocaleString('es')}` : ''}`);
+
+  const destino = opciones.visibilidad ? VISIBILIDADES[opciones.visibilidad] : null;
+  if (opciones.comentar && (destino ?? estado.privacyStatus) === 'private') {
+    errores.push('El video es Privado: YouTube no deja comentar hasta que se publique o quede No listado.');
+  }
+  if (fechaProgramar && estado.privacyStatus !== 'private') {
+    errores.push(`El video ya es ${nombrePrivacidad(estado.privacyStatus)}: YouTube solo deja programar videos Privados que nunca se publicaron.`);
+  }
+  if (errores.length) {
+    for (const e of errores) console.log(`  PROBLEMA: ${e}`);
+    salir('\nNo se cambió nada.');
+  }
+  if (!simular && r.privacidad !== estado.privacyStatus) {
+    r.privacidad = estado.privacyStatus; // el usuario puede haberlo publicado en Studio: el registro sigue lo que hay
+    guardarRegistro();
+  }
+
+  const hechos = [];
+  const pendientes = [];
+
+  // 1. Título, descripción y etiquetas. La API reemplaza el "snippet" entero: se mandan todos sus campos.
+  if (opciones.actualizar) {
+    console.log('\n  TEXTOS');
+    const nuevo = {
+      title: p.titulo,
+      description: p.descripcion,
+      tags: p.tieneEtiquetas ? p.etiquetas : (actual.tags ?? []), // sin "etiquetas" en el manifiesto se dejan las que tiene
+      categoryId: actual.categoryId ?? CATEGORIA,
+      defaultLanguage: actual.defaultLanguage ?? IDIOMA,
+      defaultAudioLanguage: actual.defaultAudioLanguage ?? IDIOMA,
+    };
+    const cambiaTitulo = nuevo.title !== actual.title;
+    const cambiaDescripcion = nuevo.description !== (actual.description ?? '');
+    const cambianEtiquetas = JSON.stringify(nuevo.tags) !== JSON.stringify(actual.tags ?? []);
+    if (!cambiaTitulo && !cambiaDescripcion && !cambianEtiquetas) console.log('  Ya están como en el manifiesto: nada que cambiar.');
+    else {
+      if (cambiaTitulo) {
+        linea('Título antes', actual.title);
+        linea('Título nuevo', nuevo.title);
+      } else linea('Título', 'sin cambios');
+      if (cambiaDescripcion) {
+        linea('Descripción', `${[...(actual.description ?? '')].length} → ${[...nuevo.description].length} caracteres. Queda así:`);
+        recuadro(nuevo.description);
+      } else linea('Descripción', 'sin cambios');
+      if (cambianEtiquetas) linea('Etiquetas', `${(actual.tags ?? []).length} → ${nuevo.tags.length}: ${corto(nuevo.tags.join(', '), 90)}`);
+      if (!simular) {
+        await api('PUT', `${API}/videos?part=snippet`, {json: {id: r.videoId, snippet: nuevo}});
+        r.titulo = nuevo.title;
+        r.actualizado = new Date().toISOString();
+        guardarRegistro();
+        hechos.push('Textos actualizados.');
+      }
+    }
+  }
+
+  // 1b. Portada personalizada (solo videos largos; requiere el teléfono del canal verificado en Studio).
+  if (opciones.portada) {
+    console.log('\n  PORTADA');
+    const tam = statSync(p.portada).size;
+    linea('Archivo', `${rel(p.portada)} (${(tam / 1024).toFixed(0)} KB)`);
+    linea('Antes', r.portada ?? 'sin registro');
+    if (!simular) {
+      try {
+        await ponerPortada(r.videoId, p.portada);
+        r.portada = 'lista';
+        r.portadaActualizada = new Date().toISOString();
+        guardarRegistro();
+        hechos.push('Portada actualizada.');
+      } catch (e) {
+        r.portada = `falló: ${e.message}`;
+        guardarRegistro();
+        salir(
+          `\nNo se pudo poner la portada: ${e.message}` +
+            (e.estado === 403
+              ? '\nYouTube todavía no habilitó portadas personalizadas en este canal. Verifica el teléfono en Studio → Configuración → Canal → Acceso a funciones.'
+              : '') +
+            (hechos.length ? `\nLo demás sí se hizo: ${hechos.join(' ')}` : ''),
+        );
+      }
+    }
+  }
+
+  // 2. Visibilidad: solo Privado o No listado. La API reemplaza el "status" entero: se conservan los demás ajustes.
+  if (destino) {
+    console.log('\n  VISIBILIDAD');
+    if (destino === estado.privacyStatus && !estado.publishAt) console.log(`  Ya es ${nombrePrivacidad(destino)}: nada que cambiar.`);
+    else {
+      linea(
+        'Visibilidad',
+        destino === estado.privacyStatus ? `sigue ${nombrePrivacidad(destino)}` : `${nombrePrivacidad(estado.privacyStatus)} → ${nombrePrivacidad(destino)}`,
+      );
+      if (estado.privacyStatus === 'public') {
+        console.log(
+          `  Deja de aparecer en el feed, en la búsqueda y en el canal${destino === 'unlisted' ? '; quien tenga el enlace lo sigue viendo' : ''}.` +
+            ' Las vistas, los Me gusta y los comentarios se conservan.',
+        );
+      }
+      if (estado.publishAt) console.log('  Se cancela la publicación programada.');
+      if (!simular) {
+        const status = {
+          privacyStatus: destino,
+          embeddable: estado.embeddable ?? true,
+          license: estado.license ?? 'youtube',
+          publicStatsViewable: estado.publicStatsViewable ?? true,
+          selfDeclaredMadeForKids: estado.selfDeclaredMadeForKids ?? false,
+          containsSyntheticMedia: estado.containsSyntheticMedia ?? true,
+        };
+        const nuevo = await api('PUT', `${API}/videos?part=status`, {json: {id: r.videoId, status}});
+        const quedo = nuevo.status?.privacyStatus ?? destino;
+        r.cambiosDeVisibilidad = [...(r.cambiosDeVisibilidad ?? []), {fecha: new Date().toISOString(), antes: estado.privacyStatus, despues: quedo}];
+        r.privacidad = quedo;
+        r.programado = null;
+        guardarRegistro();
+        hechos.push(`Visibilidad: ${nombrePrivacidad(quedo)}.`);
+        if (quedo !== destino) pendientes.push(`YouTube dejó el video como ${nombrePrivacidad(quedo)}. Revísalo en Studio.`);
+      }
+    }
+  }
+
+  // 2b. Programar la publicación de un video Privado. Sigue Privado hasta la fecha; la fecha la da el usuario.
+  if (fechaProgramar) {
+    console.log('\n  PROGRAMACIÓN');
+    const cuando = (f) => new Date(f).toLocaleString('es', {dateStyle: 'full', timeStyle: 'short'});
+    if (estado.publishAt && new Date(estado.publishAt).getTime() === fechaProgramar.getTime()) {
+      console.log(`  Ya está programado para el ${cuando(fechaProgramar)}: nada que cambiar.`);
+    } else {
+      linea('Antes', estado.publishAt ? `programado para el ${cuando(estado.publishAt)}` : 'Privado, sin fecha');
+      linea('Después', `Privado; se hace público el ${cuando(fechaProgramar)} (hora de esta PC)`);
+      if (!simular) {
+        const status = {
+          privacyStatus: 'private',
+          publishAt: fechaProgramar.toISOString(),
+          embeddable: estado.embeddable ?? true,
+          license: estado.license ?? 'youtube',
+          publicStatsViewable: estado.publicStatsViewable ?? true,
+          selfDeclaredMadeForKids: estado.selfDeclaredMadeForKids ?? false,
+          containsSyntheticMedia: estado.containsSyntheticMedia ?? true,
+        };
+        const nuevo = await api('PUT', `${API}/videos?part=status`, {json: {id: r.videoId, status}});
+        const quedo = nuevo.status?.publishAt ?? null;
+        r.programaciones = [...(r.programaciones ?? []), {fecha: new Date().toISOString(), antes: estado.publishAt ?? null, despues: quedo}];
+        r.programado = quedo;
+        r.privacidad = nuevo.status?.privacyStatus ?? 'private';
+        guardarRegistro();
+        if (quedo) {
+          hechos.push(`Programado: se hace público el ${cuando(quedo)}.`);
+          if (p.comentario) pendientes.push(`Cuando se publique: --comentar para la pregunta del canal, y fijarla en Studio.`);
+        } else pendientes.push('YouTube no devolvió la fecha de publicación. Revísalo en Studio.');
+      }
+    }
+  }
+
+  // 3. Comentario del canal. Fijarlo es a mano: la API de YouTube no tiene esa función.
+  if (opciones.comentar) {
+    console.log('\n  COMENTARIO DEL CANAL');
+    recuadro(p.comentario);
+    if (!simular) {
+      let c;
+      try {
+        c = await api('POST', `${API}/commentThreads?part=snippet`, {
+          json: {snippet: {videoId: r.videoId, topLevelComment: {snippet: {textOriginal: p.comentario}}}},
+        });
+      } catch (e) {
+        salir(
+          `\nNo se pudo publicar el comentario: ${e.message}` +
+            (/disabled/i.test(e.motivo ?? '') ? '\nEl video tiene los comentarios desactivados (Studio → el video → Comentarios).' : '') +
+            (hechos.length ? `\nLo demás sí se hizo: ${hechos.join(' ')}` : ''),
+        );
+      }
+      const anterior = r.comentario;
+      r.comentario = {
+        id: c.id,
+        texto: p.comentario,
+        fecha: new Date().toISOString(),
+        ...(anterior ? {anteriores: [...(anterior.anteriores ?? []), {id: anterior.id, texto: anterior.texto, fecha: anterior.fecha}]} : {}),
+      };
+      guardarRegistro();
+      hechos.push('Comentario publicado.');
+      pendientes.push('Fijar el comentario: en el video (o en Studio → Comentarios), menú ⋮ del comentario → Fijar.');
+    }
+  }
+
+  console.log('');
+  if (simular) console.log('Simulación: no se cambió nada.');
+  else {
+    console.log(hechos.length ? hechos.join('\n') : 'No hubo nada que cambiar.');
+    if (hechos.length) console.log(`Registro: ${rel(registroPath)}`);
+  }
+  if (pendientes.length) console.log('\nQueda pendiente:\n' + pendientes.map((x) => `  - ${x}`).join('\n'));
 }
 
 // ============================================================================================
@@ -508,7 +784,9 @@ if (!slug || !/^v\d+$/.test(version ?? '')) {
   salir(
     'Uso:\n' +
       '  node subir.mjs --autorizar\n' +
-      '  node subir.mjs <NNN-slug> <vN> [<pieza> [--simular] [--programar "AAAA-MM-DD HH:MM"] [--repetir]]',
+      '  node subir.mjs <NNN-slug> <vN> [<pieza> [--simular] [--programar "AAAA-MM-DD HH:MM"] [--repetir]]\n' +
+      '  node subir.mjs <NNN-slug> <vN> <pieza> [--actualizar] [--portada] [--visibilidad privado|no-listado] [--comentar] [--simular]\n' +
+      '  node subir.mjs <NNN-slug> <vN> <pieza> --programar "AAAA-MM-DD HH:MM" [--simular]   (ya subido: lo programa)',
   );
 }
 const epDir = join(raiz, 'episodios', slug);
@@ -524,10 +802,12 @@ if (!pieza) {
   console.log(`Piezas de ${slug} ${version} (${rel(manifiestoPath)}):\n`);
   for (const [nombre, def] of Object.entries(piezas)) {
     const p = prepararPieza(epDir, def);
-    const estado = registro[nombre]
-      ? `subido el ${registro[nombre].subido.slice(0, 10)} → ${registro[nombre].enlace}`
-      : p.errores.length
-        ? `${p.aprobado ? 'aprobado' : 'sin aprobar'}; ${p.errores.length} problema(s): corre --simular`
+    const problemas = p.errores.length + p.erroresPortada.length + p.erroresVideo.length;
+    const r = registro[nombre];
+    const estado = r
+      ? `subido el ${r.subido.slice(0, 10)} → ${r.enlace} (${nombrePrivacidad(r.privacidad ?? '?')}${r.programado ? `, programado para el ${new Date(r.programado).toLocaleString('es', {dateStyle: 'short', timeStyle: 'short'})}` : ''}${r.actualizado ? `; textos actualizados el ${r.actualizado.slice(0, 10)}` : ''}${r.comentario ? '; comentario publicado' : ''})`
+      : problemas
+        ? `${p.aprobado ? 'aprobado' : 'sin aprobar'}; ${problemas} problema(s): corre --simular`
         : 'listo para subir';
     console.log(`  ${nombre.padEnd(10)} ${p.tipo.padEnd(6)} "${p.titulo}" · ${estado}`);
   }
@@ -537,11 +817,18 @@ if (!pieza) {
 const def = piezas[pieza];
 if (!def) salir(`No hay una pieza "${pieza}" en ${rel(manifiestoPath)}. Piezas: ${Object.keys(piezas).join(', ') || '(ninguna)'}`);
 const p = prepararPieza(epDir, def);
+const linea = (k, v) => console.log(`  ${k.padEnd(12)} ${v}`);
+const corto = (s, n) => ([...s].length > n ? `${[...s].slice(0, n).join('')}…` : s);
+
+// Con --programar, una pieza que ya figura subida se programa sin volver a subirla (salvo --repetir).
+if (sobreSubido || (opciones.programar && registro[pieza] && !opciones.repetir)) {
+  await cambiarSubido();
+  process.exit(0);
+}
+p.errores.unshift(...p.erroresVideo, ...p.erroresPortada);
 const fecha = opciones.programar ? leerFecha(opciones.programar) : null;
 
 // --- Resumen ---
-const linea = (k, v) => console.log(`  ${k.padEnd(12)} ${v}`);
-const corto = (s, n) => ([...s].length > n ? `${[...s].slice(0, n).join('')}…` : s);
 console.log(`\n${opciones.simular ? 'SIMULACIÓN (no se conecta ni sube nada)' : 'SUBIDA'} · ${slug} ${version} · ${pieza}\n`);
 linea('Archivo', p.archivo ? `${rel(p.archivo)} (${mb(p.tamano)} MB)${p.aprobado ? ', aprobado' : ''}` : '—');
 linea('Título', p.titulo || '—');

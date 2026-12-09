@@ -71,7 +71,13 @@ horizontal en una caja chica en el medio de la pantalla vertical.
 - **Cierre con una pregunta que invite a comentar**, relacionada con el tema y con el lema "Tú preguntas,
   Ajo investiga". Es la única llamada a la acción del Short. Si el Short está hecho para repetirse en
   loop, la pregunta va en el comentario fijado en lugar de la narración, para no romper el empalme.
-- Medirlo: en Studio, "Vistas frente a deslizamientos" de cada Short, comparado con los anteriores.
+- Medirlo: en Studio, "Vistas frente a deslizamientos" de cada Short (también figura como "Se quedaron para
+  mirar"), comparado con los anteriores.
+- **Comprobado el 2026-12-08:** el Short 01 hecho de nuevo con estas reglas (v2, "¿A cuántos km/h gira tu
+  ciudad?") retuvo al **54,3 %** en sus primeras 2 horas, frente al **26,2 %** del v1 en el mismo lapso. Es el
+  mismo tema y la misma voz; cambiaron el primer cuadro, la primera frase y el título.
+- **Por confirmar, el largo:** el 01 v2 (49 s) y el 005 (33 s) se miraron en promedio unos 24 s. En el más corto
+  eso es el 71 % y en el largo, la mitad. Si la curva de retención lo confirma, apuntar a 30–40 s.
 
 ## Voz sintética
 

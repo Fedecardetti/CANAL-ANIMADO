@@ -19,8 +19,19 @@
   revoca el permiso y no guarda nada.
 - **Subir dos veces lo mismo,** salvo con `--repetir`.
 
-Lo que la API de YouTube no permite poner, y se hace a mano en Studio antes de publicar: los **elementos de la
-pantalla final**, las **tarjetas** y, mientras el canal no tenga el teléfono verificado, la **portada**.
+**Con un video ya subido** (a pedido del usuario; con `--simular` muestra el antes y el después sin cambiar nada):
+- `--actualizar` le pone el título, la descripción y las etiquetas del manifiesto. Si la pieza no tiene
+  "etiquetas", deja las que el video ya tiene. No toca la visibilidad ni la fecha programada.
+- `--portada` sube o reemplaza la portada del manifiesto en un video largo ya subido (requiere el teléfono
+  verificado en Studio; rechaza Shorts).
+- `--visibilidad no-listado` o `--visibilidad privado`. **Nunca lo hace público.** Pasar a Privado un video
+  programado cancela la publicación programada.
+- `--comentar` publica desde el canal el texto de "comentario" de la pieza. Es público. No se puede en un video
+  Privado (YouTube no deja comentar hasta que se publica). Una sola vez por pieza, salvo con `--repetir`.
+
+Lo que la API de YouTube no permite, y se hace a mano en Studio: **fijar el comentario** (menú ⋮ del comentario →
+Fijar), los **elementos de la pantalla final**, las **tarjetas** y, mientras el canal no tenga el teléfono
+verificado, la **portada**.
 
 ## Configuración inicial (una sola vez)
 
@@ -85,7 +96,13 @@ pega en el chat.
    | Revisar todo sin conectarse | `node subir.mjs 001-si-la-tierra-dejara-de-girar v1 video --simular` |
    | Subir como Privado | `node subir.mjs 001-si-la-tierra-dejara-de-girar v1 video` |
    | Subir y programar la publicación (hora de la PC) | `node subir.mjs 001-si-la-tierra-dejara-de-girar v1 video --programar "2026-12-12 18:00"` |
+   | Programar (o cambiar la fecha de) algo ya subido y Privado, sin subirlo otra vez | la misma orden: si la pieza figura en `subidas-v<N>.json`, la programa (con `--simular` muestra el antes y el después) |
    | Subir otra vez algo ya subido | agregar `--repetir` (queda un video nuevo; el anterior no se borra) |
+   | Ver qué cambiaría en un video ya subido | `node subir.mjs 001-si-la-tierra-dejara-de-girar v2 short-01 --actualizar --simular` |
+   | Cambiarle los textos | `node subir.mjs 001-si-la-tierra-dejara-de-girar v2 short-01 --actualizar` |
+   | Subir o cambiar la portada de un video largo ya subido | `node subir.mjs 001-si-la-tierra-dejara-de-girar v1 video --portada` |
+   | Pasarlo a No listado | `node subir.mjs 001-si-la-tierra-dejara-de-girar v1 short-01 --visibilidad no-listado` |
+   | Publicar el comentario del canal (después fijarlo en Studio) | `node subir.mjs 001-si-la-tierra-dejara-de-girar v2 short-01 --comentar` |
 
 4. **En Studio, antes de publicar:** revisar el video y poner la pantalla final y las tarjetas (y la portada si
    el programa avisó que no pudo). Después, publicar o dejar que se publique en la fecha programada.
@@ -94,4 +111,5 @@ pega en el chat.
 **Si se corta la conexión:** el programa reintenta y sigue desde donde quedó. Si falla del todo, no queda nada a
 medio subir en el canal: se vuelve a correr el mismo comando.
 
-**Cupo de la API:** YouTube permite 100 subidas por día por proyecto, de sobra para este canal.
+**Cupo de la API:** YouTube permite 100 subidas por día por proyecto, de sobra para este canal. Cada cambio de
+textos o de visibilidad y cada comentario gasta 50 unidades de un cupo diario de 10.000 (unos 200 cambios por día).

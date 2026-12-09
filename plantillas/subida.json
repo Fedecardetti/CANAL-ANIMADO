@@ -1,5 +1,5 @@
 {
-  "_comentario": "Copiar a episodios/<NNN-slug>/publicacion/subida-v<N>.json y completar. Lo usa herramientas/subir.mjs. Las rutas son relativas a la carpeta del episodio. titulo, descripcion y etiquetas aceptan un texto o {\"archivo\": \"publicacion/…\"}. Las etiquetas también pueden ser una lista. Cada pieza sube como Privado; las listas que no existan se crean privadas.",
+  "_comentario": "Copiar a episodios/<NNN-slug>/publicacion/subida-v<N>.json y completar. Lo usa herramientas/subir.mjs. Las rutas son relativas a la carpeta del episodio. titulo, descripcion y etiquetas aceptan un texto o {\"archivo\": \"publicacion/…\"}. Las etiquetas también pueden ser una lista. Cada pieza sube como Privado; las listas que no existan se crean privadas. En los Shorts la descripción es corta: el dato, la pregunta, la fuente sin enlace (en los Shorts no se puede hacer clic) y de 3 a 5 hashtags sin tildes (regla de canal/youtube/canal-youtube-v2.md). \"comentario\" es lo que publica el canal con --comentar; fijarlo es a mano en Studio.",
   "piezas": {
     "video": {
       "tipo": "video",
@@ -15,7 +15,8 @@
       "tipo": "short",
       "archivo": "exportado/NNN-slug-short-01-v1.mp4",
       "titulo": "Título del Short",
-      "descripcion": "Una o dos frases sobre el Short. #Ciencia #Curiosolote",
+      "descripcion": "El dato en una o dos frases. ¿La pregunta del final? Cuéntaselo a Ajo.\nFuente: nombre de la fuente, sin enlace.\n\n#Ciencia #QuePasariaSi #Tema #OtroTema #Curiosolote",
+      "comentario": "¿La pregunta del final? Ajo lee todas las respuestas.",
       "subtitulos": "subtitulos/NNN-slug-short-01-v1.srt",
       "listas": []
     }

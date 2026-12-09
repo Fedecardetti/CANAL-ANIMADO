@@ -5,7 +5,7 @@ Título: La Tierra gira. ¿Por qué no lo sientes?
 Texto inicial en pantalla: La Tierra gira. ¿Por qué no lo sientes?
 Primera frase hablada: «Si vamos tan rápido, ¿por qué no lo notamos?»
 Duración: 26,4 s. Escena 3 desde el fotograma 69.
-Descripción: No sentimos la velocidad constante, sino sus cambios. Un vaso de agua en un avión ayuda a entender por qué no notamos la rotación de la Tierra. Animación original con Ajo. #Ciencia #Tierra #Shorts #Curiosolote
+Descripción (corta, desde el 2026-12-08; la vigente está en subida-v1.json): El cuerpo no siente la velocidad, solo sus cambios: por eso no notas que la Tierra gira. ¿Desde qué ciudad lo ves? Cuéntaselo a Ajo. #Ciencia #DatosCuriosos #Tierra #Fisica #Curiosolote
 Cierre: «…sin dar un solo frenazo» enlaza con la pregunta inicial.
 
 SHORT 02

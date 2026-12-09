@@ -1,0 +1,16 @@
+{
+  "_comentario": "Qué sube herramientas/subir.mjs para el 012 v1. Video, título y portada aprobados por el usuario el 2026-12-09 (MP4 y portada en solo lectura). El título va escrito acá porque titulo-v1.txt guarda también las notas del empaque. Descripción, capítulos, etiquetas y subtítulos: 2026-12-09 (capítulos y subtítulos con herramientas/preparar-publicacion-012.mjs). Sin lista de reproducción. \"comentario\" solo se publica con --comentar.",
+  "piezas": {
+    "video": {
+      "tipo": "video",
+      "archivo": "exportado/012-mas-cerca-del-sol-en-enero-v1.mp4",
+      "titulo": "2 de enero: más cerca del Sol… ¿y hace frío?",
+      "descripcion": {"archivo": "publicacion/descripcion-v1.txt"},
+      "etiquetas": {"archivo": "publicacion/etiquetas-v1.txt"},
+      "portada": "portada/012-mas-cerca-del-sol-en-enero-portada-v1.png",
+      "subtitulos": "subtitulos/012-mas-cerca-del-sol-en-enero-subtitulos-v1.srt",
+      "comentario": "¿Y tú, cómo pasas la Navidad: con calor o con frío? Ajo lee todas las respuestas.",
+      "listas": []
+    }
+  }
+}

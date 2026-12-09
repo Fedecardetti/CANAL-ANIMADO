@@ -126,7 +126,7 @@ Si el porcentaje de clics es bajo, el problema es el título o la portada. Si la
 segundos, el problema es el gancho.
 
 **Cada Short, a los 7 días:** "Vistas frente a deslizamientos" (cuántos se quedaron a verlo en vez de pasar
-de largo) y suscriptores ganados. Compáralos entre ellos.
+de largo; Studio también lo llama "Se quedaron para mirar") y suscriptores ganados. Compáralos entre ellos.
 
 **Punto de control 1 · viernes 15 de enero** (4 largos: 001, 003, 008, 009, y unos 9 Shorts):
 1. ¿Qué largo tuvo más clics y cuál retuvo mejor a los 30 segundos?
