@@ -7,9 +7,16 @@
     "archivo": "episodios/026-si-cayeras-en-un-volcan-de-lava/exportado/026-si-cayeras-en-un-volcan-de-lava-short-v1.mp4",
     "titulo": "¿Qué pasaría si cayeras en lava real? (No te hundes)",
     "privacidad": "private",
-    "programado": "2026-12-27T18:00:00Z",
+    "programado": "2026-12-18T18:00:00Z",
     "portada": "no corresponde",
     "subtitulos": "listos",
-    "listas": []
+    "listas": [],
+    "programaciones": [
+      {
+        "fecha": "2026-12-17T20:35:08.138Z",
+        "antes": "2026-12-27T18:00:00Z",
+        "despues": "2026-12-18T18:00:00Z"
+      }
+    ]
   }
 }
