@@ -1,0 +1,147 @@
+{
+ "escena": 2,
+ "nombre": "Setenta y nueve canales",
+ "texto": "El Bluetooth clásico divide esa banda en setenta y nueve canales y no se queda quieto: salta de canal mil seiscientas veces por segundo, siguiendo un patrón secreto.",
+ "palabras": [
+  {
+   "palabra": "El",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "Bluetooth",
+   "inicio": 0.4,
+   "fin": 0.64
+  },
+  {
+   "palabra": "clásico",
+   "inicio": 0.72,
+   "fin": 1.2
+  },
+  {
+   "palabra": "divide",
+   "inicio": 1.28,
+   "fin": 1.6
+  },
+  {
+   "palabra": "esa",
+   "inicio": 1.68,
+   "fin": 1.92
+  },
+  {
+   "palabra": "banda",
+   "inicio": 2.04,
+   "fin": 2.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.32,
+   "fin": 2.4
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 2.52,
+   "fin": 2.88
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.933,
+   "fin": 2.987
+  },
+  {
+   "palabra": "nueve",
+   "inicio": 3.04,
+   "fin": 3.36
+  },
+  {
+   "palabra": "canales",
+   "inicio": 3.44,
+   "fin": 4.08
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.16,
+   "fin": 4.24
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.32,
+   "fin": 4.48
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.56,
+   "fin": 4.64
+  },
+  {
+   "palabra": "queda",
+   "inicio": 4.76,
+   "fin": 4.88
+  },
+  {
+   "palabra": "quieto:",
+   "inicio": 4.96,
+   "fin": 5.64
+  },
+  {
+   "palabra": "salta",
+   "inicio": 5.68,
+   "fin": 5.92
+  },
+  {
+   "palabra": "de",
+   "inicio": 6,
+   "fin": 6.08
+  },
+  {
+   "palabra": "canal",
+   "inicio": 6.2,
+   "fin": 6.56
+  },
+  {
+   "palabra": "mil",
+   "inicio": 6.68,
+   "fin": 6.8
+  },
+  {
+   "palabra": "seiscientas",
+   "inicio": 6.88,
+   "fin": 7.52
+  },
+  {
+   "palabra": "veces",
+   "inicio": 7.6,
+   "fin": 7.92
+  },
+  {
+   "palabra": "por",
+   "inicio": 8,
+   "fin": 8.08
+  },
+  {
+   "palabra": "segundo,",
+   "inicio": 8.16,
+   "fin": 8.84
+  },
+  {
+   "palabra": "siguiendo",
+   "inicio": 8.88,
+   "fin": 9.36
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.44,
+   "fin": 9.52
+  },
+  {
+   "palabra": "patrón",
+   "inicio": 9.64,
+   "fin": 9.92
+  },
+  {
+   "palabra": "secreto.",
+   "inicio": 10,
+   "fin": 10.88
+  }
+ ]
+}

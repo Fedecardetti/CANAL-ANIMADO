@@ -1,0 +1,122 @@
+{
+ "escena": 3,
+ "nombre": "Congelación direccional y cierre",
+ "texto": "Los bares congelan solo desde arriba para empujar el aire al fondo y dejar cristal puro. Suscríbete y prueba este truco con Ajo.",
+ "palabras": [
+  {
+   "palabra": "Los",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "bares",
+   "inicio": 0.28,
+   "fin": 0.56
+  },
+  {
+   "palabra": "congelan",
+   "inicio": 0.68,
+   "fin": 1.2
+  },
+  {
+   "palabra": "solo",
+   "inicio": 1.24,
+   "fin": 1.52
+  },
+  {
+   "palabra": "desde",
+   "inicio": 1.64,
+   "fin": 1.84
+  },
+  {
+   "palabra": "arriba",
+   "inicio": 1.92,
+   "fin": 2.32
+  },
+  {
+   "palabra": "para",
+   "inicio": 2.4,
+   "fin": 2.56
+  },
+  {
+   "palabra": "empujar",
+   "inicio": 2.64,
+   "fin": 2.96
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.04,
+   "fin": 3.12
+  },
+  {
+   "palabra": "aire",
+   "inicio": 3.2,
+   "fin": 3.36
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.44,
+   "fin": 3.6
+  },
+  {
+   "palabra": "fondo",
+   "inicio": 3.64,
+   "fin": 4.08
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.16,
+   "fin": 4.24
+  },
+  {
+   "palabra": "dejar",
+   "inicio": 4.32,
+   "fin": 4.64
+  },
+  {
+   "palabra": "cristal",
+   "inicio": 4.68,
+   "fin": 5.2
+  },
+  {
+   "palabra": "puro.",
+   "inicio": 5.24,
+   "fin": 6.04
+  },
+  {
+   "palabra": "Suscríbete",
+   "inicio": 6.08,
+   "fin": 6.88
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.96,
+   "fin": 7.04
+  },
+  {
+   "palabra": "prueba",
+   "inicio": 7.08,
+   "fin": 7.44
+  },
+  {
+   "palabra": "este",
+   "inicio": 7.56,
+   "fin": 7.68
+  },
+  {
+   "palabra": "truco",
+   "inicio": 7.76,
+   "fin": 8.08
+  },
+  {
+   "palabra": "con",
+   "inicio": 8.16,
+   "fin": 8.32
+  },
+  {
+   "palabra": "Ajo.",
+   "inicio": 8.4,
+   "fin": 9.12
+  }
+ ]
+}

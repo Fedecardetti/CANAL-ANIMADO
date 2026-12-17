@@ -1,0 +1,47 @@
+1
+00:00:00,200 --> 00:00:01,880
+El agua es transparente,
+
+2
+00:00:01,960 --> 00:00:03,640
+entonces ¿por qué el hielo
+
+3
+00:00:03,680 --> 00:00:06,200
+de tu congelador sale blanco en el centro?
+
+4
+00:00:06,533 --> 00:00:07,533
+Al congelarse,
+
+5
+00:00:07,573 --> 00:00:09,653
+los cristales de agua empujan afuera
+
+6
+00:00:09,693 --> 00:00:11,173
+el aire disuelto.
+
+7
+00:00:11,253 --> 00:00:14,093
+Como tu cubetera congela desde todos los lados,
+
+8
+00:00:14,133 --> 00:00:17,093
+atrapa millones de burbujitas en el medio.
+
+9
+00:00:17,333 --> 00:00:19,653
+Los bares congelan solo desde arriba
+
+10
+00:00:19,733 --> 00:00:21,973
+para empujar el aire al fondo y dejar
+
+11
+00:00:22,013 --> 00:00:23,373
+cristal puro.
+
+12
+00:00:23,413 --> 00:00:26,453
+Suscríbete y prueba este truco con Ajo.

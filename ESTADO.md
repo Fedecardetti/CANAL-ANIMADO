@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-_Última actualización: 2026-12-09 · Lo leen Claude Code, Codex y otros asistentes al empezar cada sesión (ver `AGENTS.md`).
+_Última actualización: 2026-12-10 · Lo leen Claude Code, Codex y otros asistentes al empezar cada sesión (ver `AGENTS.md`).
 Las reglas del canal están en `CLAUDE.md`; este archivo solo dice dónde estamos._
 
 ## En una línea
@@ -80,6 +80,51 @@ semana, una pregunta nueva" y eligió el lema **"Tú preguntas, Ajo investiga"**
 **aprobada** (2026-12-05) y **cargada en el canal** en lugar de la v1.
 
 ## Próxima tarea
+
+**Antes de escribir o animar un Short nuevo, leer esto** (lecciones de la revisión de los Shorts 014, 015 y 016 del
+2026-12-10; el 013 no se revisó). Son recomendaciones, todavía no reglas aprobadas por el usuario. Se suman a las reglas
+de Shorts de `canal/voz.md` (tres textos distintos, imagen a pantalla completa desde el cuadro 0, cierre con pregunta).
+Detalle y datos en `canal/ideas-por-dentro-2026-12-10.md`.
+
+1. **Mostrar el objeto por dentro, no un diagrama al lado.** En 014–016 se explica con tarjetas, ondas, carriles y
+   estantes, pero nunca se abre el auricular, el celular ni el disco. Los Shorts del nicho que más rinden (27×, 18×, 14×
+   su mediana) muestran el interior: corte, zoom o rayos X. Es lo que promete el nombre "POR DENTRO". Propuesta para la
+   serie: la lupa de rayos X de Ajo (el objeto gigante desde el cuadro 0 y, dentro de la lupa, el interior en vivo).
+2. **Lo que se explica ocupa la pantalla.** En 014–016 queda en una franja chica arriba, con Ajo quieto en el centro y
+   mucho fondo vacío abajo.
+3. **Cada Short arranca distinto.** Los tres primeros cuadros de 014–016 se parecen: mismo azul noche, una caja con
+   íconos y Ajo en el medio; en el feed pueden parecer el mismo video. Usar un color dominante (Coral, Turquesa, Ámbar,
+   Violeta) y un objeto grande propios en cada uno.
+4. **Ajo actúa, no solo mira.** Que entre al objeto, reciba la onda o viaje con el mensaje, en lugar de quedarse en el
+   mismo lugar todo el Short.
+5. **Abrir con lo más sorprendente y concreto, no con un número abstracto.** El 015 abre con "1.600 SALTOS / SEG"; lo
+   que más llama la atención del tema es que el Bluetooth usa la misma frecuencia que el microondas, y la pantalla no
+   lo muestra.
+6. **Lo que sí funcionó y se mantiene:** el texto en pantalla como paradoja ("RUIDO + RUIDO = 0", "SIGUE AHÍ") y la
+   duración de 37 a 41 s (el objetivo es 30–40 s).
+7. **El "Suscríbete" hablado al final lo pidió el usuario** (2026-12-09); `canal/voz.md` recomendaba cerrar solo con la
+   pregunta para que el Short se repita sin corte. No cambiarlo sin medir: cuando 013–016 estén públicos, comparar en
+   Studio "Se quedaron para mirar" y la retención del final con 004–011, que cierran sin "Suscríbete".
+8. **013–016 están aprobados y no se tocan.** Ya están programados en YouTube (del 10 al 13 de diciembre;
+   horarios en el Historial) y se miden así; la referencia es el 01 v2 del 001
+   (54 % se quedaron a mirarlo). Si alguno arranca bastante peor, se hace una `v2` solo del primer segundo: la narración
+   queda igual y no gasta créditos.
+
+**Lo que dicen los números de los 9 Shorts públicos** (YouTube Studio, 2026-12-10; detalle en
+`canal/analisis-shorts-2026-12-10.md`):
+
+- **YouTube les da a todos una primera prueba de unas 1.000–1.350 vistas; solo la pasó el túnel (005)**, con 7.243
+  vistas. Fue el único que tuvo a la vez la mayor retención al principio (64,5 % "se quedaron para mirar") y gente que
+  lo repitió (118 % de promedio visto). El del Sol retuvo casi igual (62,9 %), pero no se repitió (78 %) y se frenó.
+  Hipótesis: hacen falta las dos cosas.
+- **Receta a probar en los próximos:** "tú" en una situación física imposible, una cifra grande en pantalla, imagen a
+  pantalla completa que ya muestra el peligro en el cuadro 0, entre 30 y 35 s, y un final que empalme con el principio.
+- **Los recortes del largo con la escena en una caja retienen la mitad** (30–32 %) que los hechos a pantalla
+  completa (49–65 %). No volver a usar la caja.
+- **Los suscriptores vienen de otros Shorts que las vistas:** ajolote +5, Saturno +4 y nubes +4, con unas 1.000 vistas
+  cada uno, contra +2 del túnel con 7.243. Pista (números chicos): Ajo como protagonista dentro de la escena.
+- **Casi nadie comenta** (5 comentarios en 9 Shorts) y el canal todavía no publicó la pregunta como comentario en
+  ninguno (`subir.mjs --comentar` y fijarla a mano en Studio).
 
 **Videos largos 012 (estaciones) y 002 v2 (El Niño): guiones aprobados el 2026-12-09** ("aprobados ambos"), en solo
 lectura. Siguen, preguntando antes porque gastan créditos:
@@ -395,6 +440,8 @@ Lo que sigue es el historial de cómo se llegó:
 | **Canal de YouTube v2 (Curiosolote)**: lema "Tú preguntas, Ajo investiga" en lugar de la promesa semanal; cambian el banner (franja amarilla), la descripción (792 caracteres), el texto corto y la plantilla de subida. Foto de perfil, marca de agua, palabras clave y hashtags siguen siendo los de la v1 | Banner `canal/youtube/banner-v2.png` · textos `canal/youtube/canal-youtube-v2.md` · código en `src/canal/youtube-v2/` (composición `Canal-Banner-v2`, carpeta `Canal-YouTube-v2` de Studio) | 2026-12-05 | Solo lectura · commit `3428d7e` |
 | **Canal de YouTube v1 (Curiosolote)**: foto de perfil **B turquesa** (la elegida; la A, noche, queda como referencia), banner (2560 × 1440, 2,9 MB, texto dentro de la zona segura de 1546 × 423), marca de agua (300 × 300, transparente) y lámina de revisión; descripción (816 caracteres), texto corto, palabras clave, reglas de hashtags, valores predeterminados de subida y lista de configuración | Imágenes en `canal/youtube/` (`perfil-turquesa-v1.png`, `perfil-v1.png`, `banner-v1.png`, `marca-de-agua-v1.png`, `vista-previa-v1.png`) · textos en `canal/youtube/canal-youtube-v1.md` · código en `src/canal/youtube-v1/` (composiciones `Canal-PerfilTurquesa-v1`, `Canal-Perfil-v1`, `Canal-Banner-v1`, `Canal-MarcaDeAgua-v1`, `Canal-YouTube-Vista-v1`, carpeta `Canal-YouTube-v1` de Studio) | 2026-12-05 | Todo `canal/youtube/` en solo lectura · commit `4433b31` |
 | Estilo de música del 001: muestra A, "electrónica curiosa" | Muestra en `canal/pruebas-de-musica/a-electronica-curiosa.mp3` | 2026-12-03 (elegida) | — |
+| **Shorts 017–021 v1** ("POR DENTRO" con `LupaRayosX` y Ajo protagonizando cada acción; 1080×1920 a 30 fps, voz Santiago, música `musica-shorts-v1.mp3` a 0,18, en bucle): **017** Arañas hidráulicas (29,2 s, 16,81 MB, RMS −18,3 dBFS) · **018** Dos libros vs. dos camiones (28,6 s, 14,72 MB, RMS −18,4 dBFS) · **019** El objeto más filoso (32,1 s, 15,46 MB, RMS −18,0 dBFS) · **020** Por qué tu hielo sale blanco (29,0 s, 15,27 MB, RMS −18,2 dBFS) · **021** Galio prohibido en aviones (27,5 s, 8,25 MB, RMS −18,1 dBFS) | `episodios/017-…` a `021-…/exportado/*-short-v1.mp4` · composiciones `Ep017-Short-v1` … `Ep021-Short-v1` (`src/episodios/017-…` a `021-…/v1/`) · `src/comun/shorts/LupaRayosX.tsx` · guiones `…/guion/*-guion-v1.md` · voces `public/017-…` a `021-…/voz-v1/` · subtítulos `…/subtitulos/*-short-v1.srt` · registros `…/publicacion/subidas-v1.json` | 2026-12-10 ("aprobados todos y programalos para subir") | MP4 y guiones en solo lectura (`attrib +R`, los MP4 no van a git) · **subidos y programados en YouTube (reacomodados sin choques)**: 017 https://youtu.be/dDC4y1wHswk (18-dic 15:00) · 018 https://youtu.be/cehCwNxB9hA (19-dic 15:00) · 019 https://youtu.be/-rt66nPqIW4 (20-dic 15:00) · 020 https://youtu.be/h6QcopTG4f0 (21-dic 15:00) · 021 https://youtu.be/opv74wsFe7w (22-dic 22:00) · commit pendiente |
+| **Shorts 022–024 v1** (alto engagement: cuerpo humano + prueba interactiva en celular + QR real nivel H; 1080×1920 a 30 fps, voz Santiago, música `musica-shorts-v1.mp3` a 0,18, en bucle): **022** Punto ciego en vivo (27,6 s, 9,17 MB, RMS −18,1 dBFS) · **023** Por qué tu voz grabada suena rara (27,7 s, 8,50 MB, RMS −18,2 dBFS) · **024** Tapa este código QR y funciona (27,7 s, 9,06 MB, RMS −18,2 dBFS) | `episodios/022-…` a `024-…/exportado/*-short-v1.mp4` · composiciones `Ep022-Short-v1` … `Ep024-Short-v1` (`src/episodios/022-…` a `024-…/v1/`) · guiones `…/guion/*-guion-v1.md` · voces `public/022-…` a `024-…/voz-v1/` · subtítulos `…/subtitulos/*-short-v1.srt` · registros `…/publicacion/subidas-v1.json` | 2026-12-10 ("estan aprobados, subelos") | MP4 y guiones en solo lectura (`attrib +R`, los MP4 no van a git) · **subidos y programados en YouTube**: 022 https://youtu.be/ngWKVHkQkcw (23-dic 15:00) · 023 https://youtu.be/Qu19nL4ppNQ (24-dic 15:00) · 024 https://youtu.be/btQBud_9w4k (25-dic 15:00) · commit pendiente |
 
 ### En borrador (se edita directamente)
 
@@ -430,6 +477,9 @@ Lo que sigue es el historial de cómo se llegó:
 | Objetos y ayudas propios del 012 | `src/episodios/012-mas-cerca-del-sol-en-enero/v1/objetos/Objetos.tsx` (Tierra con eje, lado de noche y hemisferios de invierno y de verano; reloj de 24 h con la duración del día; altura del Sol al mediodía; linterna; olla; anteojos de sol, bufanda, gorro de dormir, paraguas, sombrilla, despertador; íconos de sol y copo) · `v1/orbita.ts` (punto de una órbita en perspectiva y hacia dónde queda el Sol) · `v1/tiempos.ts` (duración de cada escena y fotograma en que se dice cada palabra) · `v1/animar.ts` | Aprobados con el video 012 v1 (2026-12-09): no se modifican · no cambian nada de `src/comun/` |
 | Perfil de voz del narrador | `canal/voz.md` | Borrador, en uso por los guiones |
 | Prueba técnica 000 (no se publica) | `src/episodios/000-prueba-canal/v1/` · `episodios/000-prueba-canal/exportado/000-prueba-canal-v1.mp4` | Prueba |
+| Pieza compartida nueva: **Lupa de rayos X de Ajo** (`LupaRayosX`) | `src/comun/shorts/LupaRayosX.tsx` (doble capa exterior/interior con `clipPath: circle(...)`, aro brillante, escáner rotativo, etiqueta dinámica y mango orientable) | Borrador (2026-12-10); no modifica ninguna versión aprobada |
+| **Shorts 017–021 v1** ("POR DENTRO" con lupa de rayos X y Ajo protagonizando cada acción, 27,5–32,1 s, 1080×1920 a 30 fps, voz Santiago, música `musica-shorts-v1.mp3` a 0,18): **017** Arañas hidráulicas (29,2 s, 16,81 MB, RMS −18,3 dBFS, Ajo en excavadora) · **018** Dos libros vs. dos camiones (28,6 s, 14,72 MB, RMS −18,4 dBFS, Ajo manejando ambos camiones) · **019** El objeto más filoso (32,1 s, 15,46 MB, RMS −18,0 dBFS, Ajo cocinando → afeitándose → cirujano → físico atómico) · **020** Por qué tu hielo sale blanco (29,0 s, 15,27 MB, RMS −18,2 dBFS, Ajo con gorro de lana) · **021** Galio prohibido en aviones (27,5 s, 8,25 MB, RMS −18,1 dBFS, Ajo reaccionando a la fractura) | Composiciones `Ep017-Short-v1` … `Ep021-Short-v1` (`src/episodios/017-…` a `021-…/v1/`) · guiones aprobados en solo lectura (`episodios/017-…` a `021-…/guion/`) · voces `public/017-…` a `021-…/voz-v1/` · subtítulos `…/subtitulos/*-short-v1.srt` · manifiestos `…/publicacion/subida-v1.json` · MP4 borradores en `…/exportado/*-short-v1.mp4` | **Aprobados el 2026-12-10** (ver tabla de arriba): no se modifican; subidos y programados en YouTube (15–17 dic) |
+| **Shorts 022–024 v1** (mini-lote de alto engagement: cuerpo humano + prueba interactiva en celular + Ajo actuando en cada escena; 27,6–27,7 s, 1080×1920 a 30 fps, voz Santiago, música `musica-shorts-v1.mp3` a 0,18, en bucle): **022** Punto ciego en vivo (27,6 s, 9,17 MB, RMS −18,1 dBFS, Ajo con parche pirata → lupa retina → pintor con boina) · **023** Por qué tu voz grabada suena rara (27,7 s, 8,50 MB, RMS −18,2 dBFS, Ajo con celular espantado → rayos X cráneo → auriculares y mic) · **024** Tapa este código QR y funciona (27,7 s, 9,06 MB, RMS −18,2 dBFS, QR real v4 nivel H de `@Curiosolote` + Ajo tapándolo → rayos X Reed-Solomon → escaneando) | Composiciones `Ep022-Short-v1` … `Ep024-Short-v1` (`src/episodios/022-…` a `024-…/v1/`) · guiones aprobados en solo lectura (`episodios/022-…` a `024-…/guion/`) · voces `public/022-…` a `024-…/voz-v1/` · subtítulos `…/subtitulos/*-short-v1.srt` · manifiestos `…/publicacion/subida-v1.json` · MP4 borradores en `…/exportado/*-short-v1.mp4` | **Aprobados el 2026-12-10** (ver tabla de arriba): no se modifican; subidos y programados en YouTube (23–25 dic) |
 
 ### Herramientas
 
@@ -444,6 +494,7 @@ Lo que sigue es el historial de cómo se llegó:
 | Hoja de contacto con esos fotogramas (ancho y alto de cada cuadro opcionales: `… <salida.jpg> 6 270 480` para Shorts verticales) | `herramientas/revision/hoja.ps1` | No |
 | Nivel de audio de un WAV (RMS total, o cada N segundos) | `herramientas/revision/rms.mjs`, `herramientas/revision/perfil.mjs` | No |
 | Subtítulos (.srt) de cualquier Short vertical, leídos de su código (`armarTiempos` o `armarTramos`); reemplaza a `subtitulos-shorts-001-v2.mjs`. Desde el 2026-12-07 corta mejor: no deja sola la última palabra de una frase ("tú."), prefiere cortar en una coma y no termina un renglón en "de", "y", "mil"… (los .srt ya subidos de 001 y 004–007 no se regeneraron) | `herramientas/subtitulos-shorts.mjs` | No |
+| Subida de Shorts aprobados a TikTok (Content Posting API v2, `video.upload` → Borradores/Inbox; nunca publica solo; imprime el texto listo para pegar; guía en `herramientas/subir-tiktok.md`) | `herramientas/subir-tiktok.mjs` | No |
 
 Los comandos exactos están en la tabla "Comandos" de `CLAUDE.md`.
 
@@ -1295,3 +1346,275 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
   errores (la verificación de teléfono del canal ya estaba activa). Registro actualizado en
   `episodios/001-si-la-tierra-dejara-de-girar/publicacion/subidas-v1.json` (`"privacidad": "public"`,
   `"portada": "lista"`). No se hizo commit.
+
+### 2026-12-09 · Herramienta oficial para subir Shorts a TikTok (`herramientas/subir-tiktok.mjs`)
+
+- El usuario pidió armar la integración con la API oficial de TikTok para subir Shorts.
+- Se creó `herramientas/subir-tiktok.mjs` (Content Posting API v2, OAuth 2.0 Desktop con PKCE SHA-256 en hexadecimal y
+  `redirect_uri` `http://127.0.0.1:3455/callback`) y su guía paso a paso `herramientas/subir-tiktok.md`.
+  - Usa `video.upload` (`/v2/post/publish/inbox/video/init/`, `FILE_UPLOAD` con `Math.floor` para archivos > 64 MB o 1
+    bloque para ≤ 64 MB) para enviar Shorts aprobados (en solo lectura) a la bandeja de **Borradores/Inbox** de TikTok
+    sin publicar nada automáticamente y sin exigir cuenta privada ni auditoría de *Direct Post*.
+  - Reutiliza `episodios/<slug>/publicacion/subida-v<N>.json` (solo piezas `tipo === "short"`), imprime el texto y
+    hashtags listos para pegar en la app y guarda el registro en `subidas-tiktok-v<N>.json`.
+  - Se protegió `herramientas/credenciales-tiktok/` en `.gitignore` y se documentó en `CLAUDE.md`.
+- Pruebas realizadas: `node --check`, pruebas unitarias de `generarPkce()` y `planificarTrozos()` (de 1 KB a 105 MB),
+  listado en `001 v2`, `--simular` en Short aprobado `009 v1` (OK) y `--simular` en video largo `001 v1` (rechazado por
+  no ser Short).
+- **Autorización completada y verificada (2026-12-09):** el usuario creó la app en TikTok Developers (Sandbox, ícono
+  `canal/tiktok/icono-app-1024.png`), guardó sus credenciales con `node subir-tiktok.mjs --configurar` y autorizó con
+  `--autorizar`. `node subir-tiktok.mjs --verificar` respondió: `Autorización vigente: cuenta "Curiosolote"`.
+- **Primer lote de 5 Shorts enviado a Borradores (Inbox) de TikTok (2026-12-09)** a pedido del usuario ("manda el lote
+  de 5 de una vez"), todos con estado `SEND_TO_USER_INBOX` (nada publicado automáticamente; registros en
+  `publicacion/subidas-tiktok-v*.json` de cada episodio):
+  - `001 v2 short-01` "¿A cuántos km/h gira tu ciudad?" (`v_inbox_file~v2.7717441710892009524`)
+  - `004 v1 short` "La luz del Sol que ves tiene 8 minutos" (`v_inbox_file~v2.7717440584512571412`)
+  - `005 v1 short` "Caerías para siempre en este túnel" (`v_inbox_file~v2.7717441889598785588`)
+  - `006 v1 short` "Por qué las nubes no se caen" (`v_inbox_file~v2.7717441729070385173`)
+  - `007 v1 short` "Tu cuerpo ya puede regenerar un órgano" (`v_inbox_file~v2.7717442040589715477`)
+- Pendiente para TikTok: el usuario abre cada notificación en la app de TikTok, pega el texto con hashtags y publica (o
+  guarda en borradores). Quedan 6 Shorts aprobados para enviar en los próximos días (`001 v2` S02–S03, `009`, `010`,
+  `011` y el navideño `008 v2`). También se creó `canal/tiktok/para-tiktok-studio.md` con las rutas exactas de los 11
+  MP4 y sus descripciones con hashtags listos para cargar/programar desde TikTok Studio web. No se hizo commit.
+
+### 2026-12-09 · Análisis amplio de YouTube (ES + EN) e ideas innovadoras
+
+- El usuario pidió analizar YouTube en nuestro nicho para proponer ideas interesantes e innovadoras.
+- Con la metodología `yt-viral` (`swipe.py`), se analizaron **658 videos largos** (> 14 días) de **23 canales**
+  (11 en español + 12 en inglés, páginas públicas sin sesión) para detectar múltiplos sobre la mediana propia y brechas
+  de formato aún poco explotadas en español.
+- Documento guardado en `canal/analisis-nicho-ideas-2026-12-09.md`: top de outliers globales (hasta 18,9×), 5 brechas
+  de formato (serie "Ajo se mete adentro" de ingeniería cotidiana, cámara continua con escala en vivo, ciencia
+  interactiva en pantalla, biología cotidiana y buenas noticias científicas), **10 ideas de videos largos** y **5 ideas
+  de Shorts** (30–40 s). Quedan como **ideas**, sin guion ni aprobación todavía. No se hizo commit.
+
+### 2026-12-09 · Shorts 010, 011 y 008 v2 programados en TikTok Studio
+
+- Pedido del usuario: subir a TikTok Studio los Shorts que faltaban, desde la extensión de Claude en Chrome
+  ("Prográmalos"; "¿no puedes hacer todo?"). Horario: uno por día a las 19:00 y el navideño el 23-dic.
+- Al abrir TikTok Studio (cuenta Curiosolote) ya estaban, subidos por el usuario: `001 v2` S02 y S03 y `009`
+  publicados el 9-dic (20:12, 20:14 y 20:15), y `005` y `006` programados para el 10-dic a las 17:35.
+- Programados desde TikTok Studio web, con la descripción y los hashtags de `canal/tiktok/para-tiktok-studio.md`
+  (cada hashtag elegido de la lista de TikTok para que quede enlazado), la etiqueta "Contenido generado por IA" activada
+  y visibilidad "Todo el mundo":
+  - `010 v1` "¿Y si bajaras al fondo del océano?": viernes 11-dic a las 19:00 (GMT−3).
+  - `011 v1` "¿Y si midieras 1 centímetro?": sábado 12-dic a las 19:00.
+  - `008 v2` "Entregar todos los regalos de Navidad a 970 km/s": miércoles 23-dic a las 19:00.
+- Cómo se cargaron los archivos: la extensión pasa como mucho ~10,4 MB por llamada y estos MP4 pesan 12–17 MB. Se
+  partieron en trozos de 9 MB (en la carpeta temporal de la sesión, fuera del proyecto), se pasaron por la extensión a
+  un campo auxiliar de la página y se volvieron a unir ahí; la huella SHA-256 coincidió con la del original antes de
+  entregarlo a TikTok. No se recodificó nada.
+- Si se programa antes de que TikTok termine su "Revisión del contenido simplificada" (unos 5–10 minutos), pide
+  confirmar con un botón "Publicar ahora". Se canceló ese aviso y se esperó a que terminara la revisión, para no
+  arriesgar una publicación inmediata. En el `008` la revisión dio "Algo salió mal" a los 13 minutos; con "Reintentar"
+  pasó en un minuto.
+- Siguen en la bandeja de la app de TikTok (enviados por la API): `001 v2` S01, `004` y `007`. No se hizo commit.
+
+### 2026-12-09 · Serie "POR DENTRO" — Guiones y animaciones v1 de los Shorts 013–016 (borrador, sin narración)
+
+- El usuario eligió enfocarse en Shorts de ingeniería cotidiana con los primeros 4 temas ("empieza con los primeros 4,
+  genera guion y animacion, despues vemos la narracion, me gustaria que al final digan que se subscriban").
+- **0 créditos gastados:** no se generó narración todavía. Se crearon dos piezas comunes nuevas (sin tocar nada de lo
+  aprobado):
+  - `src/comun/shorts/estimados.ts` (`armarTiemposEstimados` a ≈ 155 ppm para previsualizar en Studio con subtítulos y
+    `cue()` antes de narrar; al aprobar y narrar, se reemplaza por `armarTiempos` con los JSON reales).
+  - `src/comun/shorts/seriePorDentro.tsx` (`RotuloPorDentro` + `CierreSuscripcion` con botón visual **SUSCRÍBETE ·
+    @Curiosolote** y pregunta para comentarios).
+- **Cuatro guiones v1 (borradores, todos con CTA hablado de suscripción en la escena 4 y fuentes verificadas):**
+  - `episodios/013-como-funciona-pantalla-tactil/guion/013-como-funciona-pantalla-tactil-guion-v1.md` ("Por qué tu pantalla ignora un guante", 89 palabras)
+  - `episodios/014-cancelacion-de-ruido/guion/014-cancelacion-de-ruido-guion-v1.md` ("Cómo tus auriculares fabrican silencio", 90 palabras)
+  - `episodios/015-como-funciona-bluetooth/guion/015-como-funciona-bluetooth-guion-v1.md` ("Por qué tu Bluetooth no se mezcla con nadie", 88 palabras)
+  - `episodios/016-que-pasa-al-borrar-un-archivo/guion/016-que-pasa-al-borrar-un-archivo-guion-v1.md` ("Cuando borras un archivo, ¿desaparece?", 90 palabras)
+- **Cuatro animaciones v1 (borradores, 1080×1920 a 30 fps, música única `musica-shorts-v1.mp3`, registradas en `src/Root.tsx`):**
+  - `Ep013-Short-v1` (1.319 fotogramas estimados ≈ 44,0 s) → `src/episodios/013-como-funciona-pantalla-tactil/v1/`
+  - `Ep014-Short-v1` (1.334 fotogramas estimados ≈ 44,5 s) → `src/episodios/014-cancelacion-de-ruido/v1/`
+  - `Ep015-Short-v1` (1.309 fotogramas estimados ≈ 43,6 s) → `src/episodios/015-como-funciona-bluetooth/v1/`
+  - `Ep016-Short-v1` (1.362 fotogramas estimados ≈ 45,4 s) → `src/episodios/016-que-pasa-al-borrar-un-archivo/v1/`
+- **Pruebas:** `npm run lint` (`eslint src && tsc`) sin errores; `npx remotion compositions` confirma las 4
+  composiciones; 20 fotogramas revisados en hoja de contacto (se corrigieron 3 detalles visuales: posición de `X:4 · Y:3`
+  y margen de Ajo en el 013, cruce de `MIC` con `RUIDO (+1)` en el 014, y separación de `CH 79` con `CELULAR/AUDIO` en
+  el 015). Sin MP4 exportado ni commit.
+- **Próximo paso:** el usuario revisa los 4 guiones y las 4 animaciones en Remotion Studio (`npm.cmd run dev`, carpetas
+  `EP013`–`EP016`), pide cambios o aprueba los guiones para generar la narración con `narrar.mjs` (≈ 850–950 créditos
+  en total por los 4).
+
+### 2026-12-09 · Shorts 013–016: guiones aprobados, narración generada, animaciones dinámicas y MP4 borradores
+
+- El usuario aprobó generar la narración con Santiago y pidió enriquecer visualmente los 4 Shorts ("me gustaron, pero
+  le agregaria mas contenido visual, ya que me parecen muy estaticos los reels, y genera la narracion con santiago").
+- **Guiones 013–016 v1 aprobados** y protegidos como solo lectura (`attrib +R`).
+- **Narración v1 generada con Santiago (`herramientas/narrar.mjs`, 2.065 caracteres en total):**
+  - `013`: 503 caracteres, **0:35** (`public/013-como-funciona-pantalla-tactil/voz-v1/` + `episodios/013-…/narracion/`)
+  - `014`: 515 caracteres, **0:37** (`public/014-cancelacion-de-ruido/voz-v1/` + `episodios/014-…/narracion/`)
+  - `015`: 506 caracteres, **0:33** (`public/015-como-funciona-bluetooth/voz-v1/` + `episodios/015-…/narracion/`)
+  - `016`: 541 caracteres, **0:37** (`public/016-que-pasa-al-borrar-un-archivo/voz-v1/` + `episodios/016-…/narracion/`)
+- **Animaciones renovadas y sincronizadas a la voz real (`armarTiempos` + `VozShort` + `MusicaShort` a 0,18):**
+  - `Ep013-Short-v1` (**38,97 s**, 1.169 fotogramas): zoom dinámico, capas 3D explotadas (Vidrio / Rejilla ITO / OLED),
+    iones flotando hacia el toque, escáner láser `X/Y` con temporizador `0,001 s`, golpe del guante con sacudida,
+    salchicha con chispas/confeti y Ajo saltando, y botón `▶ SUSCRÍBETE` en pantalla al cierre.
+  - `Ep014-Short-v1` (**40,97 s**, 1.229 fotogramas): avión volando con ondas de ruido hacia auriculares, corte interno
+    con micrófono + pulso hacia chip `180°` invirtiendo la onda en vivo, colisión con destello dorado a línea cero, y
+    comparativa animada con turbina girando vs globos de voz rebotando sobre espuma.
+  - `Ep015-Short-v1` (**37,67 s**, 1.130 fotogramas): caos animado en `2,4 GHz` (router Wi-Fi, microondas, vecinos),
+    autopista de 79 carriles con contador en vivo `0 → 1.600 saltos/s`, estelas de salto, sincronía `CELULAR ↔ AUDIO`
+    y muros rojos `WI-FI OCUPADO` esquivados por AFH; Ajo con auriculares.
+  - `Ep016-Short-v1` (**41,07 s**, 1.232 fotogramas): papelera abriéndose y tragando `FOTO.JPG` con rayos X a la bóveda
+    de memoria, biblioteca/índice con sello `MARCADO "LIBRE"` y sacudida, y duelo visual disco clásico girando
+    (`APP.DAT` tapa la foto) vs chip SSD con escáner láser `TRIM` limpiando a `0000`.
+- **Entregables borradores exportados (1080×1920, 30 fps, H.264 + AAC; todavía sin `attrib +R` ni subida):**
+  - `episodios/013-como-funciona-pantalla-tactil/exportado/013-como-funciona-pantalla-tactil-short-v1.mp4` (13,4 MB · RMS −18,3 dBFS · pico −2,2 dBFS · 14 subtítulos `.srt`)
+  - `episodios/014-cancelacion-de-ruido/exportado/014-cancelacion-de-ruido-short-v1.mp4` (16,2 MB · RMS −18,3 dBFS · pico −2,8 dBFS · 16 subtítulos `.srt`)
+  - `episodios/015-como-funciona-bluetooth/exportado/015-como-funciona-bluetooth-short-v1.mp4` (12,4 MB · RMS −18,0 dBFS · pico −2,7 dBFS · 14 subtítulos `.srt`)
+  - `episodios/016-que-pasa-al-borrar-un-archivo/exportado/016-que-pasa-al-borrar-un-archivo-short-v1.mp4` (8,5 MB · RMS −18,2 dBFS · pico −2,8 dBFS · 17 subtítulos `.srt`)
+  - Textos de publicación preparados en `episodios/013..016/publicacion/subida-v1.json`.
+- **Pruebas:** `npm run lint` sin errores, 20 fotogramas revisados en hoja de contacto tras la renovación, niveles de
+  audio parejos en los 4 MP4.
+- **Aprobados y subidos a YouTube como Privados (2026-12-09)** a pedido del usuario ("subelos como privado a yt"),
+  MP4 y narraciones protegidos como solo lectura (`attrib +R`), con subtítulos en español (`es-419`), Ciencia y
+  tecnología, "no es para niños" y contenido sintético marcado (registros en `publicacion/subidas-v1.json` de cada
+  episodio; **nada publicado todavía**):
+  - `013 v1` · Por qué tu pantalla ignora un guante: https://youtu.be/OpuDL1ubIO0 · Studio: https://studio.youtube.com/video/OpuDL1ubIO0/edit
+  - `014 v1` · Cómo tus auriculares fabrican silencio: https://youtu.be/-B-T5n13dPc · Studio: https://studio.youtube.com/video/-B-T5n13dPc/edit
+  - `015 v1` · Por qué tu Bluetooth no se mezcla con nadie: https://youtu.be/d4xv5Dgkofw · Studio: https://studio.youtube.com/video/d4xv5Dgkofw/edit
+  - `016 v1` · Cuando borras un archivo, ¿desaparece?: https://youtu.be/Eos0D0Ajvhc · Studio: https://studio.youtube.com/video/Eos0D0Ajvhc/edit
+- **Pendiente:** programar o publicar cuando el usuario decida (y, ya públicos, publicar y fijar la pregunta con
+  `--comentar`), guardar copia externa de los MP4 (no van a git) y hacer commit `Aprobado: 013 v1, 014 v1, 015 v1 y 016 v1`.
+
+### 2026-12-10 · Reprogramación de Shorts en YouTube (2 por día: 15:00 y 22:00 AR)
+
+- A pedido del usuario ("programa shorts dos por dia, uno a las 19hs arg y otro a las 23 horas args"), se
+  reprogramaron sin huecos los **11 Shorts activos** que estaban Privados en `@Curiosolote` (los 3 de "Parte 1/2/3"
+  ya no figuraban en el canal; el largo `012` sigue el 11-dic 17:00 y el navideño `008 v2` el 23-dic 17:00):
+  - **10-dic:** 15:00 `010` Océano (`Cu30PF5C2zE`) · 22:00 `013` Pantalla táctil (`OpuDL1ubIO0`)
+  - **11-dic:** 15:00 `011` 1 centímetro (`UoIQTktSoyI`) · *(17:00 largo `012`)* · 22:00 `014` Cancelación de ruido (`-B-T5n13dPc`)
+  - **12-dic:** 15:00 ¿Y si todos saltáramos al mismo tiempo? (`y-oEoidfh7E`) · 22:00 `015` Bluetooth (`d4xv5Dgkofw`)
+  - **13-dic:** 15:00 ¿Por qué un golpe en el codo da corriente? (`AobrthRP5aw`) · 22:00 `016` Borrar archivo (`Eos0D0Ajvhc`)
+  - **14-dic:** 15:00 ¿Cuánto tardarías en caminar hasta la Luna? (`2DJSF06pfVc`) · 22:00 ¿Por qué la tostada cae del lado de la mantequilla? (`6rtFtVsV3B4`)
+  - **15-dic:** 15:00 ¿Cuántos globos necesitas para salir volando? (`Tq5UXi78B3k`)
+- Los 6 del repositorio (`010`, `011`, `013`–`016`) quedaron actualizados en sus `publicacion/subidas-v1.json` vía
+  `herramientas/subir.mjs --programar`. No se publicó nada inmediatamente ni se hizo commit.
+
+### 2026-12-10 · Investigación del nicho POR DENTRO e ideas para la serie (sin guion ni aprobación)
+
+- Pedido del usuario: "fíjate los shorts 14, 15 y 16, quiero que busques más información sobre ese nicho y me des ideas
+  innovadoras que la puedan pegar y llamar la atención".
+- Se leyeron 1.030 Shorts públicos de 29 canales (16 en inglés y 13 en español, sin sesión) y se los ordenó por cuántas
+  veces superaron la mediana de su propio canal (método `yt-viral`). Se revisaron fotogramas de los MP4 de 014–016.
+- Documento: `canal/ideas-por-dentro-2026-12-10.md` (qué funciona en el nicho, mirada a 014–016, 6 cambios de formato
+  para la serie y 12 temas nuevos con su gancho).
+- Hallazgos principales: los Shorts que más rinden muestran el interior del objeto (corte, zoom, rayos X) y no un
+  diagrama al lado. Ningún canal grande en español hace esta serie. En 014–016 nunca se abre el objeto, lo importante
+  ocupa una franja chica arriba y los tres primeros cuadros se parecen.
+- Recomendación: publicar 013–016 como están y medir. Para la próxima tanda, estrenar "la lupa de rayos X de Ajo" con el
+  microondas (sigue al 015), el QR "tápalo y funciona" y Face ID. Nada se cambió en los videos. No se hizo commit.
+
+### 2026-12-10 · Recomendaciones consolidadas de auditoría y audiencia (asentadas para todas las sesiones)
+
+- A pedido del usuario ("quiero que tambien tengamos las tuyas muy presente por eso me gustaria que las dejes asentadas
+  en la otra sesion"), se integraron las conclusiones de la auditoría en vivo del canal (`yt-audit`, 20 subs, ~15.976
+  vistas acumuladas, 398 Shorts + 658 largos analizados) junto con el estudio visual de `POR DENTRO`, en **dos lugares
+  comunes que leen todas las sesiones**: `canal/voz.md` (sección Shorts) y `canal/ideas-por-dentro-2026-12-10.md`
+  (nueva sección 6).
+- **Reglas operativas clave para la próxima tanda (`017`+) y para crecer en audiencia:**
+  1. **Duración de Shorts: 28–34 s (≈ 65–75 palabras).** Dato real de `@Curiosolote`: `005` (34 s, 71,3 % visto) llegó
+     a **7.099 vistas** (6× el resto), mientras los de 45–52 s (~50 % visto) frenaron en ~1.000–1.270 vistas.
+  2. **Visual de `POR DENTRO` (`017`+):** objeto real a pantalla completa desde el cuadro 0 + **lupa de rayos X de Ajo**
+     abriendo el interior en vivo + un color dominante propio por episodio + Ajo participando en la acción.
+  3. **Cadencia y horarios:** **2 Shorts por día a las `15:00` y `22:00` AR** (7 h de separación, cubre España + LATAM +
+     EE. UU. hispano; ya aplicado del 10 al 15-dic; revisar en 7 días en Studio → Audiencia). Nunca apilar 2–3 a la
+     misma hora.
+  4. **Palancas de distribución pendientes (cero créditos):** publicar y fijar primer comentario con pregunta
+     (`subir.mjs --comentar`), conectar **"Video relacionado"** en Studio hacia los videos largos, evitar `"Parte 1/2/3"`
+     en títulos de Shorts y pasar el duplicado `001 S01 v1` a **No listado**.
+  5. **Medición (`yt-retention`):** exportar CSV de retención de `005` y de `013`–`016` al publicarse para medir fuga por
+     segundo y comparar el impacto del "Suscríbete" hablado al final.
+  6. **Banco ampliado de temas validados:** a los 12 de `ideas-por-dentro-2026-12-10.md` (microondas, QR, Face ID,
+     ascensor, control remoto, tarjeta NFC, etc.) se sumaron 7 en la sección 6B (`0,1 + 0,2 ≠ 0,3` 4,7×, airbag 0,03 s,
+     cierre/cremallera, GPS + Einstein, aviones en curva 4,6×, péndulo de Foucault 27,3× y molinos de 3 aspas 3,0×).
+
+### 2026-12-10 · Análisis de los Shorts publicados y recomendaciones (sin cambios en YouTube)
+
+- Pedido del usuario: "analizando el resto de shorts que subimos, y los que vamos generando, me gustaría saber qué
+  recomendarías".
+- Se leyeron, sin cambiar nada, YouTube Studio (los 9 Shorts públicos, el largo 001 y la lista de programados) y TikTok
+  Studio (lista de publicaciones), y se comparó el primer cuadro de cada Short. Documento:
+  `canal/analisis-shorts-2026-12-10.md`.
+- Resultados: el túnel (005) es el único que pasó la primera prueba del feed (7.243 vistas; los demás, 1.000–1.350).
+  Los recortes en caja retienen 30–32 % y los verticales 49–65 %. Los suscriptores vinieron más del ajolote, Saturno y
+  las nubes que del túnel. El largo 001 tiene 20 vistas. Nadie fijó todavía las preguntas como comentario.
+- TikTok: Saturno, dinosaurios y el mapa del mundo (publicados el 9-dic a las 20:12–20:15) marcaban 0 visualizaciones;
+  las "Parte 1–7" del mismo día, entre 8 y 11. Revisar el 11-dic si siguen en 0 (puede ser demora o una restricción).
+- Los 5 Shorts programados del 12 al 15 de diciembre que no están en el proyecto (saltar, codo, Luna, tostada, globos)
+  no se pudieron revisar: no hay guion, fuentes ni licencias en el repositorio.
+- Recomendaciones (detalle en el documento):
+  1. Receta del túnel en los próximos Shorts.
+  2. Publicar y fijar las preguntas.
+  3. "Video relacionado" de los Shorts del 001 hacia el largo (a mano en Studio).
+  4. Reemplazar los recortes en caja del 001 por las v2 verticales: YouTube no encuentra las 02 v2 y 03 v2.
+  5. Medir el cierre con "Suscríbete" de 013–016.
+  6. Pasar al proyecto los 5 Shorts hechos por fuera.
+  7. Revisar TikTok.
+- Las lecciones quedaron también al principio de "Próxima tarea". No se hizo commit.
+
+### 2026-12-10 · Lote POR DENTRO 017–021 (guiones, narración Santiago, lupa de rayos X, regla de Ajo activo y borradores MP4)
+
+- **Pedido del usuario:** a partir de la investigación de temas virales (`017`–`021`), generar guion, narración y animación hasta el #5, hacer que Ajo participe activamente en cada acción mencionada (subirse a la excavadora en `017`, manejar los camiones en `018`, cambiar de acción por cada filo en `019`: cuchillo, afeitadora, bisturí de obsidiana y aguja atómica) y **guardar esta regla para todas las futuras animaciones**.
+- **Regla permanente guardada:** se asentó en `CLAUDE.md` (fuente única de reglas del canal, bajo *Estilo visual → Personaje recurrente: Ajo*) y en `canal/voz.md` que **Ajo nunca queda quieto en una esquina; debe protagonizar cada acción o situación mencionada por la narración**, cambiando de vestuario, utilería y acción en cada tramo del guion.
+- **Implementado y verificado:**
+  - **Guiones `017`–`021` v1** verificados con fuentes, aprobados y protegidos en solo lectura (`attrib +R`): 68–70 palabras cada uno, apuntando al punto óptimo de 28–34 s confirmado por `005`.
+  - **Narraciones Santiago v1** generadas con `herramientas/narrar.mjs` (1.895 caracteres en total ≈ 758 créditos; sin regenerar audio al ajustar animaciones): `public/017-…` a `public/021-…/voz-v1/` + MP3 completos en `episodios/*/narracion/`.
+  - **Nueva pieza compartida:** `src/comun/shorts/LupaRayosX.tsx` (lupa circular de rayos X de doble capa con `clipPath`, etiqueta dinámica y mango que apunta hacia Ajo; no toca ninguna versión aprobada). También se fijó puerto configurable (`REMOTION_PORT` o `3037`) en `herramientas/revision/fotogramas.mjs` para evitar choques con apps en el puerto `3000`.
+  - **5 animaciones en bucle (`frame 0 === FIN - 1`)**, color dominante distinto por Short, subtítulos `.srt` (`herramientas/subtitulos-shorts.mjs`), manifiestos `publicacion/subida-v1.json` y **5 borradores `.mp4`** exportados (`1080×1920`, 30 fps, H.264 + AAC 48 kHz, música `musica-shorts-v1.mp3` a `0,18`):
+    - `Ep017-Short-v1` · `017-patas-hidraulicas-de-arana`: 876 f (**29,20 s**) · 16,81 MB · RMS −18,3 dBFS · pico −2,9 dBFS.
+    - `Ep018-Short-v1` · `018-dos-libros-mas-fuertes-que-camiones`: 859 f (**28,63 s**) · 14,72 MB · RMS −18,4 dBFS · pico −2,0 dBFS.
+    - `Ep019-Short-v1` · `019-el-objeto-mas-filoso-del-mundo`: 962 f (**32,07 s**) · 15,46 MB · RMS −18,0 dBFS · pico −2,6 dBFS.
+    - `Ep020-Short-v1` · `020-por-que-el-hielo-sale-blanco`: 869 f (**28,97 s**) · 15,27 MB · RMS −18,2 dBFS · pico −3,0 dBFS.
+    - `Ep021-Short-v1` · `021-el-metal-que-destruye-aviones`: 825 f (**27,50 s**) · 8,25 MB · RMS −18,1 dBFS · pico −2,4 dBFS.
+  - **Pruebas:** `npm.cmd run lint` (`eslint src && tsc`) con 0 errores; hojas de contacto visuales revisadas antes de cada exportación (se corrigieron recortes de etiquetas en la lupa, el recorte de cabina de Ajo en `018` y la separación del título gancho en `019`); niveles RMS/pico medidos en WAV mono con `herramientas/revision/rms.mjs` (todos entre −18,0 y −18,4 dBFS sin recorte).
+  - **Aprobación y subida programada a YouTube (2026-12-10):** aprobados por el usuario ("aprobados todos y programalos para subir, si en un dia hay uno solo programado, agrga uno del lote para la hora que quedue libre"). Los 5 `.mp4` quedaron protegidos como solo lectura (`attrib +R`) y se subieron con subtítulos `.srt` vía `herramientas/subir.mjs --programar` (llenando primero el hueco libre del 15-dic a las 22:00 y manteniendo 2 Shorts/día a las 15:00 y 22:00 AR):
+    - **Mar 15-dic 22:00** · `017 v1` Arañas hidráulicas: https://youtu.be/dDC4y1wHswk · Studio: https://studio.youtube.com/video/dDC4y1wHswk/edit
+    - **Mié 16-dic 15:00** · `018 v1` Dos libros vs. dos camiones: https://youtu.be/cehCwNxB9hA · Studio: https://studio.youtube.com/video/cehCwNxB9hA/edit
+    - **Mié 16-dic 22:00** · `019 v1` El objeto más filoso del mundo: https://youtu.be/-rt66nPqIW4 · Studio: https://studio.youtube.com/video/-rt66nPqIW4/edit
+    - **Jue 17-dic 15:00** · `020 v1` Por qué tu hielo sale blanco: https://youtu.be/h6QcopTG4f0 · Studio: https://studio.youtube.com/video/h6QcopTG4f0/edit
+    - **Jue 17-dic 22:00** · `021 v1` Galio prohibido en aviones: https://youtu.be/opv74wsFe7w · Studio: https://studio.youtube.com/video/opv74wsFe7w/edit
+- **Pendiente (no implementado aún):**
+  - Proponer commit de git `Aprobado: 017 v1, 018 v1, 019 v1, 020 v1 y 021 v1` y guardar copia externa de los MP4 (no van a git).
+  - Cuando cada Short pase a público, publicar y fijar el primer comentario con pregunta (`subir.mjs --comentar`) y, si el usuario quiere, enviarlos a TikTok.
+
+### 2026-12-10 · Mini-lote de alto engagement 022–024 (guiones, narración Santiago, QR real nivel H y borradores MP4)
+
+- **Contexto y decisión:** tras analizar las métricas en vivo de `@Curiosolote` (25 suscriptores; `007` cuerpo subiendo a 1.700 vistas y #1 en subs, *Tu celular inventa colores* con récord de 1,93 % likes, y `005` en 7.580 vistas por repetición de 33 s), el usuario pidió producir los 3 Shorts propuestos para maximizar comentarios, likes, repeticiones y suscripciones ("haz los 3 shorts").
+- **Implementado y verificado (cumpliendo la regla permanente de Ajo protagonista en `CLAUDE.md`):**
+  - **Guiones `022`–`024` v1** verificados con fuentes (NIH/NEI, AAO, Scientific American, NIDCD, ISO/IEC 18004, Keyence), aprobados y protegidos en solo lectura (`attrib +R`): 68–69 palabras cada uno.
+  - **Narraciones Santiago v1** generadas con `herramientas/narrar.mjs` (1.074 caracteres en total ≈ 430 créditos; 0:24 de voz cada uno): `public/022-…` a `024-…/voz-v1/`.
+  - **Matriz QR real nivel H:** `src/episodios/024-tapa-este-qr-y-funciona/v1/qrDatos.ts` (ISO/IEC 18004 versión 4, 33×33 módulos, corrección Reed-Solomon 30 % apuntando a `https://youtube.com/@Curiosolote`, dejando despejados los 3 localizadores para poder escanearlo en vivo incluso tapado).
+  - **3 animaciones en bucle + subtítulos `.srt` + `publicacion/subida-v1.json` + 3 borradores `.mp4`** (`1080×1920`, 30 fps, música `musica-shorts-v1.mp3` a `0,18`):
+    - `Ep022-Short-v1` · `022-punto-ciego-en-tu-ojo`: 829 f (**27,63 s**) · 9,17 MB · RMS −18,1 dBFS · pico −2,9 dBFS. Prueba real en vivo con Ajo con parche pirata en el círculo de fijación → lupa de rayos X sobre la retina → Ajo con boina y pincel pintando el hueco.
+    - `Ep023-Short-v1` · `023-por-que-tu-voz-suena-rara`: 832 f (**27,73 s**) · 8,50 MB · RMS −18,2 dBFS · pico −2,8 dBFS. Ajo sosteniendo celular y saltando espantado con su audio → lupa de rayos X mostrando huesos del cráneo → Ajo con `Auriculares` y micrófono.
+    - `Ep024-tapa-este-qr-y-funciona` (`Ep024-Short-v1`): 832 f (**27,73 s**) · 9,06 MB · RMS −18,2 dBFS · pico −2,5 dBFS. Ajo pegando el parche rojo `TAPADO ✕ HASTA 30 %` → lupa de rayos X iluminando copias Reed-Solomon → Ajo levantando su celular escaneando con `✓ ¡FUNCIONA! @Curiosolote`.
+  - **Pruebas:** `npm.cmd run lint` con 0 errores; 12 fotogramas revisados en hoja de contacto (se ajustó el encuadre de Ajo dentro del círculo de fijación en `022` y la altura de carteles superiores en `022` y `023`, revalidados en 4 cuadros extra); RMS/pico medidos en WAV mono con `herramientas/revision/rms.mjs`.
+  - **Aprobación, subida de 022–024 y reacomodo completo de la grilla sin choques (2026-12-10):** se agregó `--agenda` (solo lectura) a `herramientas/subir.mjs` y se documentó en `CLAUDE.md` para consultar siempre la agenda real antes de programar. Los 3 MP4 (`022`–`024`) quedaron protegidos como solo lectura (`attrib +R`), se subieron con subtítulos `.srt` y se reacomodaron `010`, `008 v2` y `017`–`021` para dejar **exactamente 2 Shorts por día (`15:00` y `22:00` AR)** y **1 de Navidad + 1 normal a partir del 16-dic** (verificado en vivo con `node subir.mjs --agenda`):
+    - **15-dic:** 15:00 Globos · **22:00 `010` Océano** (`Cu30PF5C2zE`)
+    - **16-dic:** 15:00 Chupetín · 22:00 Elfos (Navidad)
+    - **17-dic:** 15:00 Almohada · 22:00 Renos (Navidad)
+    - **18-dic:** **15:00 `017` Arañas hidráulicas** (`dDC4y1wHswk`) · 22:00 Chimenea (Navidad)
+    - **19-dic:** **15:00 `018` Dos libros vs. camiones** (`cehCwNxB9hA`) · 22:00 Hormigas (Navidad)
+    - **20-dic:** **15:00 `019` El objeto más filoso** (`-rt66nPqIW4`) · 22:00 Papá Noel rojo (Navidad)
+    - **21-dic:** **15:00 `020` Por qué tu hielo sale blanco** (`h6QcopTG4f0`) · 22:00 Luces desde el espacio (Navidad)
+    - **22-dic:** 15:00 Papá Noel original (Navidad) · **22:00 `021` Galio en aviones** (`opv74wsFe7w`)
+    - **23-dic:** **15:00 `022` Punto ciego** (https://youtu.be/ngWKVHkQkcw) · **22:00 `008 v2` Regalos a 970 km/s** (Navidad, `tPNa7GGM_7E`)
+    - **24-dic:** **15:00 `023` Por qué tu voz suena rara** (https://youtu.be/Qu19nL4ppNQ) · *(22:00 libre para Navidad)*
+    - **25-dic:** **15:00 `024` Tapa este código QR** (https://youtu.be/btQBud_9w4k) · *(22:00 libre para Navidad)*
+    - *(27-dic 17:00: largo `012` "2 de enero: más cerca del Sol… ¿y hace frío?")*
+  - **Ajuste final de horarios en YouTube (2026-12-10, 19:23 AR):** a pedido del usuario, se pasaron **todos los Shorts de las 22:00 a las 19:00 AR** (agregando `--reprogramar-id` a `herramientas/subir.mjs` para los 7 externos), se adelantó **`024` (Código QR, `btQBud_9w4k`) a hoy 10-dic 20:00 AR**, y se movieron **`013` (`OpuDL1ubIO0`) y `023` (`Qu19nL4ppNQ`) al sábado 26-dic (15:00 y 19:00 AR)**. Verificado en vivo con `node subir.mjs --agenda` (30 videos programados, 0 choques):
+    - **10-dic:** 20:00 `024` QR · **11–15 dic:** 15:00 y 19:00 (2/día) · **16–23 dic:** 15:00 y 19:00 (1 normal + 1 Navidad/día) · **24–25 dic:** libres · **26-dic:** 15:00 `013` Pantalla táctil · 19:00 `023` Voz grabada · **27-dic:** 17:00 largo `012`.
+  - **Descripciones concretas y portadas verticales de Shorts sin publicar (2026-12-10, 19:37 AR):**
+    - Se agregaron `--agenda --detalle` y `--actualizar-descripciones` a `herramientas/subir.mjs`, y se acortaron y estandarizaron en YouTube las **15 descripciones largas** (los 14 Shorts externos + `008 v2` `tPNa7GGM_7E`, pasando de 486–1.110 caracteres con URLs no clicables a 275–343 caracteres concretos con fuente nombrada, pregunta final y `#Ciencia … #Curiosolote`).
+    - Se exportaron **15 portadas verticales PNG (`1080×1920`, borrador)** limpias (sin subtítulos) para todos los Shorts sin publicar del proyecto (`008 v2`, `010`, `011` y `013`–`024`) en `episodios/<slug>/portada/<slug>-short-portada-v<N>.png` (revisadas en hoja de contacto 5×3). Nota: YouTube no permite subir PNG personalizados a Shorts ni por API ni por Studio escritorio (solo elegir un fotograma del propio Short desde la app móvil — el cuadro 0 coincide con estas portadas); los PNG quedan listos para TikTok Studio / Reels. Los 14 Shorts externos no tienen código ni MP4 en este repositorio.
+  - **Comentarios con pregunta publicados en los 6 Shorts públicos (2026-12-10, 19:46 AR):** publicados desde `@Curiosolote` vía `herramientas/subir.mjs --comentar` (registrados en `subidas-*.json`) en `001 S01 v2` (`h8neCGvlgmk`), `004` (`yl0Qi2bYkiY`), `005` (`e7NAbWS7AR8`), `006` (`sxQ1IPhrvPg`), `007` (`LPnRTpb6DVw`) y `009` (`GL60nz5jXT8`). Fijarlos en Studio quedó pendiente de sesión de Google del usuario (la API de YouTube no permite fijar comentarios).
+  - **Auditoría integral del canal (2026-12-16, día 9):** ver `canal/auditoria-canal-2026-12-16.md` (también se agregó `--metricas` a `herramientas/subir.mjs`; ojo: la autorización OAuth de YouTube venció por el límite de 7 días del modo de prueba, correr `node subir.mjs --autorizar` antes de subir de nuevo). Números públicos en vivo: **42 suscriptores** (+110 % en 6 días), **43.641 vistas** en 25 videos (23 Shorts, mediana 1.369 v; 2 largos: 102 v cuerpo y 44 v Tierra). Hallazgos decisivos:
+    1. **Experimento `"Suscríbete"` resuelto:** los 4 Shorts con `"Suscríbete"` hablado + tarjeta (`014`, `015`, `016`, `024`) promediaron **1.178 vistas** (0 de 4 pasaron 1.350), mientras los sin `"Suscríbete"` promediaron **2.122 vistas** (y los ≤ 39 s sin `"Suscríbete"`, **2.685 vistas**).
+    2. **Tema ganador:** Física extrema / Cuerpo humano con "tú" promedia **2.569 vistas** (8 de 8 hits >1.700 v, encabezados por `005` 7.649 v, saltar 5.560 v, `010` 2.272 v y codo 2.267 v / 35 likes) frente a **1.193 vistas** en tecnología abstracta.
+    3. **Cuello de botella para monetizar:** el 99,7 % del tráfico está en Shorts (muy lejos de 10M/90d) y solo hay 2 largos (146 vistas totales). Prioridad: conectar los Shorts a los largos vía **Video relacionado**, volver a Shorts de **32–38 s de cuerpo/física extrema con bucle limpio sin `"Suscríbete"` hablado** desde `025`+, y subir **1 largo semanal** de cuerpo/física extrema.
+  - **Reglas de la auditoría aplicadas (2026-12-16):** actualizados `CLAUDE.md` y `canal/voz.md` con las reglas definitivas para `025`+: Shorts de **32–38 s en bucle limpio sin `"Suscríbete"` hablado ni tarjeta fija**, prioridad temática **Cuerpo humano y Física extrema con "tú"**, meta de **1 video largo semanal (8–10 min)** conectado con **"Video relacionado"** desde Shorts. Verificado estado de git: la rama `produccion` está 14 commits por delante de `origin/produccion` (`Fedecardetti/CANAL-ANIMADO`) más los archivos locales de `013`–`024` sin commitear.
+- **Pendiente (no implementado aún):** proponer commit `Aprobado: 017 v1 a 024 v1`, push a GitHub y scripts de sincronización para trabajar en simultáneo con el compañero, renovar OAuth de YouTube (`node subir.mjs --autorizar`), fijar comentarios/Video relacionado en Studio y elegir el próximo bloque de producción (`025`+ / video largo).

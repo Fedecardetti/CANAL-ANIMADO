@@ -1,0 +1,97 @@
+{
+ "escena": 1,
+ "nombre": "Prueba en vivo",
+ "texto": "Tapa tu ojo izquierdo y mira a Ajo mientras acercas el celular: el punto dorado va a desaparecer.",
+ "palabras": [
+  {
+   "palabra": "Tapa",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "tu",
+   "inicio": 0.32,
+   "fin": 0.48
+  },
+  {
+   "palabra": "ojo",
+   "inicio": 0.52,
+   "fin": 0.72
+  },
+  {
+   "palabra": "izquierdo",
+   "inicio": 0.84,
+   "fin": 1.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.44,
+   "fin": 1.52
+  },
+  {
+   "palabra": "mira",
+   "inicio": 1.6,
+   "fin": 1.84
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.92,
+   "fin": 2
+  },
+  {
+   "palabra": "Ajo",
+   "inicio": 2.08,
+   "fin": 2.4
+  },
+  {
+   "palabra": "mientras",
+   "inicio": 2.44,
+   "fin": 2.8
+  },
+  {
+   "palabra": "acercas",
+   "inicio": 2.88,
+   "fin": 3.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.36,
+   "fin": 3.44
+  },
+  {
+   "palabra": "celular:",
+   "inicio": 3.52,
+   "fin": 4.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.52,
+   "fin": 4.64
+  },
+  {
+   "palabra": "punto",
+   "inicio": 4.72,
+   "fin": 4.88
+  },
+  {
+   "palabra": "dorado",
+   "inicio": 4.96,
+   "fin": 5.44
+  },
+  {
+   "palabra": "va",
+   "inicio": 5.52,
+   "fin": 5.6
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.627,
+   "fin": 5.653
+  },
+  {
+   "palabra": "desaparecer.",
+   "inicio": 5.68,
+   "fin": 6.64
+  }
+ ]
+}

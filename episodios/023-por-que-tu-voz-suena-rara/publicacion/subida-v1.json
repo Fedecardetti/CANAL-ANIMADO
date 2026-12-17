@@ -1,0 +1,14 @@
+{
+  "_comentario": "Textos de subida para el Short 023 v1 (Por qué tu voz grabada suena tan rara). Borrador.",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/023-por-que-tu-voz-suena-rara-short-v1.mp4",
+      "titulo": "Por qué tu voz grabada suena tan rara",
+      "descripcion": "Cuando hablas te escuchas por el aire y por la vibración de los huesos de tu cráneo, que hace tu voz más grave. El micrófono solo capta el aire: esa voz rara del audio es como te oyen todos. ¿También odias tus audios? Cuéntaselo a Ajo.\nFuentes: Scientific American y NIDCD (NIH).\n\n#Ciencia #CuerpoHumano #Sonido #Curiosidades #Curiosolote",
+      "comentario": "¿A ti también te da cosa escuchar tus propios audios de voz? Cuéntaselo a Ajo.",
+      "subtitulos": "subtitulos/023-por-que-tu-voz-suena-rara-short-v1.srt",
+      "listas": []
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+ "escena": 1,
+ "nombre": "El reto imposible",
+ "texto": "Si intercalas las hojas de dos cuadernos, ni dos camionetas tirando con fuerza logran separarlos. ¿El truco?",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "intercalas",
+   "inicio": 0.32,
+   "fin": 0.8
+  },
+  {
+   "palabra": "las",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "hojas",
+   "inicio": 1.04,
+   "fin": 1.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "dos",
+   "inicio": 1.52,
+   "fin": 1.68
+  },
+  {
+   "palabra": "cuadernos,",
+   "inicio": 1.76,
+   "fin": 2.56
+  },
+  {
+   "palabra": "ni",
+   "inicio": 2.64,
+   "fin": 2.8
+  },
+  {
+   "palabra": "dos",
+   "inicio": 2.88,
+   "fin": 3.04
+  },
+  {
+   "palabra": "camionetas",
+   "inicio": 3.12,
+   "fin": 3.68
+  },
+  {
+   "palabra": "tirando",
+   "inicio": 3.76,
+   "fin": 4.08
+  },
+  {
+   "palabra": "con",
+   "inicio": 4.16,
+   "fin": 4.32
+  },
+  {
+   "palabra": "fuerza",
+   "inicio": 4.4,
+   "fin": 4.8
+  },
+  {
+   "palabra": "logran",
+   "inicio": 4.96,
+   "fin": 5.28
+  },
+  {
+   "palabra": "separarlos.",
+   "inicio": 5.36,
+   "fin": 6.28
+  },
+  {
+   "palabra": "¿El",
+   "inicio": 6.56,
+   "fin": 6.64
+  },
+  {
+   "palabra": "truco?",
+   "inicio": 6.72,
+   "fin": 7.28
+  }
+ ]
+}

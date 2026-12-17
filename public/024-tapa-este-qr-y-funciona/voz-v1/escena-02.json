@@ -1,0 +1,117 @@
+{
+ "escena": 2,
+ "nombre": "Copias ocultas en rayos X",
+ "texto": "Cada código QR esconde copias matemáticas de su propia información repartidas por todos los cuadros, para reconstruir lo que falta al instante.",
+ "palabras": [
+  {
+   "palabra": "Cada",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "código",
+   "inicio": 0.32,
+   "fin": 0.72
+  },
+  {
+   "palabra": "QR",
+   "inicio": 0.88,
+   "fin": 1.36
+  },
+  {
+   "palabra": "esconde",
+   "inicio": 1.44,
+   "fin": 1.84
+  },
+  {
+   "palabra": "copias",
+   "inicio": 1.92,
+   "fin": 2.24
+  },
+  {
+   "palabra": "matemáticas",
+   "inicio": 2.32,
+   "fin": 3.04
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.08,
+   "fin": 3.12
+  },
+  {
+   "palabra": "su",
+   "inicio": 3.2,
+   "fin": 3.36
+  },
+  {
+   "palabra": "propia",
+   "inicio": 3.48,
+   "fin": 3.68
+  },
+  {
+   "palabra": "información",
+   "inicio": 3.84,
+   "fin": 4.56
+  },
+  {
+   "palabra": "repartidas",
+   "inicio": 4.64,
+   "fin": 5.28
+  },
+  {
+   "palabra": "por",
+   "inicio": 5.36,
+   "fin": 5.6
+  },
+  {
+   "palabra": "todos",
+   "inicio": 5.76,
+   "fin": 5.92
+  },
+  {
+   "palabra": "los",
+   "inicio": 6,
+   "fin": 6.08
+  },
+  {
+   "palabra": "cuadros,",
+   "inicio": 6.16,
+   "fin": 6.773
+  },
+  {
+   "palabra": "para",
+   "inicio": 6.827,
+   "fin": 6.88
+  },
+  {
+   "palabra": "reconstruir",
+   "inicio": 6.96,
+   "fin": 7.52
+  },
+  {
+   "palabra": "lo",
+   "inicio": 7.6,
+   "fin": 7.68
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.76,
+   "fin": 7.84
+  },
+  {
+   "palabra": "falta",
+   "inicio": 7.92,
+   "fin": 8.32
+  },
+  {
+   "palabra": "al",
+   "inicio": 8.4,
+   "fin": 8.48
+  },
+  {
+   "palabra": "instante.",
+   "inicio": 8.76,
+   "fin": 9.68
+  }
+ ]
+}

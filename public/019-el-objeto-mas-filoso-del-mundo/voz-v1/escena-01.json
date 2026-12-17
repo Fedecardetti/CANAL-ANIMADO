@@ -1,0 +1,92 @@
+{
+ "escena": 1,
+ "nombre": "El engaño del acero",
+ "texto": "Bajo un microscopio, un cuchillo de cocina parece una sierra rota. ¿Qué es lo más filoso existente?",
+ "palabras": [
+  {
+   "palabra": "Bajo",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.36,
+   "fin": 0.4
+  },
+  {
+   "palabra": "microscopio,",
+   "inicio": 0.48,
+   "fin": 1.44
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.52,
+   "fin": 1.56
+  },
+  {
+   "palabra": "cuchillo",
+   "inicio": 1.6,
+   "fin": 2
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.08,
+   "fin": 2.12
+  },
+  {
+   "palabra": "cocina",
+   "inicio": 2.16,
+   "fin": 2.56
+  },
+  {
+   "palabra": "parece",
+   "inicio": 2.64,
+   "fin": 3.04
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.16,
+   "fin": 3.28
+  },
+  {
+   "palabra": "sierra",
+   "inicio": 3.36,
+   "fin": 3.76
+  },
+  {
+   "palabra": "rota.",
+   "inicio": 3.84,
+   "fin": 4.56
+  },
+  {
+   "palabra": "¿Qué",
+   "inicio": 4.88,
+   "fin": 5.04
+  },
+  {
+   "palabra": "es",
+   "inicio": 5.12,
+   "fin": 5.2
+  },
+  {
+   "palabra": "lo",
+   "inicio": 5.28,
+   "fin": 5.36
+  },
+  {
+   "palabra": "más",
+   "inicio": 5.52,
+   "fin": 5.68
+  },
+  {
+   "palabra": "filoso",
+   "inicio": 5.76,
+   "fin": 6.24
+  },
+  {
+   "palabra": "existente?",
+   "inicio": 6.44,
+   "fin": 7.12
+  }
+ ]
+}

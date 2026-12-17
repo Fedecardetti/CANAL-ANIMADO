@@ -1,0 +1,14 @@
+{
+  "_comentario": "Textos de subida para el Short 015 v1 (Por qué tu Bluetooth no se mezcla con nadie). Borrador: no subir ni publicar sin aprobación del usuario.",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/015-como-funciona-bluetooth-short-v1.mp4",
+      "titulo": "Por qué tu Bluetooth no se mezcla con nadie",
+      "descripcion": "Aunque el Bluetooth comparte la banda de 2,4 GHz con el Wi-Fi y el microondas, el Bluetooth clásico la divide en 79 canales y salta entre ellos 1.600 veces por segundo esquivando los carriles ocupados. ¿Cuántos aparatos Bluetooth tienes conectados ahora? Cuéntaselo a Ajo.\nFuentes: Bluetooth SIG y NIST.\n\n#Ciencia #ComoFunciona #Bluetooth #Tecnologia #Curiosolote",
+      "comentario": "¿Cuántos aparatos Bluetooth tienes conectados ahora? Ajo lee todas las respuestas.",
+      "subtitulos": "subtitulos/015-como-funciona-bluetooth-short-v1.srt",
+      "listas": []
+    }
+  }
+}

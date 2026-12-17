@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:01,800
+Tu Bluetooth viaja en la misma
+
+2
+00:00:01,880 --> 00:00:04,440
+frecuencia que el wifi y el microondas.
+
+3
+00:00:04,680 --> 00:00:07,800
+Con tanta gente cerca, ¿por qué nunca se cruza?
+
+4
+00:00:08,100 --> 00:00:10,340
+El Bluetooth clásico divide esa banda
+
+5
+00:00:10,420 --> 00:00:13,740
+en setenta y nueve canales y no se queda quieto:
+
+6
+00:00:13,780 --> 00:00:16,020
+salta de canal mil seiscientas veces
+
+7
+00:00:16,100 --> 00:00:18,980
+por segundo, siguiendo un patrón secreto.
+
+8
+00:00:19,233 --> 00:00:21,313
+Solo tu celular y tus auriculares
+
+9
+00:00:21,433 --> 00:00:22,833
+conocen el orden.
+
+10
+00:00:22,913 --> 00:00:25,073
+Si un canal está lleno por el wifi,
+
+11
+00:00:25,153 --> 00:00:27,473
+lo marcan ocupado y siguen saltando
+
+12
+00:00:27,553 --> 00:00:29,473
+por los carriles libres.
+
+13
+00:00:29,700 --> 00:00:32,020
+Suscríbete para que Ajo siga abriendo
+
+14
+00:00:32,100 --> 00:00:34,500
+por dentro la tecnología de cada día.

@@ -1,0 +1,122 @@
+{
+ "escena": 3,
+ "nombre": "Sin presión y cierre",
+ "texto": "Cuando pierden esa presión, los músculos que las doblan ganan solos y las cierran hacia adentro. Suscríbete para abrir más misterios con Ajo.",
+ "palabras": [
+  {
+   "palabra": "Cuando",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "pierden",
+   "inicio": 0.4,
+   "fin": 0.72
+  },
+  {
+   "palabra": "esa",
+   "inicio": 0.8,
+   "fin": 0.96
+  },
+  {
+   "palabra": "presión,",
+   "inicio": 1.32,
+   "fin": 1.76
+  },
+  {
+   "palabra": "los",
+   "inicio": 1.84,
+   "fin": 2
+  },
+  {
+   "palabra": "músculos",
+   "inicio": 2.04,
+   "fin": 2.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.56,
+   "fin": 2.64
+  },
+  {
+   "palabra": "las",
+   "inicio": 2.72,
+   "fin": 2.8
+  },
+  {
+   "palabra": "doblan",
+   "inicio": 2.88,
+   "fin": 3.28
+  },
+  {
+   "palabra": "ganan",
+   "inicio": 3.32,
+   "fin": 3.68
+  },
+  {
+   "palabra": "solos",
+   "inicio": 3.84,
+   "fin": 4.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.32,
+   "fin": 4.36
+  },
+  {
+   "palabra": "las",
+   "inicio": 4.4,
+   "fin": 4.56
+  },
+  {
+   "palabra": "cierran",
+   "inicio": 4.64,
+   "fin": 4.96
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 5.04,
+   "fin": 5.2
+  },
+  {
+   "palabra": "adentro.",
+   "inicio": 5.28,
+   "fin": 6.36
+  },
+  {
+   "palabra": "Suscríbete",
+   "inicio": 6.4,
+   "fin": 7.12
+  },
+  {
+   "palabra": "para",
+   "inicio": 7.2,
+   "fin": 7.28
+  },
+  {
+   "palabra": "abrir",
+   "inicio": 7.36,
+   "fin": 7.68
+  },
+  {
+   "palabra": "más",
+   "inicio": 7.76,
+   "fin": 8
+  },
+  {
+   "palabra": "misterios",
+   "inicio": 8.04,
+   "fin": 8.72
+  },
+  {
+   "palabra": "con",
+   "inicio": 8.8,
+   "fin": 8.88
+  },
+  {
+   "palabra": "Ajo.",
+   "inicio": 8.96,
+   "fin": 9.68
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "short": {
+    "videoId": "d4xv5Dgkofw",
+    "enlace": "https://youtu.be/d4xv5Dgkofw",
+    "studio": "https://studio.youtube.com/video/d4xv5Dgkofw/edit",
+    "subido": "2026-12-10T02:56:49.962Z",
+    "archivo": "episodios/015-como-funciona-bluetooth/exportado/015-como-funciona-bluetooth-short-v1.mp4",
+    "titulo": "Por qué tu Bluetooth no se mezcla con nadie",
+    "privacidad": "private",
+    "programado": "2026-12-12T22:00:00Z",
+    "portada": "no corresponde",
+    "subtitulos": "listos",
+    "listas": [],
+    "programaciones": [
+      {
+        "fecha": "2026-12-10T03:28:05.593Z",
+        "antes": null,
+        "despues": "2026-12-13T02:00:00Z"
+      },
+      {
+        "fecha": "2026-12-10T03:33:17.398Z",
+        "antes": "2026-12-13T02:00:00Z",
+        "despues": "2026-12-13T01:00:00Z"
+      },
+      {
+        "fecha": "2026-12-10T22:22:54.475Z",
+        "antes": "2026-12-13T01:00:00Z",
+        "despues": "2026-12-12T22:00:00Z"
+      }
+    ]
+  }
+}

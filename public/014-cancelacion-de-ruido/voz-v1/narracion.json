@@ -1,0 +1,32 @@
+{
+ "episodio": "014-cancelacion-de-ruido",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Sumar sonido",
+   "archivo": "escena-01.mp3",
+   "duracion": 7.627755
+  },
+  {
+   "escena": 2,
+   "nombre": "Onda invertida",
+   "archivo": "escena-02.mp3",
+   "duracion": 12.512653
+  },
+  {
+   "escena": 3,
+   "nombre": "Suma cero y límite",
+   "archivo": "escena-03.mp3",
+   "duracion": 11.650612
+  },
+  {
+   "escena": 4,
+   "nombre": "Cierre + suscripción",
+   "archivo": "escena-04.mp3",
+   "duracion": 4.91102
+  }
+ ]
+}

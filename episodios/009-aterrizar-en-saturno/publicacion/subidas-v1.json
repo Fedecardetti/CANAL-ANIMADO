@@ -6,10 +6,15 @@
     "subido": "2026-12-09T01:46:04.391Z",
     "archivo": "episodios/009-aterrizar-en-saturno/exportado/009-aterrizar-en-saturno-short-v1.mp4",
     "titulo": "¿Y si aterrizaras en Saturno?",
-    "privacidad": "private",
+    "privacidad": "public",
     "programado": null,
     "portada": "no corresponde",
     "subtitulos": "listos",
-    "listas": []
+    "listas": [],
+    "comentario": {
+      "id": "UgypsOYLcyJSI9wlmxd4AaABAg",
+      "texto": "¿Crees que en Saturno llueven diamantes? Ajo lee todas las respuestas.",
+      "fecha": "2026-12-10T22:46:31.936Z"
+    }
   }
 }

@@ -1,0 +1,152 @@
+{
+ "escena": 2,
+ "nombre": "El índice",
+ "texto": "Tu almacenamiento funciona como una biblioteca con un índice. Al tocar borrar, el sistema solo tacha la ficha del índice y marca ese estante como libre para escribir encima.",
+ "palabras": [
+  {
+   "palabra": "Tu",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "almacenamiento",
+   "inicio": 0.16,
+   "fin": 0.88
+  },
+  {
+   "palabra": "funciona",
+   "inicio": 1,
+   "fin": 1.44
+  },
+  {
+   "palabra": "como",
+   "inicio": 1.56,
+   "fin": 1.68
+  },
+  {
+   "palabra": "una",
+   "inicio": 1.8,
+   "fin": 1.92
+  },
+  {
+   "palabra": "biblioteca",
+   "inicio": 2,
+   "fin": 2.64
+  },
+  {
+   "palabra": "con",
+   "inicio": 2.72,
+   "fin": 2.88
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.96,
+   "fin": 3.04
+  },
+  {
+   "palabra": "índice.",
+   "inicio": 3.12,
+   "fin": 4.2
+  },
+  {
+   "palabra": "Al",
+   "inicio": 4.24,
+   "fin": 4.32
+  },
+  {
+   "palabra": "tocar",
+   "inicio": 4.4,
+   "fin": 4.88
+  },
+  {
+   "palabra": "borrar,",
+   "inicio": 5,
+   "fin": 5.72
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.76,
+   "fin": 5.84
+  },
+  {
+   "palabra": "sistema",
+   "inicio": 5.88,
+   "fin": 6.32
+  },
+  {
+   "palabra": "solo",
+   "inicio": 6.4,
+   "fin": 6.72
+  },
+  {
+   "palabra": "tacha",
+   "inicio": 6.76,
+   "fin": 7.04
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.12,
+   "fin": 7.2
+  },
+  {
+   "palabra": "ficha",
+   "inicio": 7.28,
+   "fin": 7.52
+  },
+  {
+   "palabra": "del",
+   "inicio": 7.6,
+   "fin": 7.68
+  },
+  {
+   "palabra": "índice",
+   "inicio": 7.76,
+   "fin": 8.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.4,
+   "fin": 8.48
+  },
+  {
+   "palabra": "marca",
+   "inicio": 8.64,
+   "fin": 8.8
+  },
+  {
+   "palabra": "ese",
+   "inicio": 8.88,
+   "fin": 9.04
+  },
+  {
+   "palabra": "estante",
+   "inicio": 9.12,
+   "fin": 9.68
+  },
+  {
+   "palabra": "como",
+   "inicio": 9.8,
+   "fin": 9.92
+  },
+  {
+   "palabra": "libre",
+   "inicio": 10,
+   "fin": 10.32
+  },
+  {
+   "palabra": "para",
+   "inicio": 10.4,
+   "fin": 10.48
+  },
+  {
+   "palabra": "escribir",
+   "inicio": 10.56,
+   "fin": 10.96
+  },
+  {
+   "palabra": "encima.",
+   "inicio": 11.04,
+   "fin": 12.08
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "escena": 3,
+ "nombre": "Tu cerebro lo pinta y cierre",
+ "texto": "Para que no veas un agujero negro, tu cerebro pinta ese hueco inventando el fondo alrededor. Suscríbete y cuéntanos si te desapareció el punto.",
+ "palabras": [
+  {
+   "palabra": "Para",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.24,
+   "fin": 0.32
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.4,
+   "fin": 0.48
+  },
+  {
+   "palabra": "veas",
+   "inicio": 0.56,
+   "fin": 0.8
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.84,
+   "fin": 0.88
+  },
+  {
+   "palabra": "agujero",
+   "inicio": 0.96,
+   "fin": 1.36
+  },
+  {
+   "palabra": "negro,",
+   "inicio": 1.44,
+   "fin": 2
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "cerebro",
+   "inicio": 2.2,
+   "fin": 2.64
+  },
+  {
+   "palabra": "pinta",
+   "inicio": 2.68,
+   "fin": 3.04
+  },
+  {
+   "palabra": "ese",
+   "inicio": 3.16,
+   "fin": 3.28
+  },
+  {
+   "palabra": "hueco",
+   "inicio": 3.36,
+   "fin": 3.68
+  },
+  {
+   "palabra": "inventando",
+   "inicio": 3.76,
+   "fin": 4.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.48,
+   "fin": 4.56
+  },
+  {
+   "palabra": "fondo",
+   "inicio": 4.64,
+   "fin": 4.88
+  },
+  {
+   "palabra": "alrededor.",
+   "inicio": 4.96,
+   "fin": 6.16
+  },
+  {
+   "palabra": "Suscríbete",
+   "inicio": 6.28,
+   "fin": 6.88
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.04,
+   "fin": 7.12
+  },
+  {
+   "palabra": "cuéntanos",
+   "inicio": 7.2,
+   "fin": 7.76
+  },
+  {
+   "palabra": "si",
+   "inicio": 7.84,
+   "fin": 7.92
+  },
+  {
+   "palabra": "te",
+   "inicio": 8,
+   "fin": 8.08
+  },
+  {
+   "palabra": "desapareció",
+   "inicio": 8.16,
+   "fin": 8.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.88,
+   "fin": 8.96
+  },
+  {
+   "palabra": "punto.",
+   "inicio": 9,
+   "fin": 9.68
+  }
+ ]
+}

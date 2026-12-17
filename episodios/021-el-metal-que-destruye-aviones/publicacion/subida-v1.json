@@ -1,0 +1,14 @@
+{
+  "_comentario": "Textos de subida para el Short 021 v1 (El metal que derrites en tu mano y prohíben en aviones). Borrador.",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/021-el-metal-que-destruye-aviones-short-v1.mp4",
+      "titulo": "El metal que derrites en tu mano y prohíben en aviones",
+      "descripcion": "El galio se derrite en tu mano a 29,8 °C y está prohibido en aviones: al tocar el aluminio se mete entre sus granos y destruye sus uniones, volviéndolo tan frágil como una galleta. ¿Conocías el galio? Cuéntaselo a Ajo.\nFuentes: Royal Society of Chemistry y FAA.\n\n#Ciencia #ComoFunciona #Quimica #Aviones #Curiosolote",
+      "comentario": "¿Conocías el galio o qué otro elemento raro quieres ver con Ajo?",
+      "subtitulos": "subtitulos/021-el-metal-que-destruye-aviones-short-v1.srt",
+      "listas": []
+    }
+  }
+}

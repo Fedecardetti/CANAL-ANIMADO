@@ -1,0 +1,14 @@
+{
+  "_comentario": "Textos de subida para el Short 017 v1 (Las arañas funcionan como excavadoras). Borrador.",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/017-patas-hidraulicas-de-arana-short-v1.mp4",
+      "titulo": "Las arañas funcionan como excavadoras",
+      "descripcion": "Las arañas no tienen músculos para estirar sus patas: bombean líquido a presión como un pistón hidráulico. Cuando pierden presión, los músculos flexores las enroscan hacia adentro. ¿Sabías que eran hidráulicas? Cuéntaselo a Ajo.\nFuentes: Journal of Experimental Biology y Journal of Theoretical Biology.\n\n#Ciencia #ComoFunciona #Biologia #Aranas #Curiosolote",
+      "comentario": "¿Sabías que las patas de las arañas funcionan con presión hidráulica? Cuéntaselo a Ajo.",
+      "subtitulos": "subtitulos/017-patas-hidraulicas-de-arana-short-v1.srt",
+      "listas": []
+    }
+  }
+}

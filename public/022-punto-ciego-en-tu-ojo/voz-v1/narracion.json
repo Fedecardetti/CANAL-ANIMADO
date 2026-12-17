@@ -1,0 +1,26 @@
+{
+ "episodio": "022-punto-ciego-en-tu-ojo",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Prueba en vivo",
+   "archivo": "escena-01.mp3",
+   "duracion": 6.687347
+  },
+  {
+   "escena": 2,
+   "nombre": "El hueco de la retina",
+   "archivo": "escena-02.mp3",
+   "duracion": 7.967347
+  },
+  {
+   "escena": 3,
+   "nombre": "Tu cerebro lo pinta y cierre",
+   "archivo": "escena-03.mp3",
+   "duracion": 9.639184
+  }
+ ]
+}

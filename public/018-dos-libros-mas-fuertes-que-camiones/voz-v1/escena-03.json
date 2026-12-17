@@ -1,0 +1,117 @@
+{
+ "escena": 3,
+ "nombre": "Trampa para dedos y cierre",
+ "texto": "Cuanto más fuerte tiras, más se traban, como una trampa para dedos. Pruébalo en casa y suscríbete para más ciencia con Ajo.",
+ "palabras": [
+  {
+   "palabra": "Cuanto",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "más",
+   "inicio": 0.4,
+   "fin": 0.56
+  },
+  {
+   "palabra": "fuerte",
+   "inicio": 0.64,
+   "fin": 0.96
+  },
+  {
+   "palabra": "tiras,",
+   "inicio": 1.04,
+   "fin": 1.68
+  },
+  {
+   "palabra": "más",
+   "inicio": 1.76,
+   "fin": 2
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "traban,",
+   "inicio": 2.24,
+   "fin": 2.88
+  },
+  {
+   "palabra": "como",
+   "inicio": 3,
+   "fin": 3.12
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.24,
+   "fin": 3.36
+  },
+  {
+   "palabra": "trampa",
+   "inicio": 3.44,
+   "fin": 3.76
+  },
+  {
+   "palabra": "para",
+   "inicio": 3.84,
+   "fin": 4
+  },
+  {
+   "palabra": "dedos.",
+   "inicio": 4.08,
+   "fin": 4.96
+  },
+  {
+   "palabra": "Pruébalo",
+   "inicio": 5,
+   "fin": 5.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.44,
+   "fin": 5.52
+  },
+  {
+   "palabra": "casa",
+   "inicio": 5.68,
+   "fin": 6
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.08,
+   "fin": 6.16
+  },
+  {
+   "palabra": "suscríbete",
+   "inicio": 6.28,
+   "fin": 6.88
+  },
+  {
+   "palabra": "para",
+   "inicio": 7,
+   "fin": 7.12
+  },
+  {
+   "palabra": "más",
+   "inicio": 7.2,
+   "fin": 7.36
+  },
+  {
+   "palabra": "ciencia",
+   "inicio": 7.44,
+   "fin": 7.84
+  },
+  {
+   "palabra": "con",
+   "inicio": 7.92,
+   "fin": 8.08
+  },
+  {
+   "palabra": "Ajo.",
+   "inicio": 8.16,
+   "fin": 8.64
+  }
+ ]
+}

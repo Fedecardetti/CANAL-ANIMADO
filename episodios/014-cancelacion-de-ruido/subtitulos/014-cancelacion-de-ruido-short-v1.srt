@@ -1,0 +1,63 @@
+1
+00:00:00,200 --> 00:00:02,120
+Para borrar el ruido del avión,
+
+2
+00:00:02,160 --> 00:00:04,680
+tus auriculares no tapan el sonido:
+
+3
+00:00:04,800 --> 00:00:06,320
+le suman más sonido.
+
+4
+00:00:06,600 --> 00:00:07,800
+¿Cómo funciona eso?
+
+5
+00:00:08,100 --> 00:00:10,500
+Un micrófono afuera escucha el zumbido
+
+6
+00:00:10,580 --> 00:00:11,820
+constante.
+
+7
+00:00:11,860 --> 00:00:13,660
+En fracciones de milisegundo,
+
+8
+00:00:13,700 --> 00:00:16,700
+un chip calcula la onda exacta al revés:
+
+9
+00:00:16,740 --> 00:00:17,900
+donde una sube,
+
+10
+00:00:17,940 --> 00:00:20,660
+la otra baja ciento ochenta grados.
+
+11
+00:00:20,900 --> 00:00:23,260
+Cuando las dos ondas chocan en tu oído,
+
+12
+00:00:23,300 --> 00:00:26,540
+se cancelan y se vuelven una línea plana.
+
+13
+00:00:26,580 --> 00:00:29,033
+Sirve para ruidos graves y parejos;
+
+14
+00:00:29,087 --> 00:00:32,580
+para voces rápidas, la espuma hace el resto.
+
+15
+00:00:32,833 --> 00:00:34,833
+Suscríbete para descubrir el truco
+
+16
+00:00:34,953 --> 00:00:37,793
+oculto detrás de lo que usas cada día.

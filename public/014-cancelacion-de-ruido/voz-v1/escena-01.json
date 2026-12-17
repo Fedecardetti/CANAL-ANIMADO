@@ -1,0 +1,102 @@
+{
+ "escena": 1,
+ "nombre": "Sumar sonido",
+ "texto": "Para borrar el ruido del avión, tus auriculares no tapan el sonido: le suman más sonido. ¿Cómo funciona eso?",
+ "palabras": [
+  {
+   "palabra": "Para",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "borrar",
+   "inicio": 0.32,
+   "fin": 0.56
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.64,
+   "fin": 0.72
+  },
+  {
+   "palabra": "ruido",
+   "inicio": 0.8,
+   "fin": 1.04
+  },
+  {
+   "palabra": "del",
+   "inicio": 1.12,
+   "fin": 1.2
+  },
+  {
+   "palabra": "avión,",
+   "inicio": 1.28,
+   "fin": 1.92
+  },
+  {
+   "palabra": "tus",
+   "inicio": 1.96,
+   "fin": 2.08
+  },
+  {
+   "palabra": "auriculares",
+   "inicio": 2.16,
+   "fin": 2.8
+  },
+  {
+   "palabra": "no",
+   "inicio": 2.96,
+   "fin": 3.04
+  },
+  {
+   "palabra": "tapan",
+   "inicio": 3.2,
+   "fin": 3.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.56,
+   "fin": 3.6
+  },
+  {
+   "palabra": "sonido:",
+   "inicio": 3.68,
+   "fin": 4.48
+  },
+  {
+   "palabra": "le",
+   "inicio": 4.6,
+   "fin": 4.72
+  },
+  {
+   "palabra": "suman",
+   "inicio": 4.8,
+   "fin": 5.2
+  },
+  {
+   "palabra": "más",
+   "inicio": 5.28,
+   "fin": 5.36
+  },
+  {
+   "palabra": "sonido.",
+   "inicio": 5.44,
+   "fin": 6.12
+  },
+  {
+   "palabra": "¿Cómo",
+   "inicio": 6.4,
+   "fin": 6.56
+  },
+  {
+   "palabra": "funciona",
+   "inicio": 6.64,
+   "fin": 7.12
+  },
+  {
+   "palabra": "eso?",
+   "inicio": 7.28,
+   "fin": 7.6
+  }
+ ]
+}

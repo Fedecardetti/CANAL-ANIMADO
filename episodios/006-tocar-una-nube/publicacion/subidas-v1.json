@@ -6,10 +6,15 @@
     "subido": "2026-12-08T00:59:40.852Z",
     "archivo": "episodios/006-tocar-una-nube/exportado/006-tocar-una-nube-short-v1.mp4",
     "titulo": "Por qué las nubes no se caen",
-    "privacidad": "private",
+    "privacidad": "public",
     "programado": null,
     "portada": "no corresponde",
     "subtitulos": "listos",
-    "listas": []
+    "listas": [],
+    "comentario": {
+      "id": "Ugwa9nH4tnKIbr8Ipn14AaABAg",
+      "texto": "¿Alguna vez caminaste dentro de una nube? Ajo lee todas las respuestas.",
+      "fecha": "2026-12-10T22:46:29.953Z"
+    }
   }
 }

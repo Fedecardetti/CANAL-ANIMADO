@@ -1,0 +1,14 @@
+{
+  "_comentario": "Textos de subida para el Short 024 v1 (Tapa este código QR… y sigue funcionando). Borrador.",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/024-tapa-este-qr-y-funciona-short-v1.mp4",
+      "titulo": "Tapa este código QR… y sigue funcionando",
+      "descripcion": "Puedes tapar casi un 30 % de este código QR y tu celular lo lee igual: guarda copias matemáticas (corrección Reed-Solomon nivel H) para reconstruir lo que falta. ¿Te funcionó escanearlo tapado? Cuéntaselo a Ajo.\nFuentes: ISO/IEC 18004 y Keyence.\n\n#Ciencia #Tecnologia #ComoFunciona #Celular #Curiosolote",
+      "comentario": "¿Probaste escanear el código QR tapado con el dedo? ¿Te llevó al canal? Cuéntaselo a Ajo.",
+      "subtitulos": "subtitulos/024-tapa-este-qr-y-funciona-short-v1.srt",
+      "listas": []
+    }
+  }
+}

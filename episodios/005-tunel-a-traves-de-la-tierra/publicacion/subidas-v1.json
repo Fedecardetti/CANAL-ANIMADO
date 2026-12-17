@@ -6,10 +6,15 @@
     "subido": "2026-12-08T00:59:32.408Z",
     "archivo": "episodios/005-tunel-a-traves-de-la-tierra/exportado/005-tunel-a-traves-de-la-tierra-short-v1.mp4",
     "titulo": "Caerías para siempre en este túnel",
-    "privacidad": "private",
+    "privacidad": "public",
     "programado": null,
     "portada": "no corresponde",
     "subtitulos": "listos",
-    "listas": []
+    "listas": [],
+    "comentario": {
+      "id": "Ugxu7HtkpYFk9SVUKhZ4AaABAg",
+      "texto": "¿A qué país llegarías si cavaras desde tu casa? Ajo lee todas las respuestas.",
+      "fecha": "2026-12-10T22:46:28.923Z"
+    }
   }
 }

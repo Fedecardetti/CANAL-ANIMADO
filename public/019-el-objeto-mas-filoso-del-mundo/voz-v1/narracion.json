@@ -1,0 +1,26 @@
+{
+ "episodio": "019-el-objeto-mas-filoso-del-mundo",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "El engaño del acero",
+   "archivo": "escena-01.mp3",
+   "duracion": 7.157551
+  },
+  {
+   "escena": 2,
+   "nombre": "De afeitar a obsidiana",
+   "archivo": "escena-02.mp3",
+   "duracion": 10.840816
+  },
+  {
+   "escena": 3,
+   "nombre": "Un solo átomo y cierre",
+   "archivo": "escena-03.mp3",
+   "duracion": 10.762449
+  }
+ ]
+}

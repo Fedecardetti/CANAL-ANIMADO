@@ -32,10 +32,15 @@
     "subido": "2026-12-08T00:59:17.705Z",
     "archivo": "episodios/001-si-la-tierra-dejara-de-girar/exportado/001-si-la-tierra-dejara-de-girar-short-01-v2.mp4",
     "titulo": "¿A cuántos km/h gira tu ciudad?",
-    "privacidad": "private",
+    "privacidad": "public",
     "programado": null,
     "portada": "no corresponde",
     "subtitulos": "listos",
-    "listas": []
+    "listas": [],
+    "comentario": {
+      "id": "UgyATibWhdeqKKf4aZd4AaABAg",
+      "texto": "¿Desde qué ciudad giras tú? Escríbela y Ajo te calcula a cuántos km/h vas.",
+      "fecha": "2026-12-10T22:46:26.741Z"
+    }
   }
 }

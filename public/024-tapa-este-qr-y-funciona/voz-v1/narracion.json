@@ -1,0 +1,26 @@
+{
+ "episodio": "024-tapa-este-qr-y-funciona",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Tápalo y prueba",
+   "archivo": "escena-01.mp3",
+   "duracion": 6.19102
+  },
+  {
+   "escena": 2,
+   "nombre": "Copias ocultas en rayos X",
+   "archivo": "escena-02.mp3",
+   "duracion": 9.639184
+  },
+  {
+   "escena": 3,
+   "nombre": "Escaneo exitoso y cierre",
+   "archivo": "escena-03.mp3",
+   "duracion": 8.594286
+  }
+ ]
+}

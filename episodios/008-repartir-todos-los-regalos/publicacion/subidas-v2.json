@@ -7,9 +7,21 @@
     "archivo": "episodios/008-repartir-todos-los-regalos/exportado/008-repartir-todos-los-regalos-short-v2.mp4",
     "titulo": "Entregar todos los regalos de Navidad a 970 km/s",
     "privacidad": "private",
-    "programado": null,
+    "programado": "2026-12-23T22:00:00Z",
     "portada": "no corresponde",
     "subtitulos": "listos",
-    "listas": []
+    "listas": [],
+    "programaciones": [
+      {
+        "fecha": "2026-12-10T22:15:02.017Z",
+        "antes": "2026-12-23T01:00:00Z",
+        "despues": "2026-12-24T01:00:00Z"
+      },
+      {
+        "fecha": "2026-12-10T22:23:00.139Z",
+        "antes": "2026-12-24T01:00:00Z",
+        "despues": "2026-12-23T22:00:00Z"
+      }
+    ]
   }
 }

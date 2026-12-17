@@ -1,0 +1,132 @@
+{
+ "escena": 3,
+ "nombre": "Así te oyen todos y cierre",
+ "texto": "El micrófono solo graba el aire, sin los graves de tus huesos. Así te escuchan todos. Suscríbete y dime si también odias escuchar tus audios.",
+ "palabras": [
+  {
+   "palabra": "El",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "micrófono",
+   "inicio": 0.16,
+   "fin": 0.8
+  },
+  {
+   "palabra": "solo",
+   "inicio": 0.84,
+   "fin": 1.12
+  },
+  {
+   "palabra": "graba",
+   "inicio": 1.2,
+   "fin": 1.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.52,
+   "fin": 1.6
+  },
+  {
+   "palabra": "aire,",
+   "inicio": 1.68,
+   "fin": 2.2
+  },
+  {
+   "palabra": "sin",
+   "inicio": 2.24,
+   "fin": 2.4
+  },
+  {
+   "palabra": "los",
+   "inicio": 2.48,
+   "fin": 2.56
+  },
+  {
+   "palabra": "graves",
+   "inicio": 2.64,
+   "fin": 2.96
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.04,
+   "fin": 3.12
+  },
+  {
+   "palabra": "tus",
+   "inicio": 3.173,
+   "fin": 3.28
+  },
+  {
+   "palabra": "huesos.",
+   "inicio": 3.32,
+   "fin": 4.12
+  },
+  {
+   "palabra": "Así",
+   "inicio": 4.16,
+   "fin": 4.48
+  },
+  {
+   "palabra": "te",
+   "inicio": 4.56,
+   "fin": 4.64
+  },
+  {
+   "palabra": "escuchan",
+   "inicio": 4.76,
+   "fin": 5.2
+  },
+  {
+   "palabra": "todos.",
+   "inicio": 5.68,
+   "fin": 6.2
+  },
+  {
+   "palabra": "Suscríbete",
+   "inicio": 6.24,
+   "fin": 7.04
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.12,
+   "fin": 7.2
+  },
+  {
+   "palabra": "dime",
+   "inicio": 7.24,
+   "fin": 7.44
+  },
+  {
+   "palabra": "si",
+   "inicio": 7.52,
+   "fin": 7.6
+  },
+  {
+   "palabra": "también",
+   "inicio": 7.64,
+   "fin": 8.16
+  },
+  {
+   "palabra": "odias",
+   "inicio": 8.32,
+   "fin": 8.64
+  },
+  {
+   "palabra": "escuchar",
+   "inicio": 8.76,
+   "fin": 9.2
+  },
+  {
+   "palabra": "tus",
+   "inicio": 9.24,
+   "fin": 9.44
+  },
+  {
+   "palabra": "audios.",
+   "inicio": 9.52,
+   "fin": 10.32
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "escena": 2,
+ "nombre": "El hueco de la retina",
+ "texto": "No es un truco de la pantalla. En el fondo de tu ojo hay un punto ciego donde sale el nervio óptico sin células de luz.",
+ "palabras": [
+  {
+   "palabra": "No",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "es",
+   "inicio": 0.24,
+   "fin": 0.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.4,
+   "fin": 0.48
+  },
+  {
+   "palabra": "truco",
+   "inicio": 0.6,
+   "fin": 0.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.84,
+   "fin": 0.88
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.96,
+   "fin": 1.04
+  },
+  {
+   "palabra": "pantalla.",
+   "inicio": 1.08,
+   "fin": 2.04
+  },
+  {
+   "palabra": "En",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.24,
+   "fin": 2.32
+  },
+  {
+   "palabra": "fondo",
+   "inicio": 2.4,
+   "fin": 2.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.72,
+   "fin": 2.8
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.88,
+   "fin": 2.96
+  },
+  {
+   "palabra": "ojo",
+   "inicio": 3.04,
+   "fin": 3.36
+  },
+  {
+   "palabra": "hay",
+   "inicio": 3.44,
+   "fin": 3.52
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.6,
+   "fin": 3.76
+  },
+  {
+   "palabra": "punto",
+   "inicio": 3.8,
+   "fin": 4.16
+  },
+  {
+   "palabra": "ciego",
+   "inicio": 4.28,
+   "fin": 4.56
+  },
+  {
+   "palabra": "donde",
+   "inicio": 4.64,
+   "fin": 4.88
+  },
+  {
+   "palabra": "sale",
+   "inicio": 5,
+   "fin": 5.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.2,
+   "fin": 5.28
+  },
+  {
+   "palabra": "nervio",
+   "inicio": 5.32,
+   "fin": 5.68
+  },
+  {
+   "palabra": "óptico",
+   "inicio": 5.76,
+   "fin": 6.24
+  },
+  {
+   "palabra": "sin",
+   "inicio": 6.36,
+   "fin": 6.48
+  },
+  {
+   "palabra": "células",
+   "inicio": 6.56,
+   "fin": 6.96
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.04,
+   "fin": 7.12
+  },
+  {
+   "palabra": "luz.",
+   "inicio": 7.16,
+   "fin": 8
+  }
+ ]
+}

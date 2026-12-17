@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:02,280
+El dedo con el que tocas esta pantalla
+
+2
+00:00:02,360 --> 00:00:04,920
+te convierte en parte de un circuito eléctrico.
+
+3
+00:00:05,400 --> 00:00:06,680
+¿Por qué un guante no?
+
+4
+00:00:07,000 --> 00:00:08,760
+Bajo el vidrio hay una rejilla
+
+5
+00:00:09,080 --> 00:00:11,520
+transparente de óxido de indio y estaño,
+
+6
+00:00:11,560 --> 00:00:13,560
+cargada de electricidad.
+
+7
+00:00:13,640 --> 00:00:15,760
+Como tu cuerpo tiene agua y sales,
+
+8
+00:00:15,800 --> 00:00:18,600
+conduce carga y altera ese campo.
+
+9
+00:00:18,833 --> 00:00:21,073
+El chip mide en milésimas de segundo
+
+10
+00:00:21,233 --> 00:00:24,233
+dónde cambió la carga y ubica tu dedo.
+
+11
+00:00:24,273 --> 00:00:26,993
+Un guante aísla esa electricidad;
+
+12
+00:00:27,073 --> 00:00:30,433
+una salchicha húmeda, en cambio, sí funciona.
+
+13
+00:00:30,667 --> 00:00:33,147
+Suscríbete para que Ajo abra por dentro
+
+14
+00:00:33,227 --> 00:00:35,787
+las cosas que usas todos los días.

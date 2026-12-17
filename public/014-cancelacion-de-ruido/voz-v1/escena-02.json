@@ -1,0 +1,147 @@
+{
+ "escena": 2,
+ "nombre": "Onda invertida",
+ "texto": "Un micrófono afuera escucha el zumbido constante. En fracciones de milisegundo, un chip calcula la onda exacta al revés: donde una sube, la otra baja ciento ochenta grados.",
+ "palabras": [
+  {
+   "palabra": "Un",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "micrófono",
+   "inicio": 0.16,
+   "fin": 0.64
+  },
+  {
+   "palabra": "afuera",
+   "inicio": 0.72,
+   "fin": 1.28
+  },
+  {
+   "palabra": "escucha",
+   "inicio": 1.36,
+   "fin": 1.76
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.84,
+   "fin": 1.92
+  },
+  {
+   "palabra": "zumbido",
+   "inicio": 1.96,
+   "fin": 2.4
+  },
+  {
+   "palabra": "constante.",
+   "inicio": 2.48,
+   "fin": 3.72
+  },
+  {
+   "palabra": "En",
+   "inicio": 3.76,
+   "fin": 3.84
+  },
+  {
+   "palabra": "fracciones",
+   "inicio": 3.92,
+   "fin": 4.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.44,
+   "fin": 4.48
+  },
+  {
+   "palabra": "milisegundo,",
+   "inicio": 4.56,
+   "fin": 5.56
+  },
+  {
+   "palabra": "un",
+   "inicio": 5.6,
+   "fin": 5.76
+  },
+  {
+   "palabra": "chip",
+   "inicio": 5.88,
+   "fin": 6
+  },
+  {
+   "palabra": "calcula",
+   "inicio": 6.08,
+   "fin": 6.52
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.56,
+   "fin": 6.64
+  },
+  {
+   "palabra": "onda",
+   "inicio": 6.72,
+   "fin": 6.96
+  },
+  {
+   "palabra": "exacta",
+   "inicio": 7.2,
+   "fin": 7.48
+  },
+  {
+   "palabra": "al",
+   "inicio": 7.52,
+   "fin": 7.6
+  },
+  {
+   "palabra": "revés:",
+   "inicio": 7.68,
+   "fin": 8.6
+  },
+  {
+   "palabra": "donde",
+   "inicio": 8.64,
+   "fin": 8.88
+  },
+  {
+   "palabra": "una",
+   "inicio": 8.96,
+   "fin": 9.2
+  },
+  {
+   "palabra": "sube,",
+   "inicio": 9.32,
+   "fin": 9.8
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.84,
+   "fin": 9.92
+  },
+  {
+   "palabra": "otra",
+   "inicio": 10,
+   "fin": 10.24
+  },
+  {
+   "palabra": "baja",
+   "inicio": 10.32,
+   "fin": 10.64
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 10.72,
+   "fin": 11.04
+  },
+  {
+   "palabra": "ochenta",
+   "inicio": 11.2,
+   "fin": 11.52
+  },
+  {
+   "palabra": "grados.",
+   "inicio": 11.6,
+   "fin": 12.56
+  }
+ ]
+}

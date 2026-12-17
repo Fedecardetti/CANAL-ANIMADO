@@ -1,0 +1,47 @@
+1
+00:00:00,200 --> 00:00:02,440
+¿Alguna vez escuchaste un audio tuyo
+
+2
+00:00:02,600 --> 00:00:05,000
+y sentiste que esa voz aguda no puede
+
+3
+00:00:05,080 --> 00:00:05,800
+ser tuya?
+
+4
+00:00:06,133 --> 00:00:08,973
+Cuando hablas, te oyes por dos caminos:
+
+5
+00:00:09,013 --> 00:00:10,933
+el aire de afuera y la vibración
+
+6
+00:00:10,973 --> 00:00:12,493
+de los huesos de tu cráneo,
+
+7
+00:00:12,533 --> 00:00:14,693
+que hace tu voz más grave.
+
+8
+00:00:14,933 --> 00:00:17,133
+El micrófono solo graba el aire,
+
+9
+00:00:17,173 --> 00:00:19,053
+sin los graves de tus huesos.
+
+10
+00:00:19,093 --> 00:00:21,133
+Así te escuchan todos.
+
+11
+00:00:21,173 --> 00:00:23,573
+Suscríbete y dime si también odias
+
+12
+00:00:23,693 --> 00:00:25,253
+escuchar tus audios.

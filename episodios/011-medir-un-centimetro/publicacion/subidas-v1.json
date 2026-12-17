@@ -7,9 +7,26 @@
     "archivo": "episodios/011-medir-un-centimetro/exportado/011-medir-un-centimetro-short-v1.mp4",
     "titulo": "¿Y si midieras 1 centímetro?",
     "privacidad": "private",
-    "programado": null,
+    "programado": "2026-12-11T18:00:00Z",
     "portada": "no corresponde",
     "subtitulos": "listos",
-    "listas": []
+    "listas": [],
+    "programaciones": [
+      {
+        "fecha": "2026-12-10T03:28:03.805Z",
+        "antes": "2026-12-10T22:00:00Z",
+        "despues": "2026-12-12T22:00:00Z"
+      },
+      {
+        "fecha": "2026-12-10T03:29:27.579Z",
+        "antes": "2026-12-12T22:00:00Z",
+        "despues": "2026-12-11T22:00:00Z"
+      },
+      {
+        "fecha": "2026-12-10T03:33:14.286Z",
+        "antes": "2026-12-11T22:00:00Z",
+        "despues": "2026-12-11T18:00:00Z"
+      }
+    ]
   }
 }

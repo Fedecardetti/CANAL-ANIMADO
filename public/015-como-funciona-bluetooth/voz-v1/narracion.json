@@ -1,0 +1,32 @@
+{
+ "episodio": "015-como-funciona-bluetooth",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "La banda llena",
+   "archivo": "escena-01.mp3",
+   "duracion": 7.627755
+  },
+  {
+   "escena": 2,
+   "nombre": "Setenta y nueve canales",
+   "archivo": "escena-02.mp3",
+   "duracion": 10.840816
+  },
+  {
+   "escena": 3,
+   "nombre": "Carriles ocupados",
+   "archivo": "escena-03.mp3",
+   "duracion": 10.187755
+  },
+  {
+   "escena": 4,
+   "nombre": "Cierre + suscripción",
+   "archivo": "escena-04.mp3",
+   "duracion": 4.754286
+  }
+ ]
+}

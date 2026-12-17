@@ -1,0 +1,87 @@
+{
+ "escena": 1,
+ "nombre": "El susto del audio",
+ "texto": "¿Alguna vez escuchaste un audio tuyo y sentiste que esa voz aguda no puede ser tuya?",
+ "palabras": [
+  {
+   "palabra": "¿Alguna",
+   "inicio": 0,
+   "fin": 0.4
+  },
+  {
+   "palabra": "vez",
+   "inicio": 0.48,
+   "fin": 0.64
+  },
+  {
+   "palabra": "escuchaste",
+   "inicio": 0.72,
+   "fin": 1.28
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "audio",
+   "inicio": 1.6,
+   "fin": 1.76
+  },
+  {
+   "palabra": "tuyo",
+   "inicio": 1.84,
+   "fin": 2.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.4,
+   "fin": 2.48
+  },
+  {
+   "palabra": "sentiste",
+   "inicio": 2.6,
+   "fin": 2.96
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.04,
+   "fin": 3.12
+  },
+  {
+   "palabra": "esa",
+   "inicio": 3.24,
+   "fin": 3.36
+  },
+  {
+   "palabra": "voz",
+   "inicio": 3.44,
+   "fin": 3.6
+  },
+  {
+   "palabra": "aguda",
+   "inicio": 3.68,
+   "fin": 4.08
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.32,
+   "fin": 4.4
+  },
+  {
+   "palabra": "puede",
+   "inicio": 4.56,
+   "fin": 4.8
+  },
+  {
+   "palabra": "ser",
+   "inicio": 4.88,
+   "fin": 5.04
+  },
+  {
+   "palabra": "tuya?",
+   "inicio": 5.12,
+   "fin": 5.6
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "episodio": "023-por-que-tu-voz-suena-rara",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "El susto del audio",
+   "archivo": "escena-01.mp3",
+   "duracion": 5.642449
+  },
+  {
+   "escena": 2,
+   "nombre": "Aire vs. huesos del cráneo",
+   "archivo": "escena-02.mp3",
+   "duracion": 8.515918
+  },
+  {
+   "escena": 3,
+   "nombre": "Así te oyen todos y cierre",
+   "archivo": "escena-03.mp3",
+   "duracion": 10.266122
+  }
+ ]
+}

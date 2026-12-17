@@ -1,0 +1,107 @@
+{
+ "escena": 1,
+ "nombre": "Tápalo y prueba",
+ "texto": "Puedes tapar casi un tercio de este código QR y tu celular lo va a leer igual. Haz la prueba.",
+ "palabras": [
+  {
+   "palabra": "Puedes",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "tapar",
+   "inicio": 0.4,
+   "fin": 0.64
+  },
+  {
+   "palabra": "casi",
+   "inicio": 0.72,
+   "fin": 1.04
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.16,
+   "fin": 1.28
+  },
+  {
+   "palabra": "tercio",
+   "inicio": 1.4,
+   "fin": 1.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.72,
+   "fin": 1.76
+  },
+  {
+   "palabra": "este",
+   "inicio": 1.88,
+   "fin": 2
+  },
+  {
+   "palabra": "código",
+   "inicio": 2.08,
+   "fin": 2.4
+  },
+  {
+   "palabra": "QR",
+   "inicio": 2.48,
+   "fin": 3.04
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.12,
+   "fin": 3.16
+  },
+  {
+   "palabra": "tu",
+   "inicio": 3.2,
+   "fin": 3.36
+  },
+  {
+   "palabra": "celular",
+   "inicio": 3.44,
+   "fin": 3.76
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.84,
+   "fin": 3.92
+  },
+  {
+   "palabra": "va",
+   "inicio": 4,
+   "fin": 4.08
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.107,
+   "fin": 4.133
+  },
+  {
+   "palabra": "leer",
+   "inicio": 4.16,
+   "fin": 4.4
+  },
+  {
+   "palabra": "igual.",
+   "inicio": 4.48,
+   "fin": 5.08
+  },
+  {
+   "palabra": "Haz",
+   "inicio": 5.28,
+   "fin": 5.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.48,
+   "fin": 5.52
+  },
+  {
+   "palabra": "prueba.",
+   "inicio": 5.6,
+   "fin": 6.16
+  }
+ ]
+}

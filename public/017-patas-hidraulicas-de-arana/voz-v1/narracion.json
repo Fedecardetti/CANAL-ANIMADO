@@ -1,0 +1,26 @@
+{
+ "episodio": "017-patas-hidraulicas-de-arana",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "La excavadora",
+   "archivo": "escena-01.mp3",
+   "duracion": 6.530612
+  },
+  {
+   "escena": 2,
+   "nombre": "Presión hidráulica",
+   "archivo": "escena-02.mp3",
+   "duracion": 9.717551
+  },
+  {
+   "escena": 3,
+   "nombre": "Sin presión y cierre",
+   "archivo": "escena-03.mp3",
+   "duracion": 9.639184
+  }
+ ]
+}

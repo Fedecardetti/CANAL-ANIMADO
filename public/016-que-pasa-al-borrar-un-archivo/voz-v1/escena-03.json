@@ -1,0 +1,157 @@
+{
+ "escena": 3,
+ "nombre": "Disco clásico vs SSD moderno",
+ "texto": "En discos clásicos la foto queda intacta hasta que otro archivo la tapa. En celulares y discos modernos, un aviso llamado TRIM limpia esos bloques en segundo plano poco después.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "discos",
+   "inicio": 0.28,
+   "fin": 0.56
+  },
+  {
+   "palabra": "clásicos",
+   "inicio": 0.64,
+   "fin": 1.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "foto",
+   "inicio": 1.52,
+   "fin": 1.76
+  },
+  {
+   "palabra": "queda",
+   "inicio": 1.84,
+   "fin": 2
+  },
+  {
+   "palabra": "intacta",
+   "inicio": 2.08,
+   "fin": 2.64
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 2.72,
+   "fin": 2.96
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.04,
+   "fin": 3.12
+  },
+  {
+   "palabra": "otro",
+   "inicio": 3.2,
+   "fin": 3.4
+  },
+  {
+   "palabra": "archivo",
+   "inicio": 3.44,
+   "fin": 3.84
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.92,
+   "fin": 4
+  },
+  {
+   "palabra": "tapa.",
+   "inicio": 4.08,
+   "fin": 4.92
+  },
+  {
+   "palabra": "En",
+   "inicio": 4.96,
+   "fin": 5.04
+  },
+  {
+   "palabra": "celulares",
+   "inicio": 5.12,
+   "fin": 5.68
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.72,
+   "fin": 5.76
+  },
+  {
+   "palabra": "discos",
+   "inicio": 5.88,
+   "fin": 6.16
+  },
+  {
+   "palabra": "modernos,",
+   "inicio": 6.36,
+   "fin": 6.92
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.96,
+   "fin": 7.04
+  },
+  {
+   "palabra": "aviso",
+   "inicio": 7.12,
+   "fin": 7.44
+  },
+  {
+   "palabra": "llamado",
+   "inicio": 7.48,
+   "fin": 7.92
+  },
+  {
+   "palabra": "TRIM",
+   "inicio": 8,
+   "fin": 8.56
+  },
+  {
+   "palabra": "limpia",
+   "inicio": 8.68,
+   "fin": 8.88
+  },
+  {
+   "palabra": "esos",
+   "inicio": 8.96,
+   "fin": 9.2
+  },
+  {
+   "palabra": "bloques",
+   "inicio": 9.28,
+   "fin": 9.6
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.68,
+   "fin": 9.76
+  },
+  {
+   "palabra": "segundo",
+   "inicio": 9.84,
+   "fin": 10.24
+  },
+  {
+   "palabra": "plano",
+   "inicio": 10.32,
+   "fin": 10.72
+  },
+  {
+   "palabra": "poco",
+   "inicio": 10.76,
+   "fin": 10.96
+  },
+  {
+   "palabra": "después.",
+   "inicio": 11.04,
+   "fin": 12.16
+  }
+ ]
+}

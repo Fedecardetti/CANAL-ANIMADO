@@ -13,6 +13,18 @@ import {Episodio009} from './episodios/009-aterrizar-en-saturno/v1/Registro';
 import {Episodio010} from './episodios/010-bajar-al-fondo-del-oceano/v1/Registro';
 import {Episodio011} from './episodios/011-medir-un-centimetro/v1/Registro';
 import {Episodio012} from './episodios/012-mas-cerca-del-sol-en-enero/v1/Registro';
+import {Episodio013} from './episodios/013-como-funciona-pantalla-tactil/v1/Registro';
+import {Episodio014} from './episodios/014-cancelacion-de-ruido/v1/Registro';
+import {Episodio015} from './episodios/015-como-funciona-bluetooth/v1/Registro';
+import {Episodio016} from './episodios/016-que-pasa-al-borrar-un-archivo/v1/Registro';
+import {Episodio017} from './episodios/017-patas-hidraulicas-de-arana/v1/Registro';
+import {Episodio018} from './episodios/018-dos-libros-mas-fuertes-que-camiones/v1/Registro';
+import {Episodio019} from './episodios/019-el-objeto-mas-filoso-del-mundo/v1/Registro';
+import {Episodio020} from './episodios/020-por-que-el-hielo-sale-blanco/v1/Registro';
+import {Episodio021} from './episodios/021-el-metal-que-destruye-aviones/v1/Registro';
+import {Episodio022} from './episodios/022-punto-ciego-en-tu-ojo/v1/Registro';
+import {Episodio023} from './episodios/023-por-que-tu-voz-suena-rara/v1/Registro';
+import {Episodio024} from './episodios/024-tapa-este-qr-y-funciona/v1/Registro';
 import {Portada001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Portada';
 import {Short001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Short';
 import {Episodio001ShortsV2} from './episodios/001-si-la-tierra-dejara-de-girar/v2/Registro';
@@ -71,6 +83,21 @@ export const RemotionRoot: React.FC = () => {
       <Episodio011 />
       {/* Ep012 v1 · "2 de enero: más cerca del Sol… ¿y hace frío?" (borrador): 16 escenas + pantalla final */}
       <Episodio012 />
+      {/* Shorts "POR DENTRO" (ingeniería cotidiana) 013 pantalla táctil, 014 ANC, 015 Bluetooth y 016 borrar archivo (borradores sin narración) */}
+      <Episodio013 />
+      <Episodio014 />
+      <Episodio015 />
+      <Episodio016 />
+      {/* Shorts "POR DENTRO" (lupa de rayos X, 28–34 s) 017 araña hidráulica, 018 libros vs camiones, 019 filo #1, 020 hielo blanco y 021 galio (borradores) */}
+      <Episodio017 />
+      <Episodio018 />
+      <Episodio019 />
+      <Episodio020 />
+      <Episodio021 />
+      {/* Shorts de alto engagement 022 punto ciego (prueba en vivo), 023 voz grabada y 024 QR real nivel H (borradores) */}
+      <Episodio022 />
+      <Episodio023 />
+      <Episodio024 />
       {/* 000 · Prueba del canal (ensayo técnico, no se publica) */}
 
       {/* Canal · propuestas de personaje y paleta (lámina fija) */}

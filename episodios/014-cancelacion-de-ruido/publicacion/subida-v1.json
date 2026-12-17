@@ -1,0 +1,14 @@
+{
+  "_comentario": "Textos de subida para el Short 014 v1 (Cómo tus auriculares fabrican silencio). Borrador: no subir ni publicar sin aprobación del usuario.",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/014-cancelacion-de-ruido-short-v1.mp4",
+      "titulo": "Cómo tus auriculares fabrican silencio",
+      "descripcion": "Para borrar el ruido del avión, tus auriculares miden la onda y generan otra exacta al revés (180°) para que al sumarse den cero. Por eso funcionan mejor con motores graves que con voces rápidas. ¿Usas cancelación de ruido o prefieres escuchar todo? Cuéntaselo a Ajo.\nFuentes: Britannica y BBC Science Focus.\n\n#Ciencia #ComoFunciona #Sonido #Fisica #Curiosolote",
+      "comentario": "¿Usas cancelación de ruido o prefieres escuchar todo? Ajo lee todas las respuestas.",
+      "subtitulos": "subtitulos/014-cancelacion-de-ruido-short-v1.srt",
+      "listas": []
+    }
+  }
+}

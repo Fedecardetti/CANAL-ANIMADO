@@ -1,0 +1,32 @@
+{
+ "episodio": "016-que-pasa-al-borrar-un-archivo",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "La papelera",
+   "archivo": "escena-01.mp3",
+   "duracion": 7.549388
+  },
+  {
+   "escena": 2,
+   "nombre": "El índice",
+   "archivo": "escena-02.mp3",
+   "duracion": 12.042449
+  },
+  {
+   "escena": 3,
+   "nombre": "Disco clásico vs SSD moderno",
+   "archivo": "escena-03.mp3",
+   "duracion": 12.120816
+  },
+  {
+   "escena": 4,
+   "nombre": "Cierre + suscripción",
+   "archivo": "escena-04.mp3",
+   "duracion": 5.067755
+  }
+ ]
+}

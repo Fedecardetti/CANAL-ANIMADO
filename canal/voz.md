@@ -76,8 +76,25 @@ horizontal en una caja chica en el medio de la pantalla vertical.
 - **Comprobado el 2026-12-08:** el Short 01 hecho de nuevo con estas reglas (v2, "¿A cuántos km/h gira tu
   ciudad?") retuvo al **54,3 %** en sus primeras 2 horas, frente al **26,2 %** del v1 en el mismo lapso. Es el
   mismo tema y la misma voz; cambiaron el primer cuadro, la primera frase y el título.
-- **Por confirmar, el largo:** el 01 v2 (49 s) y el 005 (33 s) se miraron en promedio unos 24 s. En el más corto
-  eso es el 71 % y en el largo, la mitad. Si la curva de retención lo confirma, apuntar a 30–40 s.
+- **Confirmado el 2026-12-16 (experimento resuelto en 23 Shorts públicos, `canal/auditoria-canal-2026-12-16.md`):**
+  - **NO cerrar Shorts nuevos (`025`+) con `"Suscríbete"` hablado ni tarjeta fija:** los 4 Shorts con ese cierre
+    (`014`, `015`, `016`, `024`) promediaron **1.178 vistas** (0 de 4 pasaron el techo de 1.350), mientras los sin
+    `"Suscríbete"` promediaron **2.122 vistas** (y los `≤ 39 s` sin `"Suscríbete"`, **2.685 vistas**). Volver al
+    **bucle limpio (`cuadro 0 === cuadro final`)** y dejar la pregunta en el **comentario fijado**.
+  - **Temática ganadora:** **Física extrema y Cuerpo humano con "tú" adentro** promedia **2.569 vistas** (8 de 8
+    éxitos >1.700 v) frente a **1.193 vistas** en tecnología abstracta.
+  - **Duración objetivo:** **32–38 s** reales (≈ 70–85 palabras), sin tarjeta de cierre.
+- **Títulos y distribución de Shorts (2026-12-16):**
+  - No poner `"Parte 1 / Parte 2 / Parte 3"` en el título (en el feed frío hace deslizar).
+  - Cadencia activa: **2 Shorts por día (`15:00` y `19:00` AR)** + **1 video largo semanal (8–10 min)** para avanzar
+    hacia las **4.000 horas** de monetización.
+  - Al publicarse, poner el **primer comentario con pregunta** (`subir.mjs --comentar`) y fijarlo en Studio, y enlazar
+    **"Video relacionado"** hacia el video largo del mismo tema.
+- **Formato visual `POR DENTRO` (`017`+, ver `canal/ideas-por-dentro-2026-12-10.md`):** abrir con el objeto real a
+  pantalla completa + **la lupa de rayos X de Ajo** mostrando el interior en vivo, un color dominante distinto por
+  episodio y **Ajo protagonizando cada acción o situación mencionada** (regla permanente en `CLAUDE.md`: nunca
+  quieto en una esquina; cambia de utilería y acción en cada mención del guion). Para `025`+, aplicar esta misma
+  calidad visual con cierre en bucle limpio (sin tarjeta de suscripción).
 
 ## Voz sintética
 

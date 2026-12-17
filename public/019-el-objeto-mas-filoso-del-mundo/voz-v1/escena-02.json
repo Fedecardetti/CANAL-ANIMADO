@@ -1,0 +1,137 @@
+{
+ "escena": 2,
+ "nombre": "De afeitar a obsidiana",
+ "texto": "Una hoja de afeitar baja a cientos de nanómetros. Pero un bisturí de obsidiana volcánica llega a tres nanómetros: más suave y fino que cualquier acero.",
+ "palabras": [
+  {
+   "palabra": "Una",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "hoja",
+   "inicio": 0.32,
+   "fin": 0.56
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.6,
+   "fin": 0.64
+  },
+  {
+   "palabra": "afeitar",
+   "inicio": 0.76,
+   "fin": 1.2
+  },
+  {
+   "palabra": "baja",
+   "inicio": 1.28,
+   "fin": 1.6
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.68,
+   "fin": 1.76
+  },
+  {
+   "palabra": "cientos",
+   "inicio": 1.96,
+   "fin": 2.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.28,
+   "fin": 2.32
+  },
+  {
+   "palabra": "nanómetros.",
+   "inicio": 2.4,
+   "fin": 3.6
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 3.64,
+   "fin": 3.84
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.92,
+   "fin": 4
+  },
+  {
+   "palabra": "bisturí",
+   "inicio": 4.08,
+   "fin": 4.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.48,
+   "fin": 4.52
+  },
+  {
+   "palabra": "obsidiana",
+   "inicio": 4.56,
+   "fin": 5.12
+  },
+  {
+   "palabra": "volcánica",
+   "inicio": 5.24,
+   "fin": 5.92
+  },
+  {
+   "palabra": "llega",
+   "inicio": 6,
+   "fin": 6.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.4,
+   "fin": 6.56
+  },
+  {
+   "palabra": "tres",
+   "inicio": 6.68,
+   "fin": 6.8
+  },
+  {
+   "palabra": "nanómetros:",
+   "inicio": 6.88,
+   "fin": 7.96
+  },
+  {
+   "palabra": "más",
+   "inicio": 8,
+   "fin": 8.24
+  },
+  {
+   "palabra": "suave",
+   "inicio": 8.32,
+   "fin": 8.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.72,
+   "fin": 8.8
+  },
+  {
+   "palabra": "fino",
+   "inicio": 8.84,
+   "fin": 9.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.2,
+   "fin": 9.36
+  },
+  {
+   "palabra": "cualquier",
+   "inicio": 9.4,
+   "fin": 9.84
+  },
+  {
+   "palabra": "acero.",
+   "inicio": 9.92,
+   "fin": 10.88
+  }
+ ]
+}

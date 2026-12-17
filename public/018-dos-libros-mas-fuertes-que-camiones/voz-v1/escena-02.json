@@ -1,0 +1,132 @@
+{
+ "escena": 2,
+ "nombre": "Fricción autoamplificada",
+ "texto": "No es el peso. Como las hojas entran inclinadas desde el lomo, cada tirón las aprieta hacia adentro y multiplica la fricción hoja por hoja.",
+ "palabras": [
+  {
+   "palabra": "No",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "es",
+   "inicio": 0.24,
+   "fin": 0.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.48,
+   "fin": 0.56
+  },
+  {
+   "palabra": "peso.",
+   "inicio": 0.64,
+   "fin": 1.36
+  },
+  {
+   "palabra": "Como",
+   "inicio": 1.48,
+   "fin": 1.6
+  },
+  {
+   "palabra": "las",
+   "inicio": 1.68,
+   "fin": 1.76
+  },
+  {
+   "palabra": "hojas",
+   "inicio": 1.84,
+   "fin": 2.08
+  },
+  {
+   "palabra": "entran",
+   "inicio": 2.16,
+   "fin": 2.4
+  },
+  {
+   "palabra": "inclinadas",
+   "inicio": 2.48,
+   "fin": 3.12
+  },
+  {
+   "palabra": "desde",
+   "inicio": 3.2,
+   "fin": 3.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.48,
+   "fin": 3.52
+  },
+  {
+   "palabra": "lomo,",
+   "inicio": 3.6,
+   "fin": 4.16
+  },
+  {
+   "palabra": "cada",
+   "inicio": 4.24,
+   "fin": 4.48
+  },
+  {
+   "palabra": "tirón",
+   "inicio": 4.56,
+   "fin": 4.88
+  },
+  {
+   "palabra": "las",
+   "inicio": 4.96,
+   "fin": 5.04
+  },
+  {
+   "palabra": "aprieta",
+   "inicio": 5.12,
+   "fin": 5.6
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 5.68,
+   "fin": 5.84
+  },
+  {
+   "palabra": "adentro",
+   "inicio": 5.92,
+   "fin": 6.48
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.52,
+   "fin": 6.56
+  },
+  {
+   "palabra": "multiplica",
+   "inicio": 6.76,
+   "fin": 7.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.28,
+   "fin": 7.36
+  },
+  {
+   "palabra": "fricción",
+   "inicio": 7.4,
+   "fin": 8
+  },
+  {
+   "palabra": "hoja",
+   "inicio": 8.12,
+   "fin": 8.4
+  },
+  {
+   "palabra": "por",
+   "inicio": 8.48,
+   "fin": 8.56
+  },
+  {
+   "palabra": "hoja.",
+   "inicio": 8.64,
+   "fin": 9.44
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "_comentario": "Textos de subida para el Short 013 v1 (Por qué tu pantalla ignora un guante). Borrador: no subir ni publicar sin aprobación del usuario.",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/013-como-funciona-pantalla-tactil-short-v1.mp4",
+      "titulo": "Por qué tu pantalla ignora un guante",
+      "descripcion": "Tu pantalla táctil no siente presión: tiene una rejilla invisible de óxido de indio y estaño cargada de electricidad que tu piel altera al tocarla. Un guante de tela aísla esa carga, pero una salchicha húmeda sí funciona. ¿Alguna vez intentaste usar el celular con guantes? Cuéntaselo a Ajo.\nFuentes: Britannica y BBC News.\n\n#Ciencia #ComoFunciona #Tecnologia #Fisica #Curiosolote",
+      "comentario": "¿Alguna vez intentaste usar el celular con guantes? Ajo lee todas las respuestas.",
+      "subtitulos": "subtitulos/013-como-funciona-pantalla-tactil-short-v1.srt",
+      "listas": []
+    }
+  }
+}

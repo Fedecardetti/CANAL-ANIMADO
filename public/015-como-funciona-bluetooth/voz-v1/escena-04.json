@@ -1,0 +1,72 @@
+{
+ "escena": 4,
+ "nombre": "Cierre + suscripción",
+ "texto": "Suscríbete para que Ajo siga abriendo por dentro la tecnología de cada día.",
+ "palabras": [
+  {
+   "palabra": "Suscríbete",
+   "inicio": 0,
+   "fin": 0.64
+  },
+  {
+   "palabra": "para",
+   "inicio": 0.72,
+   "fin": 0.88
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.96,
+   "fin": 1.04
+  },
+  {
+   "palabra": "Ajo",
+   "inicio": 1.12,
+   "fin": 1.44
+  },
+  {
+   "palabra": "siga",
+   "inicio": 1.52,
+   "fin": 1.76
+  },
+  {
+   "palabra": "abriendo",
+   "inicio": 1.84,
+   "fin": 2.32
+  },
+  {
+   "palabra": "por",
+   "inicio": 2.4,
+   "fin": 2.48
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 2.64,
+   "fin": 2.88
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.96,
+   "fin": 3.04
+  },
+  {
+   "palabra": "tecnología",
+   "inicio": 3.08,
+   "fin": 3.76
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.84,
+   "fin": 3.92
+  },
+  {
+   "palabra": "cada",
+   "inicio": 4,
+   "fin": 4.24
+  },
+  {
+   "palabra": "día.",
+   "inicio": 4.32,
+   "fin": 4.8
+  }
+ ]
+}

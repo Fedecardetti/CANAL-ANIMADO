@@ -1,0 +1,26 @@
+{
+ "episodio": "021-el-metal-que-destruye-aviones",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "El metal líquido",
+   "archivo": "escena-01.mp3",
+   "duracion": 6.112653
+  },
+  {
+   "escena": 2,
+   "nombre": "Fragilización del aluminio",
+   "archivo": "escena-02.mp3",
+   "duracion": 9.090612
+  },
+  {
+   "escena": 3,
+   "nombre": "Como una galleta y cierre",
+   "archivo": "escena-03.mp3",
+   "duracion": 8.986122
+  }
+ ]
+}

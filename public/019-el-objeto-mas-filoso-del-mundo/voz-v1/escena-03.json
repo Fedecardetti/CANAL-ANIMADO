@@ -1,0 +1,132 @@
+{
+ "escena": 3,
+ "nombre": "Un solo átomo y cierre",
+ "texto": "El récord absoluto es una aguja de tungsteno que termina en un solo átomo, usada en microscopios. Suscríbete para descubrir el próximo récord con Ajo.",
+ "palabras": [
+  {
+   "palabra": "El",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "récord",
+   "inicio": 0.2,
+   "fin": 0.48
+  },
+  {
+   "palabra": "absoluto",
+   "inicio": 0.56,
+   "fin": 1.2
+  },
+  {
+   "palabra": "es",
+   "inicio": 1.28,
+   "fin": 1.36
+  },
+  {
+   "palabra": "una",
+   "inicio": 1.44,
+   "fin": 1.6
+  },
+  {
+   "palabra": "aguja",
+   "inicio": 1.72,
+   "fin": 2
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "tungsteno",
+   "inicio": 2.2,
+   "fin": 2.8
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.88,
+   "fin": 2.96
+  },
+  {
+   "palabra": "termina",
+   "inicio": 3.04,
+   "fin": 3.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.52,
+   "fin": 3.6
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.72,
+   "fin": 3.84
+  },
+  {
+   "palabra": "solo",
+   "inicio": 3.92,
+   "fin": 4.24
+  },
+  {
+   "palabra": "átomo,",
+   "inicio": 4.32,
+   "fin": 4.92
+  },
+  {
+   "palabra": "usada",
+   "inicio": 4.96,
+   "fin": 5.36
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.44,
+   "fin": 5.52
+  },
+  {
+   "palabra": "microscopios.",
+   "inicio": 5.68,
+   "fin": 6.88
+  },
+  {
+   "palabra": "Suscríbete",
+   "inicio": 6.96,
+   "fin": 7.6
+  },
+  {
+   "palabra": "para",
+   "inicio": 7.68,
+   "fin": 7.76
+  },
+  {
+   "palabra": "descubrir",
+   "inicio": 7.84,
+   "fin": 8.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.4,
+   "fin": 8.48
+  },
+  {
+   "palabra": "próximo",
+   "inicio": 8.56,
+   "fin": 9.04
+  },
+  {
+   "palabra": "récord",
+   "inicio": 9.08,
+   "fin": 9.6
+  },
+  {
+   "palabra": "con",
+   "inicio": 9.68,
+   "fin": 9.92
+  },
+  {
+   "palabra": "Ajo.",
+   "inicio": 10.08,
+   "fin": 10.8
+  }
+ ]
+}

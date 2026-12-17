@@ -1,0 +1,117 @@
+{
+ "escena": 3,
+ "nombre": "Como una galleta y cierre",
+ "texto": "En minutos vuelve el aluminio duro en algo tan frágil como una galleta seca. Suscríbete para abrir el próximo misterio con Ajo.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "minutos",
+   "inicio": 0.16,
+   "fin": 0.64
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 0.72,
+   "fin": 0.96
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.04,
+   "fin": 1.12
+  },
+  {
+   "palabra": "aluminio",
+   "inicio": 1.2,
+   "fin": 1.6
+  },
+  {
+   "palabra": "duro",
+   "inicio": 1.68,
+   "fin": 2.08
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.16,
+   "fin": 2.24
+  },
+  {
+   "palabra": "algo",
+   "inicio": 2.4,
+   "fin": 2.56
+  },
+  {
+   "palabra": "tan",
+   "inicio": 2.64,
+   "fin": 2.88
+  },
+  {
+   "palabra": "frágil",
+   "inicio": 2.96,
+   "fin": 3.36
+  },
+  {
+   "palabra": "como",
+   "inicio": 3.48,
+   "fin": 3.6
+  },
+  {
+   "palabra": "una",
+   "inicio": 3.68,
+   "fin": 3.84
+  },
+  {
+   "palabra": "galleta",
+   "inicio": 3.88,
+   "fin": 4.4
+  },
+  {
+   "palabra": "seca.",
+   "inicio": 4.52,
+   "fin": 5.32
+  },
+  {
+   "palabra": "Suscríbete",
+   "inicio": 5.36,
+   "fin": 6.08
+  },
+  {
+   "palabra": "para",
+   "inicio": 6.16,
+   "fin": 6.24
+  },
+  {
+   "palabra": "abrir",
+   "inicio": 6.32,
+   "fin": 6.56
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.64,
+   "fin": 6.8
+  },
+  {
+   "palabra": "próximo",
+   "inicio": 6.84,
+   "fin": 7.28
+  },
+  {
+   "palabra": "misterio",
+   "inicio": 7.32,
+   "fin": 7.92
+  },
+  {
+   "palabra": "con",
+   "inicio": 8.04,
+   "fin": 8.16
+  },
+  {
+   "palabra": "Ajo.",
+   "inicio": 8.32,
+   "fin": 9.04
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "escena": 2,
+ "nombre": "Presión hidráulica",
+ "texto": "A diferencia de ti, no tienen músculos para estirar sus patas. Para abrirlas, bombean líquido a presión desde el cuerpo, como un pistón hidráulico.",
+ "palabras": [
+  {
+   "palabra": "A",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "diferencia",
+   "inicio": 0.12,
+   "fin": 0.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "ti,",
+   "inicio": 0.88,
+   "fin": 1.32
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.36,
+   "fin": 1.52
+  },
+  {
+   "palabra": "tienen",
+   "inicio": 1.6,
+   "fin": 1.84
+  },
+  {
+   "palabra": "músculos",
+   "inicio": 1.92,
+   "fin": 2.4
+  },
+  {
+   "palabra": "para",
+   "inicio": 2.48,
+   "fin": 2.56
+  },
+  {
+   "palabra": "estirar",
+   "inicio": 2.64,
+   "fin": 3.04
+  },
+  {
+   "palabra": "sus",
+   "inicio": 3.12,
+   "fin": 3.28
+  },
+  {
+   "palabra": "patas.",
+   "inicio": 3.36,
+   "fin": 4.2
+  },
+  {
+   "palabra": "Para",
+   "inicio": 4.24,
+   "fin": 4.4
+  },
+  {
+   "palabra": "abrirlas,",
+   "inicio": 4.48,
+   "fin": 5.24
+  },
+  {
+   "palabra": "bombean",
+   "inicio": 5.28,
+   "fin": 5.76
+  },
+  {
+   "palabra": "líquido",
+   "inicio": 5.84,
+   "fin": 6.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.2,
+   "fin": 6.24
+  },
+  {
+   "palabra": "presión",
+   "inicio": 6.32,
+   "fin": 6.72
+  },
+  {
+   "palabra": "desde",
+   "inicio": 6.8,
+   "fin": 6.96
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.04,
+   "fin": 7.12
+  },
+  {
+   "palabra": "cuerpo,",
+   "inicio": 7.16,
+   "fin": 7.8
+  },
+  {
+   "palabra": "como",
+   "inicio": 7.84,
+   "fin": 8
+  },
+  {
+   "palabra": "un",
+   "inicio": 8.08,
+   "fin": 8.16
+  },
+  {
+   "palabra": "pistón",
+   "inicio": 8.2,
+   "fin": 8.56
+  },
+  {
+   "palabra": "hidráulico.",
+   "inicio": 8.64,
+   "fin": 9.76
+  }
+ ]
+}

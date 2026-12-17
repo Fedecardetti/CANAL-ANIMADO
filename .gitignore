@@ -17,3 +17,9 @@ herramientas/credenciales-youtube/
 
 # Credencial y autorización de TikTok (herramientas/subir-tiktok.mjs): nunca a git
 herramientas/credenciales-tiktok/
+
+# Binarios y modelos locales de TTS (Piper / Kokoro): pesados, nunca a git
+herramientas/tts-local/
+
+# WAVs temporales de revisión de audio
+episodios/**/revision-*/*.wav

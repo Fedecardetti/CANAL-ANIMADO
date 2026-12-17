@@ -1,0 +1,72 @@
+{
+ "escena": 4,
+ "nombre": "Cierre + suscripción",
+ "texto": "Suscríbete para descubrir el truco oculto detrás de lo que usas cada día.",
+ "palabras": [
+  {
+   "palabra": "Suscríbete",
+   "inicio": 0,
+   "fin": 0.72
+  },
+  {
+   "palabra": "para",
+   "inicio": 0.8,
+   "fin": 0.88
+  },
+  {
+   "palabra": "descubrir",
+   "inicio": 0.96,
+   "fin": 1.44
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.52,
+   "fin": 1.6
+  },
+  {
+   "palabra": "truco",
+   "inicio": 1.68,
+   "fin": 2
+  },
+  {
+   "palabra": "oculto",
+   "inicio": 2.12,
+   "fin": 2.56
+  },
+  {
+   "palabra": "detrás",
+   "inicio": 2.6,
+   "fin": 2.96
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.04,
+   "fin": 3.08
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.12,
+   "fin": 3.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.28,
+   "fin": 3.36
+  },
+  {
+   "palabra": "usas",
+   "inicio": 3.44,
+   "fin": 3.84
+  },
+  {
+   "palabra": "cada",
+   "inicio": 3.92,
+   "fin": 4.16
+  },
+  {
+   "palabra": "día.",
+   "inicio": 4.24,
+   "fin": 4.96
+  }
+ ]
+}

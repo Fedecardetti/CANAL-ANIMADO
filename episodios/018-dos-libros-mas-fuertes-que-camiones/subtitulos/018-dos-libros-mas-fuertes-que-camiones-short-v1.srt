@@ -1,0 +1,51 @@
+1
+00:00:00,200 --> 00:00:02,760
+Si intercalas las hojas de dos cuadernos,
+
+2
+00:00:02,840 --> 00:00:05,000
+ni dos camionetas tirando con fuerza
+
+3
+00:00:05,160 --> 00:00:06,480
+logran separarlos.
+
+4
+00:00:06,760 --> 00:00:07,480
+¿El truco?
+
+5
+00:00:07,800 --> 00:00:09,160
+No es el peso.
+
+6
+00:00:09,280 --> 00:00:11,240
+Como las hojas entran inclinadas desde
+
+7
+00:00:11,280 --> 00:00:11,960
+el lomo,
+
+8
+00:00:12,040 --> 00:00:14,280
+cada tirón las aprieta hacia adentro
+
+9
+00:00:14,320 --> 00:00:17,240
+y multiplica la fricción hoja por hoja.
+
+10
+00:00:17,500 --> 00:00:20,380
+Cuanto más fuerte tiras, más se traban,
+
+11
+00:00:20,500 --> 00:00:22,460
+como una trampa para dedos.
+
+12
+00:00:22,500 --> 00:00:24,380
+Pruébalo en casa y suscríbete
+
+13
+00:00:24,500 --> 00:00:26,140
+para más ciencia con Ajo.

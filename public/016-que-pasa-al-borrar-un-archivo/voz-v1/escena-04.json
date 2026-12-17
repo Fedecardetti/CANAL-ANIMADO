@@ -1,0 +1,72 @@
+{
+ "escena": 4,
+ "nombre": "Cierre + suscripción",
+ "texto": "Suscríbete y dime en comentarios qué objeto quieres que Ajo abra por dentro.",
+ "palabras": [
+  {
+   "palabra": "Suscríbete",
+   "inicio": 0,
+   "fin": 0.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "dime",
+   "inicio": 1.04,
+   "fin": 1.2
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.28,
+   "fin": 1.36
+  },
+  {
+   "palabra": "comentarios",
+   "inicio": 1.44,
+   "fin": 2.08
+  },
+  {
+   "palabra": "qué",
+   "inicio": 2.16,
+   "fin": 2.24
+  },
+  {
+   "palabra": "objeto",
+   "inicio": 2.32,
+   "fin": 2.8
+  },
+  {
+   "palabra": "quieres",
+   "inicio": 2.88,
+   "fin": 3.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.28,
+   "fin": 3.36
+  },
+  {
+   "palabra": "Ajo",
+   "inicio": 3.44,
+   "fin": 3.76
+  },
+  {
+   "palabra": "abra",
+   "inicio": 3.92,
+   "fin": 4.16
+  },
+  {
+   "palabra": "por",
+   "inicio": 4.24,
+   "fin": 4.32
+  },
+  {
+   "palabra": "dentro.",
+   "inicio": 4.48,
+   "fin": 5.12
+  }
+ ]
+}

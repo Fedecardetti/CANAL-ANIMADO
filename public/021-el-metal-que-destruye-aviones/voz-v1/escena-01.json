@@ -1,0 +1,102 @@
+{
+ "escena": 1,
+ "nombre": "El metal líquido",
+ "texto": "Existe un metal sólido que se derrite en tu mano y está prohibido subir a un avión. ¿Por qué?",
+ "palabras": [
+  {
+   "palabra": "Existe",
+   "inicio": 0,
+   "fin": 0.48
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.52,
+   "fin": 0.56
+  },
+  {
+   "palabra": "metal",
+   "inicio": 0.64,
+   "fin": 0.96
+  },
+  {
+   "palabra": "sólido",
+   "inicio": 1.04,
+   "fin": 1.44
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.52,
+   "fin": 1.6
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.68,
+   "fin": 1.76
+  },
+  {
+   "palabra": "derrite",
+   "inicio": 1.84,
+   "fin": 2.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.24,
+   "fin": 2.32
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.4,
+   "fin": 2.48
+  },
+  {
+   "palabra": "mano",
+   "inicio": 2.56,
+   "fin": 2.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.04,
+   "fin": 3.08
+  },
+  {
+   "palabra": "está",
+   "inicio": 3.12,
+   "fin": 3.36
+  },
+  {
+   "palabra": "prohibido",
+   "inicio": 3.44,
+   "fin": 4
+  },
+  {
+   "palabra": "subir",
+   "inicio": 4.08,
+   "fin": 4.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.44,
+   "fin": 4.48
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.52,
+   "fin": 4.56
+  },
+  {
+   "palabra": "avión.",
+   "inicio": 4.64,
+   "fin": 5.04
+  },
+  {
+   "palabra": "¿Por",
+   "inicio": 5.44,
+   "fin": 5.6
+  },
+  {
+   "palabra": "qué?",
+   "inicio": 5.68,
+   "fin": 6.08
+  }
+ ]
+}

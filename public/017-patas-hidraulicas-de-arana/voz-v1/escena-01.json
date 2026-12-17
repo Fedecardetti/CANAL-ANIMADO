@@ -1,0 +1,97 @@
+{
+ "escena": 1,
+ "nombre": "La excavadora",
+ "texto": "¿Por qué a las arañas se les enroscan las patas cuando mueren? Porque funcionan igual que una excavadora.",
+ "palabras": [
+  {
+   "palabra": "¿Por",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "qué",
+   "inicio": 0.32,
+   "fin": 0.4
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.427,
+   "fin": 0.453
+  },
+  {
+   "palabra": "las",
+   "inicio": 0.48,
+   "fin": 0.64
+  },
+  {
+   "palabra": "arañas",
+   "inicio": 0.72,
+   "fin": 1.12
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.2,
+   "fin": 1.28
+  },
+  {
+   "palabra": "les",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "enroscan",
+   "inicio": 1.52,
+   "fin": 2
+  },
+  {
+   "palabra": "las",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "patas",
+   "inicio": 2.32,
+   "fin": 2.64
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 2.68,
+   "fin": 2.88
+  },
+  {
+   "palabra": "mueren?",
+   "inicio": 2.96,
+   "fin": 3.68
+  },
+  {
+   "palabra": "Porque",
+   "inicio": 4,
+   "fin": 4.24
+  },
+  {
+   "palabra": "funcionan",
+   "inicio": 4.32,
+   "fin": 4.8
+  },
+  {
+   "palabra": "igual",
+   "inicio": 4.92,
+   "fin": 5.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.28,
+   "fin": 5.36
+  },
+  {
+   "palabra": "una",
+   "inicio": 5.44,
+   "fin": 5.6
+  },
+  {
+   "palabra": "excavadora.",
+   "inicio": 5.72,
+   "fin": 6.48
+  }
+ ]
+}

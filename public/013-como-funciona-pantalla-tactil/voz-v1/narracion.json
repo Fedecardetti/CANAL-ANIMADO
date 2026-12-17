@@ -1,0 +1,32 @@
+{
+ "episodio": "013-como-funciona-pantalla-tactil",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Circuito eléctrico",
+   "archivo": "escena-01.mp3",
+   "duracion": 6.530612
+  },
+  {
+   "escena": 2,
+   "nombre": "Óxido de indio y estaño",
+   "archivo": "escena-02.mp3",
+   "duracion": 11.546122
+  },
+  {
+   "escena": 3,
+   "nombre": "Coordenadas y la salchicha",
+   "archivo": "escena-03.mp3",
+   "duracion": 11.546122
+  },
+  {
+   "escena": 4,
+   "nombre": "Cierre + suscripción",
+   "archivo": "escena-04.mp3",
+   "duracion": 5.067755
+  }
+ ]
+}

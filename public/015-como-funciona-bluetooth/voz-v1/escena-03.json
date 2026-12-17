@@ -1,0 +1,142 @@
+{
+ "escena": 3,
+ "nombre": "Carriles ocupados",
+ "texto": "Solo tu celular y tus auriculares conocen el orden. Si un canal está lleno por el wifi, lo marcan ocupado y siguen saltando por los carriles libres.",
+ "palabras": [
+  {
+   "palabra": "Solo",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "tu",
+   "inicio": 0.32,
+   "fin": 0.4
+  },
+  {
+   "palabra": "celular",
+   "inicio": 0.48,
+   "fin": 0.96
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.04,
+   "fin": 1.08
+  },
+  {
+   "palabra": "tus",
+   "inicio": 1.12,
+   "fin": 1.28
+  },
+  {
+   "palabra": "auriculares",
+   "inicio": 1.36,
+   "fin": 2.08
+  },
+  {
+   "palabra": "conocen",
+   "inicio": 2.2,
+   "fin": 2.64
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.72,
+   "fin": 2.8
+  },
+  {
+   "palabra": "orden.",
+   "inicio": 2.96,
+   "fin": 3.6
+  },
+  {
+   "palabra": "Si",
+   "inicio": 3.68,
+   "fin": 3.76
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.84,
+   "fin": 3.92
+  },
+  {
+   "palabra": "canal",
+   "inicio": 4,
+   "fin": 4.16
+  },
+  {
+   "palabra": "está",
+   "inicio": 4.24,
+   "fin": 4.48
+  },
+  {
+   "palabra": "lleno",
+   "inicio": 4.56,
+   "fin": 4.88
+  },
+  {
+   "palabra": "por",
+   "inicio": 4.92,
+   "fin": 4.96
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.04,
+   "fin": 5.12
+  },
+  {
+   "palabra": "wifi,",
+   "inicio": 5.2,
+   "fin": 5.84
+  },
+  {
+   "palabra": "lo",
+   "inicio": 5.92,
+   "fin": 6
+  },
+  {
+   "palabra": "marcan",
+   "inicio": 6.08,
+   "fin": 6.4
+  },
+  {
+   "palabra": "ocupado",
+   "inicio": 6.56,
+   "fin": 7.12
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.2,
+   "fin": 7.28
+  },
+  {
+   "palabra": "siguen",
+   "inicio": 7.36,
+   "fin": 7.68
+  },
+  {
+   "palabra": "saltando",
+   "inicio": 7.84,
+   "fin": 8.24
+  },
+  {
+   "palabra": "por",
+   "inicio": 8.32,
+   "fin": 8.4
+  },
+  {
+   "palabra": "los",
+   "inicio": 8.48,
+   "fin": 8.64
+  },
+  {
+   "palabra": "carriles",
+   "inicio": 8.68,
+   "fin": 9.12
+  },
+  {
+   "palabra": "libres.",
+   "inicio": 9.2,
+   "fin": 10.24
+  }
+ ]
+}

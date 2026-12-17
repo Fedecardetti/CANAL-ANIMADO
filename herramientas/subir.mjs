@@ -60,12 +60,12 @@ const posicionales = [];
 const opciones = {};
 const args = process.argv.slice(2);
 for (let i = 0; i < args.length; i++) {
-  if (args[i] === '--programar' || args[i] === '--visibilidad') opciones[args[i].slice(2)] = args[++i];
+  if (args[i] === '--programar' || args[i] === '--visibilidad' || args[i] === '--reprogramar-id' || args[i] === '--actualizar-descripciones') opciones[args[i].slice(2)] = args[++i];
   else if (args[i].startsWith('--')) opciones[args[i].slice(2)] = true;
   else posicionales.push(args[i]);
 }
 for (const k of Object.keys(opciones)) {
-  if (!['autorizar', 'verificar', 'simular', 'programar', 'repetir', 'actualizar', 'visibilidad', 'comentar', 'portada'].includes(k)) salir(`Opción desconocida: --${k}`);
+  if (!['autorizar', 'verificar', 'agenda', 'detalle', 'metricas', 'reprogramar-id', 'actualizar-descripciones', 'simular', 'programar', 'repetir', 'actualizar', 'visibilidad', 'comentar', 'portada'].includes(k)) salir(`Opción desconocida: --${k}`);
 }
 if (opciones.programar === undefined && 'programar' in opciones) salir('Falta la fecha: --programar "AAAA-MM-DD HH:MM"');
 const VISIBILIDADES = {privado: 'private', 'no-listado': 'unlisted'};
@@ -776,6 +776,144 @@ if (opciones.verificar) {
   const canal = await canalDe(await token());
   if (canal?.id !== CANAL_ID) salir(`La autorización guardada es de otro canal (${canal?.nombre ?? 'sin canal'}). Corre: node subir.mjs --autorizar`);
   console.log(`Autorización vigente: canal "${canal.nombre}" (${canal.id}). No se subió nada.`);
+  process.exit(0);
+}
+if (opciones.metricas) {
+  // Reporte completo de solo lectura del canal: suscriptores, vistas totales y estadísticas de TODOS los videos.
+  const canal = await canalDe(await token());
+  if (canal?.id !== CANAL_ID) salir(`La autorización guardada es de otro canal (${canal?.nombre ?? 'sin canal'}).`);
+  const ch = await api('GET', `${API}/channels?part=snippet,statistics,contentDetails&mine=true`);
+  const item = ch.items?.[0];
+  const st = item?.statistics ?? {};
+  const uploads = item?.contentDetails?.relatedPlaylists?.uploads;
+  const ids = [];
+  let pageToken = '';
+  do {
+    const pl = await api('GET', `${API}/playlistItems?part=contentDetails&playlistId=${uploads}&maxResults=50${pageToken ? `&pageToken=${pageToken}` : ''}`);
+    for (const it of pl.items ?? []) ids.push(it.contentDetails.videoId);
+    pageToken = pl.nextPageToken ?? '';
+  } while (pageToken && ids.length < 250);
+  const videos = [];
+  for (let i = 0; i < ids.length; i += 50) {
+    const chunk = ids.slice(i, i + 50).join(',');
+    const res = await api('GET', `${API}/videos?part=snippet,status,contentDetails,statistics&id=${chunk}`);
+    videos.push(...(res.items ?? []));
+  }
+  const parseDur = (iso = '') => {
+    const m = iso.match(/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/);
+    return m ? Number(m[1] || 0) * 3600 + Number(m[2] || 0) * 60 + Number(m[3] || 0) : 0;
+  };
+  const salida = {
+    fecha: new Date().toISOString(),
+    canal: {
+      nombre: item?.snippet?.title,
+      suscriptores: Number(st.subscriberCount || 0),
+      vistasTotales: Number(st.viewCount || 0),
+      videosPublicos: Number(st.videoCount || 0),
+    },
+    videos: videos.map((v) => ({
+      id: v.id,
+      titulo: v.snippet?.title ?? '',
+      privacidad: v.status?.privacyStatus ?? '',
+      publicado: v.snippet?.publishedAt ?? '',
+      programado: v.status?.publishAt ?? null,
+      duracionSeg: parseDur(v.contentDetails?.duration),
+      vistas: Number(v.statistics?.viewCount || 0),
+      likes: Number(v.statistics?.likeCount || 0),
+      comentarios: Number(v.statistics?.commentCount || 0),
+      descLen: (v.snippet?.description ?? '').length,
+      tieneHashtagCanal: /#Curiosolote/i.test(v.snippet?.description ?? ''),
+    })),
+  };
+  console.log(JSON.stringify(salida, null, 2));
+  process.exit(0);
+}
+if (opciones.agenda) {
+  // Lista todos los videos Privados/Programados del canal (solo lectura) para revisar la grilla sin duplicar horarios.
+  const canal = await canalDe(await token());
+  if (canal?.id !== CANAL_ID) salir(`La autorización guardada es de otro canal (${canal?.nombre ?? 'sin canal'}). Corre: node subir.mjs --autorizar`);
+  const ch = await api('GET', `${API}/channels?part=contentDetails&mine=true`);
+  const uploads = ch.items?.[0]?.contentDetails?.relatedPlaylists?.uploads;
+  const ids = [];
+  let pageToken = '';
+  do {
+    const pl = await api('GET', `${API}/playlistItems?part=contentDetails&playlistId=${uploads}&maxResults=50${pageToken ? `&pageToken=${pageToken}` : ''}`);
+    for (const it of pl.items ?? []) ids.push(it.contentDetails.videoId);
+    pageToken = pl.nextPageToken ?? '';
+  } while (pageToken && ids.length < 200);
+  const videos = [];
+  for (let i = 0; i < ids.length; i += 50) {
+    const chunk = ids.slice(i, i + 50).join(',');
+    const res = await api('GET', `${API}/videos?part=snippet,status,contentDetails&id=${chunk}`);
+    for (const v of res.items ?? []) {
+      if (v.status?.privacyStatus === 'private') videos.push(v);
+    }
+  }
+  videos.sort((a, b) => (a.status?.publishAt ?? '9999').localeCompare(b.status?.publishAt ?? '9999'));
+  console.log(`Agenda privada/programada de ${canal.nombre} (${videos.length} videos):\n`);
+  for (const v of videos) {
+    const pa = v.status?.publishAt;
+    const f = pa ? new Date(pa) : null;
+    const local = f
+      ? `${f.getFullYear()}-${String(f.getMonth() + 1).padStart(2, '0')}-${String(f.getDate()).padStart(2, '0')} ${String(f.getHours()).padStart(2, '0')}:${String(f.getMinutes()).padStart(2, '0')}`
+      : 'SIN FECHA       ';
+    console.log(`${local} | ${v.id} | ${(v.contentDetails?.duration ?? '?').padEnd(8)} | ${v.snippet?.title}`);
+    if (opciones.detalle) {
+      const desc = (v.snippet?.description ?? '').replace(/\r?\n/g, ' ⏎ ');
+      console.log(`    DESC (${(v.snippet?.description ?? '').length}c): ${desc}`);
+    }
+  }
+  process.exit(0);
+}
+if (opciones['reprogramar-id']) {
+  const vid = opciones['reprogramar-id'];
+  if (!opciones.programar) salir('Falta --programar "AAAA-MM-DD HH:MM".');
+  const fechaDestino = leerFecha(opciones.programar);
+  const canal = await canalDe(await token());
+  if (canal?.id !== CANAL_ID) salir(`La autorización guardada es de otro canal (${canal?.nombre ?? 'sin canal'}).`);
+  const info = await api('GET', `${API}/videos?part=snippet,status&id=${encodeURIComponent(vid)}`);
+  const v = info.items?.[0];
+  if (!v) salir(`No se encontró el video ${vid}.`);
+  if (v.snippet?.channelId !== CANAL_ID) salir(`El video ${vid} no pertenece a Curiosolote.`);
+  const estado = v.status ?? {};
+  if (estado.privacyStatus !== 'private') salir(`El video ${vid} no está Privado (${estado.privacyStatus}); no se reprograma.`);
+  const status = {
+    privacyStatus: 'private',
+    publishAt: fechaDestino.toISOString(),
+    embeddable: estado.embeddable ?? true,
+    license: estado.license ?? 'youtube',
+    publicStatsViewable: estado.publicStatsViewable ?? true,
+    selfDeclaredMadeForKids: estado.selfDeclaredMadeForKids ?? false,
+    containsSyntheticMedia: estado.containsSyntheticMedia ?? true,
+  };
+  await api('PUT', `${API}/videos?part=status`, {json: {id: vid, status}});
+  console.log(`OK ${vid} ("${v.snippet?.title}") -> ${fechaDestino.toLocaleString('es', {dateStyle: 'full', timeStyle: 'short'})}`);
+  process.exit(0);
+}
+if (opciones['actualizar-descripciones']) {
+  const lote = JSON.parse(readFileSync(opciones['actualizar-descripciones'], 'utf8'));
+  const canal = await canalDe(await token());
+  if (canal?.id !== CANAL_ID) salir(`La autorización guardada es de otro canal (${canal?.nombre ?? 'sin canal'}).`);
+  for (const item of lote) {
+    const info = await api('GET', `${API}/videos?part=snippet&id=${encodeURIComponent(item.id)}`);
+    const v = info.items?.[0];
+    if (!v) {
+      console.error(`NO ENCONTRADO: ${item.id}`);
+      continue;
+    }
+    if (v.snippet?.channelId !== CANAL_ID) salir(`El video ${item.id} no pertenece a Curiosolote.`);
+    const actual = v.snippet;
+    const snippet = {
+      title: actual.title,
+      description: item.descripcion,
+      tags: actual.tags ?? [],
+      categoryId: actual.categoryId ?? CATEGORIA,
+      defaultLanguage: actual.defaultLanguage ?? IDIOMA,
+      defaultAudioLanguage: actual.defaultAudioLanguage ?? IDIOMA,
+    };
+    await api('PUT', `${API}/videos?part=snippet`, {json: {id: item.id, snippet}});
+    console.log(`OK ${item.id} (${(actual.description ?? '').length}c -> ${item.descripcion.length}c) | ${actual.title}`);
+  }
   process.exit(0);
 }
 

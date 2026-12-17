@@ -1,0 +1,32 @@
+{
+  "short": {
+    "videoId": "-B-T5n13dPc",
+    "enlace": "https://youtu.be/-B-T5n13dPc",
+    "studio": "https://studio.youtube.com/video/-B-T5n13dPc/edit",
+    "subido": "2026-12-10T02:56:40.290Z",
+    "archivo": "episodios/014-cancelacion-de-ruido/exportado/014-cancelacion-de-ruido-short-v1.mp4",
+    "titulo": "Cómo tus auriculares fabrican silencio",
+    "privacidad": "private",
+    "programado": "2026-12-11T22:00:00Z",
+    "portada": "no corresponde",
+    "subtitulos": "listos",
+    "listas": [],
+    "programaciones": [
+      {
+        "fecha": "2026-12-10T03:28:01.842Z",
+        "antes": null,
+        "despues": "2026-12-12T02:00:00Z"
+      },
+      {
+        "fecha": "2026-12-10T03:33:15.684Z",
+        "antes": "2026-12-12T02:00:00Z",
+        "despues": "2026-12-12T01:00:00Z"
+      },
+      {
+        "fecha": "2026-12-10T22:22:52.709Z",
+        "antes": "2026-12-12T01:00:00Z",
+        "despues": "2026-12-11T22:00:00Z"
+      }
+    ]
+  }
+}

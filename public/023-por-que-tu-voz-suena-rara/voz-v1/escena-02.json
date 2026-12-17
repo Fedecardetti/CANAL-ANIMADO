@@ -1,0 +1,137 @@
+{
+ "escena": 2,
+ "nombre": "Aire vs. huesos del cráneo",
+ "texto": "Cuando hablas, te oyes por dos caminos: el aire de afuera y la vibración de los huesos de tu cráneo, que hace tu voz más grave.",
+ "palabras": [
+  {
+   "palabra": "Cuando",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "hablas,",
+   "inicio": 0.4,
+   "fin": 0.88
+  },
+  {
+   "palabra": "te",
+   "inicio": 0.96,
+   "fin": 1.04
+  },
+  {
+   "palabra": "oyes",
+   "inicio": 1.12,
+   "fin": 1.44
+  },
+  {
+   "palabra": "por",
+   "inicio": 1.56,
+   "fin": 1.68
+  },
+  {
+   "palabra": "dos",
+   "inicio": 1.8,
+   "fin": 1.92
+  },
+  {
+   "palabra": "caminos:",
+   "inicio": 1.96,
+   "fin": 2.84
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.88,
+   "fin": 2.96
+  },
+  {
+   "palabra": "aire",
+   "inicio": 3.04,
+   "fin": 3.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.28,
+   "fin": 3.32
+  },
+  {
+   "palabra": "afuera",
+   "inicio": 3.36,
+   "fin": 4
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.08,
+   "fin": 4.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.16,
+   "fin": 4.24
+  },
+  {
+   "palabra": "vibración",
+   "inicio": 4.28,
+   "fin": 4.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.84,
+   "fin": 4.88
+  },
+  {
+   "palabra": "los",
+   "inicio": 4.96,
+   "fin": 5.04
+  },
+  {
+   "palabra": "huesos",
+   "inicio": 5.12,
+   "fin": 5.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.52,
+   "fin": 5.6
+  },
+  {
+   "palabra": "tu",
+   "inicio": 5.64,
+   "fin": 5.68
+  },
+  {
+   "palabra": "cráneo,",
+   "inicio": 5.76,
+   "fin": 6.36
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.4,
+   "fin": 6.48
+  },
+  {
+   "palabra": "hace",
+   "inicio": 6.56,
+   "fin": 6.72
+  },
+  {
+   "palabra": "tu",
+   "inicio": 6.8,
+   "fin": 6.88
+  },
+  {
+   "palabra": "voz",
+   "inicio": 6.96,
+   "fin": 7.28
+  },
+  {
+   "palabra": "más",
+   "inicio": 7.36,
+   "fin": 7.52
+  },
+  {
+   "palabra": "grave.",
+   "inicio": 7.6,
+   "fin": 8.56
+  }
+ ]
+}

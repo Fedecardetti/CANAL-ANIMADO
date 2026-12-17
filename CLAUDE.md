@@ -31,14 +31,16 @@ Decidida el 2026-12-03 (ver `ESTADO.md`). Todo video nuevo la sigue salvo que el
 - **Narración:** voz sintética (ElevenLabs, plan Starter) en **español neutro
   latinoamericano**, tuteando al espectador; nada de voseo ni modismos de un solo país.
   El guion es la fuente del texto que se convierte en voz.
-- **Formato:** videos largos de 6 a 10 minutos (1920×1080), apuntando a 8 minutos o más
-  cuando el tema lo permite (desde 8 minutos YouTube deja poner anuncios en medio del video),
-  más Shorts (1080×1920) recortados o adaptados de cada video largo.
+- **Formato:** videos largos de **8 a 10 minutos** (1920×1080; desde 8 minutos YouTube habilita anuncios intermedios; meta operativa: **1 largo por semana** para construir las 4.000 horas de monetización), más Shorts (1080×1920, **32–38 s en bucle limpio sin `"Suscríbete"` hablado ni tarjeta fija**) conectados al largo del mismo tema mediante **"Video relacionado"** en Studio. **Prioridad temática validada (2026-12-16):** **Cuerpo humano y Física extrema con "tú" adentro** (promedio 2.569 vistas en Shorts y 2,3× más vistas en largos frente a astronomía/tecnología abstracta).
 - **Estilo visual:** mezcla de tres recursos:
   - **Ilustración plana** como base: formas simples, colores planos, luces suaves
     (como la prueba `000`).
   - **Personaje recurrente: Ajo**, un ajolote científico con lupa que presenta, pregunta y
-    reacciona. Vive en `src/comun/ajo/` y es el mismo en todos los videos.
+    reacciona. Vive en `src/comun/ajo/` y es el mismo en todos los videos. **Regla permanente
+    de actuación (2026-12-10):** Ajo no se queda quieto en una esquina; debe participar
+    activamente en cada acción o situación que mencione la narración (subirse a la excavadora,
+    manejar los camiones, cortar con el cuchillo, afeitarse con la cuchilla, etc.), cambiando
+    de utilería, vestuario y acción conforme cambia cada tramo del guion.
   - **Paleta del canal** (aprobada 2026-12-03, en `src/comun/paleta.ts`): Noche `#0b0d17`,
     Índigo `#2b3160`, Ámbar `#f4c430`, Turquesa `#2a9d8f`, Coral `#e63946`, Violeta
     `#7b61ff`, Crema `#fff4d2`; Ajo: rosa `#f6a5c0`, branquias `#e05a8f`. Fondos oscuros
@@ -165,6 +167,7 @@ Todos se ejecutan en PowerShell desde la carpeta del proyecto (`C:\Users\pablo\c
 | Verificar la clave de ElevenLabs | `cd herramientas; npx -y @elevenlabs/cli@latest onboard check --env-path .env` |
 | Autorizar la subida a YouTube (una vez; configuración en `herramientas/subir-youtube.md`) | `cd herramientas; node subir.mjs --autorizar` |
 | Comprobar que la autorización de YouTube siga vigente (no sube nada) | `cd herramientas; node subir.mjs --verificar` |
+| Ver la agenda real de videos Privados/Programados en YouTube (solo lectura; usar antes de programar) | `cd herramientas; node subir.mjs --agenda` |
 | Ver qué piezas de un episodio hay para subir | `cd herramientas; node subir.mjs 001-slug v1` |
 | Revisar una subida sin conectarse | `cd herramientas; node subir.mjs 001-slug v1 video --simular` |
 | **Subir a YouTube** un video aprobado (**como Privado**; solo cuando el usuario lo pide) | `cd herramientas; node subir.mjs 001-slug v1 video` (o `short-01`…) |
@@ -174,6 +177,10 @@ Todos se ejecutan en PowerShell desde la carpeta del proyecto (`C:\Users\pablo\c
 | Subir o cambiar la portada de un video largo **ya subido** (la toma de `subida-v<N>.json`; solo cuando el usuario lo pide) | `cd herramientas; node subir.mjs 001-slug v1 video --portada` |
 | Pasar un video subido a No listado o Privado (nunca a Público; solo cuando el usuario lo pide) | `cd herramientas; node subir.mjs 001-slug v1 short-01 --visibilidad no-listado` |
 | Publicar desde el canal el `comentario` de la pieza (**es público**; solo cuando el usuario lo pide; fijarlo es a mano en Studio) | `cd herramientas; node subir.mjs 001-slug v2 short-01 --comentar` |
+| Autorizar la subida de Shorts a TikTok (una vez; guía en `herramientas/subir-tiktok.md`) | `cd herramientas; node subir-tiktok.mjs --autorizar` |
+| Comprobar que la autorización de TikTok siga vigente (no sube nada) | `cd herramientas; node subir-tiktok.mjs --verificar` |
+| Ver qué Shorts hay para TikTok o simular una subida (muestra el texto listo para pegar) | `cd herramientas; node subir-tiktok.mjs 009-slug v1 [short --simular]` |
+| **Enviar un Short aprobado a Borradores (Inbox) de TikTok** (no publica; solo cuando el usuario lo pide) | `cd herramientas; node subir-tiktok.mjs 009-slug v1 short` |
 
 Notas:
 - La vista previa se recarga sola al guardar cambios en `src/`. Se cierra con `Ctrl+C`
@@ -272,6 +279,11 @@ Adaptaciones obligatorias:
   cambiar los textos, subir/reemplazar la portada (videos largos), pasarlo a No listado o Privado y publicar el comentario del canal, siempre a pedido del
   usuario y después de mostrarle la simulación; nunca lo hace público. Ojo: `--visibilidad privado` cancela una
   publicación programada.
+- **TikTok (subida de Shorts):** la credencial y la autorización de `herramientas/subir-tiktok.mjs` van en
+  `herramientas/credenciales-tiktok/` (en `.gitignore`). Nunca leer ni mostrar esos archivos ni pedir su
+  contenido en el chat; los crea el usuario (`herramientas/subir-tiktok.md`). El programa solo envía Shorts
+  aprobados (en solo lectura) a la bandeja de Borradores/Inbox (`video.upload`), nunca publica solo, y muestra el
+  texto listo para pegar en la app.
 - **Descripción de los Shorts:** corta. El dato en una o dos frases, la pregunta del final, la fuente nombrada sin
   enlace (en los Shorts los enlaces no se pueden tocar; los enlaces completos quedan en el guion) y los hashtags
   de la regla del canal: de 3 a 5, sin tildes, `#Ciencia` primero y `#Curiosolote` al final (sección 5 de

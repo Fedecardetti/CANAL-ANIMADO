@@ -1,0 +1,112 @@
+{
+ "escena": 1,
+ "nombre": "Circuito eléctrico",
+ "texto": "El dedo con el que tocas esta pantalla te convierte en parte de un circuito eléctrico. ¿Por qué un guante no?",
+ "palabras": [
+  {
+   "palabra": "El",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "dedo",
+   "inicio": 0.24,
+   "fin": 0.4
+  },
+  {
+   "palabra": "con",
+   "inicio": 0.48,
+   "fin": 0.56
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.6,
+   "fin": 0.64
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "tocas",
+   "inicio": 0.88,
+   "fin": 1.2
+  },
+  {
+   "palabra": "esta",
+   "inicio": 1.28,
+   "fin": 1.44
+  },
+  {
+   "palabra": "pantalla",
+   "inicio": 1.52,
+   "fin": 2.08
+  },
+  {
+   "palabra": "te",
+   "inicio": 2.16,
+   "fin": 2.32
+  },
+  {
+   "palabra": "convierte",
+   "inicio": 2.4,
+   "fin": 2.8
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.88,
+   "fin": 2.96
+  },
+  {
+   "palabra": "parte",
+   "inicio": 3.04,
+   "fin": 3.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.36,
+   "fin": 3.44
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.48,
+   "fin": 3.52
+  },
+  {
+   "palabra": "circuito",
+   "inicio": 3.6,
+   "fin": 4.08
+  },
+  {
+   "palabra": "eléctrico.",
+   "inicio": 4.16,
+   "fin": 4.72
+  },
+  {
+   "palabra": "¿Por",
+   "inicio": 5.2,
+   "fin": 5.36
+  },
+  {
+   "palabra": "qué",
+   "inicio": 5.44,
+   "fin": 5.52
+  },
+  {
+   "palabra": "un",
+   "inicio": 5.6,
+   "fin": 5.68
+  },
+  {
+   "palabra": "guante",
+   "inicio": 5.72,
+   "fin": 6
+  },
+  {
+   "palabra": "no?",
+   "inicio": 6.08,
+   "fin": 6.48
+  }
+ ]
+}

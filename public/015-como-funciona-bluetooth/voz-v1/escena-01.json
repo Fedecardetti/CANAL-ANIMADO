@@ -1,0 +1,117 @@
+{
+ "escena": 1,
+ "nombre": "La banda llena",
+ "texto": "Tu Bluetooth viaja en la misma frecuencia que el wifi y el microondas. Con tanta gente cerca, ¿por qué nunca se cruza?",
+ "palabras": [
+  {
+   "palabra": "Tu",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "Bluetooth",
+   "inicio": 0.4,
+   "fin": 0.64
+  },
+  {
+   "palabra": "viaja",
+   "inicio": 0.72,
+   "fin": 1.04
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.08,
+   "fin": 1.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.2,
+   "fin": 1.28
+  },
+  {
+   "palabra": "misma",
+   "inicio": 1.36,
+   "fin": 1.6
+  },
+  {
+   "palabra": "frecuencia",
+   "inicio": 1.68,
+   "fin": 2.16
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.24,
+   "fin": 2.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.36,
+   "fin": 2.4
+  },
+  {
+   "palabra": "wifi",
+   "inicio": 2.48,
+   "fin": 2.96
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.04,
+   "fin": 3.12
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.16,
+   "fin": 3.2
+  },
+  {
+   "palabra": "microondas.",
+   "inicio": 3.28,
+   "fin": 4.24
+  },
+  {
+   "palabra": "Con",
+   "inicio": 4.48,
+   "fin": 4.64
+  },
+  {
+   "palabra": "tanta",
+   "inicio": 4.72,
+   "fin": 4.96
+  },
+  {
+   "palabra": "gente",
+   "inicio": 5.04,
+   "fin": 5.28
+  },
+  {
+   "palabra": "cerca,",
+   "inicio": 5.44,
+   "fin": 6.16
+  },
+  {
+   "palabra": "¿por",
+   "inicio": 6.213,
+   "fin": 6.32
+  },
+  {
+   "palabra": "qué",
+   "inicio": 6.4,
+   "fin": 6.48
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 6.56,
+   "fin": 6.8
+  },
+  {
+   "palabra": "se",
+   "inicio": 6.88,
+   "fin": 6.96
+  },
+  {
+   "palabra": "cruza?",
+   "inicio": 7.04,
+   "fin": 7.6
+  }
+ ]
+}

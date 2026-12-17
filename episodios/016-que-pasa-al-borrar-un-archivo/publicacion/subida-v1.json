@@ -1,0 +1,14 @@
+{
+  "_comentario": "Textos de subida para el Short 016 v1 (Cuando borras un archivo, ¿desaparece?). Borrador: no subir ni publicar sin aprobación del usuario.",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/016-que-pasa-al-borrar-un-archivo-short-v1.mp4",
+      "titulo": "Cuando borras un archivo, ¿desaparece?",
+      "descripcion": "Cuando borras una foto, tu equipo primero solo tacha su ficha en el índice y marca el espacio como libre. En discos clásicos queda intacta hasta que otro archivo la tapa; en celulares y SSD modernos, el aviso TRIM limpia ese bloque en segundo plano. ¿Qué objeto cotidiano quieres que Ajo abra por dentro? Cuéntaselo a Ajo.\nFuentes: NIST y Kingston Technology.\n\n#Ciencia #ComoFunciona #Tecnologia #Informatica #Curiosolote",
+      "comentario": "¿Qué objeto cotidiano quieres que Ajo abra por dentro? Ajo lee todas las respuestas.",
+      "subtitulos": "subtitulos/016-que-pasa-al-borrar-un-archivo-short-v1.srt",
+      "listas": []
+    }
+  }
+}

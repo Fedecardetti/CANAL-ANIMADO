@@ -1,0 +1,67 @@
+1
+00:00:00,200 --> 00:00:03,000
+Cuando borras una foto y vacías la papelera,
+
+2
+00:00:03,040 --> 00:00:05,240
+el sistema casi nunca borra los datos
+
+3
+00:00:05,320 --> 00:00:06,040
+al instante.
+
+4
+00:00:06,520 --> 00:00:07,720
+¿Qué hace entonces?
+
+5
+00:00:08,033 --> 00:00:09,473
+Tu almacenamiento funciona
+
+6
+00:00:09,593 --> 00:00:12,233
+como una biblioteca con un índice.
+
+7
+00:00:12,273 --> 00:00:13,753
+Al tocar borrar,
+
+8
+00:00:13,793 --> 00:00:15,553
+el sistema solo tacha la ficha
+
+9
+00:00:15,633 --> 00:00:17,713
+del índice y marca ese estante
+
+10
+00:00:17,833 --> 00:00:20,113
+como libre para escribir encima.
+
+11
+00:00:20,367 --> 00:00:23,007
+En discos clásicos la foto queda intacta
+
+12
+00:00:23,087 --> 00:00:25,287
+hasta que otro archivo la tapa.
+
+13
+00:00:25,327 --> 00:00:27,287
+En celulares y discos modernos,
+
+14
+00:00:27,327 --> 00:00:29,567
+un aviso llamado TRIM limpia esos
+
+15
+00:00:29,647 --> 00:00:32,527
+bloques en segundo plano poco después.
+
+16
+00:00:32,767 --> 00:00:35,007
+Suscríbete y dime en comentarios qué
+
+17
+00:00:35,087 --> 00:00:37,887
+objeto quieres que Ajo abra por dentro.
