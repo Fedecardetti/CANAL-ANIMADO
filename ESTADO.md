@@ -1643,7 +1643,7 @@ de música 750 · música completa del 001 6.089 · narración 002 v1 (otro asis
       - **Dom 20-dic 15:00 AR:** `025 Short 01` (*Por qué tu cuerpo elige dejar cicatriz*): https://youtu.be/fHXsZImKHCk · Studio: https://studio.youtube.com/video/fHXsZImKHCk/edit
       - **Lun 21-dic 15:00 AR:** `025 Short 02` (*El superpoder que perdiste al crecer*): https://youtu.be/PvGN_c4DJFs · Studio: https://studio.youtube.com/video/PvGN_c4DJFs/edit
       - **Mar 22-dic 19:00 AR:** `025 Short 03` (*El GPS químico que reconstruye una pata*): https://youtu.be/2mycu99JCO8 · Studio: https://studio.youtube.com/video/2mycu99JCO8/edit
-      - **Reacomodados sin choques:** `019` → Jue 24-dic 15:00 · `020` → Jue 24-dic 19:00 · `021` → Vie 25-dic 15:00.
+      - **Reacomodados sin choques (dejando 24 y 25-dic libres):** `019` → Lun 28-dic 15:00 · `020` → Lun 28-dic 19:00 · `021` → Mar 29-dic 15:00.
       - **Registro:** `episodios/025-por-que-ajo-regenera-su-cuerpo/publicacion/subidas-v1.json`.
 - **Pendiente (no implementado aún):**
   - En YouTube Studio (a mano, la API no lo permite): configurar **Pantalla final** en el largo `025` (`hrsKfaQiQW0`, enlazando `002 · ¿Qué pasa en tu cuerpo en un segundo?` + botón de suscripción) y enlazar **"Video relacionado"** en los 3 Shorts puente (`fHXsZImKHCk`, `PvGN_c4DJFs`, `2mycu99JCO8`) apuntando al largo `025` (`hrsKfaQiQW0`).
