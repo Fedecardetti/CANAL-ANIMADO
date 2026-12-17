@@ -1,0 +1,47 @@
+1
+00:00:00,200 --> 00:00:02,440
+En las películas alguien cae en lava
+
+2
+00:00:02,480 --> 00:00:04,280
+y se hunde despacio.
+
+3
+00:00:04,320 --> 00:00:06,680
+En la vida real eso es imposible:
+
+4
+00:00:06,760 --> 00:00:09,800
+rebotarías encima como sobre cemento espeso.
+
+5
+00:00:10,133 --> 00:00:12,773
+La lava es roca derretida tres veces
+
+6
+00:00:12,853 --> 00:00:15,333
+más densa que tu cuerpo y más de cien
+
+7
+00:00:15,453 --> 00:00:17,773
+mil veces más espesa que el agua.
+
+8
+00:00:17,813 --> 00:00:20,213
+Literalmente flotarías.
+
+9
+00:00:20,433 --> 00:00:23,793
+El verdadero problema son sus mil cien grados:
+
+10
+00:00:23,873 --> 00:00:26,033
+el agua al tocarla se vuelve vapor
+
+11
+00:00:26,113 --> 00:00:29,033
+al instante y te empujaría hacia arriba.
+
+12
+00:00:29,073 --> 00:00:30,033
+Por eso...

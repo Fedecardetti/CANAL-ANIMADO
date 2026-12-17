@@ -1,0 +1,127 @@
+{
+ "escena": 1,
+ "nombre": "Gancho con giro de peso",
+ "texto": "Tener un esqueleto de acero suena invencible, hasta que intentas dar el primer paso. El acero pesa cuatro veces más que el hueso real.",
+ "palabras": [
+  {
+   "palabra": "Tener",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.36,
+   "fin": 0.4
+  },
+  {
+   "palabra": "esqueleto",
+   "inicio": 0.48,
+   "fin": 0.96
+  },
+  {
+   "palabra": "de",
+   "inicio": 1,
+   "fin": 1.04
+  },
+  {
+   "palabra": "acero",
+   "inicio": 1.12,
+   "fin": 1.52
+  },
+  {
+   "palabra": "suena",
+   "inicio": 1.6,
+   "fin": 1.84
+  },
+  {
+   "palabra": "invencible,",
+   "inicio": 1.96,
+   "fin": 3.12
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 3.2,
+   "fin": 3.52
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.6,
+   "fin": 3.68
+  },
+  {
+   "palabra": "intentas",
+   "inicio": 3.88,
+   "fin": 4.24
+  },
+  {
+   "palabra": "dar",
+   "inicio": 4.32,
+   "fin": 4.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.48,
+   "fin": 4.56
+  },
+  {
+   "palabra": "primer",
+   "inicio": 4.72,
+   "fin": 4.88
+  },
+  {
+   "palabra": "paso.",
+   "inicio": 4.96,
+   "fin": 5.6
+  },
+  {
+   "palabra": "El",
+   "inicio": 5.92,
+   "fin": 6
+  },
+  {
+   "palabra": "acero",
+   "inicio": 6.08,
+   "fin": 6.4
+  },
+  {
+   "palabra": "pesa",
+   "inicio": 6.52,
+   "fin": 6.8
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 6.88,
+   "fin": 7.2
+  },
+  {
+   "palabra": "veces",
+   "inicio": 7.28,
+   "fin": 7.68
+  },
+  {
+   "palabra": "más",
+   "inicio": 7.76,
+   "fin": 7.92
+  },
+  {
+   "palabra": "que",
+   "inicio": 8,
+   "fin": 8.08
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.12,
+   "fin": 8.16
+  },
+  {
+   "palabra": "hueso",
+   "inicio": 8.24,
+   "fin": 8.56
+  },
+  {
+   "palabra": "real.",
+   "inicio": 8.64,
+   "fin": 9.2
+  }
+ ]
+}

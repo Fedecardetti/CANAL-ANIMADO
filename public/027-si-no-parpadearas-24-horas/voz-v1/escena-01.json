@@ -1,0 +1,122 @@
+{
+ "escena": 1,
+ "nombre": "Gancho con reto en vivo",
+ "texto": "Intenta no parpadear mientras dura este video. A los diez segundos ya empezó a romperse la capa de lágrimas que protege tus ojos.",
+ "palabras": [
+  {
+   "palabra": "Intenta",
+   "inicio": 0,
+   "fin": 0.56
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.64,
+   "fin": 0.8
+  },
+  {
+   "palabra": "parpadear",
+   "inicio": 0.88,
+   "fin": 1.36
+  },
+  {
+   "palabra": "mientras",
+   "inicio": 1.44,
+   "fin": 1.84
+  },
+  {
+   "palabra": "dura",
+   "inicio": 1.88,
+   "fin": 2.08
+  },
+  {
+   "palabra": "este",
+   "inicio": 2.2,
+   "fin": 2.32
+  },
+  {
+   "palabra": "video.",
+   "inicio": 2.4,
+   "fin": 3.04
+  },
+  {
+   "palabra": "A",
+   "inicio": 3.28,
+   "fin": 3.36
+  },
+  {
+   "palabra": "los",
+   "inicio": 3.44,
+   "fin": 3.52
+  },
+  {
+   "palabra": "diez",
+   "inicio": 3.6,
+   "fin": 3.8
+  },
+  {
+   "palabra": "segundos",
+   "inicio": 3.84,
+   "fin": 4.4
+  },
+  {
+   "palabra": "ya",
+   "inicio": 4.56,
+   "fin": 4.64
+  },
+  {
+   "palabra": "empezó",
+   "inicio": 4.72,
+   "fin": 5.04
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.08,
+   "fin": 5.12
+  },
+  {
+   "palabra": "romperse",
+   "inicio": 5.24,
+   "fin": 5.68
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.72,
+   "fin": 5.76
+  },
+  {
+   "palabra": "capa",
+   "inicio": 5.84,
+   "fin": 6.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.16,
+   "fin": 6.2
+  },
+  {
+   "palabra": "lágrimas",
+   "inicio": 6.24,
+   "fin": 6.72
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.8,
+   "fin": 6.88
+  },
+  {
+   "palabra": "protege",
+   "inicio": 7,
+   "fin": 7.36
+  },
+  {
+   "palabra": "tus",
+   "inicio": 7.44,
+   "fin": 7.6
+  },
+  {
+   "palabra": "ojos.",
+   "inicio": 7.68,
+   "fin": 8.16
+  }
+ ]
+}

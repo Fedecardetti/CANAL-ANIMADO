@@ -1,0 +1,127 @@
+{
+ "escena": 1,
+ "nombre": "Gancho",
+ "texto": "En las películas alguien cae en lava y se hunde despacio. En la vida real eso es imposible: rebotarías encima como sobre cemento espeso.",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "las",
+   "inicio": 0.24,
+   "fin": 0.32
+  },
+  {
+   "palabra": "películas",
+   "inicio": 0.4,
+   "fin": 0.96
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 1.04,
+   "fin": 1.44
+  },
+  {
+   "palabra": "cae",
+   "inicio": 1.6,
+   "fin": 1.76
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.8,
+   "fin": 1.84
+  },
+  {
+   "palabra": "lava",
+   "inicio": 1.92,
+   "fin": 2.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.28,
+   "fin": 2.32
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.4,
+   "fin": 2.48
+  },
+  {
+   "palabra": "hunde",
+   "inicio": 2.56,
+   "fin": 2.88
+  },
+  {
+   "palabra": "despacio.",
+   "inicio": 3.04,
+   "fin": 4.08
+  },
+  {
+   "palabra": "En",
+   "inicio": 4.12,
+   "fin": 4.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.24,
+   "fin": 4.28
+  },
+  {
+   "palabra": "vida",
+   "inicio": 4.32,
+   "fin": 4.56
+  },
+  {
+   "palabra": "real",
+   "inicio": 4.64,
+   "fin": 4.96
+  },
+  {
+   "palabra": "eso",
+   "inicio": 5.04,
+   "fin": 5.28
+  },
+  {
+   "palabra": "es",
+   "inicio": 5.36,
+   "fin": 5.44
+  },
+  {
+   "palabra": "imposible:",
+   "inicio": 5.52,
+   "fin": 6.48
+  },
+  {
+   "palabra": "rebotarías",
+   "inicio": 6.56,
+   "fin": 7.2
+  },
+  {
+   "palabra": "encima",
+   "inicio": 7.36,
+   "fin": 7.76
+  },
+  {
+   "palabra": "como",
+   "inicio": 7.88,
+   "fin": 8
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 8.04,
+   "fin": 8.24
+  },
+  {
+   "palabra": "cemento",
+   "inicio": 8.32,
+   "fin": 8.8
+  },
+  {
+   "palabra": "espeso.",
+   "inicio": 8.92,
+   "fin": 9.6
+  }
+ ]
+}

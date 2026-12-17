@@ -1,0 +1,26 @@
+{
+ "episodio": "028-si-tus-huesos-fueran-de-acero",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Gancho con giro de peso",
+   "archivo": "escena-01.mp3",
+   "duracion": 9.247347
+  },
+  {
+   "escena": 2,
+   "nombre": "El problema oculto: la médula",
+   "archivo": "escena-02.mp3",
+   "duracion": 10.187755
+  },
+  {
+   "escena": 3,
+   "nombre": "Fábrica de sangre y bucle",
+   "archivo": "escena-03.mp3",
+   "duracion": 10.44898
+  }
+ ]
+}

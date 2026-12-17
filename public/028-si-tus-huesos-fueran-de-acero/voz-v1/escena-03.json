@@ -1,0 +1,127 @@
+{
+ "escena": 3,
+ "nombre": "Fábrica de sangre y bucle",
+ "texto": "Guardan la médula ósea, la fábrica que produce dos millones de glóbulos rojos cada segundo. Con huesos de acero te quedarías sin sangre. Aunque...",
+ "palabras": [
+  {
+   "palabra": "Guardan",
+   "inicio": 0,
+   "fin": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.48,
+   "fin": 0.56
+  },
+  {
+   "palabra": "médula",
+   "inicio": 0.68,
+   "fin": 0.96
+  },
+  {
+   "palabra": "ósea,",
+   "inicio": 1.04,
+   "fin": 1.76
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.84,
+   "fin": 1.92
+  },
+  {
+   "palabra": "fábrica",
+   "inicio": 2,
+   "fin": 2.4
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.48,
+   "fin": 2.56
+  },
+  {
+   "palabra": "produce",
+   "inicio": 2.84,
+   "fin": 3.12
+  },
+  {
+   "palabra": "dos",
+   "inicio": 3.24,
+   "fin": 3.36
+  },
+  {
+   "palabra": "millones",
+   "inicio": 3.44,
+   "fin": 3.92
+  },
+  {
+   "palabra": "de",
+   "inicio": 4,
+   "fin": 4.08
+  },
+  {
+   "palabra": "glóbulos",
+   "inicio": 4.16,
+   "fin": 4.56
+  },
+  {
+   "palabra": "rojos",
+   "inicio": 4.64,
+   "fin": 5.12
+  },
+  {
+   "palabra": "cada",
+   "inicio": 5.2,
+   "fin": 5.44
+  },
+  {
+   "palabra": "segundo.",
+   "inicio": 5.52,
+   "fin": 6.4
+  },
+  {
+   "palabra": "Con",
+   "inicio": 6.48,
+   "fin": 6.56
+  },
+  {
+   "palabra": "huesos",
+   "inicio": 6.64,
+   "fin": 7.04
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.08,
+   "fin": 7.12
+  },
+  {
+   "palabra": "acero",
+   "inicio": 7.2,
+   "fin": 7.6
+  },
+  {
+   "palabra": "te",
+   "inicio": 7.68,
+   "fin": 7.76
+  },
+  {
+   "palabra": "quedarías",
+   "inicio": 7.84,
+   "fin": 8.32
+  },
+  {
+   "palabra": "sin",
+   "inicio": 8.4,
+   "fin": 8.48
+  },
+  {
+   "palabra": "sangre.",
+   "inicio": 8.56,
+   "fin": 9.52
+  },
+  {
+   "palabra": "Aunque...",
+   "inicio": 9.56,
+   "fin": 10.4
+  }
+ ]
+}

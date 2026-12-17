@@ -1,0 +1,26 @@
+{
+ "episodio": "029-si-la-gravedad-se-duplicara-un-minuto",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Gancho cronometrado",
+   "archivo": "escena-01.mp3",
+   "duracion": 9.325714
+  },
+  {
+   "escena": 2,
+   "nombre": "Salto y corazón en rayos X",
+   "archivo": "escena-02.mp3",
+   "duracion": 11.650612
+  },
+  {
+   "escena": 3,
+   "nombre": "Desmayo, alivio y bucle",
+   "archivo": "escena-03.mp3",
+   "duracion": 9.560816
+  }
+ ]
+}

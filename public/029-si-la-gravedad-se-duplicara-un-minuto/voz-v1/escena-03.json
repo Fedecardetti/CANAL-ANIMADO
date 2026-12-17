@@ -1,0 +1,127 @@
+{
+ "escena": 3,
+ "nombre": "Desmayo, alivio y bucle",
+ "texto": "Tu corazón debe bombear el doble de fuerte para llevarla al cerebro, o podrías desmayarte antes de terminar el minuto. Así se siente el...",
+ "palabras": [
+  {
+   "palabra": "Tu",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "corazón",
+   "inicio": 0.24,
+   "fin": 0.64
+  },
+  {
+   "palabra": "debe",
+   "inicio": 0.72,
+   "fin": 0.88
+  },
+  {
+   "palabra": "bombear",
+   "inicio": 1.04,
+   "fin": 1.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.36,
+   "fin": 1.52
+  },
+  {
+   "palabra": "doble",
+   "inicio": 1.56,
+   "fin": 1.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.92,
+   "fin": 2
+  },
+  {
+   "palabra": "fuerte",
+   "inicio": 2.08,
+   "fin": 2.48
+  },
+  {
+   "palabra": "para",
+   "inicio": 2.6,
+   "fin": 2.72
+  },
+  {
+   "palabra": "llevarla",
+   "inicio": 2.8,
+   "fin": 3.16
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.2,
+   "fin": 3.28
+  },
+  {
+   "palabra": "cerebro,",
+   "inicio": 3.36,
+   "fin": 4.12
+  },
+  {
+   "palabra": "o",
+   "inicio": 4.16,
+   "fin": 4.32
+  },
+  {
+   "palabra": "podrías",
+   "inicio": 4.4,
+   "fin": 4.8
+  },
+  {
+   "palabra": "desmayarte",
+   "inicio": 4.92,
+   "fin": 5.6
+  },
+  {
+   "palabra": "antes",
+   "inicio": 5.76,
+   "fin": 6
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.08,
+   "fin": 6.16
+  },
+  {
+   "palabra": "terminar",
+   "inicio": 6.24,
+   "fin": 6.64
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.72,
+   "fin": 6.8
+  },
+  {
+   "palabra": "minuto.",
+   "inicio": 6.92,
+   "fin": 7.96
+  },
+  {
+   "palabra": "Así",
+   "inicio": 8,
+   "fin": 8.32
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.4,
+   "fin": 8.48
+  },
+  {
+   "palabra": "siente",
+   "inicio": 8.56,
+   "fin": 8.96
+  },
+  {
+   "palabra": "el...",
+   "inicio": 9.04,
+   "fin": 9.6
+  }
+ ]
+}

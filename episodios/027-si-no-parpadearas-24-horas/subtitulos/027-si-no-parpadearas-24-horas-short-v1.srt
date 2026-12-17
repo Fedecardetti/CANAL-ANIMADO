@@ -1,0 +1,47 @@
+1
+00:00:00,200 --> 00:00:03,240
+Intenta no parpadear mientras dura este video.
+
+2
+00:00:03,480 --> 00:00:05,880
+A los diez segundos ya empezó a romperse
+
+3
+00:00:05,920 --> 00:00:08,360
+la capa de lágrimas que protege tus ojos.
+
+4
+00:00:08,700 --> 00:00:11,300
+Como tu córnea no tiene vasos sanguíneos,
+
+5
+00:00:11,340 --> 00:00:14,580
+respira oxígeno disuelto en esas lágrimas.
+
+6
+00:00:14,620 --> 00:00:16,340
+Sin parpadear se seca,
+
+7
+00:00:16,380 --> 00:00:19,180
+entra menos oxígeno y ves borroso.
+
+8
+00:00:19,433 --> 00:00:21,673
+En veinticuatro horas la superficie se
+
+9
+00:00:21,793 --> 00:00:23,193
+lastimaría de verdad,
+
+10
+00:00:23,273 --> 00:00:25,393
+pero tu cerebro te salva antes:
+
+11
+00:00:25,433 --> 00:00:28,513
+dispara el parpadeo automático por fuerza.
+
+12
+00:00:28,553 --> 00:00:29,833
+Si aguantaste...

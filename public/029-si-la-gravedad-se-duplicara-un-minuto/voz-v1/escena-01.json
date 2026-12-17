@@ -1,0 +1,127 @@
+{
+ "escena": 1,
+ "nombre": "Gancho cronometrado",
+ "texto": "Segundo uno al doble de gravedad: de golpe cargas a otra persona idéntica a ti sobre los hombros. Hasta levantar un brazo te cuesta.",
+ "palabras": [
+  {
+   "palabra": "Segundo",
+   "inicio": 0,
+   "fin": 0.48
+  },
+  {
+   "palabra": "uno",
+   "inicio": 0.64,
+   "fin": 0.8
+  },
+  {
+   "palabra": "al",
+   "inicio": 1.04,
+   "fin": 1.2
+  },
+  {
+   "palabra": "doble",
+   "inicio": 1.24,
+   "fin": 1.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.56,
+   "fin": 1.6
+  },
+  {
+   "palabra": "gravedad:",
+   "inicio": 1.68,
+   "fin": 2.72
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.76,
+   "fin": 2.8
+  },
+  {
+   "palabra": "golpe",
+   "inicio": 2.88,
+   "fin": 3.2
+  },
+  {
+   "palabra": "cargas",
+   "inicio": 3.36,
+   "fin": 3.68
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.76,
+   "fin": 3.8
+  },
+  {
+   "palabra": "otra",
+   "inicio": 3.84,
+   "fin": 4.08
+  },
+  {
+   "palabra": "persona",
+   "inicio": 4.32,
+   "fin": 4.56
+  },
+  {
+   "palabra": "idéntica",
+   "inicio": 4.68,
+   "fin": 5.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.28,
+   "fin": 5.36
+  },
+  {
+   "palabra": "ti",
+   "inicio": 5.44,
+   "fin": 5.52
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 5.56,
+   "fin": 5.76
+  },
+  {
+   "palabra": "los",
+   "inicio": 5.84,
+   "fin": 5.92
+  },
+  {
+   "palabra": "hombros.",
+   "inicio": 6,
+   "fin": 6.8
+  },
+  {
+   "palabra": "Hasta",
+   "inicio": 6.84,
+   "fin": 7.12
+  },
+  {
+   "palabra": "levantar",
+   "inicio": 7.32,
+   "fin": 7.6
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.68,
+   "fin": 7.76
+  },
+  {
+   "palabra": "brazo",
+   "inicio": 7.8,
+   "fin": 8.16
+  },
+  {
+   "palabra": "te",
+   "inicio": 8.24,
+   "fin": 8.32
+  },
+  {
+   "palabra": "cuesta.",
+   "inicio": 8.4,
+   "fin": 9.28
+  }
+ ]
+}

@@ -50,11 +50,17 @@ Decidida el 2026-12-03 (ver `ESTADO.md`). Todo video nuevo la sigue salvo que el
        son proporcionalmente más largos y articulados (hombro/codo/mano, cadera/rodilla/pie) para
        que las acciones y rayos X en sus extremidades se vean claros y vistosos sin deformar el
        personaje.
-    3. **Contenido visual dinámico (cero planos estáticos largos):** ninguna escena puede quedar
-       quieta en un solo plano fijo. Usar **cámara dinámica** (zooms intencionados a la acción,
-       paneos suaves, cambios de encuadre/sub-planos cada **3–5 segundos**), movimiento continuo
-       del entorno (partículas, flujos, piezas entrando y transformándose) y transiciones con
-       energía acordes a cada palabra clave de la narración.
+    3. **Contenido visual dinámico con cortes de plano reales (cero Ajo estacionado al medio):**
+       **Prohibido dejar a Ajo quieto en el centro de la pantalla mientras solo cambian tarjetas o
+       cajas de datos encima.** En Shorts (y bloques de largos), dividir cada video en **4–5 planos
+       independientes** con **cortes secos cada 4–6 segundos** (referente aprobado por el usuario:
+       `026/v1/Planos.tsx`): cada plano tiene su propio escenario/encuadre (plano abierto de acción,
+       primer plano extremo, pantalla partida 50/50, corte anatómico o túnel a pantalla completa,
+       balanza/máquina interactiva). Ajo **recorre todo el encuadre** (cae en arco, rebota con
+       *squash & stretch*, gira, sale catapultado, se achica dentro de un vaso sanguíneo o túnel
+       óseo, o se acerca a cámara), con líneas de velocidad, partículas e **infografía/tipografía
+       cinética integrada en la escena** en vez de cajas rectangulares flotantes arriba. Usar
+       `CamaraShort` + `PistaSfx` (`public/comun/efectos/`) en cada corte e impacto.
   - **Paleta del canal y fondos temáticos** (actualizada 2026-12-17): acentos base en `src/comun/paleta.ts`
     (Ámbar `#f4c430`, Turquesa `#2a9d8f`, Coral `#e63946`, Violeta `#7b61ff`, Crema `#fff4d2`; Ajo: rosa
     `#f6a5c0`, branquias `#e05a8f`). **Regla permanente de fondos (2026-12-17):** no repetir siempre el

@@ -1,0 +1,122 @@
+{
+ "escena": 3,
+ "nombre": "Reflejo automático y bucle",
+ "texto": "En veinticuatro horas la superficie se lastimaría de verdad, pero tu cerebro te salva antes: dispara el parpadeo automático por fuerza. Si aguantaste...",
+ "palabras": [
+  {
+   "palabra": "En",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "veinticuatro",
+   "inicio": 0.2,
+   "fin": 0.8
+  },
+  {
+   "palabra": "horas",
+   "inicio": 0.88,
+   "fin": 1.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "superficie",
+   "inicio": 1.6,
+   "fin": 2.08
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.16,
+   "fin": 2.24
+  },
+  {
+   "palabra": "lastimaría",
+   "inicio": 2.36,
+   "fin": 2.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.96,
+   "fin": 3.04
+  },
+  {
+   "palabra": "verdad,",
+   "inicio": 3.12,
+   "fin": 3.76
+  },
+  {
+   "palabra": "pero",
+   "inicio": 3.84,
+   "fin": 3.96
+  },
+  {
+   "palabra": "tu",
+   "inicio": 4,
+   "fin": 4.08
+  },
+  {
+   "palabra": "cerebro",
+   "inicio": 4.16,
+   "fin": 4.56
+  },
+  {
+   "palabra": "te",
+   "inicio": 4.64,
+   "fin": 4.8
+  },
+  {
+   "palabra": "salva",
+   "inicio": 4.92,
+   "fin": 5.12
+  },
+  {
+   "palabra": "antes:",
+   "inicio": 5.2,
+   "fin": 5.96
+  },
+  {
+   "palabra": "dispara",
+   "inicio": 6,
+   "fin": 6.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.48,
+   "fin": 6.56
+  },
+  {
+   "palabra": "parpadeo",
+   "inicio": 6.64,
+   "fin": 7.08
+  },
+  {
+   "palabra": "automático",
+   "inicio": 7.12,
+   "fin": 7.84
+  },
+  {
+   "palabra": "por",
+   "inicio": 7.96,
+   "fin": 8.08
+  },
+  {
+   "palabra": "fuerza.",
+   "inicio": 8.12,
+   "fin": 9.08
+  },
+  {
+   "palabra": "Si",
+   "inicio": 9.12,
+   "fin": 9.2
+  },
+  {
+   "palabra": "aguantaste...",
+   "inicio": 9.28,
+   "fin": 10.4
+  }
+ ]
+}

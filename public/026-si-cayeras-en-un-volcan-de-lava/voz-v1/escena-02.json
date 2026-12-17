@@ -1,0 +1,132 @@
+{
+ "escena": 2,
+ "nombre": "Física de la densidad",
+ "texto": "La lava es roca derretida tres veces más densa que tu cuerpo y más de cien mil veces más espesa que el agua. Literalmente flotarías.",
+ "palabras": [
+  {
+   "palabra": "La",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "lava",
+   "inicio": 0.2,
+   "fin": 0.56
+  },
+  {
+   "palabra": "es",
+   "inicio": 0.64,
+   "fin": 0.8
+  },
+  {
+   "palabra": "roca",
+   "inicio": 0.88,
+   "fin": 1.2
+  },
+  {
+   "palabra": "derretida",
+   "inicio": 1.28,
+   "fin": 1.84
+  },
+  {
+   "palabra": "tres",
+   "inicio": 1.92,
+   "fin": 2.16
+  },
+  {
+   "palabra": "veces",
+   "inicio": 2.24,
+   "fin": 2.64
+  },
+  {
+   "palabra": "más",
+   "inicio": 2.72,
+   "fin": 2.96
+  },
+  {
+   "palabra": "densa",
+   "inicio": 3.08,
+   "fin": 3.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.36,
+   "fin": 3.44
+  },
+  {
+   "palabra": "tu",
+   "inicio": 3.52,
+   "fin": 3.6
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 3.64,
+   "fin": 4.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.32,
+   "fin": 4.4
+  },
+  {
+   "palabra": "más",
+   "inicio": 4.48,
+   "fin": 4.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.72,
+   "fin": 4.8
+  },
+  {
+   "palabra": "cien",
+   "inicio": 4.88,
+   "fin": 5.2
+  },
+  {
+   "palabra": "mil",
+   "inicio": 5.32,
+   "fin": 5.44
+  },
+  {
+   "palabra": "veces",
+   "inicio": 5.52,
+   "fin": 5.92
+  },
+  {
+   "palabra": "más",
+   "inicio": 6,
+   "fin": 6.16
+  },
+  {
+   "palabra": "espesa",
+   "inicio": 6.24,
+   "fin": 6.72
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.76,
+   "fin": 6.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.88,
+   "fin": 6.96
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 7.04,
+   "fin": 7.64
+  },
+  {
+   "palabra": "Literalmente",
+   "inicio": 7.68,
+   "fin": 8.64
+  },
+  {
+   "palabra": "flotarías.",
+   "inicio": 8.72,
+   "fin": 10.08
+  }
+ ]
+}

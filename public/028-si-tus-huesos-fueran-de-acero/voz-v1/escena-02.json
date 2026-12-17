@@ -1,0 +1,127 @@
+{
+ "escena": 2,
+ "nombre": "El problema oculto: la médula",
+ "texto": "Cargarías más de treinta kilos extra sin ganar fuerza en los músculos. Pero el golpe mortal está adentro: tus huesos no son palos macizos.",
+ "palabras": [
+  {
+   "palabra": "Cargarías",
+   "inicio": 0,
+   "fin": 0.56
+  },
+  {
+   "palabra": "más",
+   "inicio": 0.64,
+   "fin": 0.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.92,
+   "fin": 1.04
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 1.12,
+   "fin": 1.44
+  },
+  {
+   "palabra": "kilos",
+   "inicio": 1.52,
+   "fin": 1.84
+  },
+  {
+   "palabra": "extra",
+   "inicio": 1.92,
+   "fin": 2.32
+  },
+  {
+   "palabra": "sin",
+   "inicio": 2.4,
+   "fin": 2.56
+  },
+  {
+   "palabra": "ganar",
+   "inicio": 2.64,
+   "fin": 2.88
+  },
+  {
+   "palabra": "fuerza",
+   "inicio": 2.96,
+   "fin": 3.28
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.32,
+   "fin": 3.36
+  },
+  {
+   "palabra": "los",
+   "inicio": 3.44,
+   "fin": 3.52
+  },
+  {
+   "palabra": "músculos.",
+   "inicio": 3.6,
+   "fin": 4.667
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 4.693,
+   "fin": 4.88
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.96,
+   "fin": 5.04
+  },
+  {
+   "palabra": "golpe",
+   "inicio": 5.08,
+   "fin": 5.36
+  },
+  {
+   "palabra": "mortal",
+   "inicio": 5.44,
+   "fin": 5.92
+  },
+  {
+   "palabra": "está",
+   "inicio": 6,
+   "fin": 6.32
+  },
+  {
+   "palabra": "adentro:",
+   "inicio": 6.44,
+   "fin": 7.32
+  },
+  {
+   "palabra": "tus",
+   "inicio": 7.36,
+   "fin": 7.52
+  },
+  {
+   "palabra": "huesos",
+   "inicio": 7.6,
+   "fin": 8.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.24,
+   "fin": 8.4
+  },
+  {
+   "palabra": "son",
+   "inicio": 8.48,
+   "fin": 8.72
+  },
+  {
+   "palabra": "palos",
+   "inicio": 8.84,
+   "fin": 9.04
+  },
+  {
+   "palabra": "macizos.",
+   "inicio": 9.12,
+   "fin": 10.24
+  }
+ ]
+}

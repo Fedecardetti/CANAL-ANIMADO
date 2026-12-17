@@ -1,0 +1,122 @@
+{
+ "escena": 2,
+ "nombre": "Oxígeno y visión borrosa",
+ "texto": "Como tu córnea no tiene vasos sanguíneos, respira oxígeno disuelto en esas lágrimas. Sin parpadear se seca, entra menos oxígeno y ves borroso.",
+ "palabras": [
+  {
+   "palabra": "Como",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "tu",
+   "inicio": 0.24,
+   "fin": 0.4
+  },
+  {
+   "palabra": "córnea",
+   "inicio": 0.44,
+   "fin": 0.8
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.88,
+   "fin": 1.04
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 1.08,
+   "fin": 1.36
+  },
+  {
+   "palabra": "vasos",
+   "inicio": 1.48,
+   "fin": 1.68
+  },
+  {
+   "palabra": "sanguíneos,",
+   "inicio": 1.72,
+   "fin": 2.6
+  },
+  {
+   "palabra": "respira",
+   "inicio": 2.64,
+   "fin": 3.08
+  },
+  {
+   "palabra": "oxígeno",
+   "inicio": 3.12,
+   "fin": 3.64
+  },
+  {
+   "palabra": "disuelto",
+   "inicio": 3.68,
+   "fin": 4.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.32,
+   "fin": 4.4
+  },
+  {
+   "palabra": "esas",
+   "inicio": 4.48,
+   "fin": 4.72
+  },
+  {
+   "palabra": "lágrimas.",
+   "inicio": 4.8,
+   "fin": 5.88
+  },
+  {
+   "palabra": "Sin",
+   "inicio": 5.92,
+   "fin": 6.08
+  },
+  {
+   "palabra": "parpadear",
+   "inicio": 6.2,
+   "fin": 6.72
+  },
+  {
+   "palabra": "se",
+   "inicio": 6.8,
+   "fin": 6.96
+  },
+  {
+   "palabra": "seca,",
+   "inicio": 7.08,
+   "fin": 7.64
+  },
+  {
+   "palabra": "entra",
+   "inicio": 7.68,
+   "fin": 8
+  },
+  {
+   "palabra": "menos",
+   "inicio": 8.12,
+   "fin": 8.32
+  },
+  {
+   "palabra": "oxígeno",
+   "inicio": 8.44,
+   "fin": 9.04
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.12,
+   "fin": 9.2
+  },
+  {
+   "palabra": "ves",
+   "inicio": 9.32,
+   "fin": 9.44
+  },
+  {
+   "palabra": "borroso.",
+   "inicio": 9.52,
+   "fin": 10.48
+  }
+ ]
+}

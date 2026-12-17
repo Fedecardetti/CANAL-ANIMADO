@@ -1,0 +1,14 @@
+{
+  "_comentario": "Textos de subida para el Short 027 v1 (¿Qué pasaría si no parpadearas 24 horas?). Borrador.",
+  "piezas": {
+    "short": {
+      "tipo": "short",
+      "archivo": "exportado/027-si-no-parpadearas-24-horas-short-v1.mp4",
+      "titulo": "¿Qué pasaría si no parpadearas 24 horas? (Reto en vivo)",
+      "descripcion": "Intenta llegar al final de este video sin parpadear: a los diez segundos la película de lágrimas empieza a secarse, y como tu córnea no tiene vasos sanguíneos, necesita esas lágrimas para respirar oxígeno. ¿Hasta qué segundo aguantaste?\nFuentes: American Academy of Ophthalmology y NIH.\n\n#Ciencia #CuerpoHumano #Biologia #QuePasariaSi #Curiosolote",
+      "comentario": "¿Llegaste al final del video sin parpadear o perdiste antes del segundo 15? Pon tu marca en los comentarios.",
+      "subtitulos": "subtitulos/027-si-no-parpadearas-24-horas-short-v1.srt",
+      "listas": []
+    }
+  }
+}

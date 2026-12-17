@@ -33,19 +33,31 @@ Ajo **nunca** es un sticker estático con un sombrero al costado de una diaposit
    - Elegir o agregar una acción con movimiento articular continuo (escalar peldaños, nadar con brazadas, jalar una palanca/caja fuerte, remar, saltar en el aire, mezclar matraces, pegar cinta, plantar, aplaudir).
    - Toda utilería va sujeta a las coordenadas reales de su mano articulada (`mIzq` / `mDer`) — nunca flotando desconectada.
 
-## Paso 3 · Regla de dinamismo (máximo 3–5 segundos sin cambio visual)
+## Paso 3 · Regla de dinamismo real (4–5 planos independientes por Short; cero Ajo estacionado)
 
-Desglosar **cada escena** en una tabla de sub-planos antes de programar:
+**PROHIBIDO** dejar un solo fondo fijo con Ajo quieto en el centro (`x=280, y=680`) mientras solo cambian tarjetas rectangulares arriba. Referente aprobado por el usuario: `src/episodios/026-si-cayeras-en-un-volcan-de-lava/v1/Planos.tsx`.
 
-| Tramo (s) | Palabra clave (`cue`) | Acción física de Ajo | Movimiento de cámara (`CamaraDinamica`) | Cambio visual en entorno |
+Cada Short de ~30 s debe dividirse en **4 a 5 componentes de plano independientes** (`Plano1…Plano5`) con **corte seco cada 4–6 segundos**, variando el encuadre y moviendo físicamente a Ajo por todo el lienzo (`AjoCinetico` con posición, rotación y *squash & stretch*):
+- **Plano abierto de acción / caída / impacto** (Ajo cruza el encuadre en arco parabólico, choca y rebota).
+- **Primer plano extremo (ECU) o metáfora física gigante** (ojo ocupando 70 % de pantalla, balanza gigante que lo catapulta, reloj/piso que se agrieta).
+- **Pantalla partida 50/50** comparando dos situaciones vivas al mismo tiempo (dos mini-Ajos viviendo realidades opuestas).
+- **Corte interior a pantalla completa** (viaje adentro del hueso, del ojo o del corazón, sin caja flotante encima).
+- **Clímax cinético + cortinilla orgánica de bucle** (`cuadro 0 === FIN - 1`).
+
+Desglosar **cada plano** antes de programar:
+
+| Plano (s) | Palabra clave (`cue`) | Encuadre / set propio | Trayectoria y física de Ajo (`AjoCinetico`) | Efecto / SFX |
 |---|---|---|---|---|
-| 0–4 s | *(gancho)* | Ej.: examina su brazo | Zoom 1.0 → 1.25 sobre objeto | Entra elemento principal con rebote |
-| 4–8 s | *(giro)* | Ej.: pierde pata / rayos X | Paneo + zoom 1.48 directo al brazo | Hueso → músculo → piel + partículas |
-| 8–12 s | *(remate)* | Ej.: reacciona / salta | Pull-out 1.0 mostrando contraste | Nuevo rótulo fuera de cámara |
+| P1 (0–5 s) | *(gancho)* | Ej.: acantilado en plano abierto | Cae desde izquierda en arco y se hunde | `whoosh` + `impacto` |
+| P2 (5–11 s) | *(giro)* | Ej.: primer plano a ras del suelo | Cae en picada, *squash & stretch* y pirueta | `resorte` + grietas |
+| P3 (11–17 s) | *(prueba)* | Ej.: balanza o corte anatómico | Sale catapultado / viaja por túnel interior | `metal` / `latido` |
+| P4 (17–23 s) | *(contraste)* | Ej.: pantalla partida 50/50 | Dos versiones de Ajo en acción simultánea | `whoosh` + `campana` |
+| P5 (23–31 s) | *(clímax + bucle)* | Ej.: explosión / reflejo / alivio | Sale disparado hacia cámara + cortinilla al P1 | `vapor` / `alarma` |
 
 ### Reglas técnicas de cámara y composición
-- **Rótulos fijos y subtítulos SIEMPRE van fuera de `<CamaraDinamica>`** para que ningún zoom los recorte por los bordes.
-- **En Shorts (`025`+):** 32–38 s reales, **bucle limpio (`cuadro 0 === FIN - 1`)**, **SIN `"Suscríbete"` hablado ni tarjeta fija de cierre**; título, texto en pantalla (0–2 s) y primera frase dicen 3 cosas distintas.
+- **Rótulos fijos, cronómetros y subtítulos SIEMPRE con margen seguro** (o fuera de `<CamaraShort>`) para que ningún zoom los recorte por los bordes.
+- **Tipografía cinética integrada** (números y palabras grandes con sombra dura dentro de la acción) en lugar de cajas oscuras repetitivas.
+- **En Shorts (`026`+):** 29–33 s reales, **bucle limpio (`cuadro 0 === FIN - 1`)**, **SIN `"Suscríbete"` hablado ni tarjeta fija de cierre**, **SIN píldora burocrática arriba**; título, gancho en pantalla (0–2 s) y primera frase dicen 3 cosas distintas.
 - **No tocar versiones aprobadas:** si necesitas una nueva pose/vestuario de Ajo, agrégala en `AjoArticulado.tsx` o en un archivo propio del episodio, sin modificar `src/comun/ajo/Ajo.tsx`.
 
 ## Paso 4 · Lista de control visual antes de exportar MP4
