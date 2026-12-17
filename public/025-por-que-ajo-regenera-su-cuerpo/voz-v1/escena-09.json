@@ -1,0 +1,477 @@
+{
+ "escena": 9,
+ "nombre": "El segundo freno: protegernos del cáncer",
+ "texto": "Y hay una segunda razón todavía más profunda, que te protege todos los días. Piensa qué hace exactamente un blastema: toma células adultas, borra su identidad y las hace multiplicarse a toda velocidad para crear tejido nuevo. ¿Te suena parecido a algo? La división celular sin control es justamente la definición del cáncer. Como los humanos somos de sangre caliente, vivimos muchas décadas y renovamos billones de células, la evolución instaló frenos moleculares muy estrictos contra los tumores. Cuando una célula adulta intenta comportarse como embrión, el cuerpo frena en seco y elige cicatrizar.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.04
+  },
+  {
+   "palabra": "hay",
+   "inicio": 0.08,
+   "fin": 0.24
+  },
+  {
+   "palabra": "una",
+   "inicio": 0.32,
+   "fin": 0.4
+  },
+  {
+   "palabra": "segunda",
+   "inicio": 0.48,
+   "fin": 0.88
+  },
+  {
+   "palabra": "razón",
+   "inicio": 0.96,
+   "fin": 1.36
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 1.48,
+   "fin": 2
+  },
+  {
+   "palabra": "más",
+   "inicio": 2.04,
+   "fin": 2.24
+  },
+  {
+   "palabra": "profunda,",
+   "inicio": 2.32,
+   "fin": 3.147
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.173,
+   "fin": 3.2
+  },
+  {
+   "palabra": "te",
+   "inicio": 3.28,
+   "fin": 3.36
+  },
+  {
+   "palabra": "protege",
+   "inicio": 3.48,
+   "fin": 4.08
+  },
+  {
+   "palabra": "todos",
+   "inicio": 4.28,
+   "fin": 4.48
+  },
+  {
+   "palabra": "los",
+   "inicio": 4.56,
+   "fin": 4.64
+  },
+  {
+   "palabra": "días.",
+   "inicio": 4.72,
+   "fin": 5.707
+  },
+  {
+   "palabra": "Piensa",
+   "inicio": 5.733,
+   "fin": 6.16
+  },
+  {
+   "palabra": "qué",
+   "inicio": 6.24,
+   "fin": 6.32
+  },
+  {
+   "palabra": "hace",
+   "inicio": 6.4,
+   "fin": 6.64
+  },
+  {
+   "palabra": "exactamente",
+   "inicio": 6.88,
+   "fin": 7.52
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.56,
+   "fin": 7.6
+  },
+  {
+   "palabra": "blastema:",
+   "inicio": 7.68,
+   "fin": 8.72
+  },
+  {
+   "palabra": "toma",
+   "inicio": 8.8,
+   "fin": 9.04
+  },
+  {
+   "palabra": "células",
+   "inicio": 9.12,
+   "fin": 9.52
+  },
+  {
+   "palabra": "adultas,",
+   "inicio": 9.72,
+   "fin": 10.44
+  },
+  {
+   "palabra": "borra",
+   "inicio": 10.48,
+   "fin": 10.72
+  },
+  {
+   "palabra": "su",
+   "inicio": 10.8,
+   "fin": 10.88
+  },
+  {
+   "palabra": "identidad",
+   "inicio": 11.04,
+   "fin": 11.68
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.72,
+   "fin": 11.76
+  },
+  {
+   "palabra": "las",
+   "inicio": 11.84,
+   "fin": 11.92
+  },
+  {
+   "palabra": "hace",
+   "inicio": 12,
+   "fin": 12.16
+  },
+  {
+   "palabra": "multiplicarse",
+   "inicio": 12.24,
+   "fin": 13.04
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.12,
+   "fin": 13.2
+  },
+  {
+   "palabra": "toda",
+   "inicio": 13.28,
+   "fin": 13.52
+  },
+  {
+   "palabra": "velocidad",
+   "inicio": 13.6,
+   "fin": 14.16
+  },
+  {
+   "palabra": "para",
+   "inicio": 14.24,
+   "fin": 14.4
+  },
+  {
+   "palabra": "crear",
+   "inicio": 14.48,
+   "fin": 14.8
+  },
+  {
+   "palabra": "tejido",
+   "inicio": 14.88,
+   "fin": 15.28
+  },
+  {
+   "palabra": "nuevo.",
+   "inicio": 15.32,
+   "fin": 16.107
+  },
+  {
+   "palabra": "¿Te",
+   "inicio": 16.133,
+   "fin": 16.24
+  },
+  {
+   "palabra": "suena",
+   "inicio": 16.32,
+   "fin": 16.64
+  },
+  {
+   "palabra": "parecido",
+   "inicio": 16.76,
+   "fin": 17.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.2,
+   "fin": 17.28
+  },
+  {
+   "palabra": "algo?",
+   "inicio": 17.72,
+   "fin": 18.2
+  },
+  {
+   "palabra": "La",
+   "inicio": 18.24,
+   "fin": 18.32
+  },
+  {
+   "palabra": "división",
+   "inicio": 18.4,
+   "fin": 18.8
+  },
+  {
+   "palabra": "celular",
+   "inicio": 18.88,
+   "fin": 19.28
+  },
+  {
+   "palabra": "sin",
+   "inicio": 19.4,
+   "fin": 19.52
+  },
+  {
+   "palabra": "control",
+   "inicio": 19.8,
+   "fin": 20.08
+  },
+  {
+   "palabra": "es",
+   "inicio": 20.16,
+   "fin": 20.32
+  },
+  {
+   "palabra": "justamente",
+   "inicio": 20.4,
+   "fin": 21.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.16,
+   "fin": 21.2
+  },
+  {
+   "palabra": "definición",
+   "inicio": 21.32,
+   "fin": 21.92
+  },
+  {
+   "palabra": "del",
+   "inicio": 22.04,
+   "fin": 22.16
+  },
+  {
+   "palabra": "cáncer.",
+   "inicio": 22.24,
+   "fin": 23.36
+  },
+  {
+   "palabra": "Como",
+   "inicio": 23.44,
+   "fin": 23.52
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.6,
+   "fin": 23.68
+  },
+  {
+   "palabra": "humanos",
+   "inicio": 23.84,
+   "fin": 24.08
+  },
+  {
+   "palabra": "somos",
+   "inicio": 24.2,
+   "fin": 24.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.48,
+   "fin": 24.56
+  },
+  {
+   "palabra": "sangre",
+   "inicio": 24.6,
+   "fin": 24.88
+  },
+  {
+   "palabra": "caliente,",
+   "inicio": 24.96,
+   "fin": 25.72
+  },
+  {
+   "palabra": "vivimos",
+   "inicio": 25.76,
+   "fin": 26.24
+  },
+  {
+   "palabra": "muchas",
+   "inicio": 26.32,
+   "fin": 26.72
+  },
+  {
+   "palabra": "décadas",
+   "inicio": 26.76,
+   "fin": 27.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.32,
+   "fin": 27.36
+  },
+  {
+   "palabra": "renovamos",
+   "inicio": 27.44,
+   "fin": 28.08
+  },
+  {
+   "palabra": "billones",
+   "inicio": 28.24,
+   "fin": 28.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.72,
+   "fin": 28.8
+  },
+  {
+   "palabra": "células,",
+   "inicio": 28.84,
+   "fin": 29.627
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.653,
+   "fin": 29.68
+  },
+  {
+   "palabra": "evolución",
+   "inicio": 29.76,
+   "fin": 30.24
+  },
+  {
+   "palabra": "instaló",
+   "inicio": 30.36,
+   "fin": 30.72
+  },
+  {
+   "palabra": "frenos",
+   "inicio": 30.8,
+   "fin": 31.12
+  },
+  {
+   "palabra": "moleculares",
+   "inicio": 31.16,
+   "fin": 31.92
+  },
+  {
+   "palabra": "muy",
+   "inicio": 31.96,
+   "fin": 32.08
+  },
+  {
+   "palabra": "estrictos",
+   "inicio": 32.16,
+   "fin": 32.72
+  },
+  {
+   "palabra": "contra",
+   "inicio": 32.8,
+   "fin": 33.04
+  },
+  {
+   "palabra": "los",
+   "inicio": 33.12,
+   "fin": 33.2
+  },
+  {
+   "palabra": "tumores.",
+   "inicio": 33.24,
+   "fin": 34.2
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 34.24,
+   "fin": 34.48
+  },
+  {
+   "palabra": "una",
+   "inicio": 34.56,
+   "fin": 34.72
+  },
+  {
+   "palabra": "célula",
+   "inicio": 34.8,
+   "fin": 35.12
+  },
+  {
+   "palabra": "adulta",
+   "inicio": 35.2,
+   "fin": 35.6
+  },
+  {
+   "palabra": "intenta",
+   "inicio": 35.72,
+   "fin": 36.08
+  },
+  {
+   "palabra": "comportarse",
+   "inicio": 36.16,
+   "fin": 36.8
+  },
+  {
+   "palabra": "como",
+   "inicio": 36.92,
+   "fin": 37.04
+  },
+  {
+   "palabra": "embrión,",
+   "inicio": 37.12,
+   "fin": 37.8
+  },
+  {
+   "palabra": "el",
+   "inicio": 37.84,
+   "fin": 38
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 38.08,
+   "fin": 38.4
+  },
+  {
+   "palabra": "frena",
+   "inicio": 38.48,
+   "fin": 38.8
+  },
+  {
+   "palabra": "en",
+   "inicio": 38.88,
+   "fin": 38.96
+  },
+  {
+   "palabra": "seco",
+   "inicio": 39.04,
+   "fin": 39.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.52,
+   "fin": 39.6
+  },
+  {
+   "palabra": "elige",
+   "inicio": 39.84,
+   "fin": 40.08
+  },
+  {
+   "palabra": "cicatrizar.",
+   "inicio": 40.12,
+   "fin": 41.44
+  }
+ ]
+}

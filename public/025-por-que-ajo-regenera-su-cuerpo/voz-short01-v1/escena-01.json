@@ -1,0 +1,132 @@
+{
+ "escena": 1,
+ "nombre": "Gancho",
+ "texto": "Cada cicatriz en tu piel es en realidad un freno de emergencia que te salvó la vida. Y explica por qué tú no te regeneras.",
+ "palabras": [
+  {
+   "palabra": "Cada",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "cicatriz",
+   "inicio": 0.32,
+   "fin": 0.8
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "tu",
+   "inicio": 1.04,
+   "fin": 1.12
+  },
+  {
+   "palabra": "piel",
+   "inicio": 1.32,
+   "fin": 1.52
+  },
+  {
+   "palabra": "es",
+   "inicio": 1.6,
+   "fin": 1.68
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.76,
+   "fin": 1.84
+  },
+  {
+   "palabra": "realidad",
+   "inicio": 1.92,
+   "fin": 2.4
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.52,
+   "fin": 2.64
+  },
+  {
+   "palabra": "freno",
+   "inicio": 2.72,
+   "fin": 2.96
+  },
+  {
+   "palabra": "de",
+   "inicio": 3,
+   "fin": 3.04
+  },
+  {
+   "palabra": "emergencia",
+   "inicio": 3.12,
+   "fin": 3.76
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.8,
+   "fin": 3.84
+  },
+  {
+   "palabra": "te",
+   "inicio": 3.92,
+   "fin": 4.08
+  },
+  {
+   "palabra": "salvó",
+   "inicio": 4.16,
+   "fin": 4.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.56,
+   "fin": 4.64
+  },
+  {
+   "palabra": "vida.",
+   "inicio": 4.72,
+   "fin": 5.52
+  },
+  {
+   "palabra": "Y",
+   "inicio": 5.56,
+   "fin": 5.6
+  },
+  {
+   "palabra": "explica",
+   "inicio": 5.76,
+   "fin": 6.16
+  },
+  {
+   "palabra": "por",
+   "inicio": 6.24,
+   "fin": 6.4
+  },
+  {
+   "palabra": "qué",
+   "inicio": 6.48,
+   "fin": 6.56
+  },
+  {
+   "palabra": "tú",
+   "inicio": 6.72,
+   "fin": 6.88
+  },
+  {
+   "palabra": "no",
+   "inicio": 7.04,
+   "fin": 7.12
+  },
+  {
+   "palabra": "te",
+   "inicio": 7.2,
+   "fin": 7.28
+  },
+  {
+   "palabra": "regeneras.",
+   "inicio": 7.36,
+   "fin": 8.16
+  }
+ ]
+}

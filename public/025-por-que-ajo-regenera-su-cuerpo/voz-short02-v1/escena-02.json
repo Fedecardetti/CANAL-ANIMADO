@@ -1,0 +1,172 @@
+{
+ "escena": 2,
+ "nombre": "Cómo ocurre",
+ "texto": "Si un niño pequeño pierde el extremo más allá de la uña y los médicos no lo cierran con puntos apretados, en pocas semanas reaparecen la piel, el hueso y la huella digital.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.24,
+   "fin": 0.32
+  },
+  {
+   "palabra": "niño",
+   "inicio": 0.4,
+   "fin": 0.56
+  },
+  {
+   "palabra": "pequeño",
+   "inicio": 0.64,
+   "fin": 1.2
+  },
+  {
+   "palabra": "pierde",
+   "inicio": 1.28,
+   "fin": 1.52
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.56,
+   "fin": 1.6
+  },
+  {
+   "palabra": "extremo",
+   "inicio": 1.72,
+   "fin": 2.24
+  },
+  {
+   "palabra": "más",
+   "inicio": 2.28,
+   "fin": 2.4
+  },
+  {
+   "palabra": "allá",
+   "inicio": 2.48,
+   "fin": 2.72
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.76,
+   "fin": 2.8
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.88,
+   "fin": 2.96
+  },
+  {
+   "palabra": "uña",
+   "inicio": 3.04,
+   "fin": 3.52
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.56,
+   "fin": 3.6
+  },
+  {
+   "palabra": "los",
+   "inicio": 3.68,
+   "fin": 3.76
+  },
+  {
+   "palabra": "médicos",
+   "inicio": 3.84,
+   "fin": 4.32
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.4,
+   "fin": 4.48
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.56,
+   "fin": 4.64
+  },
+  {
+   "palabra": "cierran",
+   "inicio": 4.72,
+   "fin": 5.12
+  },
+  {
+   "palabra": "con",
+   "inicio": 5.24,
+   "fin": 5.36
+  },
+  {
+   "palabra": "puntos",
+   "inicio": 5.4,
+   "fin": 5.68
+  },
+  {
+   "palabra": "apretados,",
+   "inicio": 5.76,
+   "fin": 6.68
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.72,
+   "fin": 6.88
+  },
+  {
+   "palabra": "pocas",
+   "inicio": 6.92,
+   "fin": 7.12
+  },
+  {
+   "palabra": "semanas",
+   "inicio": 7.2,
+   "fin": 7.76
+  },
+  {
+   "palabra": "reaparecen",
+   "inicio": 7.84,
+   "fin": 8.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.56,
+   "fin": 8.64
+  },
+  {
+   "palabra": "piel,",
+   "inicio": 8.92,
+   "fin": 9.24
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.28,
+   "fin": 9.36
+  },
+  {
+   "palabra": "hueso",
+   "inicio": 9.44,
+   "fin": 9.92
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.96,
+   "fin": 10
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.08,
+   "fin": 10.24
+  },
+  {
+   "palabra": "huella",
+   "inicio": 10.28,
+   "fin": 10.56
+  },
+  {
+   "palabra": "digital.",
+   "inicio": 11.12,
+   "fin": 11.76
+  }
+ ]
+}

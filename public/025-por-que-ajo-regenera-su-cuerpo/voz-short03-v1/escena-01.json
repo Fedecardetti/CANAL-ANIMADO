@@ -1,0 +1,147 @@
+{
+ "escena": 1,
+ "nombre": "Gancho",
+ "texto": "Si a un ajolote le falta solo la mano, ¿cómo sabe su brazo que no debe crecer otro codo? En dos mil veinticinco la ciencia encontró el mapa.",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.2,
+   "fin": 0.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.32,
+   "fin": 0.4
+  },
+  {
+   "palabra": "ajolote",
+   "inicio": 0.48,
+   "fin": 0.96
+  },
+  {
+   "palabra": "le",
+   "inicio": 1,
+   "fin": 1.04
+  },
+  {
+   "palabra": "falta",
+   "inicio": 1.12,
+   "fin": 1.52
+  },
+  {
+   "palabra": "solo",
+   "inicio": 1.56,
+   "fin": 1.84
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.88,
+   "fin": 1.92
+  },
+  {
+   "palabra": "mano,",
+   "inicio": 2,
+   "fin": 2.72
+  },
+  {
+   "palabra": "¿cómo",
+   "inicio": 2.747,
+   "fin": 2.96
+  },
+  {
+   "palabra": "sabe",
+   "inicio": 3.04,
+   "fin": 3.2
+  },
+  {
+   "palabra": "su",
+   "inicio": 3.28,
+   "fin": 3.36
+  },
+  {
+   "palabra": "brazo",
+   "inicio": 3.44,
+   "fin": 3.76
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.84,
+   "fin": 3.92
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.08,
+   "fin": 4.16
+  },
+  {
+   "palabra": "debe",
+   "inicio": 4.24,
+   "fin": 4.4
+  },
+  {
+   "palabra": "crecer",
+   "inicio": 4.48,
+   "fin": 4.8
+  },
+  {
+   "palabra": "otro",
+   "inicio": 4.88,
+   "fin": 5.04
+  },
+  {
+   "palabra": "codo?",
+   "inicio": 5.12,
+   "fin": 5.44
+  },
+  {
+   "palabra": "En",
+   "inicio": 6.08,
+   "fin": 6.16
+  },
+  {
+   "palabra": "dos",
+   "inicio": 6.24,
+   "fin": 6.32
+  },
+  {
+   "palabra": "mil",
+   "inicio": 6.4,
+   "fin": 6.48
+  },
+  {
+   "palabra": "veinticinco",
+   "inicio": 6.56,
+   "fin": 7.2
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.52,
+   "fin": 7.6
+  },
+  {
+   "palabra": "ciencia",
+   "inicio": 7.68,
+   "fin": 8.16
+  },
+  {
+   "palabra": "encontró",
+   "inicio": 8.24,
+   "fin": 8.72
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.76,
+   "fin": 8.8
+  },
+  {
+   "palabra": "mapa.",
+   "inicio": 8.88,
+   "fin": 9.44
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "escena": 1,
+ "nombre": "Gancho",
+ "texto": "Cuando eras un bebé, tu cuerpo todavía podía volver a hacer crecer la punta de un dedo. No es ciencia ficción: está documentado en hospitales.",
+ "palabras": [
+  {
+   "palabra": "Cuando",
+   "inicio": 0,
+   "fin": 0.32
+  },
+  {
+   "palabra": "eras",
+   "inicio": 0.44,
+   "fin": 0.56
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.64,
+   "fin": 0.72
+  },
+  {
+   "palabra": "bebé,",
+   "inicio": 0.8,
+   "fin": 1.36
+  },
+  {
+   "palabra": "tu",
+   "inicio": 1.44,
+   "fin": 1.52
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 1.6,
+   "fin": 1.92
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 2,
+   "fin": 2.48
+  },
+  {
+   "palabra": "podía",
+   "inicio": 2.56,
+   "fin": 2.8
+  },
+  {
+   "palabra": "volver",
+   "inicio": 2.88,
+   "fin": 3.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.2,
+   "fin": 3.28
+  },
+  {
+   "palabra": "hacer",
+   "inicio": 3.36,
+   "fin": 3.52
+  },
+  {
+   "palabra": "crecer",
+   "inicio": 3.6,
+   "fin": 3.92
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.04,
+   "fin": 4.16
+  },
+  {
+   "palabra": "punta",
+   "inicio": 4.267,
+   "fin": 4.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.56,
+   "fin": 4.64
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.72,
+   "fin": 4.8
+  },
+  {
+   "palabra": "dedo.",
+   "inicio": 4.88,
+   "fin": 5.68
+  },
+  {
+   "palabra": "No",
+   "inicio": 5.76,
+   "fin": 5.92
+  },
+  {
+   "palabra": "es",
+   "inicio": 6,
+   "fin": 6.08
+  },
+  {
+   "palabra": "ciencia",
+   "inicio": 6.12,
+   "fin": 6.4
+  },
+  {
+   "palabra": "ficción:",
+   "inicio": 6.48,
+   "fin": 7.2
+  },
+  {
+   "palabra": "está",
+   "inicio": 7.32,
+   "fin": 7.52
+  },
+  {
+   "palabra": "documentado",
+   "inicio": 7.8,
+   "fin": 8.24
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.28,
+   "fin": 8.32
+  },
+  {
+   "palabra": "hospitales.",
+   "inicio": 8.4,
+   "fin": 9.28
+  }
+ ]
+}

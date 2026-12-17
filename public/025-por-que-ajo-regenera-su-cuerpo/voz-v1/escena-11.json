@@ -1,0 +1,477 @@
+{
+ "escena": 11,
+ "nombre": "El superpoder oculto de los bebés",
+ "texto": "La segunda sorpresa casi nadie la conoce: cuando eras bebé o niño pequeño, tu cuerpo todavía podía regenerar la punta de un dedo. Si un niño pierde el extremo más distal de un dedo, por encima de la base de la uña, y los médicos lo cuidan sin cerrarlo con puntos apretados, las células bajo la uña forman un tejido parecido a un blastema y reconstruyen piel, extremo del hueso y hasta la huella digital en pocas semanas. Al crecer, esa ventana se cierra, pero demuestra que el mecanismo sigue dormido dentro de ti.",
+ "palabras": [
+  {
+   "palabra": "La",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "segunda",
+   "inicio": 0.16,
+   "fin": 0.56
+  },
+  {
+   "palabra": "sorpresa",
+   "inicio": 0.6,
+   "fin": 1.2
+  },
+  {
+   "palabra": "casi",
+   "inicio": 1.28,
+   "fin": 1.6
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 1.68,
+   "fin": 2
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "conoce:",
+   "inicio": 2.28,
+   "fin": 3.12
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 3.2,
+   "fin": 3.44
+  },
+  {
+   "palabra": "eras",
+   "inicio": 3.56,
+   "fin": 3.68
+  },
+  {
+   "palabra": "bebé",
+   "inicio": 3.76,
+   "fin": 4.24
+  },
+  {
+   "palabra": "o",
+   "inicio": 4.32,
+   "fin": 4.4
+  },
+  {
+   "palabra": "niño",
+   "inicio": 4.48,
+   "fin": 4.72
+  },
+  {
+   "palabra": "pequeño,",
+   "inicio": 4.8,
+   "fin": 5.52
+  },
+  {
+   "palabra": "tu",
+   "inicio": 5.6,
+   "fin": 5.68
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 5.72,
+   "fin": 6.08
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 6.16,
+   "fin": 6.56
+  },
+  {
+   "palabra": "podía",
+   "inicio": 6.64,
+   "fin": 6.88
+  },
+  {
+   "palabra": "regenerar",
+   "inicio": 6.96,
+   "fin": 7.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.52,
+   "fin": 7.68
+  },
+  {
+   "palabra": "punta",
+   "inicio": 7.76,
+   "fin": 8.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.16,
+   "fin": 8.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 8.32,
+   "fin": 8.4
+  },
+  {
+   "palabra": "dedo.",
+   "inicio": 8.52,
+   "fin": 9.6
+  },
+  {
+   "palabra": "Si",
+   "inicio": 9.68,
+   "fin": 9.76
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.84,
+   "fin": 9.92
+  },
+  {
+   "palabra": "niño",
+   "inicio": 10,
+   "fin": 10.32
+  },
+  {
+   "palabra": "pierde",
+   "inicio": 10.36,
+   "fin": 10.64
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.68,
+   "fin": 10.72
+  },
+  {
+   "palabra": "extremo",
+   "inicio": 10.8,
+   "fin": 11.28
+  },
+  {
+   "palabra": "más",
+   "inicio": 11.36,
+   "fin": 11.52
+  },
+  {
+   "palabra": "distal",
+   "inicio": 11.6,
+   "fin": 12
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.04,
+   "fin": 12.08
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.16,
+   "fin": 12.24
+  },
+  {
+   "palabra": "dedo,",
+   "inicio": 12.36,
+   "fin": 12.84
+  },
+  {
+   "palabra": "por",
+   "inicio": 12.88,
+   "fin": 12.96
+  },
+  {
+   "palabra": "encima",
+   "inicio": 13.08,
+   "fin": 13.36
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.44,
+   "fin": 13.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.52,
+   "fin": 13.6
+  },
+  {
+   "palabra": "base",
+   "inicio": 13.76,
+   "fin": 13.92
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.96,
+   "fin": 14
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.08,
+   "fin": 14.16
+  },
+  {
+   "palabra": "uña,",
+   "inicio": 14.24,
+   "fin": 14.84
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.88,
+   "fin": 14.92
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.96,
+   "fin": 15.12
+  },
+  {
+   "palabra": "médicos",
+   "inicio": 15.2,
+   "fin": 15.52
+  },
+  {
+   "palabra": "lo",
+   "inicio": 15.6,
+   "fin": 15.68
+  },
+  {
+   "palabra": "cuidan",
+   "inicio": 15.76,
+   "fin": 16.08
+  },
+  {
+   "palabra": "sin",
+   "inicio": 16.16,
+   "fin": 16.32
+  },
+  {
+   "palabra": "cerrarlo",
+   "inicio": 16.4,
+   "fin": 16.88
+  },
+  {
+   "palabra": "con",
+   "inicio": 17,
+   "fin": 17.12
+  },
+  {
+   "palabra": "puntos",
+   "inicio": 17.16,
+   "fin": 17.44
+  },
+  {
+   "palabra": "apretados,",
+   "inicio": 17.52,
+   "fin": 18.44
+  },
+  {
+   "palabra": "las",
+   "inicio": 18.48,
+   "fin": 18.64
+  },
+  {
+   "palabra": "células",
+   "inicio": 18.68,
+   "fin": 19.04
+  },
+  {
+   "palabra": "bajo",
+   "inicio": 19.08,
+   "fin": 19.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.36,
+   "fin": 19.44
+  },
+  {
+   "palabra": "uña",
+   "inicio": 19.52,
+   "fin": 19.84
+  },
+  {
+   "palabra": "forman",
+   "inicio": 19.96,
+   "fin": 20.16
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.24,
+   "fin": 20.32
+  },
+  {
+   "palabra": "tejido",
+   "inicio": 20.4,
+   "fin": 20.72
+  },
+  {
+   "palabra": "parecido",
+   "inicio": 20.8,
+   "fin": 21.28
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.32,
+   "fin": 21.36
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.44,
+   "fin": 21.52
+  },
+  {
+   "palabra": "blastema",
+   "inicio": 21.68,
+   "fin": 22.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.4,
+   "fin": 22.44
+  },
+  {
+   "palabra": "reconstruyen",
+   "inicio": 22.48,
+   "fin": 23.28
+  },
+  {
+   "palabra": "piel,",
+   "inicio": 23.36,
+   "fin": 23.96
+  },
+  {
+   "palabra": "extremo",
+   "inicio": 24,
+   "fin": 24.48
+  },
+  {
+   "palabra": "del",
+   "inicio": 24.56,
+   "fin": 24.64
+  },
+  {
+   "palabra": "hueso",
+   "inicio": 24.68,
+   "fin": 25.2
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.28,
+   "fin": 25.32
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 25.36,
+   "fin": 25.6
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.64,
+   "fin": 25.68
+  },
+  {
+   "palabra": "huella",
+   "inicio": 25.76,
+   "fin": 26.08
+  },
+  {
+   "palabra": "digital",
+   "inicio": 26.36,
+   "fin": 26.64
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.72,
+   "fin": 26.96
+  },
+  {
+   "palabra": "pocas",
+   "inicio": 27,
+   "fin": 27.28
+  },
+  {
+   "palabra": "semanas.",
+   "inicio": 27.36,
+   "fin": 28.52
+  },
+  {
+   "palabra": "Al",
+   "inicio": 28.56,
+   "fin": 28.64
+  },
+  {
+   "palabra": "crecer,",
+   "inicio": 28.72,
+   "fin": 29.32
+  },
+  {
+   "palabra": "esa",
+   "inicio": 29.36,
+   "fin": 29.6
+  },
+  {
+   "palabra": "ventana",
+   "inicio": 29.76,
+   "fin": 30.08
+  },
+  {
+   "palabra": "se",
+   "inicio": 30.16,
+   "fin": 30.24
+  },
+  {
+   "palabra": "cierra,",
+   "inicio": 30.32,
+   "fin": 31
+  },
+  {
+   "palabra": "pero",
+   "inicio": 31.04,
+   "fin": 31.28
+  },
+  {
+   "palabra": "demuestra",
+   "inicio": 31.36,
+   "fin": 31.76
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.8,
+   "fin": 31.84
+  },
+  {
+   "palabra": "el",
+   "inicio": 31.92,
+   "fin": 32
+  },
+  {
+   "palabra": "mecanismo",
+   "inicio": 32.04,
+   "fin": 32.72
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 32.8,
+   "fin": 33.04
+  },
+  {
+   "palabra": "dormido",
+   "inicio": 33.12,
+   "fin": 33.68
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 33.8,
+   "fin": 34.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.16,
+   "fin": 34.24
+  },
+  {
+   "palabra": "ti.",
+   "inicio": 34.6,
+   "fin": 35.04
+  }
+ ]
+}

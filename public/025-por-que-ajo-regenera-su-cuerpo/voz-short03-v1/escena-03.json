@@ -1,0 +1,122 @@
+{
+ "escena": 3,
+ "nombre": "Remate en bucle",
+ "texto": "Cada célula lee ese nivel como un código postal y fabrica justo la pieza que faltaba, sin pasarse ni un milímetro. Por eso...",
+ "palabras": [
+  {
+   "palabra": "Cada",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "célula",
+   "inicio": 0.32,
+   "fin": 0.8
+  },
+  {
+   "palabra": "lee",
+   "inicio": 0.88,
+   "fin": 1.12
+  },
+  {
+   "palabra": "ese",
+   "inicio": 1.24,
+   "fin": 1.36
+  },
+  {
+   "palabra": "nivel",
+   "inicio": 1.56,
+   "fin": 1.76
+  },
+  {
+   "palabra": "como",
+   "inicio": 1.88,
+   "fin": 2
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "código",
+   "inicio": 2.24,
+   "fin": 2.56
+  },
+  {
+   "palabra": "postal",
+   "inicio": 2.64,
+   "fin": 3.28
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.36,
+   "fin": 3.4
+  },
+  {
+   "palabra": "fabrica",
+   "inicio": 3.44,
+   "fin": 3.92
+  },
+  {
+   "palabra": "justo",
+   "inicio": 4,
+   "fin": 4.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.48,
+   "fin": 4.56
+  },
+  {
+   "palabra": "pieza",
+   "inicio": 4.68,
+   "fin": 4.88
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.96,
+   "fin": 5.04
+  },
+  {
+   "palabra": "faltaba,",
+   "inicio": 5.08,
+   "fin": 5.8
+  },
+  {
+   "palabra": "sin",
+   "inicio": 5.84,
+   "fin": 6.08
+  },
+  {
+   "palabra": "pasarse",
+   "inicio": 6.2,
+   "fin": 6.64
+  },
+  {
+   "palabra": "ni",
+   "inicio": 6.72,
+   "fin": 6.88
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.96,
+   "fin": 7.04
+  },
+  {
+   "palabra": "milímetro.",
+   "inicio": 7.12,
+   "fin": 8.16
+  },
+  {
+   "palabra": "Por",
+   "inicio": 8.24,
+   "fin": 8.32
+  },
+  {
+   "palabra": "eso...",
+   "inicio": 8.4,
+   "fin": 9.12
+  }
+ ]
+}

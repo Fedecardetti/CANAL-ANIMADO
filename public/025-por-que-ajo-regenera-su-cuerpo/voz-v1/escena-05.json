@@ -1,0 +1,482 @@
+{
+ "escena": 5,
+ "nombre": "El GPS químico descubierto en 2025",
+ "texto": "Pero aquí aparece un problema de ingeniería enorme. Si a Ajo le falta solo la mano, ¿cómo sabe ese grupo de células que debe construir una mano y no un brazo entero desde el hombro? En junio de dos mil veinticinco, un equipo dirigido por el biólogo James Monaghan publicó la respuesta en la revista Nature Communications. Descubrieron un verdadero GPS químico basado en una molécula llamada ácido retinoico. Cerca del hombro hay mucha concentración, y hacia los dedos una enzima especial la va destruyendo. Cada célula lee ese nivel como un código postal exacto.",
+ "palabras": [
+  {
+   "palabra": "Pero",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 0.24,
+   "fin": 0.48
+  },
+  {
+   "palabra": "aparece",
+   "inicio": 0.56,
+   "fin": 0.96
+  },
+  {
+   "palabra": "un",
+   "inicio": 1,
+   "fin": 1.04
+  },
+  {
+   "palabra": "problema",
+   "inicio": 1.12,
+   "fin": 1.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.6,
+   "fin": 1.64
+  },
+  {
+   "palabra": "ingeniería",
+   "inicio": 1.68,
+   "fin": 2.4
+  },
+  {
+   "palabra": "enorme.",
+   "inicio": 2.48,
+   "fin": 3.6
+  },
+  {
+   "palabra": "Si",
+   "inicio": 3.68,
+   "fin": 3.76
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.84,
+   "fin": 3.92
+  },
+  {
+   "palabra": "Ajo",
+   "inicio": 4,
+   "fin": 4.16
+  },
+  {
+   "palabra": "le",
+   "inicio": 4.24,
+   "fin": 4.32
+  },
+  {
+   "palabra": "falta",
+   "inicio": 4.4,
+   "fin": 4.8
+  },
+  {
+   "palabra": "solo",
+   "inicio": 4.84,
+   "fin": 5.04
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.12,
+   "fin": 5.2
+  },
+  {
+   "palabra": "mano,",
+   "inicio": 5.28,
+   "fin": 6.08
+  },
+  {
+   "palabra": "¿cómo",
+   "inicio": 6.107,
+   "fin": 6.32
+  },
+  {
+   "palabra": "sabe",
+   "inicio": 6.4,
+   "fin": 6.64
+  },
+  {
+   "palabra": "ese",
+   "inicio": 6.76,
+   "fin": 6.88
+  },
+  {
+   "palabra": "grupo",
+   "inicio": 7.04,
+   "fin": 7.2
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.28,
+   "fin": 7.36
+  },
+  {
+   "palabra": "células",
+   "inicio": 7.4,
+   "fin": 7.84
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.92,
+   "fin": 8
+  },
+  {
+   "palabra": "debe",
+   "inicio": 8.08,
+   "fin": 8.24
+  },
+  {
+   "palabra": "construir",
+   "inicio": 8.32,
+   "fin": 8.8
+  },
+  {
+   "palabra": "una",
+   "inicio": 8.88,
+   "fin": 8.96
+  },
+  {
+   "palabra": "mano",
+   "inicio": 9.04,
+   "fin": 9.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.52,
+   "fin": 9.6
+  },
+  {
+   "palabra": "no",
+   "inicio": 9.68,
+   "fin": 9.76
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.84,
+   "fin": 9.92
+  },
+  {
+   "palabra": "brazo",
+   "inicio": 9.96,
+   "fin": 10.28
+  },
+  {
+   "palabra": "entero",
+   "inicio": 10.32,
+   "fin": 10.72
+  },
+  {
+   "palabra": "desde",
+   "inicio": 10.8,
+   "fin": 10.96
+  },
+  {
+   "palabra": "el",
+   "inicio": 11,
+   "fin": 11.04
+  },
+  {
+   "palabra": "hombro?",
+   "inicio": 11.12,
+   "fin": 12.12
+  },
+  {
+   "palabra": "En",
+   "inicio": 12.16,
+   "fin": 12.32
+  },
+  {
+   "palabra": "junio",
+   "inicio": 12.4,
+   "fin": 12.64
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.68,
+   "fin": 12.72
+  },
+  {
+   "palabra": "dos",
+   "inicio": 12.8,
+   "fin": 12.88
+  },
+  {
+   "palabra": "mil",
+   "inicio": 12.96,
+   "fin": 13.12
+  },
+  {
+   "palabra": "veinticinco,",
+   "inicio": 13.16,
+   "fin": 14.12
+  },
+  {
+   "palabra": "un",
+   "inicio": 14.16,
+   "fin": 14.24
+  },
+  {
+   "palabra": "equipo",
+   "inicio": 14.36,
+   "fin": 14.64
+  },
+  {
+   "palabra": "dirigido",
+   "inicio": 14.72,
+   "fin": 15.2
+  },
+  {
+   "palabra": "por",
+   "inicio": 15.24,
+   "fin": 15.28
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.36,
+   "fin": 15.44
+  },
+  {
+   "palabra": "biólogo",
+   "inicio": 15.52,
+   "fin": 16
+  },
+  {
+   "palabra": "James",
+   "inicio": 16.16,
+   "fin": 16.32
+  },
+  {
+   "palabra": "Monaghan",
+   "inicio": 16.4,
+   "fin": 17.12
+  },
+  {
+   "palabra": "publicó",
+   "inicio": 17.28,
+   "fin": 17.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.52,
+   "fin": 17.6
+  },
+  {
+   "palabra": "respuesta",
+   "inicio": 17.68,
+   "fin": 18.16
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.24,
+   "fin": 18.28
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.32,
+   "fin": 18.4
+  },
+  {
+   "palabra": "revista",
+   "inicio": 18.52,
+   "fin": 18.96
+  },
+  {
+   "palabra": "Nature",
+   "inicio": 19.16,
+   "fin": 19.36
+  },
+  {
+   "palabra": "Communications.",
+   "inicio": 19.6,
+   "fin": 20.88
+  },
+  {
+   "palabra": "Descubrieron",
+   "inicio": 20.96,
+   "fin": 21.36
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.44,
+   "fin": 21.52
+  },
+  {
+   "palabra": "verdadero",
+   "inicio": 21.6,
+   "fin": 22.16
+  },
+  {
+   "palabra": "GPS",
+   "inicio": 22.24,
+   "fin": 22.88
+  },
+  {
+   "palabra": "químico",
+   "inicio": 22.96,
+   "fin": 23.52
+  },
+  {
+   "palabra": "basado",
+   "inicio": 23.6,
+   "fin": 24
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.04,
+   "fin": 24.08
+  },
+  {
+   "palabra": "una",
+   "inicio": 24.16,
+   "fin": 24.32
+  },
+  {
+   "palabra": "molécula",
+   "inicio": 24.4,
+   "fin": 24.84
+  },
+  {
+   "palabra": "llamada",
+   "inicio": 24.88,
+   "fin": 25.44
+  },
+  {
+   "palabra": "ácido",
+   "inicio": 25.52,
+   "fin": 25.84
+  },
+  {
+   "palabra": "retinoico.",
+   "inicio": 25.92,
+   "fin": 27.147
+  },
+  {
+   "palabra": "Cerca",
+   "inicio": 27.173,
+   "fin": 27.44
+  },
+  {
+   "palabra": "del",
+   "inicio": 27.52,
+   "fin": 27.6
+  },
+  {
+   "palabra": "hombro",
+   "inicio": 27.64,
+   "fin": 28.08
+  },
+  {
+   "palabra": "hay",
+   "inicio": 28.2,
+   "fin": 28.32
+  },
+  {
+   "palabra": "mucha",
+   "inicio": 28.4,
+   "fin": 28.72
+  },
+  {
+   "palabra": "concentración,",
+   "inicio": 28.8,
+   "fin": 29.96
+  },
+  {
+   "palabra": "y",
+   "inicio": 30,
+   "fin": 30.04
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 30.08,
+   "fin": 30.32
+  },
+  {
+   "palabra": "los",
+   "inicio": 30.4,
+   "fin": 30.48
+  },
+  {
+   "palabra": "dedos",
+   "inicio": 30.6,
+   "fin": 30.96
+  },
+  {
+   "palabra": "una",
+   "inicio": 31.04,
+   "fin": 31.2
+  },
+  {
+   "palabra": "enzima",
+   "inicio": 31.32,
+   "fin": 31.6
+  },
+  {
+   "palabra": "especial",
+   "inicio": 31.68,
+   "fin": 32.24
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.32,
+   "fin": 32.48
+  },
+  {
+   "palabra": "va",
+   "inicio": 32.56,
+   "fin": 32.64
+  },
+  {
+   "palabra": "destruyendo.",
+   "inicio": 32.72,
+   "fin": 33.867
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 33.893,
+   "fin": 34.16
+  },
+  {
+   "palabra": "célula",
+   "inicio": 34.2,
+   "fin": 34.64
+  },
+  {
+   "palabra": "lee",
+   "inicio": 34.72,
+   "fin": 34.96
+  },
+  {
+   "palabra": "ese",
+   "inicio": 35.08,
+   "fin": 35.2
+  },
+  {
+   "palabra": "nivel",
+   "inicio": 35.4,
+   "fin": 35.6
+  },
+  {
+   "palabra": "como",
+   "inicio": 35.72,
+   "fin": 35.84
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.92,
+   "fin": 36
+  },
+  {
+   "palabra": "código",
+   "inicio": 36.04,
+   "fin": 36.4
+  },
+  {
+   "palabra": "postal",
+   "inicio": 36.64,
+   "fin": 36.88
+  },
+  {
+   "palabra": "exacto.",
+   "inicio": 37.12,
+   "fin": 38.08
+  }
+ ]
+}

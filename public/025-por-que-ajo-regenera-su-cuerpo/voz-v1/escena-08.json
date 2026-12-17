@@ -1,0 +1,427 @@
+{
+ "escena": 8,
+ "nombre": "El giro evolutivo: velocidad contra perfección",
+ "texto": "Al escuchar todo esto, parece que salimos perdiendo por goleada. ¿Por qué la evolución les quitó semejante ventaja a los mamíferos? La respuesta cambia por completo cómo ves una cicatriz: no es un defecto, fue una mejora para sobrevivir. Nuestros antepasados eran animales de sangre caliente, activos y terrestres, rodeados de bacterias que se multiplican muy rápido. Esperar semanas con un tejido abierto fabricando un blastema habría sido fatal por hemorragias o infecciones. Cerrar la herida en horas con una cicatriz salvaba la vida.",
+ "palabras": [
+  {
+   "palabra": "Al",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "escuchar",
+   "inicio": 0.24,
+   "fin": 0.64
+  },
+  {
+   "palabra": "todo",
+   "inicio": 0.76,
+   "fin": 0.88
+  },
+  {
+   "palabra": "esto,",
+   "inicio": 0.96,
+   "fin": 1.44
+  },
+  {
+   "palabra": "parece",
+   "inicio": 1.56,
+   "fin": 1.76
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.84,
+   "fin": 1.92
+  },
+  {
+   "palabra": "salimos",
+   "inicio": 2,
+   "fin": 2.4
+  },
+  {
+   "palabra": "perdiendo",
+   "inicio": 2.52,
+   "fin": 2.96
+  },
+  {
+   "palabra": "por",
+   "inicio": 3.04,
+   "fin": 3.12
+  },
+  {
+   "palabra": "goleada.",
+   "inicio": 3.2,
+   "fin": 4.24
+  },
+  {
+   "palabra": "¿Por",
+   "inicio": 4.293,
+   "fin": 4.4
+  },
+  {
+   "palabra": "qué",
+   "inicio": 4.44,
+   "fin": 4.48
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.56,
+   "fin": 4.64
+  },
+  {
+   "palabra": "evolución",
+   "inicio": 4.72,
+   "fin": 5.2
+  },
+  {
+   "palabra": "les",
+   "inicio": 5.28,
+   "fin": 5.36
+  },
+  {
+   "palabra": "quitó",
+   "inicio": 5.44,
+   "fin": 5.68
+  },
+  {
+   "palabra": "semejante",
+   "inicio": 5.76,
+   "fin": 6.4
+  },
+  {
+   "palabra": "ventaja",
+   "inicio": 6.56,
+   "fin": 6.96
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.987,
+   "fin": 7.013
+  },
+  {
+   "palabra": "los",
+   "inicio": 7.04,
+   "fin": 7.2
+  },
+  {
+   "palabra": "mamíferos?",
+   "inicio": 7.24,
+   "fin": 8.52
+  },
+  {
+   "palabra": "La",
+   "inicio": 8.56,
+   "fin": 8.64
+  },
+  {
+   "palabra": "respuesta",
+   "inicio": 8.92,
+   "fin": 9.2
+  },
+  {
+   "palabra": "cambia",
+   "inicio": 9.28,
+   "fin": 9.6
+  },
+  {
+   "palabra": "por",
+   "inicio": 9.68,
+   "fin": 9.76
+  },
+  {
+   "palabra": "completo",
+   "inicio": 9.88,
+   "fin": 10.4
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 10.44,
+   "fin": 10.72
+  },
+  {
+   "palabra": "ves",
+   "inicio": 10.8,
+   "fin": 10.88
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.96,
+   "fin": 11.12
+  },
+  {
+   "palabra": "cicatriz:",
+   "inicio": 11.16,
+   "fin": 12.2
+  },
+  {
+   "palabra": "no",
+   "inicio": 12.24,
+   "fin": 12.4
+  },
+  {
+   "palabra": "es",
+   "inicio": 12.48,
+   "fin": 12.64
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.72,
+   "fin": 12.8
+  },
+  {
+   "palabra": "defecto,",
+   "inicio": 12.92,
+   "fin": 13.72
+  },
+  {
+   "palabra": "fue",
+   "inicio": 13.76,
+   "fin": 13.84
+  },
+  {
+   "palabra": "una",
+   "inicio": 13.92,
+   "fin": 14.16
+  },
+  {
+   "palabra": "mejora",
+   "inicio": 14.28,
+   "fin": 14.72
+  },
+  {
+   "palabra": "para",
+   "inicio": 14.84,
+   "fin": 14.96
+  },
+  {
+   "palabra": "sobrevivir.",
+   "inicio": 15,
+   "fin": 16.2
+  },
+  {
+   "palabra": "Nuestros",
+   "inicio": 16.24,
+   "fin": 16.56
+  },
+  {
+   "palabra": "antepasados",
+   "inicio": 16.64,
+   "fin": 17.44
+  },
+  {
+   "palabra": "eran",
+   "inicio": 17.48,
+   "fin": 17.6
+  },
+  {
+   "palabra": "animales",
+   "inicio": 17.68,
+   "fin": 18.16
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.24,
+   "fin": 18.32
+  },
+  {
+   "palabra": "sangre",
+   "inicio": 18.36,
+   "fin": 18.72
+  },
+  {
+   "palabra": "caliente,",
+   "inicio": 18.8,
+   "fin": 19.48
+  },
+  {
+   "palabra": "activos",
+   "inicio": 19.52,
+   "fin": 20.16
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.24,
+   "fin": 20.32
+  },
+  {
+   "palabra": "terrestres,",
+   "inicio": 20.4,
+   "fin": 21.32
+  },
+  {
+   "palabra": "rodeados",
+   "inicio": 21.36,
+   "fin": 21.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.88,
+   "fin": 21.92
+  },
+  {
+   "palabra": "bacterias",
+   "inicio": 21.96,
+   "fin": 22.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.52,
+   "fin": 22.56
+  },
+  {
+   "palabra": "se",
+   "inicio": 22.64,
+   "fin": 22.72
+  },
+  {
+   "palabra": "multiplican",
+   "inicio": 22.92,
+   "fin": 23.52
+  },
+  {
+   "palabra": "muy",
+   "inicio": 23.56,
+   "fin": 23.76
+  },
+  {
+   "palabra": "rápido.",
+   "inicio": 23.84,
+   "fin": 24.84
+  },
+  {
+   "palabra": "Esperar",
+   "inicio": 24.88,
+   "fin": 25.28
+  },
+  {
+   "palabra": "semanas",
+   "inicio": 25.36,
+   "fin": 25.76
+  },
+  {
+   "palabra": "con",
+   "inicio": 25.84,
+   "fin": 25.92
+  },
+  {
+   "palabra": "un",
+   "inicio": 26,
+   "fin": 26.08
+  },
+  {
+   "palabra": "tejido",
+   "inicio": 26.16,
+   "fin": 26.48
+  },
+  {
+   "palabra": "abierto",
+   "inicio": 26.56,
+   "fin": 27.04
+  },
+  {
+   "palabra": "fabricando",
+   "inicio": 27.24,
+   "fin": 27.6
+  },
+  {
+   "palabra": "un",
+   "inicio": 27.68,
+   "fin": 27.76
+  },
+  {
+   "palabra": "blastema",
+   "inicio": 27.92,
+   "fin": 28.48
+  },
+  {
+   "palabra": "habría",
+   "inicio": 28.56,
+   "fin": 28.88
+  },
+  {
+   "palabra": "sido",
+   "inicio": 28.92,
+   "fin": 29.2
+  },
+  {
+   "palabra": "fatal",
+   "inicio": 29.44,
+   "fin": 29.68
+  },
+  {
+   "palabra": "por",
+   "inicio": 29.76,
+   "fin": 29.84
+  },
+  {
+   "palabra": "hemorragias",
+   "inicio": 29.92,
+   "fin": 30.56
+  },
+  {
+   "palabra": "o",
+   "inicio": 30.64,
+   "fin": 30.72
+  },
+  {
+   "palabra": "infecciones.",
+   "inicio": 30.8,
+   "fin": 31.96
+  },
+  {
+   "palabra": "Cerrar",
+   "inicio": 32,
+   "fin": 32.32
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.4,
+   "fin": 32.48
+  },
+  {
+   "palabra": "herida",
+   "inicio": 32.56,
+   "fin": 32.8
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.88,
+   "fin": 32.96
+  },
+  {
+   "palabra": "horas",
+   "inicio": 33.04,
+   "fin": 33.36
+  },
+  {
+   "palabra": "con",
+   "inicio": 33.44,
+   "fin": 33.52
+  },
+  {
+   "palabra": "una",
+   "inicio": 33.6,
+   "fin": 33.68
+  },
+  {
+   "palabra": "cicatriz",
+   "inicio": 33.76,
+   "fin": 34.48
+  },
+  {
+   "palabra": "salvaba",
+   "inicio": 34.56,
+   "fin": 35.04
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.12,
+   "fin": 35.2
+  },
+  {
+   "palabra": "vida.",
+   "inicio": 35.28,
+   "fin": 36.08
+  }
+ ]
+}

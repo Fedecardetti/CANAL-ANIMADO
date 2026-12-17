@@ -25,6 +25,7 @@ import {Episodio021} from './episodios/021-el-metal-que-destruye-aviones/v1/Regi
 import {Episodio022} from './episodios/022-punto-ciego-en-tu-ojo/v1/Registro';
 import {Episodio023} from './episodios/023-por-que-tu-voz-suena-rara/v1/Registro';
 import {Episodio024} from './episodios/024-tapa-este-qr-y-funciona/v1/Registro';
+import {Episodio025} from './episodios/025-por-que-ajo-regenera-su-cuerpo/v1/Registro';
 import {Portada001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Portada';
 import {Short001v1} from './episodios/001-si-la-tierra-dejara-de-girar/v1/Short';
 import {Episodio001ShortsV2} from './episodios/001-si-la-tierra-dejara-de-girar/v2/Registro';
@@ -98,6 +99,8 @@ export const RemotionRoot: React.FC = () => {
       <Episodio022 />
       <Episodio023 />
       <Episodio024 />
+      {/* Ep025 v1 · "¿Por qué Ajo puede regenerar su cuerpo y tú no?" (largo + portada + 3 Shorts puente en fondos temáticos nuevos) */}
+      <Episodio025 />
       {/* 000 · Prueba del canal (ensayo técnico, no se publica) */}
 
       {/* Canal · propuestas de personaje y paleta (lámina fija) */}

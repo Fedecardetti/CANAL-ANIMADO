@@ -1,0 +1,402 @@
+{
+ "escena": 4,
+ "nombre": "El blastema: células que viajan atrás en el tiempo",
+ "texto": "Debajo de esa cubierta tranquila ocurre el truco más asombroso de la biología de Ajo. Las células adultas de alrededor, que ya eran músculo, piel o tejido conectivo, olvidan cuál era su trabajo y rebobinan su reloj interno. Se juntan en un pequeño domo luminoso llamado blastema, lleno de células versátiles parecidas a las de un embrión. Imagina desarmar una casa vieja de bloques de plástico para volver a tener piezas nuevas listas para armar otra estructura desde cero.",
+ "palabras": [
+  {
+   "palabra": "Debajo",
+   "inicio": 0,
+   "fin": 0.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.48,
+   "fin": 0.56
+  },
+  {
+   "palabra": "esa",
+   "inicio": 0.68,
+   "fin": 0.8
+  },
+  {
+   "palabra": "cubierta",
+   "inicio": 0.84,
+   "fin": 1.28
+  },
+  {
+   "palabra": "tranquila",
+   "inicio": 1.36,
+   "fin": 2.08
+  },
+  {
+   "palabra": "ocurre",
+   "inicio": 2.16,
+   "fin": 2.48
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.56,
+   "fin": 2.64
+  },
+  {
+   "palabra": "truco",
+   "inicio": 2.76,
+   "fin": 3.04
+  },
+  {
+   "palabra": "más",
+   "inicio": 3.12,
+   "fin": 3.28
+  },
+  {
+   "palabra": "asombroso",
+   "inicio": 3.36,
+   "fin": 4
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.04,
+   "fin": 4.08
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.16,
+   "fin": 4.24
+  },
+  {
+   "palabra": "biología",
+   "inicio": 4.28,
+   "fin": 4.8
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.88,
+   "fin": 4.96
+  },
+  {
+   "palabra": "Ajo.",
+   "inicio": 5.04,
+   "fin": 5.8
+  },
+  {
+   "palabra": "Las",
+   "inicio": 5.84,
+   "fin": 6
+  },
+  {
+   "palabra": "células",
+   "inicio": 6.04,
+   "fin": 6.4
+  },
+  {
+   "palabra": "adultas",
+   "inicio": 6.48,
+   "fin": 6.88
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.96,
+   "fin": 7
+  },
+  {
+   "palabra": "alrededor,",
+   "inicio": 7.04,
+   "fin": 7.88
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.92,
+   "fin": 8
+  },
+  {
+   "palabra": "ya",
+   "inicio": 8.08,
+   "fin": 8.16
+  },
+  {
+   "palabra": "eran",
+   "inicio": 8.24,
+   "fin": 8.48
+  },
+  {
+   "palabra": "músculo,",
+   "inicio": 8.56,
+   "fin": 9.24
+  },
+  {
+   "palabra": "piel",
+   "inicio": 9.28,
+   "fin": 9.68
+  },
+  {
+   "palabra": "o",
+   "inicio": 9.76,
+   "fin": 9.84
+  },
+  {
+   "palabra": "tejido",
+   "inicio": 9.92,
+   "fin": 10.24
+  },
+  {
+   "palabra": "conectivo,",
+   "inicio": 10.32,
+   "fin": 11.24
+  },
+  {
+   "palabra": "olvidan",
+   "inicio": 11.28,
+   "fin": 11.84
+  },
+  {
+   "palabra": "cuál",
+   "inicio": 11.88,
+   "fin": 12.08
+  },
+  {
+   "palabra": "era",
+   "inicio": 12.16,
+   "fin": 12.24
+  },
+  {
+   "palabra": "su",
+   "inicio": 12.32,
+   "fin": 12.4
+  },
+  {
+   "palabra": "trabajo",
+   "inicio": 12.48,
+   "fin": 13.12
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.2,
+   "fin": 13.28
+  },
+  {
+   "palabra": "rebobinan",
+   "inicio": 13.4,
+   "fin": 13.92
+  },
+  {
+   "palabra": "su",
+   "inicio": 14,
+   "fin": 14.08
+  },
+  {
+   "palabra": "reloj",
+   "inicio": 14.16,
+   "fin": 14.48
+  },
+  {
+   "palabra": "interno.",
+   "inicio": 14.6,
+   "fin": 15.56
+  },
+  {
+   "palabra": "Se",
+   "inicio": 15.6,
+   "fin": 15.68
+  },
+  {
+   "palabra": "juntan",
+   "inicio": 15.76,
+   "fin": 16.08
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.16,
+   "fin": 16.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 16.32,
+   "fin": 16.4
+  },
+  {
+   "palabra": "pequeño",
+   "inicio": 16.48,
+   "fin": 16.88
+  },
+  {
+   "palabra": "domo",
+   "inicio": 16.96,
+   "fin": 17.2
+  },
+  {
+   "palabra": "luminoso",
+   "inicio": 17.307,
+   "fin": 17.76
+  },
+  {
+   "palabra": "llamado",
+   "inicio": 17.84,
+   "fin": 18.32
+  },
+  {
+   "palabra": "blastema,",
+   "inicio": 18.4,
+   "fin": 19.4
+  },
+  {
+   "palabra": "lleno",
+   "inicio": 19.44,
+   "fin": 19.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.76,
+   "fin": 19.84
+  },
+  {
+   "palabra": "células",
+   "inicio": 19.88,
+   "fin": 20.24
+  },
+  {
+   "palabra": "versátiles",
+   "inicio": 20.32,
+   "fin": 21.04
+  },
+  {
+   "palabra": "parecidas",
+   "inicio": 21.16,
+   "fin": 21.6
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.68,
+   "fin": 21.733
+  },
+  {
+   "palabra": "las",
+   "inicio": 21.787,
+   "fin": 21.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.92,
+   "fin": 22
+  },
+  {
+   "palabra": "un",
+   "inicio": 22.08,
+   "fin": 22.16
+  },
+  {
+   "palabra": "embrión.",
+   "inicio": 22.28,
+   "fin": 23.08
+  },
+  {
+   "palabra": "Imagina",
+   "inicio": 23.12,
+   "fin": 23.6
+  },
+  {
+   "palabra": "desarmar",
+   "inicio": 23.68,
+   "fin": 24.08
+  },
+  {
+   "palabra": "una",
+   "inicio": 24.2,
+   "fin": 24.32
+  },
+  {
+   "palabra": "casa",
+   "inicio": 24.36,
+   "fin": 24.56
+  },
+  {
+   "palabra": "vieja",
+   "inicio": 24.64,
+   "fin": 24.96
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.04,
+   "fin": 25.12
+  },
+  {
+   "palabra": "bloques",
+   "inicio": 25.24,
+   "fin": 25.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.6,
+   "fin": 25.68
+  },
+  {
+   "palabra": "plástico",
+   "inicio": 25.72,
+   "fin": 26.4
+  },
+  {
+   "palabra": "para",
+   "inicio": 26.48,
+   "fin": 26.56
+  },
+  {
+   "palabra": "volver",
+   "inicio": 26.64,
+   "fin": 26.88
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.92,
+   "fin": 26.96
+  },
+  {
+   "palabra": "tener",
+   "inicio": 27.04,
+   "fin": 27.36
+  },
+  {
+   "palabra": "piezas",
+   "inicio": 27.44,
+   "fin": 27.76
+  },
+  {
+   "palabra": "nuevas",
+   "inicio": 27.8,
+   "fin": 28.24
+  },
+  {
+   "palabra": "listas",
+   "inicio": 28.4,
+   "fin": 28.8
+  },
+  {
+   "palabra": "para",
+   "inicio": 28.88,
+   "fin": 29.04
+  },
+  {
+   "palabra": "armar",
+   "inicio": 29.16,
+   "fin": 29.44
+  },
+  {
+   "palabra": "otra",
+   "inicio": 29.52,
+   "fin": 29.76
+  },
+  {
+   "palabra": "estructura",
+   "inicio": 29.96,
+   "fin": 30.4
+  },
+  {
+   "palabra": "desde",
+   "inicio": 30.48,
+   "fin": 30.72
+  },
+  {
+   "palabra": "cero.",
+   "inicio": 30.76,
+   "fin": 31.44
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "escena": 16,
+ "nombre": "Cierre y pantalla final",
+ "texto": "Así que la próxima vez que veas una pequeña cicatriz en tu piel, recuerda lo que realmente es: el escudo que mantuvo vivos a tus antepasados. Mientras tanto, Ajo sigue guardando el otro camino: el manual para volver a empezar desde cero. Si quieres ver qué otras cosas asombrosas ocurren en tu cuerpo en un solo segundo, mira este video de aquí arriba y suscríbete.",
+ "palabras": [
+  {
+   "palabra": "Así",
+   "inicio": 0,
+   "fin": 0.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.32,
+   "fin": 0.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.48,
+   "fin": 0.56
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 0.64,
+   "fin": 1.04
+  },
+  {
+   "palabra": "vez",
+   "inicio": 1.12,
+   "fin": 1.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.36,
+   "fin": 1.44
+  },
+  {
+   "palabra": "veas",
+   "inicio": 1.52,
+   "fin": 1.76
+  },
+  {
+   "palabra": "una",
+   "inicio": 1.88,
+   "fin": 2
+  },
+  {
+   "palabra": "pequeña",
+   "inicio": 2.08,
+   "fin": 2.48
+  },
+  {
+   "palabra": "cicatriz",
+   "inicio": 2.52,
+   "fin": 3.04
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.12,
+   "fin": 3.2
+  },
+  {
+   "palabra": "tu",
+   "inicio": 3.28,
+   "fin": 3.36
+  },
+  {
+   "palabra": "piel,",
+   "inicio": 3.48,
+   "fin": 4
+  },
+  {
+   "palabra": "recuerda",
+   "inicio": 4.08,
+   "fin": 4.56
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.64,
+   "fin": 4.72
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.8,
+   "fin": 4.88
+  },
+  {
+   "palabra": "realmente",
+   "inicio": 4.96,
+   "fin": 5.68
+  },
+  {
+   "palabra": "es:",
+   "inicio": 5.76,
+   "fin": 6.4
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.48,
+   "fin": 6.56
+  },
+  {
+   "palabra": "escudo",
+   "inicio": 6.64,
+   "fin": 7.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.16,
+   "fin": 7.2
+  },
+  {
+   "palabra": "mantuvo",
+   "inicio": 7.28,
+   "fin": 7.76
+  },
+  {
+   "palabra": "vivos",
+   "inicio": 7.8,
+   "fin": 8.16
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.2,
+   "fin": 8.24
+  },
+  {
+   "palabra": "tus",
+   "inicio": 8.28,
+   "fin": 8.4
+  },
+  {
+   "palabra": "antepasados.",
+   "inicio": 8.48,
+   "fin": 9.84
+  },
+  {
+   "palabra": "Mientras",
+   "inicio": 9.88,
+   "fin": 10.24
+  },
+  {
+   "palabra": "tanto,",
+   "inicio": 10.28,
+   "fin": 10.92
+  },
+  {
+   "palabra": "Ajo",
+   "inicio": 10.96,
+   "fin": 11.28
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 11.36,
+   "fin": 11.68
+  },
+  {
+   "palabra": "guardando",
+   "inicio": 11.84,
+   "fin": 12.16
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.24,
+   "fin": 12.32
+  },
+  {
+   "palabra": "otro",
+   "inicio": 12.4,
+   "fin": 12.64
+  },
+  {
+   "palabra": "camino:",
+   "inicio": 12.76,
+   "fin": 13.56
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.6,
+   "fin": 13.76
+  },
+  {
+   "palabra": "manual",
+   "inicio": 14,
+   "fin": 14.24
+  },
+  {
+   "palabra": "para",
+   "inicio": 14.36,
+   "fin": 14.48
+  },
+  {
+   "palabra": "volver",
+   "inicio": 14.52,
+   "fin": 14.88
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.92,
+   "fin": 14.96
+  },
+  {
+   "palabra": "empezar",
+   "inicio": 15.04,
+   "fin": 15.52
+  },
+  {
+   "palabra": "desde",
+   "inicio": 15.6,
+   "fin": 15.92
+  },
+  {
+   "palabra": "cero.",
+   "inicio": 15.96,
+   "fin": 16.933
+  },
+  {
+   "palabra": "Si",
+   "inicio": 16.987,
+   "fin": 17.04
+  },
+  {
+   "palabra": "quieres",
+   "inicio": 17.12,
+   "fin": 17.36
+  },
+  {
+   "palabra": "ver",
+   "inicio": 17.48,
+   "fin": 17.6
+  },
+  {
+   "palabra": "qué",
+   "inicio": 17.64,
+   "fin": 17.68
+  },
+  {
+   "palabra": "otras",
+   "inicio": 17.76,
+   "fin": 18.08
+  },
+  {
+   "palabra": "cosas",
+   "inicio": 18.2,
+   "fin": 18.4
+  },
+  {
+   "palabra": "asombrosas",
+   "inicio": 18.48,
+   "fin": 19.04
+  },
+  {
+   "palabra": "ocurren",
+   "inicio": 19.2,
+   "fin": 19.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.52,
+   "fin": 19.6
+  },
+  {
+   "palabra": "tu",
+   "inicio": 19.68,
+   "fin": 19.76
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 19.8,
+   "fin": 20.08
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.16,
+   "fin": 20.24
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.32,
+   "fin": 20.48
+  },
+  {
+   "palabra": "solo",
+   "inicio": 20.52,
+   "fin": 20.72
+  },
+  {
+   "palabra": "segundo,",
+   "inicio": 20.8,
+   "fin": 21.627
+  },
+  {
+   "palabra": "mira",
+   "inicio": 21.653,
+   "fin": 21.84
+  },
+  {
+   "palabra": "este",
+   "inicio": 21.92,
+   "fin": 22.08
+  },
+  {
+   "palabra": "video",
+   "inicio": 22.16,
+   "fin": 22.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.56,
+   "fin": 22.64
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 22.72,
+   "fin": 22.88
+  },
+  {
+   "palabra": "arriba",
+   "inicio": 22.96,
+   "fin": 23.44
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.48,
+   "fin": 23.52
+  },
+  {
+   "palabra": "suscríbete.",
+   "inicio": 23.6,
+   "fin": 24.72
+  }
+ ]
+}

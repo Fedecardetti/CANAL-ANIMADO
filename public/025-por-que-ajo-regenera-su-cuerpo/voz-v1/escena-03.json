@@ -1,0 +1,452 @@
+{
+ "escena": 3,
+ "nombre": "Primer truco: emergencia contra calma",
+ "texto": "Para entender la diferencia, miremos qué pasa en los primeros minutos después de una lesión. En tu cuerpo suena una alarma total. Unas células de defensa llamadas macrófagos dan la orden de sellar la brecha lo antes posible, y otras células llamadas fibroblastos sueltan una red espesa de colágeno. Es como pegar cinta adhesiva sobre un muro roto: cierra rápido, pero queda un parche rígido. En Ajo, la piel vecina se desliza con calma sobre el borde y sus defensas apagan la alarma en lugar de fabricar un parche.",
+ "palabras": [
+  {
+   "palabra": "Para",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "entender",
+   "inicio": 0.24,
+   "fin": 0.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.68,
+   "fin": 0.72
+  },
+  {
+   "palabra": "diferencia,",
+   "inicio": 0.76,
+   "fin": 1.68
+  },
+  {
+   "palabra": "miremos",
+   "inicio": 1.76,
+   "fin": 2.16
+  },
+  {
+   "palabra": "qué",
+   "inicio": 2.24,
+   "fin": 2.4
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 2.44,
+   "fin": 2.72
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.76,
+   "fin": 2.8
+  },
+  {
+   "palabra": "los",
+   "inicio": 2.88,
+   "fin": 2.96
+  },
+  {
+   "palabra": "primeros",
+   "inicio": 3.12,
+   "fin": 3.36
+  },
+  {
+   "palabra": "minutos",
+   "inicio": 3.44,
+   "fin": 3.92
+  },
+  {
+   "palabra": "después",
+   "inicio": 4.04,
+   "fin": 4.4
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.44,
+   "fin": 4.48
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.56,
+   "fin": 4.72
+  },
+  {
+   "palabra": "lesión.",
+   "inicio": 4.84,
+   "fin": 5.733
+  },
+  {
+   "palabra": "En",
+   "inicio": 5.787,
+   "fin": 5.84
+  },
+  {
+   "palabra": "tu",
+   "inicio": 5.92,
+   "fin": 6
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 6.04,
+   "fin": 6.48
+  },
+  {
+   "palabra": "suena",
+   "inicio": 6.56,
+   "fin": 6.8
+  },
+  {
+   "palabra": "una",
+   "inicio": 6.88,
+   "fin": 7.04
+  },
+  {
+   "palabra": "alarma",
+   "inicio": 7.12,
+   "fin": 7.6
+  },
+  {
+   "palabra": "total.",
+   "inicio": 7.68,
+   "fin": 8.68
+  },
+  {
+   "palabra": "Unas",
+   "inicio": 8.72,
+   "fin": 8.88
+  },
+  {
+   "palabra": "células",
+   "inicio": 8.96,
+   "fin": 9.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.36,
+   "fin": 9.44
+  },
+  {
+   "palabra": "defensa",
+   "inicio": 9.56,
+   "fin": 9.92
+  },
+  {
+   "palabra": "llamadas",
+   "inicio": 10,
+   "fin": 10.48
+  },
+  {
+   "palabra": "macrófagos",
+   "inicio": 10.6,
+   "fin": 11.44
+  },
+  {
+   "palabra": "dan",
+   "inicio": 11.52,
+   "fin": 11.6
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.68,
+   "fin": 11.76
+  },
+  {
+   "palabra": "orden",
+   "inicio": 11.84,
+   "fin": 12.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.16,
+   "fin": 12.24
+  },
+  {
+   "palabra": "sellar",
+   "inicio": 12.32,
+   "fin": 12.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.72,
+   "fin": 12.8
+  },
+  {
+   "palabra": "brecha",
+   "inicio": 12.92,
+   "fin": 13.2
+  },
+  {
+   "palabra": "lo",
+   "inicio": 13.28,
+   "fin": 13.36
+  },
+  {
+   "palabra": "antes",
+   "inicio": 13.44,
+   "fin": 13.76
+  },
+  {
+   "palabra": "posible,",
+   "inicio": 13.84,
+   "fin": 14.667
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.693,
+   "fin": 14.72
+  },
+  {
+   "palabra": "otras",
+   "inicio": 14.8,
+   "fin": 15.04
+  },
+  {
+   "palabra": "células",
+   "inicio": 15.12,
+   "fin": 15.6
+  },
+  {
+   "palabra": "llamadas",
+   "inicio": 15.64,
+   "fin": 16.08
+  },
+  {
+   "palabra": "fibroblastos",
+   "inicio": 16.16,
+   "fin": 17.2
+  },
+  {
+   "palabra": "sueltan",
+   "inicio": 17.28,
+   "fin": 17.6
+  },
+  {
+   "palabra": "una",
+   "inicio": 17.68,
+   "fin": 17.84
+  },
+  {
+   "palabra": "red",
+   "inicio": 17.96,
+   "fin": 18.08
+  },
+  {
+   "palabra": "espesa",
+   "inicio": 18.2,
+   "fin": 18.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.64,
+   "fin": 18.72
+  },
+  {
+   "palabra": "colágeno.",
+   "inicio": 18.8,
+   "fin": 19.8
+  },
+  {
+   "palabra": "Es",
+   "inicio": 19.84,
+   "fin": 20
+  },
+  {
+   "palabra": "como",
+   "inicio": 20.12,
+   "fin": 20.24
+  },
+  {
+   "palabra": "pegar",
+   "inicio": 20.36,
+   "fin": 20.64
+  },
+  {
+   "palabra": "cinta",
+   "inicio": 20.68,
+   "fin": 20.96
+  },
+  {
+   "palabra": "adhesiva",
+   "inicio": 21.04,
+   "fin": 21.52
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 21.6,
+   "fin": 21.84
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.92,
+   "fin": 22
+  },
+  {
+   "palabra": "muro",
+   "inicio": 22.08,
+   "fin": 22.32
+  },
+  {
+   "palabra": "roto:",
+   "inicio": 22.4,
+   "fin": 23.2
+  },
+  {
+   "palabra": "cierra",
+   "inicio": 23.28,
+   "fin": 23.6
+  },
+  {
+   "palabra": "rápido,",
+   "inicio": 23.68,
+   "fin": 24.36
+  },
+  {
+   "palabra": "pero",
+   "inicio": 24.4,
+   "fin": 24.64
+  },
+  {
+   "palabra": "queda",
+   "inicio": 24.76,
+   "fin": 24.88
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.96,
+   "fin": 25.12
+  },
+  {
+   "palabra": "parche",
+   "inicio": 25.16,
+   "fin": 25.52
+  },
+  {
+   "palabra": "rígido.",
+   "inicio": 25.6,
+   "fin": 26.6
+  },
+  {
+   "palabra": "En",
+   "inicio": 26.64,
+   "fin": 26.72
+  },
+  {
+   "palabra": "Ajo,",
+   "inicio": 26.8,
+   "fin": 27.413
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.467,
+   "fin": 27.52
+  },
+  {
+   "palabra": "piel",
+   "inicio": 27.6,
+   "fin": 27.76
+  },
+  {
+   "palabra": "vecina",
+   "inicio": 27.88,
+   "fin": 28.24
+  },
+  {
+   "palabra": "se",
+   "inicio": 28.32,
+   "fin": 28.4
+  },
+  {
+   "palabra": "desliza",
+   "inicio": 28.52,
+   "fin": 28.96
+  },
+  {
+   "palabra": "con",
+   "inicio": 29.08,
+   "fin": 29.2
+  },
+  {
+   "palabra": "calma",
+   "inicio": 29.32,
+   "fin": 29.6
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 29.64,
+   "fin": 29.84
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.92,
+   "fin": 30
+  },
+  {
+   "palabra": "borde",
+   "inicio": 30.12,
+   "fin": 30.64
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.72,
+   "fin": 30.8
+  },
+  {
+   "palabra": "sus",
+   "inicio": 30.88,
+   "fin": 30.96
+  },
+  {
+   "palabra": "defensas",
+   "inicio": 31.08,
+   "fin": 31.6
+  },
+  {
+   "palabra": "apagan",
+   "inicio": 31.76,
+   "fin": 32.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.2,
+   "fin": 32.24
+  },
+  {
+   "palabra": "alarma",
+   "inicio": 32.32,
+   "fin": 32.88
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.92,
+   "fin": 32.96
+  },
+  {
+   "palabra": "lugar",
+   "inicio": 33.04,
+   "fin": 33.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.36,
+   "fin": 33.44
+  },
+  {
+   "palabra": "fabricar",
+   "inicio": 33.52,
+   "fin": 33.92
+  },
+  {
+   "palabra": "un",
+   "inicio": 34,
+   "fin": 34.08
+  },
+  {
+   "palabra": "parche.",
+   "inicio": 34.16,
+   "fin": 35.04
+  }
+ ]
+}

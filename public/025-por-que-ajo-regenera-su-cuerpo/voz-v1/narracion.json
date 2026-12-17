@@ -1,0 +1,104 @@
+{
+ "episodio": "025-por-que-ajo-regenera-su-cuerpo",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Gancho",
+   "archivo": "escena-01.mp3",
+   "duracion": 21.707755
+  },
+  {
+   "escena": 2,
+   "nombre": "Los planos siguen en tu ADN",
+   "archivo": "escena-02.mp3",
+   "duracion": 29.884082
+  },
+  {
+   "escena": 3,
+   "nombre": "Primer truco: emergencia contra calma",
+   "archivo": "escena-03.mp3",
+   "duracion": 35.004082
+  },
+  {
+   "escena": 4,
+   "nombre": "El blastema: células que viajan atrás en el tiempo",
+   "archivo": "escena-04.mp3",
+   "duracion": 31.399184
+  },
+  {
+   "escena": 5,
+   "nombre": "El GPS químico descubierto en 2025",
+   "archivo": "escena-05.mp3",
+   "duracion": 38.034286
+  },
+  {
+   "escena": 6,
+   "nombre": "Un manual diez veces más grande que el tuyo",
+   "archivo": "escena-06.mp3",
+   "duracion": 33.227755
+  },
+  {
+   "escena": 7,
+   "nombre": "Más allá de las patas: corazón, médula y cerebro",
+   "archivo": "escena-07.mp3",
+   "duracion": 34.037551
+  },
+  {
+   "escena": 8,
+   "nombre": "El giro evolutivo: velocidad contra perfección",
+   "archivo": "escena-08.mp3",
+   "duracion": 36.04898
+  },
+  {
+   "escena": 9,
+   "nombre": "El segundo freno: protegernos del cáncer",
+   "archivo": "escena-09.mp3",
+   "duracion": 41.404082
+  },
+  {
+   "escena": 10,
+   "nombre": "El giro humano: tu hígado sí lo hace",
+   "archivo": "escena-10.mp3",
+   "duracion": 32.914286
+  },
+  {
+   "escena": 11,
+   "nombre": "El superpoder oculto de los bebés",
+   "archivo": "escena-11.mp3",
+   "duracion": 35.004082
+  },
+  {
+   "escena": 12,
+   "nombre": "La ciencia actual: despertar el interruptor sin riesgos",
+   "archivo": "escena-12.mp3",
+   "duracion": 35.552653
+  },
+  {
+   "escena": 13,
+   "nombre": "La paradoja de Xochimilco",
+   "archivo": "escena-13.mp3",
+   "duracion": 37.407347
+  },
+  {
+   "escena": 14,
+   "nombre": "Lo que Ajo no puede regenerar",
+   "archivo": "escena-14.mp3",
+   "duracion": 31.007347
+  },
+  {
+   "escena": 15,
+   "nombre": "Las chinampas que pueden salvarlo",
+   "archivo": "escena-15.mp3",
+   "duracion": 34.115918
+  },
+  {
+   "escena": 16,
+   "nombre": "Cierre y pantalla final",
+   "archivo": "escena-16.mp3",
+   "duracion": 24.685714
+  }
+ ]
+}

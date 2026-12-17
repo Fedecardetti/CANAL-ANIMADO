@@ -1,0 +1,447 @@
+{
+ "escena": 12,
+ "nombre": "La ciencia actual: despertar el interruptor sin riesgos",
+ "texto": "Y eso abre la gran pregunta de la medicina regenerativa actual: si los planos siguen ahí, ¿podremos encenderlos algún día sin desactivar nuestra defensa contra el cáncer? Los laboratorios que estudian al ajolote no buscan que nos crezca un brazo de la noche a la mañana. Buscan pasos concretos: por ejemplo, enseñarles a nuestros macrófagos a reaccionar con más calma después de un infarto para que el corazón forme menos cicatriz rígida, o usar señales precisas de ácido retinoico para guiar reparaciones limpias en nervios y tejidos dañados.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "eso",
+   "inicio": 0.16,
+   "fin": 0.4
+  },
+  {
+   "palabra": "abre",
+   "inicio": 0.48,
+   "fin": 0.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.72,
+   "fin": 0.8
+  },
+  {
+   "palabra": "gran",
+   "inicio": 0.88,
+   "fin": 1.12
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 1.2,
+   "fin": 1.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.68,
+   "fin": 1.72
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.76,
+   "fin": 1.8
+  },
+  {
+   "palabra": "medicina",
+   "inicio": 1.84,
+   "fin": 2.32
+  },
+  {
+   "palabra": "regenerativa",
+   "inicio": 2.4,
+   "fin": 3.12
+  },
+  {
+   "palabra": "actual:",
+   "inicio": 3.2,
+   "fin": 4.24
+  },
+  {
+   "palabra": "si",
+   "inicio": 4.28,
+   "fin": 4.32
+  },
+  {
+   "palabra": "los",
+   "inicio": 4.4,
+   "fin": 4.56
+  },
+  {
+   "palabra": "planos",
+   "inicio": 4.64,
+   "fin": 4.96
+  },
+  {
+   "palabra": "siguen",
+   "inicio": 5.04,
+   "fin": 5.36
+  },
+  {
+   "palabra": "ahí,",
+   "inicio": 5.44,
+   "fin": 6.16
+  },
+  {
+   "palabra": "¿podremos",
+   "inicio": 6.2,
+   "fin": 6.64
+  },
+  {
+   "palabra": "encenderlos",
+   "inicio": 6.72,
+   "fin": 7.36
+  },
+  {
+   "palabra": "algún",
+   "inicio": 7.44,
+   "fin": 7.76
+  },
+  {
+   "palabra": "día",
+   "inicio": 7.92,
+   "fin": 8.08
+  },
+  {
+   "palabra": "sin",
+   "inicio": 8.16,
+   "fin": 8.24
+  },
+  {
+   "palabra": "desactivar",
+   "inicio": 8.32,
+   "fin": 8.8
+  },
+  {
+   "palabra": "nuestra",
+   "inicio": 8.88,
+   "fin": 9.2
+  },
+  {
+   "palabra": "defensa",
+   "inicio": 9.32,
+   "fin": 9.68
+  },
+  {
+   "palabra": "contra",
+   "inicio": 9.76,
+   "fin": 10
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.04,
+   "fin": 10.08
+  },
+  {
+   "palabra": "cáncer?",
+   "inicio": 10.16,
+   "fin": 11.36
+  },
+  {
+   "palabra": "Los",
+   "inicio": 11.44,
+   "fin": 11.52
+  },
+  {
+   "palabra": "laboratorios",
+   "inicio": 11.6,
+   "fin": 12.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 12.28,
+   "fin": 12.32
+  },
+  {
+   "palabra": "estudian",
+   "inicio": 12.4,
+   "fin": 12.8
+  },
+  {
+   "palabra": "al",
+   "inicio": 12.88,
+   "fin": 12.96
+  },
+  {
+   "palabra": "ajolote",
+   "inicio": 13.04,
+   "fin": 13.68
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.76,
+   "fin": 13.84
+  },
+  {
+   "palabra": "buscan",
+   "inicio": 13.92,
+   "fin": 14.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.28,
+   "fin": 14.32
+  },
+  {
+   "palabra": "nos",
+   "inicio": 14.4,
+   "fin": 14.56
+  },
+  {
+   "palabra": "crezca",
+   "inicio": 14.64,
+   "fin": 14.88
+  },
+  {
+   "palabra": "un",
+   "inicio": 14.96,
+   "fin": 15.04
+  },
+  {
+   "palabra": "brazo",
+   "inicio": 15.08,
+   "fin": 15.44
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.48,
+   "fin": 15.52
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.6,
+   "fin": 15.68
+  },
+  {
+   "palabra": "noche",
+   "inicio": 15.76,
+   "fin": 15.92
+  },
+  {
+   "palabra": "a",
+   "inicio": 16,
+   "fin": 16.04
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.08,
+   "fin": 16.16
+  },
+  {
+   "palabra": "mañana.",
+   "inicio": 16.24,
+   "fin": 17.16
+  },
+  {
+   "palabra": "Buscan",
+   "inicio": 17.2,
+   "fin": 17.6
+  },
+  {
+   "palabra": "pasos",
+   "inicio": 17.72,
+   "fin": 18
+  },
+  {
+   "palabra": "concretos:",
+   "inicio": 18.12,
+   "fin": 19.067
+  },
+  {
+   "palabra": "por",
+   "inicio": 19.093,
+   "fin": 19.12
+  },
+  {
+   "palabra": "ejemplo,",
+   "inicio": 19.2,
+   "fin": 19.96
+  },
+  {
+   "palabra": "enseñarles",
+   "inicio": 20,
+   "fin": 20.64
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.68,
+   "fin": 20.72
+  },
+  {
+   "palabra": "nuestros",
+   "inicio": 20.76,
+   "fin": 21.12
+  },
+  {
+   "palabra": "macrófagos",
+   "inicio": 21.24,
+   "fin": 21.92
+  },
+  {
+   "palabra": "a",
+   "inicio": 22,
+   "fin": 22.04
+  },
+  {
+   "palabra": "reaccionar",
+   "inicio": 22.08,
+   "fin": 22.56
+  },
+  {
+   "palabra": "con",
+   "inicio": 22.64,
+   "fin": 22.8
+  },
+  {
+   "palabra": "más",
+   "inicio": 22.88,
+   "fin": 23.12
+  },
+  {
+   "palabra": "calma",
+   "inicio": 23.24,
+   "fin": 23.44
+  },
+  {
+   "palabra": "después",
+   "inicio": 23.52,
+   "fin": 23.92
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.96,
+   "fin": 24
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.08,
+   "fin": 24.16
+  },
+  {
+   "palabra": "infarto",
+   "inicio": 24.28,
+   "fin": 24.88
+  },
+  {
+   "palabra": "para",
+   "inicio": 25,
+   "fin": 25.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.16,
+   "fin": 25.2
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.24,
+   "fin": 25.28
+  },
+  {
+   "palabra": "corazón",
+   "inicio": 25.36,
+   "fin": 25.84
+  },
+  {
+   "palabra": "forme",
+   "inicio": 26.04,
+   "fin": 26.24
+  },
+  {
+   "palabra": "menos",
+   "inicio": 26.32,
+   "fin": 26.56
+  },
+  {
+   "palabra": "cicatriz",
+   "inicio": 26.6,
+   "fin": 27.2
+  },
+  {
+   "palabra": "rígida,",
+   "inicio": 27.24,
+   "fin": 28.2
+  },
+  {
+   "palabra": "o",
+   "inicio": 28.24,
+   "fin": 28.4
+  },
+  {
+   "palabra": "usar",
+   "inicio": 28.48,
+   "fin": 28.72
+  },
+  {
+   "palabra": "señales",
+   "inicio": 28.8,
+   "fin": 29.28
+  },
+  {
+   "palabra": "precisas",
+   "inicio": 29.4,
+   "fin": 29.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.92,
+   "fin": 30
+  },
+  {
+   "palabra": "ácido",
+   "inicio": 30.08,
+   "fin": 30.4
+  },
+  {
+   "palabra": "retinoico",
+   "inicio": 30.52,
+   "fin": 31.2
+  },
+  {
+   "palabra": "para",
+   "inicio": 31.32,
+   "fin": 31.44
+  },
+  {
+   "palabra": "guiar",
+   "inicio": 31.52,
+   "fin": 31.68
+  },
+  {
+   "palabra": "reparaciones",
+   "inicio": 31.76,
+   "fin": 32.4
+  },
+  {
+   "palabra": "limpias",
+   "inicio": 32.48,
+   "fin": 32.96
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.04,
+   "fin": 33.12
+  },
+  {
+   "palabra": "nervios",
+   "inicio": 33.16,
+   "fin": 33.6
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.68,
+   "fin": 33.76
+  },
+  {
+   "palabra": "tejidos",
+   "inicio": 33.84,
+   "fin": 34.32
+  },
+  {
+   "palabra": "dañados.",
+   "inicio": 34.4,
+   "fin": 35.6
+  }
+ ]
+}

@@ -7,7 +7,7 @@
     "archivo": "episodios/021-el-metal-que-destruye-aviones/exportado/021-el-metal-que-destruye-aviones-short-v1.mp4",
     "titulo": "El metal que derrites en tu mano y prohíben en aviones",
     "privacidad": "private",
-    "programado": "2026-12-22T22:00:00Z",
+    "programado": "2026-12-25T18:00:00Z",
     "portada": "no corresponde",
     "subtitulos": "listos",
     "listas": [],
@@ -21,6 +21,11 @@
         "fecha": "2026-12-10T22:22:58.873Z",
         "antes": "2026-12-23T01:00:00Z",
         "despues": "2026-12-22T22:00:00Z"
+      },
+      {
+        "fecha": "2026-12-17T14:07:20.178Z",
+        "antes": "2026-12-22T22:00:00Z",
+        "despues": "2026-12-25T18:00:00Z"
       }
     ]
   }

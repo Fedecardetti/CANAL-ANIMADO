@@ -1,0 +1,392 @@
+{
+ "escena": 2,
+ "nombre": "Los planos siguen en tu ADN",
+ "texto": "Lo primero que podrías pensar es que un ajolote tiene genes alienígenas que los humanos jamás tuvimos. Pero no es así. Tú y Ajo comparten la mayoría de los genes básicos para fabricar brazos, huesos, piel y órganos. De hecho, ya usaste esas instrucciones una vez: antes de nacer construiste tu cuerpo entero desde una sola célula. El misterio no es que te falten los planos. El misterio es por qué tu cuerpo los guardó bajo llave.",
+ "palabras": [
+  {
+   "palabra": "Lo",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "primero",
+   "inicio": 0.28,
+   "fin": 0.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.56,
+   "fin": 0.64
+  },
+  {
+   "palabra": "podrías",
+   "inicio": 0.72,
+   "fin": 1.12
+  },
+  {
+   "palabra": "pensar",
+   "inicio": 1.16,
+   "fin": 1.68
+  },
+  {
+   "palabra": "es",
+   "inicio": 1.76,
+   "fin": 1.92
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.96,
+   "fin": 2
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.08,
+   "fin": 2.16
+  },
+  {
+   "palabra": "ajolote",
+   "inicio": 2.24,
+   "fin": 2.72
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 2.8,
+   "fin": 3.04
+  },
+  {
+   "palabra": "genes",
+   "inicio": 3.12,
+   "fin": 3.44
+  },
+  {
+   "palabra": "alienígenas",
+   "inicio": 3.6,
+   "fin": 4.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.28,
+   "fin": 4.32
+  },
+  {
+   "palabra": "los",
+   "inicio": 4.4,
+   "fin": 4.48
+  },
+  {
+   "palabra": "humanos",
+   "inicio": 4.64,
+   "fin": 4.96
+  },
+  {
+   "palabra": "jamás",
+   "inicio": 5.12,
+   "fin": 5.44
+  },
+  {
+   "palabra": "tuvimos.",
+   "inicio": 5.52,
+   "fin": 6.587
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 6.613,
+   "fin": 6.88
+  },
+  {
+   "palabra": "no",
+   "inicio": 6.96,
+   "fin": 7.12
+  },
+  {
+   "palabra": "es",
+   "inicio": 7.2,
+   "fin": 7.28
+  },
+  {
+   "palabra": "así.",
+   "inicio": 7.36,
+   "fin": 8.187
+  },
+  {
+   "palabra": "Tú",
+   "inicio": 8.213,
+   "fin": 8.32
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.4,
+   "fin": 8.48
+  },
+  {
+   "palabra": "Ajo",
+   "inicio": 8.56,
+   "fin": 8.88
+  },
+  {
+   "palabra": "comparten",
+   "inicio": 8.96,
+   "fin": 9.44
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.52,
+   "fin": 9.6
+  },
+  {
+   "palabra": "mayoría",
+   "inicio": 9.72,
+   "fin": 10.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.16,
+   "fin": 10.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 10.24,
+   "fin": 10.4
+  },
+  {
+   "palabra": "genes",
+   "inicio": 10.56,
+   "fin": 10.72
+  },
+  {
+   "palabra": "básicos",
+   "inicio": 10.76,
+   "fin": 11.28
+  },
+  {
+   "palabra": "para",
+   "inicio": 11.4,
+   "fin": 11.52
+  },
+  {
+   "palabra": "fabricar",
+   "inicio": 11.72,
+   "fin": 12.08
+  },
+  {
+   "palabra": "brazos,",
+   "inicio": 12.12,
+   "fin": 12.84
+  },
+  {
+   "palabra": "huesos,",
+   "inicio": 12.88,
+   "fin": 13.56
+  },
+  {
+   "palabra": "piel",
+   "inicio": 13.6,
+   "fin": 14.08
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.16,
+   "fin": 14.24
+  },
+  {
+   "palabra": "órganos.",
+   "inicio": 14.32,
+   "fin": 15.4
+  },
+  {
+   "palabra": "De",
+   "inicio": 15.44,
+   "fin": 15.52
+  },
+  {
+   "palabra": "hecho,",
+   "inicio": 15.6,
+   "fin": 16.133
+  },
+  {
+   "palabra": "ya",
+   "inicio": 16.187,
+   "fin": 16.24
+  },
+  {
+   "palabra": "usaste",
+   "inicio": 16.32,
+   "fin": 16.72
+  },
+  {
+   "palabra": "esas",
+   "inicio": 16.8,
+   "fin": 16.96
+  },
+  {
+   "palabra": "instrucciones",
+   "inicio": 17.04,
+   "fin": 17.68
+  },
+  {
+   "palabra": "una",
+   "inicio": 17.76,
+   "fin": 17.84
+  },
+  {
+   "palabra": "vez:",
+   "inicio": 17.92,
+   "fin": 18.68
+  },
+  {
+   "palabra": "antes",
+   "inicio": 18.72,
+   "fin": 19.04
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.08,
+   "fin": 19.12
+  },
+  {
+   "palabra": "nacer",
+   "inicio": 19.16,
+   "fin": 19.6
+  },
+  {
+   "palabra": "construiste",
+   "inicio": 19.72,
+   "fin": 20.24
+  },
+  {
+   "palabra": "tu",
+   "inicio": 20.32,
+   "fin": 20.48
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 20.56,
+   "fin": 20.8
+  },
+  {
+   "palabra": "entero",
+   "inicio": 20.88,
+   "fin": 21.32
+  },
+  {
+   "palabra": "desde",
+   "inicio": 21.36,
+   "fin": 21.68
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.76,
+   "fin": 22
+  },
+  {
+   "palabra": "sola",
+   "inicio": 22.08,
+   "fin": 22.4
+  },
+  {
+   "palabra": "célula.",
+   "inicio": 22.48,
+   "fin": 23.493
+  },
+  {
+   "palabra": "El",
+   "inicio": 23.547,
+   "fin": 23.6
+  },
+  {
+   "palabra": "misterio",
+   "inicio": 23.64,
+   "fin": 24.16
+  },
+  {
+   "palabra": "no",
+   "inicio": 24.24,
+   "fin": 24.32
+  },
+  {
+   "palabra": "es",
+   "inicio": 24.4,
+   "fin": 24.48
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.52,
+   "fin": 24.56
+  },
+  {
+   "palabra": "te",
+   "inicio": 24.64,
+   "fin": 24.8
+  },
+  {
+   "palabra": "falten",
+   "inicio": 24.84,
+   "fin": 25.12
+  },
+  {
+   "palabra": "los",
+   "inicio": 25.24,
+   "fin": 25.36
+  },
+  {
+   "palabra": "planos.",
+   "inicio": 25.48,
+   "fin": 26.187
+  },
+  {
+   "palabra": "El",
+   "inicio": 26.213,
+   "fin": 26.24
+  },
+  {
+   "palabra": "misterio",
+   "inicio": 26.32,
+   "fin": 26.8
+  },
+  {
+   "palabra": "es",
+   "inicio": 26.88,
+   "fin": 27.12
+  },
+  {
+   "palabra": "por",
+   "inicio": 27.24,
+   "fin": 27.36
+  },
+  {
+   "palabra": "qué",
+   "inicio": 27.44,
+   "fin": 27.52
+  },
+  {
+   "palabra": "tu",
+   "inicio": 27.6,
+   "fin": 27.68
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 27.76,
+   "fin": 28.08
+  },
+  {
+   "palabra": "los",
+   "inicio": 28.16,
+   "fin": 28.32
+  },
+  {
+   "palabra": "guardó",
+   "inicio": 28.48,
+   "fin": 28.72
+  },
+  {
+   "palabra": "bajo",
+   "inicio": 28.76,
+   "fin": 29.04
+  },
+  {
+   "palabra": "llave.",
+   "inicio": 29.08,
+   "fin": 29.92
+  }
+ ]
+}

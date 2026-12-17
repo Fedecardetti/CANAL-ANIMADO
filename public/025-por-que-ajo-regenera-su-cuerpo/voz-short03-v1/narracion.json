@@ -1,0 +1,26 @@
+{
+ "episodio": "025-por-que-ajo-regenera-su-cuerpo-short03",
+ "version": "v1",
+ "voz": "w7IU2bIH6xHcyfkUUWi3",
+ "modelo": "eleven_v4",
+ "escenas": [
+  {
+   "escena": 1,
+   "nombre": "Gancho",
+   "archivo": "escena-01.mp3",
+   "duracion": 9.482449
+  },
+  {
+   "escena": 2,
+   "nombre": "El descubrimiento de 2025",
+   "archivo": "escena-02.mp3",
+   "duracion": 13.557551
+  },
+  {
+   "escena": 3,
+   "nombre": "Remate en bucle",
+   "archivo": "escena-03.mp3",
+   "duracion": 9.090612
+  }
+ ]
+}

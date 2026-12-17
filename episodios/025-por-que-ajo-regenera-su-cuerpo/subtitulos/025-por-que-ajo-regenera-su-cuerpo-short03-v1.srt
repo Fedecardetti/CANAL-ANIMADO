@@ -1,0 +1,59 @@
+1
+00:00:00,400 --> 00:00:02,320
+Si a un ajolote le falta solo la
+
+2
+00:00:02,400 --> 00:00:03,120
+mano,
+
+3
+00:00:03,147 --> 00:00:05,200
+¿cómo sabe su brazo que no debe crecer
+
+4
+00:00:05,280 --> 00:00:05,840
+otro codo?
+
+5
+00:00:06,480 --> 00:00:09,120
+En dos mil veinticinco la ciencia encontró
+
+6
+00:00:09,160 --> 00:00:09,840
+el mapa.
+
+7
+00:00:10,300 --> 00:00:13,340
+Investigadores en Nature Communications descubrieron
+
+8
+00:00:13,420 --> 00:00:16,140
+un GPS de ácido retinoico.
+
+9
+00:00:16,180 --> 00:00:18,980
+En el hombro hay muchísima concentración,
+
+10
+00:00:19,020 --> 00:00:20,940
+y hacia la punta una enzima la va
+
+11
+00:00:21,020 --> 00:00:23,900
+borrando hasta dejar muy poca señal.
+
+12
+00:00:24,267 --> 00:00:26,827
+Cada célula lee ese nivel como un código
+
+13
+00:00:26,907 --> 00:00:30,067
+postal y fabrica justo la pieza que faltaba,
+
+14
+00:00:30,107 --> 00:00:32,427
+sin pasarse ni un milímetro.
+
+15
+00:00:32,507 --> 00:00:33,387
+Por eso...

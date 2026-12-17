@@ -1,0 +1,437 @@
+{
+ "escena": 6,
+ "nombre": "Un manual diez veces más grande que el tuyo",
+ "texto": "¿Y dónde guarda Ajo todo ese código de programación? En uno de los genomas más gigantescos que se conocen. En dos mil dieciocho, científicos de varios países lograron leer por fin el ADN completo del ajolote y lo publicaron en la revista Nature. Tiene treinta y dos mil millones de pares de bases: más de diez veces el tamaño del genoma humano, que ronda los tres mil millones. Casi setenta por ciento son secuencias repetidas que ayudan a regular cuándo se encienden o apagan sus instrucciones.",
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 0.2,
+   "fin": 0.48
+  },
+  {
+   "palabra": "guarda",
+   "inicio": 0.6,
+   "fin": 0.88
+  },
+  {
+   "palabra": "Ajo",
+   "inicio": 0.96,
+   "fin": 1.28
+  },
+  {
+   "palabra": "todo",
+   "inicio": 1.44,
+   "fin": 1.6
+  },
+  {
+   "palabra": "ese",
+   "inicio": 1.72,
+   "fin": 1.84
+  },
+  {
+   "palabra": "código",
+   "inicio": 1.92,
+   "fin": 2.24
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.32,
+   "fin": 2.4
+  },
+  {
+   "palabra": "programación?",
+   "inicio": 2.48,
+   "fin": 3.44
+  },
+  {
+   "palabra": "En",
+   "inicio": 3.76,
+   "fin": 3.92
+  },
+  {
+   "palabra": "uno",
+   "inicio": 4,
+   "fin": 4.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.16,
+   "fin": 4.2
+  },
+  {
+   "palabra": "los",
+   "inicio": 4.24,
+   "fin": 4.32
+  },
+  {
+   "palabra": "genomas",
+   "inicio": 4.4,
+   "fin": 4.96
+  },
+  {
+   "palabra": "más",
+   "inicio": 5.12,
+   "fin": 5.36
+  },
+  {
+   "palabra": "gigantescos",
+   "inicio": 5.44,
+   "fin": 6.24
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.28,
+   "fin": 6.32
+  },
+  {
+   "palabra": "se",
+   "inicio": 6.4,
+   "fin": 6.48
+  },
+  {
+   "palabra": "conocen.",
+   "inicio": 6.56,
+   "fin": 7.12
+  },
+  {
+   "palabra": "En",
+   "inicio": 7.84,
+   "fin": 7.92
+  },
+  {
+   "palabra": "dos",
+   "inicio": 8,
+   "fin": 8.08
+  },
+  {
+   "palabra": "mil",
+   "inicio": 8.16,
+   "fin": 8.24
+  },
+  {
+   "palabra": "dieciocho,",
+   "inicio": 8.32,
+   "fin": 9.12
+  },
+  {
+   "palabra": "científicos",
+   "inicio": 9.2,
+   "fin": 9.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.88,
+   "fin": 9.92
+  },
+  {
+   "palabra": "varios",
+   "inicio": 10,
+   "fin": 10.32
+  },
+  {
+   "palabra": "países",
+   "inicio": 10.4,
+   "fin": 10.88
+  },
+  {
+   "palabra": "lograron",
+   "inicio": 11.04,
+   "fin": 11.44
+  },
+  {
+   "palabra": "leer",
+   "inicio": 11.52,
+   "fin": 11.76
+  },
+  {
+   "palabra": "por",
+   "inicio": 11.84,
+   "fin": 12
+  },
+  {
+   "palabra": "fin",
+   "inicio": 12.08,
+   "fin": 12.32
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.4,
+   "fin": 12.56
+  },
+  {
+   "palabra": "ADN",
+   "inicio": 12.64,
+   "fin": 13.12
+  },
+  {
+   "palabra": "completo",
+   "inicio": 13.24,
+   "fin": 13.68
+  },
+  {
+   "palabra": "del",
+   "inicio": 13.76,
+   "fin": 13.84
+  },
+  {
+   "palabra": "ajolote",
+   "inicio": 13.92,
+   "fin": 14.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.64,
+   "fin": 14.72
+  },
+  {
+   "palabra": "lo",
+   "inicio": 14.76,
+   "fin": 14.8
+  },
+  {
+   "palabra": "publicaron",
+   "inicio": 14.88,
+   "fin": 15.44
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.6,
+   "fin": 15.68
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.72,
+   "fin": 15.76
+  },
+  {
+   "palabra": "revista",
+   "inicio": 15.84,
+   "fin": 16.24
+  },
+  {
+   "palabra": "Nature.",
+   "inicio": 16.32,
+   "fin": 17.12
+  },
+  {
+   "palabra": "Tiene",
+   "inicio": 17.44,
+   "fin": 17.68
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 17.76,
+   "fin": 18.08
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.12,
+   "fin": 18.16
+  },
+  {
+   "palabra": "dos",
+   "inicio": 18.24,
+   "fin": 18.32
+  },
+  {
+   "palabra": "mil",
+   "inicio": 18.56,
+   "fin": 18.64
+  },
+  {
+   "palabra": "millones",
+   "inicio": 18.8,
+   "fin": 19.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.36,
+   "fin": 19.52
+  },
+  {
+   "palabra": "pares",
+   "inicio": 19.627,
+   "fin": 19.84
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.88,
+   "fin": 19.92
+  },
+  {
+   "palabra": "bases:",
+   "inicio": 20,
+   "fin": 20.88
+  },
+  {
+   "palabra": "más",
+   "inicio": 20.92,
+   "fin": 21.12
+  },
+  {
+   "palabra": "de",
+   "inicio": 21.2,
+   "fin": 21.28
+  },
+  {
+   "palabra": "diez",
+   "inicio": 21.36,
+   "fin": 21.6
+  },
+  {
+   "palabra": "veces",
+   "inicio": 21.68,
+   "fin": 22
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.08,
+   "fin": 22.16
+  },
+  {
+   "palabra": "tamaño",
+   "inicio": 22.293,
+   "fin": 22.56
+  },
+  {
+   "palabra": "del",
+   "inicio": 22.64,
+   "fin": 22.72
+  },
+  {
+   "palabra": "genoma",
+   "inicio": 22.84,
+   "fin": 23.12
+  },
+  {
+   "palabra": "humano,",
+   "inicio": 23.2,
+   "fin": 23.76
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.8,
+   "fin": 23.84
+  },
+  {
+   "palabra": "ronda",
+   "inicio": 23.92,
+   "fin": 24.16
+  },
+  {
+   "palabra": "los",
+   "inicio": 24.24,
+   "fin": 24.4
+  },
+  {
+   "palabra": "tres",
+   "inicio": 24.48,
+   "fin": 24.64
+  },
+  {
+   "palabra": "mil",
+   "inicio": 24.8,
+   "fin": 24.88
+  },
+  {
+   "palabra": "millones.",
+   "inicio": 24.96,
+   "fin": 25.84
+  },
+  {
+   "palabra": "Casi",
+   "inicio": 26.16,
+   "fin": 26.4
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 26.48,
+   "fin": 26.96
+  },
+  {
+   "palabra": "por",
+   "inicio": 27.04,
+   "fin": 27.12
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 27.28,
+   "fin": 27.6
+  },
+  {
+   "palabra": "son",
+   "inicio": 27.68,
+   "fin": 27.84
+  },
+  {
+   "palabra": "secuencias",
+   "inicio": 27.96,
+   "fin": 28.4
+  },
+  {
+   "palabra": "repetidas",
+   "inicio": 28.48,
+   "fin": 29.2
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.28,
+   "fin": 29.36
+  },
+  {
+   "palabra": "ayudan",
+   "inicio": 29.44,
+   "fin": 29.68
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.76,
+   "fin": 29.92
+  },
+  {
+   "palabra": "regular",
+   "inicio": 30.08,
+   "fin": 30.24
+  },
+  {
+   "palabra": "cuándo",
+   "inicio": 30.32,
+   "fin": 30.68
+  },
+  {
+   "palabra": "se",
+   "inicio": 30.72,
+   "fin": 30.8
+  },
+  {
+   "palabra": "encienden",
+   "inicio": 30.88,
+   "fin": 31.52
+  },
+  {
+   "palabra": "o",
+   "inicio": 31.56,
+   "fin": 31.6
+  },
+  {
+   "palabra": "apagan",
+   "inicio": 31.68,
+   "fin": 32.08
+  },
+  {
+   "palabra": "sus",
+   "inicio": 32.16,
+   "fin": 32.32
+  },
+  {
+   "palabra": "instrucciones.",
+   "inicio": 32.44,
+   "fin": 33.2
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "_comentario": "Qué sube herramientas/subir.mjs para el 025 v1 (video largo + portada + 3 Shorts puente). Aprobados por el usuario el 2026-12-17.",
+  "piezas": {
+    "video": {
+      "tipo": "video",
+      "archivo": "exportado/025-por-que-ajo-regenera-su-cuerpo-v1.mp4",
+      "titulo": "¿Por qué Ajo puede regenerar su cuerpo y tú no?",
+      "descripcion": "Si te haces un corte profundo, tu cuerpo lo cierra con una cicatriz. Un ajolote como Ajo, en cambio, puede regenerar una pata entera, partes de su corazón, su médula espinal e incluso zonas de su cerebro sin dejar marca. ¿Por qué la evolución le dio ese superpoder a él y nos lo bloqueó a los humanos?\n\nEn este video entramos dentro de las células de Ajo para ver cómo funciona el blastema, el GPS químico descubierto en 2025, por qué tus cicatrices en realidad te salvan del cáncer y las dos sorpresas regenerativas que tu propio cuerpo todavía conserva.\n\nCapítulos:\n0:00 ¿Por qué Ajo se regenera y tú no?\n0:22 Los planos siguen en tu ADN\n0:53 Cicatriz de emergencia vs. defensa en calma\n1:29 El blastema: células que viajan atrás en el tiempo\n2:01 El GPS químico descubierto en 2025\n2:40 Un genoma 10 veces más grande que el tuyo\n3:14 Corazón, médula espinal y cerebro\n3:49 Por qué la evolución eligió las cicatrices\n4:25 El freno contra el cáncer\n5:08 Sorpresa 1: tu hígado sí se regenera\n5:41 Sorpresa 2: la punta del dedo en bebés\n6:17 ¿Podrá la medicina reactivarlo?\n6:53 La paradoja de Xochimilco y las chinampas\n\nFuentes: Nature (2018), Nature Communications (2025), EvoDevo (2019), NIH y Laboratorio de Restauración Ecológica (UNAM).\n\nTú preguntas, Ajo investiga.\n\n#Ciencia #Ajolote #CuerpoHumano #Biologia #Curiosolote",
+      "etiquetas": ["ajolote", "regeneración", "ciencia", "cuerpo humano", "biología", "xochimilco", "cicatriz", "curiosolote", "ajo"],
+      "portada": "portada/025-por-que-ajo-regenera-su-cuerpo-portada-v1.png",
+      "subtitulos": "subtitulos/025-por-que-ajo-regenera-su-cuerpo-v1.srt",
+      "comentario": "¿Qué parte del cuerpo te gustaría poder regenerar como Ajo? Cuéntaselo a Ajo en los comentarios 👇",
+      "listas": []
+    },
+    "short-01": {
+      "tipo": "short",
+      "archivo": "exportado/025-por-que-ajo-regenera-su-cuerpo-short01-v1.mp4",
+      "titulo": "Por qué tu cuerpo elige dejar cicatriz",
+      "descripcion": "Una cicatriz no es un error de tu cuerpo: fue la defensa que eligió la evolución para cerrar heridas rápido y frenar el cáncer. Descubre el truco completo de Ajo en el video relacionado. #Ciencia #CuerpoHumano #Ajolote #Curiosolote",
+      "etiquetas": ["cicatriz", "cuerpo humano", "ajolote", "ciencia", "curiosolote"],
+      "subtitulos": "subtitulos/025-por-que-ajo-regenera-su-cuerpo-short01-v1.srt",
+      "comentario": "¿Tienes alguna cicatriz con una buena historia? Cuéntala aquí 👇 (Si quieres ver cómo Ajo reconstruye hasta su corazón sin cicatrices, toca el video relacionado)",
+      "listas": []
+    },
+    "short-02": {
+      "tipo": "short",
+      "archivo": "exportado/025-por-que-ajo-regenera-su-cuerpo-short02-v1.mp4",
+      "titulo": "El superpoder que perdiste al crecer",
+      "descripcion": "En niños pequeños, las células bajo la uña todavía pueden reconstruir la punta de un dedo con hueso y huella digital. Descubre por qué se apaga al crecer en el video relacionado. #Ciencia #CuerpoHumano #Biologia #Curiosolote",
+      "etiquetas": ["cuerpo humano", "biología", "ciencia", "datos curiosos", "curiosolote"],
+      "subtitulos": "subtitulos/025-por-que-ajo-regenera-su-cuerpo-short02-v1.srt",
+      "comentario": "¿Sabías que los bebés pueden regenerar la punta de un dedo? Si pudieras reactivar este superpoder, ¿para qué lo usarías? 👇 (Historia completa en el video relacionado)",
+      "listas": []
+    },
+    "short-03": {
+      "tipo": "short",
+      "archivo": "exportado/025-por-que-ajo-regenera-su-cuerpo-short03-v1.mp4",
+      "titulo": "El GPS químico que reconstruye una pata",
+      "descripcion": "Un estudio de 2025 reveló cómo las células del ajolote usan ácido retinoico y la enzima CYP26B1 como un GPS químico para reconstruir exactamente la parte que falta. Video completo en el enlace relacionado. #Ciencia #Ajolote #Biologia #Curiosolote",
+      "etiquetas": ["ajolote", "biología", "ciencia", "regeneración", "curiosolote"],
+      "subtitulos": "subtitulos/025-por-que-ajo-regenera-su-cuerpo-short03-v1.srt",
+      "comentario": "¿Te imaginas aplicar este GPS químico en medicina humana algún día? Dime qué opinas 👇 (Mira la historia completa de Ajo en el video relacionado)",
+      "listas": []
+    }
+  }
+}

@@ -1,0 +1,477 @@
+{
+ "escena": 13,
+ "nombre": "La paradoja de Xochimilco",
+ "texto": "Y aquí llega la ironía más dura de toda esta historia. Este animal que puede reconstruir extremidades, reparar su corazón y guardar claves para la medicina del futuro está a punto de desaparecer en su propio hogar. Los ajolotes silvestres viven casi únicamente en los canales de Xochimilco, en la Ciudad de México. Según los censos dirigidos por el ecólogo Luis Zambrano en la Universidad Nacional Autónoma de México, en mil novecientos noventa y ocho había cerca de seis mil ajolotes por kilómetro cuadrado. Para dos mil catorce, quedaban alrededor de treinta y seis.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "inicio": 0,
+   "fin": 0.08
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 0.16,
+   "fin": 0.4
+  },
+  {
+   "palabra": "llega",
+   "inicio": 0.48,
+   "fin": 0.72
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.76,
+   "fin": 0.8
+  },
+  {
+   "palabra": "ironía",
+   "inicio": 0.88,
+   "fin": 1.36
+  },
+  {
+   "palabra": "más",
+   "inicio": 1.44,
+   "fin": 1.68
+  },
+  {
+   "palabra": "dura",
+   "inicio": 1.76,
+   "fin": 2
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.08,
+   "fin": 2.24
+  },
+  {
+   "palabra": "toda",
+   "inicio": 2.32,
+   "fin": 2.56
+  },
+  {
+   "palabra": "esta",
+   "inicio": 2.64,
+   "fin": 2.8
+  },
+  {
+   "palabra": "historia.",
+   "inicio": 2.88,
+   "fin": 3.88
+  },
+  {
+   "palabra": "Este",
+   "inicio": 3.92,
+   "fin": 4.08
+  },
+  {
+   "palabra": "animal",
+   "inicio": 4.16,
+   "fin": 4.56
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.64,
+   "fin": 4.8
+  },
+  {
+   "palabra": "puede",
+   "inicio": 4.88,
+   "fin": 5.04
+  },
+  {
+   "palabra": "reconstruir",
+   "inicio": 5.12,
+   "fin": 5.68
+  },
+  {
+   "palabra": "extremidades,",
+   "inicio": 5.8,
+   "fin": 6.84
+  },
+  {
+   "palabra": "reparar",
+   "inicio": 6.88,
+   "fin": 7.28
+  },
+  {
+   "palabra": "su",
+   "inicio": 7.36,
+   "fin": 7.44
+  },
+  {
+   "palabra": "corazón",
+   "inicio": 7.52,
+   "fin": 8.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.32,
+   "fin": 8.4
+  },
+  {
+   "palabra": "guardar",
+   "inicio": 8.56,
+   "fin": 8.88
+  },
+  {
+   "palabra": "claves",
+   "inicio": 8.96,
+   "fin": 9.36
+  },
+  {
+   "palabra": "para",
+   "inicio": 9.44,
+   "fin": 9.52
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.56,
+   "fin": 9.6
+  },
+  {
+   "palabra": "medicina",
+   "inicio": 9.68,
+   "fin": 10.16
+  },
+  {
+   "palabra": "del",
+   "inicio": 10.24,
+   "fin": 10.32
+  },
+  {
+   "palabra": "futuro",
+   "inicio": 10.36,
+   "fin": 11.04
+  },
+  {
+   "palabra": "está",
+   "inicio": 11.2,
+   "fin": 11.44
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.52,
+   "fin": 11.6
+  },
+  {
+   "palabra": "punto",
+   "inicio": 11.68,
+   "fin": 12
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.08,
+   "fin": 12.16
+  },
+  {
+   "palabra": "desaparecer",
+   "inicio": 12.24,
+   "fin": 12.88
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.96,
+   "fin": 13.04
+  },
+  {
+   "palabra": "su",
+   "inicio": 13.16,
+   "fin": 13.28
+  },
+  {
+   "palabra": "propio",
+   "inicio": 13.44,
+   "fin": 13.76
+  },
+  {
+   "palabra": "hogar.",
+   "inicio": 13.88,
+   "fin": 14.84
+  },
+  {
+   "palabra": "Los",
+   "inicio": 14.88,
+   "fin": 15.04
+  },
+  {
+   "palabra": "ajolotes",
+   "inicio": 15.12,
+   "fin": 15.52
+  },
+  {
+   "palabra": "silvestres",
+   "inicio": 15.64,
+   "fin": 16.32
+  },
+  {
+   "palabra": "viven",
+   "inicio": 16.4,
+   "fin": 16.72
+  },
+  {
+   "palabra": "casi",
+   "inicio": 16.76,
+   "fin": 17.04
+  },
+  {
+   "palabra": "únicamente",
+   "inicio": 17.12,
+   "fin": 17.76
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.84,
+   "fin": 17.92
+  },
+  {
+   "palabra": "los",
+   "inicio": 18,
+   "fin": 18.08
+  },
+  {
+   "palabra": "canales",
+   "inicio": 18.12,
+   "fin": 18.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.56,
+   "fin": 18.64
+  },
+  {
+   "palabra": "Xochimilco,",
+   "inicio": 18.68,
+   "fin": 19.48
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.52,
+   "fin": 19.6
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.68,
+   "fin": 19.76
+  },
+  {
+   "palabra": "Ciudad",
+   "inicio": 19.8,
+   "fin": 20.08
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.16,
+   "fin": 20.24
+  },
+  {
+   "palabra": "México.",
+   "inicio": 20.28,
+   "fin": 21.32
+  },
+  {
+   "palabra": "Según",
+   "inicio": 21.36,
+   "fin": 21.6
+  },
+  {
+   "palabra": "los",
+   "inicio": 21.68,
+   "fin": 21.76
+  },
+  {
+   "palabra": "censos",
+   "inicio": 21.84,
+   "fin": 22.16
+  },
+  {
+   "palabra": "dirigidos",
+   "inicio": 22.24,
+   "fin": 22.8
+  },
+  {
+   "palabra": "por",
+   "inicio": 22.84,
+   "fin": 22.88
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.96,
+   "fin": 23.04
+  },
+  {
+   "palabra": "ecólogo",
+   "inicio": 23.12,
+   "fin": 23.52
+  },
+  {
+   "palabra": "Luis",
+   "inicio": 23.6,
+   "fin": 23.92
+  },
+  {
+   "palabra": "Zambrano",
+   "inicio": 23.973,
+   "fin": 24.56
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.6,
+   "fin": 24.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.72,
+   "fin": 24.76
+  },
+  {
+   "palabra": "Universidad",
+   "inicio": 24.8,
+   "fin": 25.44
+  },
+  {
+   "palabra": "Nacional",
+   "inicio": 25.48,
+   "fin": 25.92
+  },
+  {
+   "palabra": "Autónoma",
+   "inicio": 26,
+   "fin": 26.48
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.56,
+   "fin": 26.64
+  },
+  {
+   "palabra": "México,",
+   "inicio": 26.68,
+   "fin": 27.493
+  },
+  {
+   "palabra": "en",
+   "inicio": 27.547,
+   "fin": 27.6
+  },
+  {
+   "palabra": "mil",
+   "inicio": 27.68,
+   "fin": 27.76
+  },
+  {
+   "palabra": "novecientos",
+   "inicio": 27.8,
+   "fin": 28.4
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 28.48,
+   "fin": 28.8
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.853,
+   "fin": 28.907
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 28.96,
+   "fin": 29.28
+  },
+  {
+   "palabra": "había",
+   "inicio": 29.36,
+   "fin": 29.68
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 29.8,
+   "fin": 30
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.08,
+   "fin": 30.16
+  },
+  {
+   "palabra": "seis",
+   "inicio": 30.24,
+   "fin": 30.48
+  },
+  {
+   "palabra": "mil",
+   "inicio": 30.56,
+   "fin": 30.72
+  },
+  {
+   "palabra": "ajolotes",
+   "inicio": 30.8,
+   "fin": 31.36
+  },
+  {
+   "palabra": "por",
+   "inicio": 31.44,
+   "fin": 31.6
+  },
+  {
+   "palabra": "kilómetro",
+   "inicio": 31.72,
+   "fin": 32.16
+  },
+  {
+   "palabra": "cuadrado.",
+   "inicio": 32.24,
+   "fin": 33.28
+  },
+  {
+   "palabra": "Para",
+   "inicio": 33.36,
+   "fin": 33.44
+  },
+  {
+   "palabra": "dos",
+   "inicio": 33.52,
+   "fin": 33.6
+  },
+  {
+   "palabra": "mil",
+   "inicio": 33.68,
+   "fin": 33.84
+  },
+  {
+   "palabra": "catorce,",
+   "inicio": 33.973,
+   "fin": 34.667
+  },
+  {
+   "palabra": "quedaban",
+   "inicio": 34.693,
+   "fin": 35.04
+  },
+  {
+   "palabra": "alrededor",
+   "inicio": 35.12,
+   "fin": 35.68
+  },
+  {
+   "palabra": "de",
+   "inicio": 35.76,
+   "fin": 35.92
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 35.96,
+   "fin": 36.24
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.32,
+   "fin": 36.4
+  },
+  {
+   "palabra": "seis.",
+   "inicio": 36.48,
+   "fin": 37.44
+  }
+ ]
+}

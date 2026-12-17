@@ -1,0 +1,117 @@
+{
+ "escena": 3,
+ "nombre": "Remate en bucle",
+ "texto": "Por eso, en humanos de sangre caliente, la evolución cambió regeneración por un parche rápido contra infecciones y tumores. Por eso existe...",
+ "palabras": [
+  {
+   "palabra": "Por",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 0.32,
+   "fin": 0.72
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.8,
+   "fin": 0.88
+  },
+  {
+   "palabra": "humanos",
+   "inicio": 1.04,
+   "fin": 1.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.32,
+   "fin": 1.36
+  },
+  {
+   "palabra": "sangre",
+   "inicio": 1.44,
+   "fin": 1.76
+  },
+  {
+   "palabra": "caliente,",
+   "inicio": 1.84,
+   "fin": 2.56
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.64,
+   "fin": 2.72
+  },
+  {
+   "palabra": "evolución",
+   "inicio": 2.8,
+   "fin": 3.28
+  },
+  {
+   "palabra": "cambió",
+   "inicio": 3.36,
+   "fin": 3.68
+  },
+  {
+   "palabra": "regeneración",
+   "inicio": 3.76,
+   "fin": 4.64
+  },
+  {
+   "palabra": "por",
+   "inicio": 4.68,
+   "fin": 4.72
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.8,
+   "fin": 4.96
+  },
+  {
+   "palabra": "parche",
+   "inicio": 5.067,
+   "fin": 5.36
+  },
+  {
+   "palabra": "rápido",
+   "inicio": 5.44,
+   "fin": 5.92
+  },
+  {
+   "palabra": "contra",
+   "inicio": 6.04,
+   "fin": 6.16
+  },
+  {
+   "palabra": "infecciones",
+   "inicio": 6.24,
+   "fin": 6.96
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.04,
+   "fin": 7.08
+  },
+  {
+   "palabra": "tumores.",
+   "inicio": 7.12,
+   "fin": 8.16
+  },
+  {
+   "palabra": "Por",
+   "inicio": 8.24,
+   "fin": 8.32
+  },
+  {
+   "palabra": "eso",
+   "inicio": 8.4,
+   "fin": 8.56
+  },
+  {
+   "palabra": "existe...",
+   "inicio": 8.64,
+   "fin": 9.6
+  }
+ ]
+}

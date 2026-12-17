@@ -1,0 +1,117 @@
+{
+ "escena": 3,
+ "nombre": "Remate en bucle",
+ "texto": "Al crecer, ese interruptor se apaga para priorizar cicatrices seguras, aunque los planos siguen dormidos en tu ADN. Así funcionaba aquel truco...",
+ "palabras": [
+  {
+   "palabra": "Al",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "crecer,",
+   "inicio": 0.28,
+   "fin": 0.84
+  },
+  {
+   "palabra": "ese",
+   "inicio": 0.88,
+   "fin": 1.04
+  },
+  {
+   "palabra": "interruptor",
+   "inicio": 1.12,
+   "fin": 1.68
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.76,
+   "fin": 1.84
+  },
+  {
+   "palabra": "apaga",
+   "inicio": 1.96,
+   "fin": 2.32
+  },
+  {
+   "palabra": "para",
+   "inicio": 2.44,
+   "fin": 2.56
+  },
+  {
+   "palabra": "priorizar",
+   "inicio": 2.68,
+   "fin": 3.12
+  },
+  {
+   "palabra": "cicatrices",
+   "inicio": 3.16,
+   "fin": 3.76
+  },
+  {
+   "palabra": "seguras,",
+   "inicio": 3.84,
+   "fin": 4.68
+  },
+  {
+   "palabra": "aunque",
+   "inicio": 4.72,
+   "fin": 4.96
+  },
+  {
+   "palabra": "los",
+   "inicio": 5.04,
+   "fin": 5.2
+  },
+  {
+   "palabra": "planos",
+   "inicio": 5.36,
+   "fin": 5.68
+  },
+  {
+   "palabra": "siguen",
+   "inicio": 5.76,
+   "fin": 6.08
+  },
+  {
+   "palabra": "dormidos",
+   "inicio": 6.12,
+   "fin": 6.64
+  },
+  {
+   "palabra": "en",
+   "inicio": 6.72,
+   "fin": 6.8
+  },
+  {
+   "palabra": "tu",
+   "inicio": 6.84,
+   "fin": 6.88
+  },
+  {
+   "palabra": "ADN.",
+   "inicio": 6.96,
+   "fin": 8.32
+  },
+  {
+   "palabra": "Así",
+   "inicio": 8.4,
+   "fin": 8.64
+  },
+  {
+   "palabra": "funcionaba",
+   "inicio": 8.76,
+   "fin": 9.28
+  },
+  {
+   "palabra": "aquel",
+   "inicio": 9.36,
+   "fin": 9.68
+  },
+  {
+   "palabra": "truco...",
+   "inicio": 9.8,
+   "fin": 10.64
+  }
+ ]
+}

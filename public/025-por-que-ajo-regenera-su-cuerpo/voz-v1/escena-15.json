@@ -1,0 +1,402 @@
+{
+ "escena": 15,
+ "nombre": "Las chinampas que pueden salvarlo",
+ "texto": "Pero la historia todavía puede cambiar. Investigadores de la UNAM y agricultores locales de Xochimilco están restaurando refugios en las chinampas: islas agrícolas tradicionales rodeadas de biofiltros naturales que limpian el agua y bloquean la entrada de peces invasores. Donde el agua vuelve a estar limpia y regresan las plantas nativas, los ajolotes pueden volver a reproducirse. Cuidar su hábitat no es solo proteger un símbolo de México: es salvar una diversidad genética viva que ningún laboratorio puede reemplazar.",
+ "palabras": [
+  {
+   "palabra": "Pero",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.2,
+   "fin": 0.24
+  },
+  {
+   "palabra": "historia",
+   "inicio": 0.32,
+   "fin": 0.8
+  },
+  {
+   "palabra": "todavía",
+   "inicio": 0.88,
+   "fin": 1.44
+  },
+  {
+   "palabra": "puede",
+   "inicio": 1.52,
+   "fin": 1.76
+  },
+  {
+   "palabra": "cambiar.",
+   "inicio": 1.84,
+   "fin": 2.72
+  },
+  {
+   "palabra": "Investigadores",
+   "inicio": 2.92,
+   "fin": 3.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.6,
+   "fin": 3.64
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.68,
+   "fin": 3.76
+  },
+  {
+   "palabra": "UNAM",
+   "inicio": 3.84,
+   "fin": 4.16
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.24,
+   "fin": 4.32
+  },
+  {
+   "palabra": "agricultores",
+   "inicio": 4.4,
+   "fin": 5.04
+  },
+  {
+   "palabra": "locales",
+   "inicio": 5.12,
+   "fin": 5.52
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.56,
+   "fin": 5.6
+  },
+  {
+   "palabra": "Xochimilco",
+   "inicio": 5.68,
+   "fin": 6.48
+  },
+  {
+   "palabra": "están",
+   "inicio": 6.6,
+   "fin": 6.8
+  },
+  {
+   "palabra": "restaurando",
+   "inicio": 6.88,
+   "fin": 7.52
+  },
+  {
+   "palabra": "refugios",
+   "inicio": 7.64,
+   "fin": 8.08
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.16,
+   "fin": 8.24
+  },
+  {
+   "palabra": "las",
+   "inicio": 8.32,
+   "fin": 8.4
+  },
+  {
+   "palabra": "chinampas:",
+   "inicio": 8.52,
+   "fin": 9.36
+  },
+  {
+   "palabra": "islas",
+   "inicio": 9.44,
+   "fin": 9.76
+  },
+  {
+   "palabra": "agrícolas",
+   "inicio": 9.84,
+   "fin": 10.32
+  },
+  {
+   "palabra": "tradicionales",
+   "inicio": 10.44,
+   "fin": 11.12
+  },
+  {
+   "palabra": "rodeadas",
+   "inicio": 11.28,
+   "fin": 11.76
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.84,
+   "fin": 11.92
+  },
+  {
+   "palabra": "biofiltros",
+   "inicio": 12.04,
+   "fin": 12.56
+  },
+  {
+   "palabra": "naturales",
+   "inicio": 12.64,
+   "fin": 13.28
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.36,
+   "fin": 13.44
+  },
+  {
+   "palabra": "limpian",
+   "inicio": 13.56,
+   "fin": 13.84
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.88,
+   "fin": 13.92
+  },
+  {
+   "palabra": "agua",
+   "inicio": 14,
+   "fin": 14.4
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.48,
+   "fin": 14.56
+  },
+  {
+   "palabra": "bloquean",
+   "inicio": 14.68,
+   "fin": 15.04
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.08,
+   "fin": 15.12
+  },
+  {
+   "palabra": "entrada",
+   "inicio": 15.36,
+   "fin": 15.6
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.68,
+   "fin": 15.76
+  },
+  {
+   "palabra": "peces",
+   "inicio": 15.88,
+   "fin": 16.08
+  },
+  {
+   "palabra": "invasores.",
+   "inicio": 16.16,
+   "fin": 17.32
+  },
+  {
+   "palabra": "Donde",
+   "inicio": 17.36,
+   "fin": 17.6
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.64,
+   "fin": 17.68
+  },
+  {
+   "palabra": "agua",
+   "inicio": 17.76,
+   "fin": 18
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 18.08,
+   "fin": 18.32
+  },
+  {
+   "palabra": "a",
+   "inicio": 18.4,
+   "fin": 18.507
+  },
+  {
+   "palabra": "estar",
+   "inicio": 18.613,
+   "fin": 18.72
+  },
+  {
+   "palabra": "limpia",
+   "inicio": 18.8,
+   "fin": 19.36
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.44,
+   "fin": 19.48
+  },
+  {
+   "palabra": "regresan",
+   "inicio": 19.52,
+   "fin": 20
+  },
+  {
+   "palabra": "las",
+   "inicio": 20.12,
+   "fin": 20.24
+  },
+  {
+   "palabra": "plantas",
+   "inicio": 20.36,
+   "fin": 20.56
+  },
+  {
+   "palabra": "nativas,",
+   "inicio": 20.64,
+   "fin": 21.493
+  },
+  {
+   "palabra": "los",
+   "inicio": 21.547,
+   "fin": 21.6
+  },
+  {
+   "palabra": "ajolotes",
+   "inicio": 21.68,
+   "fin": 22.32
+  },
+  {
+   "palabra": "pueden",
+   "inicio": 22.4,
+   "fin": 22.72
+  },
+  {
+   "palabra": "volver",
+   "inicio": 22.8,
+   "fin": 23.12
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.16,
+   "fin": 23.2
+  },
+  {
+   "palabra": "reproducirse.",
+   "inicio": 23.28,
+   "fin": 24.56
+  },
+  {
+   "palabra": "Cuidar",
+   "inicio": 24.64,
+   "fin": 24.88
+  },
+  {
+   "palabra": "su",
+   "inicio": 24.96,
+   "fin": 25.04
+  },
+  {
+   "palabra": "hábitat",
+   "inicio": 25.12,
+   "fin": 25.68
+  },
+  {
+   "palabra": "no",
+   "inicio": 25.72,
+   "fin": 25.76
+  },
+  {
+   "palabra": "es",
+   "inicio": 25.84,
+   "fin": 25.92
+  },
+  {
+   "palabra": "solo",
+   "inicio": 26,
+   "fin": 26.24
+  },
+  {
+   "palabra": "proteger",
+   "inicio": 26.32,
+   "fin": 26.72
+  },
+  {
+   "palabra": "un",
+   "inicio": 26.8,
+   "fin": 26.88
+  },
+  {
+   "palabra": "símbolo",
+   "inicio": 26.92,
+   "fin": 27.28
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.36,
+   "fin": 27.44
+  },
+  {
+   "palabra": "México:",
+   "inicio": 27.48,
+   "fin": 28.36
+  },
+  {
+   "palabra": "es",
+   "inicio": 28.4,
+   "fin": 28.56
+  },
+  {
+   "palabra": "salvar",
+   "inicio": 28.68,
+   "fin": 28.96
+  },
+  {
+   "palabra": "una",
+   "inicio": 29.04,
+   "fin": 29.12
+  },
+  {
+   "palabra": "diversidad",
+   "inicio": 29.24,
+   "fin": 29.84
+  },
+  {
+   "palabra": "genética",
+   "inicio": 29.96,
+   "fin": 30.48
+  },
+  {
+   "palabra": "viva",
+   "inicio": 30.56,
+   "fin": 31.12
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.2,
+   "fin": 31.28
+  },
+  {
+   "palabra": "ningún",
+   "inicio": 31.44,
+   "fin": 31.68
+  },
+  {
+   "palabra": "laboratorio",
+   "inicio": 31.72,
+   "fin": 32.48
+  },
+  {
+   "palabra": "puede",
+   "inicio": 32.56,
+   "fin": 32.8
+  },
+  {
+   "palabra": "reemplazar.",
+   "inicio": 32.88,
+   "fin": 34.16
+  }
+ ]
+}

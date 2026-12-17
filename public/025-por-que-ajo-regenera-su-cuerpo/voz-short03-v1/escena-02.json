@@ -1,0 +1,157 @@
+{
+ "escena": 2,
+ "nombre": "El descubrimiento de 2025",
+ "texto": "Investigadores en Nature Communications descubrieron un GPS de ácido retinoico. En el hombro hay muchísima concentración, y hacia la punta una enzima la va borrando hasta dejar muy poca señal.",
+ "palabras": [
+  {
+   "palabra": "Investigadores",
+   "inicio": 0,
+   "fin": 0.8
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "Nature",
+   "inicio": 1.04,
+   "fin": 1.36
+  },
+  {
+   "palabra": "Communications",
+   "inicio": 1.44,
+   "fin": 2.32
+  },
+  {
+   "palabra": "descubrieron",
+   "inicio": 2.4,
+   "fin": 3.04
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.12,
+   "fin": 3.28
+  },
+  {
+   "palabra": "GPS",
+   "inicio": 3.36,
+   "fin": 4
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.08,
+   "fin": 4.16
+  },
+  {
+   "palabra": "ácido",
+   "inicio": 4.24,
+   "fin": 4.56
+  },
+  {
+   "palabra": "retinoico.",
+   "inicio": 4.68,
+   "fin": 5.84
+  },
+  {
+   "palabra": "En",
+   "inicio": 5.88,
+   "fin": 5.92
+  },
+  {
+   "palabra": "el",
+   "inicio": 6,
+   "fin": 6.08
+  },
+  {
+   "palabra": "hombro",
+   "inicio": 6.16,
+   "fin": 6.56
+  },
+  {
+   "palabra": "hay",
+   "inicio": 6.68,
+   "fin": 6.8
+  },
+  {
+   "palabra": "muchísima",
+   "inicio": 6.96,
+   "fin": 7.52
+  },
+  {
+   "palabra": "concentración,",
+   "inicio": 7.6,
+   "fin": 8.68
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.72,
+   "fin": 8.76
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 8.8,
+   "fin": 9.04
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.12,
+   "fin": 9.2
+  },
+  {
+   "palabra": "punta",
+   "inicio": 9.24,
+   "fin": 9.68
+  },
+  {
+   "palabra": "una",
+   "inicio": 9.76,
+   "fin": 9.92
+  },
+  {
+   "palabra": "enzima",
+   "inicio": 10.04,
+   "fin": 10.4
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.48,
+   "fin": 10.56
+  },
+  {
+   "palabra": "va",
+   "inicio": 10.6,
+   "fin": 10.64
+  },
+  {
+   "palabra": "borrando",
+   "inicio": 10.72,
+   "fin": 11.2
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 11.24,
+   "fin": 11.52
+  },
+  {
+   "palabra": "dejar",
+   "inicio": 11.6,
+   "fin": 11.92
+  },
+  {
+   "palabra": "muy",
+   "inicio": 12,
+   "fin": 12.24
+  },
+  {
+   "palabra": "poca",
+   "inicio": 12.28,
+   "fin": 12.56
+  },
+  {
+   "palabra": "señal.",
+   "inicio": 12.64,
+   "fin": 13.6
+  }
+ ]
+}

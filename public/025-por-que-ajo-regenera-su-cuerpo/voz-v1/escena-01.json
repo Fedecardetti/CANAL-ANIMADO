@@ -1,0 +1,297 @@
+{
+ "escena": 1,
+ "nombre": "Gancho",
+ "texto": "Si hoy te haces un corte profundo en la piel, tu cuerpo corre a taparlo con una cicatriz. En cambio, si un ajolote como Ajo pierde una pata entera, en pocas semanas le vuelve a crecer hueso, músculo, nervios y piel, sin una sola marca. Incluso puede reparar su propio corazón. ¿Por qué él sí y tú no?",
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0,
+   "fin": 0.16
+  },
+  {
+   "palabra": "hoy",
+   "inicio": 0.24,
+   "fin": 0.4
+  },
+  {
+   "palabra": "te",
+   "inicio": 0.44,
+   "fin": 0.48
+  },
+  {
+   "palabra": "haces",
+   "inicio": 0.56,
+   "fin": 0.8
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.88,
+   "fin": 0.96
+  },
+  {
+   "palabra": "corte",
+   "inicio": 1.04,
+   "fin": 1.28
+  },
+  {
+   "palabra": "profundo",
+   "inicio": 1.36,
+   "fin": 1.84
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.88,
+   "fin": 1.92
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.96,
+   "fin": 2
+  },
+  {
+   "palabra": "piel,",
+   "inicio": 2.08,
+   "fin": 2.72
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.8,
+   "fin": 2.88
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 2.96,
+   "fin": 3.28
+  },
+  {
+   "palabra": "corre",
+   "inicio": 3.36,
+   "fin": 3.6
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.68,
+   "fin": 3.72
+  },
+  {
+   "palabra": "taparlo",
+   "inicio": 3.76,
+   "fin": 4.24
+  },
+  {
+   "palabra": "con",
+   "inicio": 4.32,
+   "fin": 4.4
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.48,
+   "fin": 4.64
+  },
+  {
+   "palabra": "cicatriz.",
+   "inicio": 4.68,
+   "fin": 5.52
+  },
+  {
+   "palabra": "En",
+   "inicio": 5.76,
+   "fin": 5.92
+  },
+  {
+   "palabra": "cambio,",
+   "inicio": 5.96,
+   "fin": 6.56
+  },
+  {
+   "palabra": "si",
+   "inicio": 6.64,
+   "fin": 6.72
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.8,
+   "fin": 6.88
+  },
+  {
+   "palabra": "ajolote",
+   "inicio": 6.96,
+   "fin": 7.44
+  },
+  {
+   "palabra": "como",
+   "inicio": 7.56,
+   "fin": 7.68
+  },
+  {
+   "palabra": "Ajo",
+   "inicio": 7.76,
+   "fin": 8.08
+  },
+  {
+   "palabra": "pierde",
+   "inicio": 8.12,
+   "fin": 8.4
+  },
+  {
+   "palabra": "una",
+   "inicio": 8.48,
+   "fin": 8.64
+  },
+  {
+   "palabra": "pata",
+   "inicio": 8.72,
+   "fin": 8.96
+  },
+  {
+   "palabra": "entera,",
+   "inicio": 9.04,
+   "fin": 9.76
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.88,
+   "fin": 10
+  },
+  {
+   "palabra": "pocas",
+   "inicio": 10.053,
+   "fin": 10.24
+  },
+  {
+   "palabra": "semanas",
+   "inicio": 10.32,
+   "fin": 10.72
+  },
+  {
+   "palabra": "le",
+   "inicio": 10.8,
+   "fin": 10.88
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 10.96,
+   "fin": 11.2
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.24,
+   "fin": 11.28
+  },
+  {
+   "palabra": "crecer",
+   "inicio": 11.36,
+   "fin": 11.68
+  },
+  {
+   "palabra": "hueso,",
+   "inicio": 11.76,
+   "fin": 12.4
+  },
+  {
+   "palabra": "músculo,",
+   "inicio": 12.48,
+   "fin": 13.28
+  },
+  {
+   "palabra": "nervios",
+   "inicio": 13.32,
+   "fin": 13.84
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.92,
+   "fin": 14
+  },
+  {
+   "palabra": "piel,",
+   "inicio": 14.08,
+   "fin": 14.64
+  },
+  {
+   "palabra": "sin",
+   "inicio": 14.72,
+   "fin": 14.96
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.04,
+   "fin": 15.2
+  },
+  {
+   "palabra": "sola",
+   "inicio": 15.36,
+   "fin": 15.6
+  },
+  {
+   "palabra": "marca.",
+   "inicio": 15.68,
+   "fin": 16.08
+  },
+  {
+   "palabra": "Incluso",
+   "inicio": 16.56,
+   "fin": 17.04
+  },
+  {
+   "palabra": "puede",
+   "inicio": 17.12,
+   "fin": 17.36
+  },
+  {
+   "palabra": "reparar",
+   "inicio": 17.44,
+   "fin": 17.76
+  },
+  {
+   "palabra": "su",
+   "inicio": 17.84,
+   "fin": 18
+  },
+  {
+   "palabra": "propio",
+   "inicio": 18.08,
+   "fin": 18.4
+  },
+  {
+   "palabra": "corazón.",
+   "inicio": 18.48,
+   "fin": 19.28
+  },
+  {
+   "palabra": "¿Por",
+   "inicio": 19.6,
+   "fin": 19.76
+  },
+  {
+   "palabra": "qué",
+   "inicio": 19.84,
+   "fin": 20
+  },
+  {
+   "palabra": "él",
+   "inicio": 20.08,
+   "fin": 20.24
+  },
+  {
+   "palabra": "sí",
+   "inicio": 20.32,
+   "fin": 20.56
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.8,
+   "fin": 20.88
+  },
+  {
+   "palabra": "tú",
+   "inicio": 21.04,
+   "fin": 21.2
+  },
+  {
+   "palabra": "no?",
+   "inicio": 21.28,
+   "fin": 21.68
+  }
+ ]
+}

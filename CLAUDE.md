@@ -36,15 +36,32 @@ Decidida el 2026-12-03 (ver `ESTADO.md`). Todo video nuevo la sigue salvo que el
   - **Ilustración plana** como base: formas simples, colores planos, luces suaves
     (como la prueba `000`).
   - **Personaje recurrente: Ajo**, un ajolote científico con lupa que presenta, pregunta y
-    reacciona. Vive en `src/comun/ajo/` y es el mismo en todos los videos. **Regla permanente
-    de actuación (2026-12-10):** Ajo no se queda quieto en una esquina; debe participar
-    activamente en cada acción o situación que mencione la narración (subirse a la excavadora,
-    manejar los camiones, cortar con el cuchillo, afeitarse con la cuchilla, etc.), cambiando
-    de utilería, vestuario y acción conforme cambia cada tramo del guion.
-  - **Paleta del canal** (aprobada 2026-12-03, en `src/comun/paleta.ts`): Noche `#0b0d17`,
-    Índigo `#2b3160`, Ámbar `#f4c430`, Turquesa `#2a9d8f`, Coral `#e63946`, Violeta
-    `#7b61ff`, Crema `#fff4d2`; Ajo: rosa `#f6a5c0`, branquias `#e05a8f`. Fondos oscuros
-    con luces cálidas, como la prueba `000`.
+    reacciona. Vive en `src/comun/ajo/` (`Ajo.tsx` para versiones aprobadas `001`–`024`, y
+    `AjoArticulado.tsx` desde `025`+ con brazos y patas proporcionalmente más largos, articulados
+    y con capa de rayos X sobre su propio cuerpo). **Regla permanente de actuación y dinamismo
+    (actualizada 2026-12-17):**
+    1. **Ajo vive la acción en su propio cuerpo, no al costado con un sombrero:** si el guion
+       dice que un ajolote pierde una pata y le vuelve a crecer, es **la propia pata de Ajo**
+       la que desaparece y se regenera bajo rayos X (mostrando hueso, músculo, nervios y piel en
+       su propio cuerpo); si menciona su corazón, médula o cerebro, el rayo X recorre el cuerpo
+       de Ajo; si menciona escalar ADN, tirar de una caja fuerte, jalar una palanca, pegar cinta,
+       remar o nadar, sus brazos y patas articulados ejecutan físicamente el movimiento.
+    2. **Proporciones armoniosas y extremidades visibles:** en `AjoArticulado`, las patas y brazos
+       son proporcionalmente más largos y articulados (hombro/codo/mano, cadera/rodilla/pie) para
+       que las acciones y rayos X en sus extremidades se vean claros y vistosos sin deformar el
+       personaje.
+    3. **Contenido visual dinámico (cero planos estáticos largos):** ninguna escena puede quedar
+       quieta en un solo plano fijo. Usar **cámara dinámica** (zooms intencionados a la acción,
+       paneos suaves, cambios de encuadre/sub-planos cada **3–5 segundos**), movimiento continuo
+       del entorno (partículas, flujos, piezas entrando y transformándose) y transiciones con
+       energía acordes a cada palabra clave de la narración.
+  - **Paleta del canal y fondos temáticos** (actualizada 2026-12-17): acentos base en `src/comun/paleta.ts`
+    (Ámbar `#f4c430`, Turquesa `#2a9d8f`, Coral `#e63946`, Violeta `#7b61ff`, Crema `#fff4d2`; Ajo: rosa
+    `#f6a5c0`, branquias `#e05a8f`). **Regla permanente de fondos (2026-12-17):** no repetir siempre el
+    mismo fondo azul noche/violeta (`#0b0d17`/`#2b3160`); elegir una paleta y estética de fondo propia según
+    el estilo y tema de cada video (por ejemplo, verde esmeralda acuático para biología/Xochimilco,
+    terracota/burdeos cálido para cuerpo humano, crema/papel editorial para esquemas didácticos, grafito
+    cálido o arena para ingeniería/historia), garantizando siempre alto contraste para Ajo y los subtítulos.
   - **Infografía animada** (gráficos, esquemas, íconos, texto en movimiento) para las
     partes que explican datos o procesos.
 

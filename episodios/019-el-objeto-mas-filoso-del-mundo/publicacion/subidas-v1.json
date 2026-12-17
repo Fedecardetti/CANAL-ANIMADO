@@ -7,7 +7,7 @@
     "archivo": "episodios/019-el-objeto-mas-filoso-del-mundo/exportado/019-el-objeto-mas-filoso-del-mundo-short-v1.mp4",
     "titulo": "El objeto más filoso del mundo",
     "privacidad": "private",
-    "programado": "2026-12-20T18:00:00Z",
+    "programado": "2026-12-24T18:00:00Z",
     "portada": "no corresponde",
     "subtitulos": "listos",
     "listas": [],
@@ -16,6 +16,11 @@
         "fecha": "2026-12-10T22:14:57.619Z",
         "antes": "2026-12-17T01:00:00Z",
         "despues": "2026-12-20T18:00:00Z"
+      },
+      {
+        "fecha": "2026-12-17T14:07:17.242Z",
+        "antes": "2026-12-20T18:00:00Z",
+        "despues": "2026-12-24T18:00:00Z"
       }
     ]
   }
